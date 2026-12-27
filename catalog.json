@@ -3,18 +3,38 @@
     "name": "风柳骑士 (Fengliu) · FDE 企业级 AI 交付实战",
     "brand": "风柳骑士",
     "brand_en": "Fengliu · Knowledge Visualization",
+    "badge": "FDE 专著",
     "author": "风柳骑士 (Fengliu)",
     "series_kicker": "FDE Engineering Series · 01 — 08",
     "headline": "FDE 企业级 AI 交付实战",
     "description": "从大模型产业链与商业立项，到现场业务诊断、企业数据治理与 Ontology 本体工程，直至 Agent 生产级运行与规模化交付——一套面向前线部署工程师（Forward Deployed Engineer）的开源知识可视化专著。",
+    "keywords": "FDE, Forward Deployed Engineer, 前线部署工程师, 企业级 AI 交付, 数据治理, Ontology, 企业本体建模, Semantic Layer, MCP, Skills, Agent Harness, RAG, 智能问数, 知识可视化, 风柳骑士, Fengliu",
     "language": "zh-CN",
-    "default_site_url": "https://liukaiyang11.github.io/FDE_fengliu/"
+    "default_site_url": "https://liukaiyang11.github.io/FDE_fengliu/",
+    "github_repo": "liukaiyang11/FDE_fengliu",
+    "github_url": "https://github.com/liukaiyang11/FDE_fengliu",
+    "zhihu_url": "https://www.zhihu.com/people/pi-pi-kai-9-84",
+    "sister_sites": [
+      {
+        "title": "AI 决策模型深度研究（JEV 手册）",
+        "url": "https://liukaiyang11.github.io/JEV_fengliu/"
+      }
+    ]
   },
+  "glossary_terms": [
+    {"term": "FDE (Forward Deployed Engineer)", "desc": "前线部署工程师，深入企业业务现场，打通业务诊断、数据治理、本体建模与智能体交付闭环的复合型 AI 工程角色。"},
+    {"term": "Ontology（企业业务本体）", "desc": "以统一语义抽象企业核心业务对象（Object）、对象关系（Link）与受控业务动作（Action），让 AI 可理解、可推理、可操作企业业务世界。"},
+    {"term": "SoR (System of Record)", "desc": "权威记录系统，指某项业务数据或特定属性在企业内的唯一业务权威出处，用于裁决跨系统数据冲突。"},
+    {"term": "Semantic Layer（指标语义层）", "desc": "统一企业核心经营指标的业务定义、计算口径、统计粒度与数据血缘，消除智能问数中的口径歧义。"},
+    {"term": "MCP (Model Context Protocol)", "desc": "模型上下文协议，用于标准化 AI 智能体与企业数据服务、API 工具之间的连接与调用契约。"},
+    {"term": "Skills（智能体技能）", "desc": "将可复用的交付方法论、工作流步骤、脚本模板与约束规则封装为模块化技能，支持渐进式按需加载。"},
+    {"term": "Agent Harness（智能体运行治理框架）", "desc": "位于大模型与企业系统之间的运行护栏层，负责权限边界、动作审批、幂等控制、状态管理与审计回放。"}
+  ],
   "volumes": [
     {
       "id": "FDE-01",
       "num": "01",
-      "short": "为什么需要 FDE",
+      "short": "FDE 定位",
       "title": "为什么 AI 时代需要 FDE？从大模型产业链到企业交付",
       "summary": "拆解产业价值链、企业落地鸿沟、FDE 能力模型，以及从单兵工程师到一人 AI 交付公司的演进路径。",
       "type": "essay",
@@ -27,7 +47,7 @@
     {
       "id": "FDE-02",
       "num": "02",
-      "short": "商业与项目立项",
+      "short": "商业立项",
       "title": "企业商业与项目立项：一个 AI 项目到底值不值得做？",
       "summary": "穿透技术可行性、企业采购与招投标逻辑、真实成本结构，建立项目利润与立项评估决策框架。",
       "type": "essay",
@@ -40,7 +60,7 @@
     {
       "id": "FDE-03",
       "num": "03",
-      "short": "业务诊断与需求",
+      "short": "业务诊断",
       "title": "业务诊断与需求分析：从客户现场到可执行方案",
       "summary": "行业调研、客户深度访谈工具链、真实业务流程建模与北极星指标设计，形成可验收的项目蓝图。",
       "type": "essay",
@@ -53,7 +73,7 @@
     {
       "id": "FDE-04",
       "num": "04",
-      "short": "数据治理与本体工程",
+      "short": "本体工程",
       "title": "从企业数字化到 AI 原生化：数据治理与 Ontology 本体工程实战",
       "summary": "以电力营销 2.0、销售供应链与教育获客转化为主线，完整构建可被 AI 理解、推理和受控执行的企业业务世界。",
       "type": "monograph",
@@ -128,7 +148,7 @@
     {
       "id": "FDE-05",
       "num": "05",
-      "short": "Agent 工程与多智能体",
+      "short": "Agent 工程",
       "title": "企业级 Agent 工程与多智能体协同实战",
       "summary": "规划篇目：复杂任务编排、长程状态管理、人机协同审批流与异构系统集成。",
       "type": "essay",
@@ -137,7 +157,7 @@
     {
       "id": "FDE-06",
       "num": "06",
-      "short": "生产评测与安全护栏",
+      "short": "评测护栏",
       "title": "生产级评测、可观测性与安全护栏体系",
       "summary": "规划篇目：Golden Dataset 评测、全链路 Trace 追踪、权限隔离与合规审计。",
       "type": "essay",
@@ -146,7 +166,7 @@
     {
       "id": "FDE-07",
       "num": "07",
-      "short": "交付治理与规模推广",
+      "short": "交付治理",
       "title": "现场交付治理、客户成功与组织规模化",
       "summary": "规划篇目：从 POC 到生产上线、业务采纳度量、交付资产复用与跨客户复制。",
       "type": "essay",
@@ -155,7 +175,7 @@
     {
       "id": "FDE-08",
       "num": "08",
-      "short": "交付资产与商业复利",
+      "short": "商业复利",
       "title": "从单次项目到可复用 AI 交付方法论与商业复利",
       "summary": "规划篇目：FDE 能力沉淀、行业 Skills 资产库与轻量化 AI 交付团队演进。",
       "type": "essay",

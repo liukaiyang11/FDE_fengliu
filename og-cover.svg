@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="风柳骑士 · FDE 企业级 AI 交付实战">
+  <rect width="1200" height="630" fill="#F5F4EF"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#172B3A"/>
+  <rect x="0" y="0" width="260" height="12" fill="#D96C37"/>
+  <!-- Brand mark -->
+  <g transform="translate(88, 72) scale(1.25)">
+    <path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/>
+    <path fill="#D96C37" d="M17 28H32L24 38Z"/>
+  </g>
+  <text x="152" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#172B3A">风柳骑士</text>
+  <line x1="286" y1="80" x2="286" y2="112" stroke="#172B3A" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="306" y="104" font-family="Arial, PingFang SC, sans-serif" font-size="20" font-weight="500" fill="#56616C" letter-spacing="1.2">Fengliu · Knowledge Visualization</text>
+
+  <!-- Kicker -->
+  <rect x="88" y="168" width="46" height="5" fill="#D96C37"/>
+  <text x="148" y="177" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172B3A" letter-spacing="2.8">FDE ENGINEERING SERIES · 01 — 08</text>
+
+  <!-- Title -->
+  <text x="88" y="266" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="68" font-weight="900" fill="#172B3A">FDE 企业级 AI 交付实战</text>
+  <text x="88" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="500" fill="#56616C">从商业立项、现场业务诊断、数据治理与 Ontology 本体工程，到 Agent 生产级交付</text>
+
+  <!-- Bottom rule & stats -->
+  <line x1="88" y1="406" x2="1112" y2="406" stroke="#172B3A" stroke-width="2"/>
+  <g font-family="Arial, PingFang SC, sans-serif">
+    <text x="88" y="468" font-size="40" font-weight="700" fill="#172B3A">04<tspan fill="#D96C37">/08</tspan></text>
+    <text x="88" y="502" font-size="18" fill="#56616C">已发布篇目（第四篇含 6 分册）</text>
+
+    <line x1="358" y1="428" x2="358" y2="510" stroke="#172B3A" stroke-opacity="0.22" stroke-width="1.5"/>
+    <text x="392" y="468" font-size="40" font-weight="700" fill="#172B3A">247<tspan fill="#D96C37">+</tspan></text>
+    <text x="392" y="502" font-size="18" fill="#56616C">四色规范知识可视化矢量图</text>
+
+    <line x1="690" y1="428" x2="690" y2="510" stroke="#172B3A" stroke-opacity="0.22" stroke-width="1.5"/>
+    <text x="724" y="468" font-size="40" font-weight="700" fill="#172B3A">53</text>
+    <text x="724" y="502" font-size="18" fill="#56616C">离线可运行交互实验与评估台</text>
+  </g>
+
+  <line x1="88" y1="548" x2="1112" y2="548" stroke="#172B3A" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="88" y="586" font-family="Arial, PingFang SC, sans-serif" font-size="18" fill="#56616C">liukaiyang11.github.io/FDE_fengliu</text>
+  <text x="1112" y="586" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B3A">风柳骑士 · 开源知识可视化专著</text>
+</svg>
