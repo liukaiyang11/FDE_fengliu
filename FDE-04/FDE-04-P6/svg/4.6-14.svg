@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="持续运营治理看板概念示例（全部数值为模拟数据）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>持续运营治理看板概念示例（全部数值为模拟数据）</title>
+<defs><marker id="m4.614O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.614N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.614G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–14</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">持续运营治理看板概念示例（全部数值为模拟数据）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">运营看板示意</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="992.0" height="380.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="8"/>
+<rect x="44.0" y="102.0" width="992.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1" rx="8"/>
+<text x="68.0" y="129.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="start">ENTERPRISE ONTOLOGY / OPERATIONS MONITOR  ·  模拟运营监控视图</text>
+<rect x="68.0" y="162.0" width="222.0" height="106.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<text x="84.0" y="188.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">对象实例数量</text>
+<text x="84.0" y="228.0" font-size="28" fill="#D96C37" font-weight="700" text-anchor="start">128,450</text>
+<text x="84.0" y="254.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">较上周 +1.8%</text>
+<rect x="308.0" y="162.0" width="222.0" height="106.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<text x="324.0" y="188.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">本体对象类型</text>
+<text x="324.0" y="228.0" font-size="28" fill="#172B3A" font-weight="700" text-anchor="start">18</text>
+<text x="324.0" y="254.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">已发布 v1.4</text>
+<rect x="548.0" y="162.0" width="222.0" height="106.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<text x="564.0" y="188.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">活跃业务能力</text>
+<text x="564.0" y="228.0" font-size="28" fill="#172B3A" font-weight="700" text-anchor="start">46</text>
+<text x="564.0" y="254.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">MCP / Metric / Action</text>
+<rect x="788.0" y="162.0" width="222.0" height="106.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<text x="804.0" y="188.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">已注册 Skills</text>
+<text x="804.0" y="228.0" font-size="28" fill="#172B3A" font-weight="700" text-anchor="start">12</text>
+<text x="804.0" y="254.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">覆盖 3 大业务场景</text>
+<rect x="68.0" y="286.0" width="468.0" height="178.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<text x="86.0" y="314.0" font-size="15" fill="#172B3A" font-weight="650" text-anchor="start">最近七日核心健康指标</text>
+<text x="86.0" y="342.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">关键对象关联完整性</text>
+<text x="516.0" y="342.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="end">99.6%</text>
+<rect x="86.0" y="350.0" width="430.0" height="10.0" fill="#172B3A" fill-opacity="0.1" stroke="none" stroke-width="1.5" rx="5"/>
+<rect x="86.0" y="350.0" width="428.3" height="10.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="86.0" y="380.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">数据时效达标率</text>
+<text x="516.0" y="380.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="end">97.8%</text>
+<rect x="86.0" y="388.0" width="430.0" height="10.0" fill="#172B3A" fill-opacity="0.1" stroke="none" stroke-width="1.5" rx="5"/>
+<rect x="86.0" y="388.0" width="420.5" height="10.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="86.0" y="418.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">Agent 回归评测通过率</text>
+<text x="516.0" y="418.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="end">96.5%</text>
+<rect x="86.0" y="426.0" width="430.0" height="10.0" fill="#172B3A" fill-opacity="0.1" stroke="none" stroke-width="1.5" rx="5"/>
+<rect x="86.0" y="426.0" width="414.9" height="10.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<rect x="556.0" y="286.0" width="456.0" height="178.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="576.0" y="314.0" font-size="15.5" fill="#D96C37" font-weight="700" text-anchor="start">待处理高优先级问题：2 项</text>
+<rect x="576.0" y="330.0" width="416.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="784.0" y="348.9" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">P1 · 营销系统 T+1 同步延迟 25 分钟</text>
+<text x="784.0" y="371.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">影响：欠费诊断当日增量账单 · 责任人：数据团队</text>
+<rect x="576.0" y="396.0" width="416.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="784.0" y="414.9" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">P1 · 争议工单新增枚举码值 '07' 未映射</text>
+<text x="784.0" y="437.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">影响：Bill.hasDispute 识别 · 责任人：本体管理员</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将本体规模、数据质量、回归通过率与待处理高优问题同屏可视化，建立日常治理节律。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" role="img" aria-label="企业智能体记忆的逻辑分类" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业智能体记忆的逻辑分类</title>
+<defs><marker id="m4.528O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.528N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.528G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–28</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业智能体记忆的逻辑分类</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">五类记忆模型</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="108.0" width="184.0" height="238.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="134.0" y="183.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 工作记忆</text>
+<text x="134.0" y="202.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Working Memory</text>
+<text x="134.0" y="225.9" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">存储：当前推理上下文</text>
+<text x="134.0" y="242.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">周期：单轮 / 秒级</text>
+<text x="134.0" y="259.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">────────</text>
+<text x="134.0" y="276.3" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">存放临时推理与工具结果</text>
+<rect x="241.0" y="108.0" width="184.0" height="238.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="333.0" y="183.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 会话记忆</text>
+<text x="333.0" y="202.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Session Memory</text>
+<text x="333.0" y="225.9" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">存储：会话缓存 / DB</text>
+<text x="333.0" y="242.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">周期：单次会话</text>
+<text x="333.0" y="259.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">────────</text>
+<text x="333.0" y="276.3" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">保留多轮对话与澄清意图</text>
+<rect x="440.0" y="108.0" width="184.0" height="238.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="532.0" y="183.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 任务状态记忆</text>
+<text x="532.0" y="202.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Task State</text>
+<text x="532.0" y="225.9" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">存储：持久化 Checkpoint</text>
+<text x="532.0" y="242.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">周期：小时~天级</text>
+<text x="532.0" y="259.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">────────</text>
+<text x="532.0" y="276.3" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">支撑审批暂停与断点恢复</text>
+<rect x="639.0" y="108.0" width="184.0" height="238.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="731.0" y="183.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">04 长期偏好记忆</text>
+<text x="731.0" y="202.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">User Preference</text>
+<text x="731.0" y="225.9" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">存储：画像库 / 向量库</text>
+<text x="731.0" y="242.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">周期：月~长期</text>
+<text x="731.0" y="259.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">────────</text>
+<text x="731.0" y="276.3" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">用户报告风格与关注指标</text>
+<rect x="838.0" y="108.0" width="184.0" height="238.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="930.0" y="183.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 组织知识记忆</text>
+<text x="930.0" y="202.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Org Knowledge</text>
+<text x="930.0" y="225.9" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">存储：知识库 / Skills</text>
+<text x="930.0" y="242.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">周期：版本受控</text>
+<text x="930.0" y="259.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">────────</text>
+<text x="930.0" y="276.3" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">沉淀复盘经验与制度更新</text>
+<rect x="42.0" y="368.0" width="976.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="399.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">企业事实红线：历史记忆 ≠ 实时业务真相（欠费金额、账户余额、审批状态必须实时查询权威源）</text>
+<path d="M40 430 L1020 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">记忆必须按生命周期与用途分层管理；任何长期记忆都不可替代对企业权威系统的实时业务查询。</text>
+<text x="1020" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

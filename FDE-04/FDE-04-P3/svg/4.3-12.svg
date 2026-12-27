@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-label="业务对象之间的三种基础关系基数（Cardinality）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务对象之间的三种基础关系基数（Cardinality）</title>
+<defs><marker id="m4.312O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.312N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.312G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务对象之间的三种基础关系基数（Cardinality）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">建模规范</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="114.0" width="992.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.4" rx="6"/>
+<rect x="60.0" y="140.0" width="134.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="127.0" y="166.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">1 : 1  一对一</text>
+<rect x="220.0" y="134.0" width="174.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="307.0" y="166.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">计量点（当前）</text>
+<path d="M394.0 162.0 L514.0 162.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.312N)"/>
+<text x="414.0" y="152.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">1</text>
+<text x="490.0" y="152.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="end">0..1</text>
+<rect x="518.0" y="134.0" width="174.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="605.0" y="166.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">计量设备（当前）</text>
+<text x="712.0" y="167.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">同一时点一个计量点仅安装一台有效电表</text>
+<rect x="44.0" y="230.0" width="992.0" height="96.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="60.0" y="256.0" width="134.0" height="42.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="127.0" y="282.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">1 : N  一对多</text>
+<rect x="220.0" y="250.0" width="174.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="307.0" y="282.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">客户 Customer</text>
+<path d="M394.0 278.0 L514.0 278.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.312O)"/>
+<text x="414.0" y="268.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">1</text>
+<text x="490.0" y="268.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="end">0..N</text>
+<rect x="518.0" y="250.0" width="174.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="605.0" y="282.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">用电账户 Account</text>
+<text x="712.0" y="283.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">一个企业客户可名下拥有多个用电户号</text>
+<rect x="44.0" y="346.0" width="992.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.4" rx="6"/>
+<rect x="60.0" y="372.0" width="134.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="127.0" y="398.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">M : N  多对多</text>
+<rect x="220.0" y="366.0" width="174.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="307.0" y="398.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">客户 Customer</text>
+<path d="M394.0 394.0 L514.0 394.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.312N)"/>
+<text x="414.0" y="384.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">0..M</text>
+<text x="490.0" y="384.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="end">0..N</text>
+<rect x="518.0" y="366.0" width="174.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="605.0" y="398.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">合同 / 价格方案</text>
+<text x="712.0" y="399.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">多个客户可适用同一方案，一客户可签多份合同</text>
+<path d="M40 460 L1040 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">准确约束 1:1、1:N 与 M:N 基数，是防止 AI 关系推理失真与误判数量边界的基础</text>
+<text x="1040" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

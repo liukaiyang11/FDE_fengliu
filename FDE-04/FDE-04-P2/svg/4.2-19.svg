@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="企业数据质量持续治理闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据质量持续治理闭环</title>
+<defs><marker id="m4.219O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.219N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.219G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–19</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据质量持续治理闭环</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">持续闭环</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="60.0" y="130.0" width="260.0" height="126.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="190.0" y="174.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 规则定义与更新</text>
+<text x="190.0" y="200.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">随业务与口径演进</text>
+<text x="190.0" y="218.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">维护声明式规则库</text>
+<rect x="410.0" y="130.0" width="260.0" height="126.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="174.2" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">02 自动化质量检测</text>
+<text x="540.0" y="200.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">按批次/实时运行</text>
+<text x="540.0" y="218.9" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">产出六维质量评分</text>
+<rect x="760.0" y="130.0" width="260.0" height="126.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="890.0" y="174.2" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">03 门禁阻断与隔离</text>
+<text x="890.0" y="200.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">关键规则失败即隔离</text>
+<text x="890.0" y="218.9" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">防脏数据流入 Agent</text>
+<rect x="760.0" y="345.0" width="260.0" height="126.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="890.0" y="389.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">04 根因定位与定责</text>
+<text x="890.0" y="415.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">区分源系统录入问题</text>
+<text x="890.0" y="433.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">与同步/转换工程缺陷</text>
+<rect x="410.0" y="345.0" width="260.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="389.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 源头整改与修复</text>
+<text x="540.0" y="415.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">推动业务系统治理</text>
+<text x="540.0" y="433.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">避免下游长期打补丁</text>
+<rect x="60.0" y="345.0" width="260.0" height="126.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="190.0" y="389.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">06 回归验证与度量</text>
+<text x="190.0" y="415.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">复测通过后重新发布</text>
+<text x="190.0" y="433.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">沉淀质量趋势看板</text>
+<path d="M322.0 193.0 L406.0 193.0" fill="none" stroke="#172B3A" stroke-width="2.5" opacity="1" marker-end="url(#m4.219N)"/>
+<path d="M672.0 193.0 L756.0 193.0" fill="none" stroke="#D96C37" stroke-width="2.5" opacity="1" marker-end="url(#m4.219O)"/>
+<path d="M890.0 258.0 L890.0 341.0" fill="none" stroke="#D96C37" stroke-width="2.5" opacity="1" marker-end="url(#m4.219O)"/>
+<path d="M758.0 408.0 L674.0 408.0" fill="none" stroke="#172B3A" stroke-width="2.5" opacity="1" marker-end="url(#m4.219N)"/>
+<path d="M408.0 408.0 L324.0 408.0" fill="none" stroke="#172B3A" stroke-width="2.5" opacity="1" marker-end="url(#m4.219N)"/>
+<path d="M190.0 343.0 L190.0 260.0" fill="none" stroke="#172B3A" stroke-width="2.5" opacity="1" marker-end="url(#m4.219N)"/>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">质量治理不是一次性清洗：通过自动化检测、异常隔离、责任归属与源头整改形成持续改进飞轮。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

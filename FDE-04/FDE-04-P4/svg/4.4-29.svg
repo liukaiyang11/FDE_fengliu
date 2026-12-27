@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="企业 Agent 的多层权限治理体系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 Agent 的多层权限治理体系</title>
+<defs><marker id="m4.429O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.429N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.429G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-29</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 Agent 的多层权限治理体系</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">纵深防御 · 服务端强制执行</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="56.0" y="104.0" width="680.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="396.0" y="126.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">L1  身份认证与上下文传递</text>
+<text x="396.0" y="149.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">可信服务端注入 user_id / dept / role，禁止大模型伪造身份</text>
+<rect x="56.0" y="180.0" width="680.0" height="62.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="396.0" y="202.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">L2  功能与工具级权限 (RBAC)</text>
+<text x="396.0" y="225.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">按角色限制可调用的工具集（如仅运维可发起工单）</text>
+<rect x="56.0" y="256.0" width="680.0" height="62.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="396.0" y="278.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">L3  知识与对象级权限 (ACL)</text>
+<text x="396.0" y="301.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">RAG 向量检索与图谱遍历前置过滤文档密级与对象归属</text>
+<rect x="56.0" y="332.0" width="680.0" height="62.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="396.0" y="354.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">L4  数据行列级权限 (RLS / ABAC)</text>
+<text x="396.0" y="377.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">指标语义层与 SQL 自动注入区域/校区过滤与敏感字段脱敏</text>
+<rect x="56.0" y="408.0" width="680.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="396.0" y="430.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">L5  动作审批与全链路审计</text>
+<text x="396.0" y="453.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">高风险写操作走人工审批，全量记录谁查了什么、改了什么</text>
+<rect x="774.0" y="104.0" width="180.0" height="366.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<text x="864.0" y="146.0" font-size="16.5" fill="#D96C37" font-weight="700" text-anchor="middle">强制执行原则</text>
+<text x="792.0" y="198.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="start">▪ 服务端强制鉴权</text>
+<text x="792.0" y="248.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="start">▪ 零信任 Prompt</text>
+<text x="792.0" y="298.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="start">▪ 检索前置过滤</text>
+<text x="792.0" y="348.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="start">▪ 最小权限原则</text>
+<text x="792.0" y="398.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="start">▪ 全程可审计留痕</text>
+<path d="M774.0 135.0 L740.0 135.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.429O)"/>
+<path d="M774.0 211.0 L740.0 211.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.429O)"/>
+<path d="M774.0 287.0 L740.0 287.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.429O)"/>
+<path d="M774.0 363.0 L740.0 363.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.429O)"/>
+<path d="M774.0 439.0 L740.0 439.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.429O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">权限控制绝不能仅靠 Prompt 约束，必须在服务端、权限中心与数据访问层逐层强制执行</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

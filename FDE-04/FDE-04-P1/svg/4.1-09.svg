@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="企业 AI 数据成熟度五级模型（L1–L5）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 AI 数据成熟度五级模型（L1–L5）</title>
+<defs><marker id="m4.109O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.109N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.109G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 AI 数据成熟度五级模型（L1–L5）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">成熟度模型</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="284.0" width="178.0" height="192.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="135.0" y="386.1" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle"></text>
+<rect x="58.0" y="296.0" width="46.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="81.0" y="314.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L1</text>
+<text x="60.0" y="350.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">数据分散化</text>
+<text x="60.0" y="374.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">Excel / 人工记录</text>
+<path d="M60.0 388.0 L210.0 388.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="60.0" y="410.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="start" opacity="0.85">优先方向：</text>
+<text x="60.0" y="427.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">基础数据整理</text>
+<text x="60.0" y="448.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">与文档 RAG</text>
+<rect x="248.0" y="240.0" width="178.0" height="236.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="337.0" y="364.1" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle"></text>
+<rect x="260.0" y="252.0" width="46.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="283.0" y="270.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L2</text>
+<text x="262.0" y="306.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">业务数字化</text>
+<text x="262.0" y="330.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">CRM / ERP 孤岛</text>
+<path d="M262.0 344.0 L412.0 344.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="262.0" y="366.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="start" opacity="0.85">优先方向：</text>
+<text x="262.0" y="383.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">API 集成与</text>
+<text x="262.0" y="404.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">轻量对象映射</text>
+<rect x="450.0" y="196.0" width="178.0" height="280.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="539.0" y="342.1" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle"></text>
+<rect x="462.0" y="208.0" width="46.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="485.0" y="226.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L3</text>
+<text x="464.0" y="262.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">数据集成化</text>
+<text x="464.0" y="286.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">数仓 / BI 报表</text>
+<path d="M464.0 300.0 L614.0 300.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="464.0" y="322.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="start" opacity="0.85">优先方向：</text>
+<text x="464.0" y="339.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">指标语义与</text>
+<text x="464.0" y="360.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">跨系统问数</text>
+<rect x="652.0" y="152.0" width="178.0" height="324.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="741.0" y="320.1" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle"></text>
+<rect x="664.0" y="164.0" width="46.0" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="687.0" y="182.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L4</text>
+<text x="666.0" y="218.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">业务语义化</text>
+<text x="666.0" y="242.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">Ontology 本体层</text>
+<path d="M666.0 256.0 L816.0 256.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="666.0" y="278.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="start" opacity="0.85">优先方向：</text>
+<text x="666.0" y="295.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">统一 Object /</text>
+<text x="666.0" y="316.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">Link / Action</text>
+<rect x="854.0" y="108.0" width="178.0" height="368.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="943.0" y="298.1" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle"></text>
+<rect x="866.0" y="120.0" width="46.0" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="889.0" y="138.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L5</text>
+<text x="868.0" y="174.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="start">AI 原生化</text>
+<text x="868.0" y="198.0" font-size="13" fill="#D96C37" font-weight="600" text-anchor="start">受控智能闭环</text>
+<path d="M868.0 212.0 L1018.0 212.0" fill="none" stroke="#F5F4EF" stroke-width="1" opacity="0.35"/>
+<text x="868.0" y="234.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="start" opacity="0.85">优先方向：</text>
+<text x="868.0" y="251.5" font-size="13.5" fill="#F5F4EF" font-weight="550" text-anchor="start">Skills +</text>
+<text x="868.0" y="272.5" font-size="13.5" fill="#F5F4EF" font-weight="550" text-anchor="start">Agent Harness</text>
+<path d="M96 254 L886 96" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" stroke-dasharray="6 4" marker-end="url(#m4.109O)"/>
+<rect x="108.0" y="108.0" width="452.0" height="30.0" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="334.0" y="128.0" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="middle">数据可信度 · 语义统一性 · Agent 可执行边界 逐级跃升</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">评估应以「具体业务领域」为单位：不是所有企业都要一步到位建设完整 Ontology 平台</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

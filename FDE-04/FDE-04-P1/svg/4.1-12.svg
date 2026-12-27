@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="企业数据资产生命周期参考模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据资产生命周期参考模型</title>
+<defs><marker id="m4.112O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.112N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.112G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据资产生命周期参考模型</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">生命周期</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="134.0" width="178.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="133.0" y="178.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 · 发现登记</text>
+<text x="133.0" y="203.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">discovered</text>
+<text x="133.0" y="221.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">元数据采集建档</text>
+<path d="M224.0 197.0 L246.0 197.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.112N)"/>
+<rect x="248.0" y="134.0" width="178.0" height="126.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="337.0" y="178.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 · 业务确认</text>
+<text x="337.0" y="203.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">verified</text>
+<text x="337.0" y="221.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">业务专家审核语义</text>
+<path d="M428.0 197.0 L450.0 197.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.112O)"/>
+<rect x="452.0" y="134.0" width="178.0" height="126.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="541.0" y="178.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 · 安全授权</text>
+<text x="541.0" y="203.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">approved</text>
+<text x="541.0" y="221.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">绑定权限策略</text>
+<path d="M632.0 197.0 L654.0 197.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.112O)"/>
+<rect x="656.0" y="134.0" width="178.0" height="126.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="745.0" y="178.7" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">04 · 正式发布</text>
+<text x="745.0" y="203.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">published</text>
+<text x="745.0" y="221.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">暴露给本体与工具</text>
+<path d="M836.0 197.0 L858.0 197.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.112N)"/>
+<rect x="860.0" y="134.0" width="178.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="949.0" y="178.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 · 变更/下线</text>
+<text x="949.0" y="203.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">deprecated</text>
+<text x="949.0" y="221.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">版本迭代与替换</text>
+<rect x="44.0" y="304.0" width="992.0" height="148.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<rect x="44.0" y="304.0" width="992.0" height="36.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="327.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">变更影响分析触发器（Change Impact Analysis）</text>
+<rect x="58.0" y="354.0" width="182.0" height="82.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="149.0" y="386.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">字段变更</text>
+<text x="149.0" y="409.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 影响本体属性映射？</text>
+<rect x="253.0" y="354.0" width="182.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="344.0" y="386.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">接口变更</text>
+<text x="344.0" y="409.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 影响 MCP 工具契约？</text>
+<rect x="448.0" y="354.0" width="182.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="539.0" y="386.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">口径变更</text>
+<text x="539.0" y="409.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 影响智能问数指标？</text>
+<rect x="643.0" y="354.0" width="182.0" height="82.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="734.0" y="386.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">权限变更</text>
+<text x="734.0" y="409.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 影响已有 Agent 边界？</text>
+<rect x="838.0" y="354.0" width="182.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="929.0" y="386.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">系统下线</text>
+<text x="929.0" y="409.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 是否存在替代来源？</text>
+<path d="M948 262 L948 300" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.112O)"/>
+<path d="M337 304 L337 264" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.112O)"/>
+<text x="260.0" y="290.0" font-size="12.5" fill="#D96C37" font-weight="650" text-anchor="middle">触发重新审核与版本升级</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">数据资产绝不能发现即暴露给 Agent，必须经审核授权、版本治理与变更影响分析闭环</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

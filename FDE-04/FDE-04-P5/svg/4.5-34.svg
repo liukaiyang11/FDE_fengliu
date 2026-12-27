@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540" role="img" aria-label="从数据、语义、业务能力到企业智能体执行环境" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从数据、语义、业务能力到企业智能体执行环境</title>
+<defs><marker id="m4.534O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.534N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.534G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–34</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从数据、语义、业务能力到企业智能体执行环境</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">全景总图</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="100.0" width="968.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="121.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务价值出口</text>
+<text x="530.0" y="145.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">可信诊断报告 · 受控业务动作 · 人工协同审批 · 可审计 ROI</text>
+<rect x="46.0" y="174.0" width="968.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="195.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">运行治理层 · Harness &amp; Agent</text>
+<text x="530.0" y="219.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Context Engine  |  Dynamic Tool &amp; Skill Discovery  |  Action Engine  |  Memory &amp; Eval</text>
+<path d="M240.0 174.0 L240.0 160.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.534O)"/>
+<path d="M530.0 174.0 L530.0 160.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.534O)"/>
+<path d="M820.0 174.0 L820.0 160.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.534O)"/>
+<rect x="46.0" y="248.0" width="968.0" height="60.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="530.0" y="269.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">能力复用层 · MCP / Skills / Workflow</text>
+<text x="530.0" y="293.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">MCP 标准化接入  ·  Skills 专家经验复用  ·  Workflow 强确定性流程控制</text>
+<path d="M240.0 248.0 L240.0 234.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.534O)"/>
+<path d="M530.0 248.0 L530.0 234.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.534O)"/>
+<path d="M820.0 248.0 L820.0 234.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.534O)"/>
+<rect x="46.0" y="322.0" width="968.0" height="60.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="343.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务语义层 · Ontology / Semantic / RAG</text>
+<text x="530.0" y="367.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">企业对象·关系·动作模型  ·  统一指标口径（Semantic Layer）  ·  企业制度知识（RAG）</text>
+<path d="M240.0 322.0 L240.0 308.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.534N)"/>
+<path d="M530.0 322.0 L530.0 308.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.534N)"/>
+<path d="M820.0 322.0 L820.0 308.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.534N)"/>
+<rect x="46.0" y="396.0" width="968.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="417.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">数据与系统底座 · MDM / ERP / CRM / Lakehouse</text>
+<text x="530.0" y="441.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">主数据唯一身份  ·  实体对齐  ·  数据质量治理  ·  企业既有核心交易 API</text>
+<path d="M240.0 396.0 L240.0 382.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.534N)"/>
+<path d="M530.0 396.0 L530.0 382.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.534N)"/>
+<path d="M820.0 396.0 L820.0 382.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.534N)"/>
+<path d="M40 480 L1020 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">完成企业任务的不是某一个大模型或工具，而是从主数据、本体、MCP/Skills 到 Harness 的完整体系。</text>
+<text x="1020" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

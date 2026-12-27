@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="Agent 通过受控 API 访问企业业务系统" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Agent 通过受控 API 访问企业业务系统</title>
+<defs><marker id="m4.204O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.204N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.204G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–04</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Agent 通过受控 API 访问企业业务系统</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">API 接入架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="170.0" width="165.0" height="130.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="122.5" y="216.2" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">企业 Agent</text>
+<text x="122.5" y="242.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">自然语言意图</text>
+<text x="122.5" y="260.9" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">工具参数编排</text>
+<path d="M207.0 235.0 L244.0 235.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.204O)"/>
+<rect x="248.0" y="170.0" width="185.0" height="130.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="340.5" y="216.2" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">MCP 业务能力层</text>
+<text x="340.5" y="242.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">语义化工具契约</text>
+<text x="340.5" y="260.9" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">多接口聚合裁剪</text>
+<path d="M435.0 235.0 L472.0 235.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.204O)"/>
+<rect x="476.0" y="170.0" width="185.0" height="130.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="568.5" y="216.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">API 安全网关</text>
+<text x="568.5" y="242.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">鉴权 / 最小权限</text>
+<text x="568.5" y="260.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">限流 / 脱敏 / 审计</text>
+<path d="M663.0 235.0 L700.0 235.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.204N)"/>
+<rect x="704.0" y="170.0" width="165.0" height="130.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="786.5" y="216.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">权威业务 API</text>
+<text x="786.5" y="242.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">已封装业务校验</text>
+<text x="786.5" y="260.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">统一口径与状态</text>
+<path d="M871.0 235.0 L908.0 235.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.204N)"/>
+<rect x="912.0" y="170.0" width="128.0" height="130.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="976.0" y="216.2" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">核心系统</text>
+<text x="976.0" y="242.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">营销 2.0</text>
+<text x="976.0" y="260.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">ERP / CRM</text>
+<rect x="40.0" y="354.0" width="1000.0" height="118.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.4" rx="8"/>
+<text x="64.0" y="386.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">API 数据契约与响应治理（Contract-First）</text>
+<rect x="64.0" y="402.0" width="224.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="176.0" y="421.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">入参白名单校验</text>
+<text x="176.0" y="443.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">严禁透传任意过滤条件</text>
+<rect x="306.0" y="402.0" width="224.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="418.0" y="421.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">字段裁剪与脱敏</text>
+<text x="418.0" y="443.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">不向模型暴露无关 PII</text>
+<rect x="548.0" y="402.0" width="224.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="660.0" y="421.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">口径与版本标识</text>
+<text x="660.0" y="443.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">返回 as_of_time 与口径版本</text>
+<rect x="790.0" y="402.0" width="224.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="421.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">幂等与审计日志</text>
+<text x="902.0" y="443.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">记录用户/Agent/调用链路</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">优先复用成熟业务 API，用 MCP 封装面向 Agent 的业务能力，避免重复造轮子与口径偏差。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

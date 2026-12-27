@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="轻量级企业业务动作引擎设计" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>轻量级企业业务动作引擎设计</title>
+<defs><marker id="m4.625O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.625N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.625G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–25</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">轻量级企业业务动作引擎设计</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">动作引擎校验链</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="140.0" width="182.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="133.0" y="189.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">1. 权限校验</text>
+<text x="133.0" y="214.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">角色与数据域</text>
+<path d="M224.0 199.0 L246.0 199.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.625N)"/>
+<rect x="246.0" y="140.0" width="182.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="337.0" y="189.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">2. 审批绑定</text>
+<text x="337.0" y="214.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">核验审批单哈希</text>
+<path d="M428.0 199.0 L450.0 199.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.625O)"/>
+<rect x="450.0" y="140.0" width="182.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="541.0" y="189.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">3. 业务状态</text>
+<text x="541.0" y="214.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">如无未结案争议</text>
+<path d="M632.0 199.0 L654.0 199.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.625N)"/>
+<rect x="654.0" y="140.0" width="182.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="745.0" y="189.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">4. 乐观锁版本</text>
+<text x="745.0" y="214.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">防并发过期写入</text>
+<path d="M836.0 199.0 L858.0 199.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.625O)"/>
+<rect x="858.0" y="140.0" width="182.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="949.0" y="189.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">5. 幂等键检查</text>
+<text x="949.0" y="214.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">防重复提交执行</text>
+<path d="M951.0 258.0 L951.0 336.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.625O)"/>
+<rect x="620.0" y="338.0" width="418.0" height="92.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="829.0" y="374.9" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">受控执行业务写操作 + 写入不可变审计日志</text>
+<text x="829.0" y="400.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">记录操作者、审批号、变更前后快照与 TraceID</text>
+<path d="M335.0 258.0 L335.0 336.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.625G)"/>
+<rect x="42.0" y="338.0" width="520.0" height="92.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="302.0" y="374.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">任一门禁不通过 → 立即阻断并记录拦截事件</text>
+<text x="302.0" y="399.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">返回明确业务阻断原因（如：账单存在争议，禁止发起催缴）</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">所有写操作必须经过权限、审批绑定、业务前置状态、版本与幂等五重校验，绝不裸奔写库。</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

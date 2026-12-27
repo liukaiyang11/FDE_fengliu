@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490" role="img" aria-label="教育行业：AI 增长端到端交付链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>教育行业：AI 增长端到端交付链路</title>
+<defs><marker id="m113O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m113N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m113G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">教育行业：AI 增长端到端交付链路</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">业务价值链</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M190.0 232.0 L207.0 232.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m113N)"/>
+<rect x="40.0" y="124.0" width="148.0" height="250.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="40.0" y="124.0" width="148.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="114.0" y="153.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">01  流量获取</text>
+<rect x="52.0" y="190.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="114.0" y="215.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">SEO / GEO</text>
+<rect x="52.0" y="246.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="114.0" y="271.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">内容营销</text>
+<rect x="52.0" y="302.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="114.0" y="327.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">广告投放</text>
+<path d="M360.0 232.0 L377.0 232.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m113N)"/>
+<rect x="210.0" y="124.0" width="148.0" height="250.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="210.0" y="124.0" width="148.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="284.0" y="153.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">02  线索管理</text>
+<rect x="222.0" y="190.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="284.0" y="215.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">CRM 集成</text>
+<rect x="222.0" y="246.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="284.0" y="271.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">数据去重</text>
+<rect x="222.0" y="302.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="284.0" y="327.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">用户标签</text>
+<path d="M530.0 232.0 L547.0 232.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m113O)"/>
+<rect x="380.0" y="124.0" width="148.0" height="250.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.7" rx="6"/>
+<rect x="380.0" y="124.0" width="148.0" height="46.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="454.0" y="153.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">03  智能触达</text>
+<rect x="392.0" y="190.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="454.0" y="215.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">AI 外呼</text>
+<rect x="392.0" y="246.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="454.0" y="271.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">智能客服</text>
+<rect x="392.0" y="302.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="454.0" y="327.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">意向识别</text>
+<path d="M700.0 232.0 L717.0 232.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m113O)"/>
+<rect x="550.0" y="124.0" width="148.0" height="250.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.7" rx="6"/>
+<rect x="550.0" y="124.0" width="148.0" height="46.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="624.0" y="153.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">04  试听邀约</text>
+<rect x="562.0" y="190.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="624.0" y="215.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">需求匹配</text>
+<rect x="562.0" y="246.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="624.0" y="271.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">课程推荐</text>
+<rect x="562.0" y="302.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="624.0" y="327.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">人工协同</text>
+<path d="M870.0 232.0 L887.0 232.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m113N)"/>
+<rect x="720.0" y="124.0" width="148.0" height="250.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="720.0" y="124.0" width="148.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="794.0" y="153.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">05  销售转化</text>
+<rect x="732.0" y="190.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="794.0" y="215.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">跟进策略</text>
+<rect x="732.0" y="246.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="794.0" y="271.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">销售辅助</text>
+<rect x="732.0" y="302.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="794.0" y="327.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">沟通质检</text>
+<rect x="890.0" y="124.0" width="148.0" height="250.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="890.0" y="124.0" width="148.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="964.0" y="153.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">06  经营分析</text>
+<rect x="902.0" y="190.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="964.0" y="215.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">转化漏斗</text>
+<rect x="902.0" y="246.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="964.0" y="271.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">获客成本</text>
+<rect x="902.0" y="302.0" width="124.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="964.0" y="327.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">ROI 分析</text>
+<path d="M40 430 L1040 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">客户买单的不是单个 AI 工具，而是贯穿流量获取、智能触达、试听邀约到成交分析的增长闭环。</text>
+<text x="1040" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

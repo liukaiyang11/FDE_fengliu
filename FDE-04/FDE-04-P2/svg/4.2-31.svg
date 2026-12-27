@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580" role="img" aria-label="FDE 企业数据治理七阶段交付 SOP" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 企业数据治理七阶段交付 SOP</title>
+<defs><marker id="m4.231O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.231N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.231G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–31</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 企业数据治理七阶段交付 SOP</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">交付 SOP</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="124.0" width="232.0" height="148.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="50.0" y="113.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="85.5" y="128.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 01</text>
+<text x="156.0" y="188.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">数据接入设计</text>
+<text x="156.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">交付：数据接入方案</text>
+<path d="M274.0 198.0 L296.0 198.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.231N)"/>
+<rect x="300.0" y="124.0" width="232.0" height="148.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="310.0" y="113.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="345.5" y="128.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 02</text>
+<text x="416.0" y="188.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">数据剖析</text>
+<text x="416.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">交付：数据剖析报告</text>
+<path d="M534.0 198.0 L556.0 198.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.231N)"/>
+<rect x="560.0" y="124.0" width="232.0" height="148.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="570.0" y="113.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="605.5" y="128.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 03</text>
+<text x="676.0" y="188.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">质量规则设计</text>
+<text x="676.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">交付：数据质量规则库</text>
+<path d="M794.0 198.0 L816.0 198.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.231N)"/>
+<rect x="820.0" y="124.0" width="232.0" height="148.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="830.0" y="113.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="865.5" y="128.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 04</text>
+<text x="936.0" y="188.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">数据标准化</text>
+<text x="936.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">交付：标准化映射规则</text>
+<path d="M936 274 L936 306 L176 306 L176 334" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.231O)"/>
+<rect x="40.0" y="338.0" width="304.0" height="148.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="50.0" y="327.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="85.5" y="342.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 05</text>
+<text x="192.0" y="402.5" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">主数据与对齐</text>
+<text x="192.0" y="429.6" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">交付：主数据与黄金记录</text>
+<path d="M346.0 412.0 L392.0 412.0" fill="none" stroke="#D96C37" stroke-width="2.5" opacity="1" marker-end="url(#m4.231O)"/>
+<rect x="396.0" y="338.0" width="304.0" height="148.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="406.0" y="327.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="441.5" y="342.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 06</text>
+<text x="548.0" y="402.5" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">数据血缘治理</text>
+<text x="548.0" y="429.6" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">交付：血缘及依赖图</text>
+<path d="M702.0 412.0 L748.0 412.0" fill="none" stroke="#D96C37" stroke-width="2.5" opacity="1" marker-end="url(#m4.231O)"/>
+<rect x="752.0" y="338.0" width="304.0" height="148.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="762.0" y="327.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="797.5" y="342.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 07</text>
+<text x="904.0" y="402.5" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">可信数据发布</text>
+<text x="904.0" y="429.6" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">交付：可信资产清单</text>
+<path d="M40 520 L1060 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将第 4–6 章方法沉淀为七步标准现场作业，每步都有可验收的明确交付物。</text>
+<text x="1060" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

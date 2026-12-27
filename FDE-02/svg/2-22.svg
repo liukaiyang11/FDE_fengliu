@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="652" viewBox="0 0 1000 652" role="img" aria-label="FDE 能力从技术实现向商业价值经营延伸" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 能力从技术实现向商业价值经营延伸</title>
+<defs><marker id="a22D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a22172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a2256616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="652" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–22</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">FDE 能力从技术实现向商业价值经营延伸</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">能力模型</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M193 123H807l37 108H156Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="1" stroke-dasharray="none"/>
+<text x="230" y="185.75" font-size="25" fill="#F5F4EF" font-weight="650" text-anchor="start">长期经营</text>
+<text x="393" y="184.35" font-size="21" fill="#F5F4EF" font-weight="500" text-anchor="start">积累行业知识、技术资产与经营现金流</text>
+<path d="M153 239H847l37 108H116Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="0.21" stroke-dasharray="none"/>
+<text x="230" y="301.75" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">商业判断</text>
+<text x="393" y="300.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">评估预算、利润、回款与风险</text>
+<path d="M113 355H887l37 108H76Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="0.13" stroke-dasharray="none"/>
+<text x="230" y="417.75" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务理解</text>
+<text x="393" y="416.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">定位流程瓶颈，定义经营指标</text>
+<path d="M73 471H927l37 108H36Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="0.07" stroke-dasharray="none"/>
+<text x="230" y="533.75" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">技术实现</text>
+<text x="393" y="532.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">完成系统设计、集成与部署</text>
+<path d="M54 475 L174 129" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a22D96C37)"/>
+<path d="M40 586 L960 586" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="624.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">以技术实现为基础，逐层扩展到业务理解、商业判断与长期经营。</text>
+<text x="960" y="623.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

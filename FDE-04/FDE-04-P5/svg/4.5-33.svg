@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="470" viewBox="0 0 1060 470" role="img" aria-label="企业 Harness 的渐进式交付路线" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 Harness 的渐进式交付路线</title>
+<defs><marker id="m4.533O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.533N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.533G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="470" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–33</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 Harness 的渐进式交付路线</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">四阶段演进</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="134.0" width="224.0" height="230.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="123.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="102.5" y="138.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Phase 1</text>
+<text x="158.0" y="221.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">单场景价值验证</text>
+<text x="158.0" y="246.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">选 1–2 个高价值场景</text>
+<text x="158.0" y="265.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">少量工具 + 核心 Skill</text>
+<text x="158.0" y="283.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">验证业务采纳与 ROI</text>
+<path d="M273.0 249.0 L291.0 249.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.533N)"/>
+<rect x="294.0" y="134.0" width="224.0" height="230.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="304.0" y="123.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="350.5" y="138.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Phase 2</text>
+<text x="406.0" y="221.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">公共能力沉淀</text>
+<text x="406.0" y="246.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">建设企业 MCP Server</text>
+<text x="406.0" y="265.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">统一工具契约与目录</text>
+<text x="406.0" y="283.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">沉淀高频行业 Skills</text>
+<path d="M521.0 249.0 L539.0 249.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.533O)"/>
+<rect x="542.0" y="134.0" width="224.0" height="230.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="552.0" y="123.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="598.5" y="138.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Phase 3</text>
+<text x="654.0" y="221.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">本体驱动动态治理</text>
+<text x="654.0" y="246.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">接入 Ontology 切片</text>
+<text x="654.0" y="265.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">动态工具/技能发现</text>
+<text x="654.0" y="283.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">审批、幂等与评测体系</text>
+<path d="M769.0 249.0 L787.0 249.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.533O)"/>
+<rect x="790.0" y="134.0" width="224.0" height="230.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="800.0" y="123.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="846.5" y="138.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Phase 4</text>
+<text x="902.0" y="221.7" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">企业级运行平台</text>
+<text x="902.0" y="246.9" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">多租户 Host/Preset</text>
+<text x="902.0" y="265.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">全链路可观测与审计</text>
+<text x="902.0" y="283.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">跨部门复用的 AI 底座</text>
+<text x="530.0" y="396.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="middle">演进驱动力：工具数（10 → 100 → 1,000+） · 技能数（3 → 30 → 150+） · 写入风险等级（只读 → 受控写入）</text>
+<path d="M40 410 L1020 410" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="446" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">无需一次性自研庞大平台：从单场景验证起步，随工具与技能规模增长逐步演进至企业级 Harness。</text>
+<text x="1020" y="446" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

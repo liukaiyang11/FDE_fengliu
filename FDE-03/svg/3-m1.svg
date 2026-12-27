@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="教育 AI 外呼结构化业务流程图（Mermaid 工程示例）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>教育 AI 外呼结构化业务流程图（Mermaid 工程示例）</title>
+<defs><marker id="m3M1O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m3M1N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m3M1G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–M1</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">教育 AI 外呼结构化业务流程图（Mermaid 工程示例）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工程流程图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="134.0" width="150.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="121.0" y="167.3" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">CRM 新增线索</text>
+<path d="M196.0 162.0 L236.0 162.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m3M1N)"/>
+<polygon points="322.0,120.0 406.0,162.0 322.0,204.0 238.0,162.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8"/>
+<text x="322.0" y="157.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否符合</text>
+<text x="322.0" y="175.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">触达条件</text>
+<path d="M322.0 204.0 L322.0 274.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m3M1G)"/>
+<text x="334.0" y="244.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="start">否</text>
+<rect x="252.0" y="276.0" width="140.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="322.0" y="304.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">停止处理</text>
+<path d="M406.0 162.0 L466.0 162.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m3M1O)"/>
+<text x="434.0" y="152.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">是</text>
+<rect x="468.0" y="134.0" width="152.0" height="56.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="544.0" y="167.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">AI 首次触达</text>
+<path d="M620.0 162.0 L668.0 162.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m3M1O)"/>
+<polygon points="756.0,120.0 842.0,162.0 756.0,204.0 670.0,162.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.8"/>
+<text x="756.0" y="157.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">客户意向</text>
+<text x="756.0" y="176.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">判断</text>
+<path d="M842.0 162.0 L898.0 162.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m3M1G)"/>
+<text x="870.0" y="151.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="middle">明确拒绝</text>
+<rect x="900.0" y="136.0" width="140.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="970.0" y="166.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">停止营销触达</text>
+<path d="M790 192 L855 248 L898 248" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m3M1G)"/>
+<text x="846.0" y="238.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="middle">无法判断</text>
+<rect x="900.0" y="222.0" width="140.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="970.0" y="252.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">人工复核</text>
+<path d="M756.0 204.0 L756.0 274.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m3M1O)"/>
+<text x="770.0" y="244.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">高意向</text>
+<rect x="672.0" y="276.0" width="168.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="756.0" y="307.3" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">人工销售跟进</text>
+<path d="M756 328 L756 356 L126 356 L126 388" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m3M1O)"/>
+<path d="M214.0 418.0 L251.0 418.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m3M1O)"/>
+<rect x="46.0" y="390.0" width="166.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="129.0" y="423.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">查询试听名额</text>
+<path d="M422.0 418.0 L459.0 418.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m3M1O)"/>
+<rect x="254.0" y="390.0" width="166.0" height="56.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="337.0" y="423.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">确认预约</text>
+<path d="M630.0 418.0 L667.0 418.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m3M1N)"/>
+<rect x="462.0" y="390.0" width="166.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="545.0" y="423.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">CRM 状态回写</text>
+<path d="M838.0 418.0 L875.0 418.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m3M1N)"/>
+<rect x="670.0" y="390.0" width="166.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="753.0" y="423.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">实际到课结果</text>
+<rect x="878.0" y="390.0" width="166.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="961.0" y="423.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务效果评估</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">结构化流程图可直接版本管理并映射为 Agent 工作流；业务规则与异常分支须经人工确认。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="610" viewBox="0 0 1020 610" role="img" aria-label="合格 FDE 的七维核心能力模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>合格 FDE 的七维核心能力模型</title>
+<defs><marker id="m109O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m109N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m109G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">合格 FDE 的七维核心能力模型</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力模型</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<polygon points="510.0,167.0 631.2,225.4 661.1,356.5 577.3,461.7 442.7,461.7 358.9,356.5 388.8,225.4" fill="none" fill-opacity="0" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="510.0,213.5 594.8,254.4 615.8,346.1 557.1,419.8 462.9,419.8 404.2,346.1 425.2,254.4" fill="none" fill-opacity="0" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="510.0,256.9 560.9,281.4 573.5,336.5 538.2,380.7 481.8,380.7 446.5,336.5 459.1,281.4" fill="none" fill-opacity="0" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="510.0,179.4 619.1,235.0 643.0,352.4 570.5,447.7 448.1,450.5 380.0,351.7 396.1,231.2" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37" stroke-width="2.4"/>
+<path d="M510.0 322.0 L510.0 167.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="510.0" cy="179.4" r="6.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="414.0" y="85.0" width="192.0" height="44.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="510.0" y="112.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">01  行业与业务理解</text>
+<path d="M510.0 322.0 L631.2 225.4" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="619.1" cy="235.0" r="6.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="588.3" y="172.2" width="192.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="684.3" y="199.3" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">02  需求发现</text>
+<path d="M510.0 322.0 L661.1 356.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="643.0" cy="352.4" r="6.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="631.4" y="345.6" width="192.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="727.4" y="372.7" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">03  架构设计</text>
+<path d="M510.0 322.0 L577.3 461.7" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="570.5" cy="447.7" r="6.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="510.8" y="484.7" width="192.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="606.8" y="511.8" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">04  AI 工程开发</text>
+<path d="M510.0 322.0 L442.7 461.7" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="448.1" cy="450.5" r="6.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="317.2" y="484.7" width="192.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="413.2" y="511.8" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">05  生产交付</text>
+<path d="M510.0 322.0 L358.9 356.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="380.0" cy="351.7" r="6.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="196.6" y="345.6" width="192.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="292.6" y="372.7" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">06  评测与运营</text>
+<path d="M510.0 322.0 L388.8 225.4" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="396.1" cy="231.2" r="6.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="239.7" y="172.2" width="192.0" height="44.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="335.7" y="199.3" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">07  产品化沉淀</text>
+<circle cx="510.0" cy="322.0" r="56.0" fill="#172B3A" fill-opacity="1" stroke="#D96C37" stroke-width="2.5"/>
+<text x="510.0" y="314.5" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE</text>
+<text x="510.0" y="337.5" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">业务价值</text>
+<path d="M40 550 L980 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">七项能力围绕“业务价值”闭环运转：既能深入现场发现问题，又能工程落地并沉淀为复用资产。</text>
+<text x="980" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

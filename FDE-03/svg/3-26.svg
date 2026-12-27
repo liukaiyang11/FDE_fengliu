@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610" role="img" aria-label="十个工作日的业务诊断甘特图（Discovery Sprint）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>十个工作日的业务诊断甘特图（Discovery Sprint）</title>
+<defs><marker id="m326O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m326N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m326G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">十个工作日的业务诊断甘特图（Discovery Sprint）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">冲刺计划</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="226.0" height="36.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="157.0" y="126.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">诊断工作流与核心产物</text>
+<rect x="276.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="313.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 1</text>
+<path d="M276.0 138.0 L276.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="352.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="389.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 2</text>
+<path d="M352.0 138.0 L352.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="428.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="465.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 3</text>
+<path d="M428.0 138.0 L428.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="504.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="541.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 4</text>
+<path d="M504.0 138.0 L504.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="580.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="617.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 5</text>
+<path d="M580.0 138.0 L580.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="656.0" y="102.0" width="74.0" height="36.0" fill="#D96C37" fill-opacity="0.95" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="693.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 6</text>
+<path d="M656.0 138.0 L656.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="732.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="769.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 7</text>
+<path d="M732.0 138.0 L732.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="808.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="845.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 8</text>
+<path d="M808.0 138.0 L808.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="884.0" y="102.0" width="74.0" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="921.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 9</text>
+<path d="M884.0 138.0 L884.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<rect x="960.0" y="102.0" width="74.0" height="36.0" fill="#D96C37" fill-opacity="0.95" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="997.0" y="126.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Day 10</text>
+<path d="M960.0 138.0 L960.0 526.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25"/>
+<text x="54.0" y="169.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">行业调研与项目启动</text>
+<rect x="279.0" y="152.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="359.0" y="169.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">行业报告 / 调研计划</text>
+<rect x="44.0" y="184.0" width="992.0" height="36.0" fill="#172B3A" fill-opacity="0.04" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="54.0" y="207.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">管理层访谈与经营分析</text>
+<rect x="355.0" y="190.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="435.0" y="207.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">商业与组织地图</text>
+<text x="54.0" y="245.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">一线人员深度访谈</text>
+<rect x="431.0" y="228.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="511.0" y="245.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">访谈逐字稿 / 问题</text>
+<rect x="44.0" y="260.0" width="992.0" height="36.0" fill="#172B3A" fill-opacity="0.04" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="54.0" y="283.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">现场操作观察与还原</text>
+<rect x="507.0" y="266.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="587.0" y="283.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">AS-IS 流程图</text>
+<text x="54.0" y="321.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">系统与数据接口调研</text>
+<rect x="583.0" y="304.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="663.0" y="321.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">系统地图 / 数据清单</text>
+<rect x="44.0" y="336.0" width="992.0" height="36.0" fill="#172B3A" fill-opacity="0.04" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="54.0" y="359.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="start">问题根因与数据验证</text>
+<rect x="659.0" y="342.0" width="70.0" height="24.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="739.0" y="359.0" font-size="12.5" fill="#D96C37" font-weight="600" text-anchor="start">问题树 / 证据矩阵</text>
+<text x="54.0" y="397.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">AI 适配性与优先级分析</text>
+<rect x="735.0" y="380.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="815.0" y="397.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">AI 场景优先级清单</text>
+<rect x="44.0" y="412.0" width="992.0" height="36.0" fill="#172B3A" fill-opacity="0.04" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="54.0" y="435.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="start">指标与人机协同设计</text>
+<rect x="811.0" y="418.0" width="70.0" height="24.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="801.0" y="435.0" font-size="12.5" fill="#D96C37" font-weight="600" text-anchor="end">TO-BE / 指标体系</text>
+<text x="54.0" y="473.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="start">需求与工作范围定义</text>
+<rect x="887.0" y="456.0" width="70.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="877.0" y="473.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="end">PRD / SOW 草稿</text>
+<rect x="44.0" y="488.0" width="992.0" height="36.0" fill="#172B3A" fill-opacity="0.04" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="54.0" y="511.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="start">跨部门评审与准入确认</text>
+<rect x="963.0" y="494.0" width="70.0" height="24.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="953.0" y="511.0" font-size="12.5" fill="#D96C37" font-weight="600" text-anchor="end">确认方案与实施计划</text>
+<path d="M40 550 L1040 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">适用于单场景明确项目；复杂跨部门或强监管行业应按实际情况延长调研与验证周期。</text>
+<text x="1040" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

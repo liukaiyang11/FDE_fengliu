@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-label="跨系统业务对象的统一身份映射（模拟编号）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>跨系统业务对象的统一身份映射（模拟编号）</title>
+<defs><marker id="m4.308O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.308N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.308G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">跨系统业务对象的统一身份映射（模拟编号）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">身份映射</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="126.0" width="260.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="174.0" y="156.3" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">CRM 系统 Source ID</text>
+<text x="174.0" y="179.4" font-size="15" fill="#56616C" font-weight="500" text-anchor="middle">CRM_CUST_88210</text>
+<path d="M304 167 C370 167, 370 275, 424 275" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.308N)"/>
+<rect x="44.0" y="234.0" width="260.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="174.0" y="264.3" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">ERP 系统 Source ID</text>
+<text x="174.0" y="287.4" font-size="15" fill="#56616C" font-weight="500" text-anchor="middle">ERP_BP_00492</text>
+<path d="M304 275 C370 275, 370 275, 424 275" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.308N)"/>
+<rect x="44.0" y="342.0" width="260.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="174.0" y="372.3" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">电力营销 Source ID</text>
+<text x="174.0" y="395.4" font-size="15" fill="#56616C" font-weight="500" text-anchor="middle">PWR_CUST_310908</text>
+<path d="M304 383 C370 383, 370 275, 424 275" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.308N)"/>
+<rect x="428.0" y="178.0" width="240.0" height="194.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="548.0" y="237.3" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Identity Mapping Hub</text>
+<text x="548.0" y="263.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">实体消歧与合并规则</text>
+<text x="548.0" y="282.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">一对象对多 Source ID</text>
+<text x="548.0" y="300.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">支持历史编号追溯</text>
+<text x="548.0" y="319.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">禁止跨租户混用</text>
+<path d="M668.0 275.0 L720.0 275.0" fill="none" stroke="#D96C37" stroke-width="2.8" opacity="1" marker-end="url(#m4.308O)"/>
+<rect x="724.0" y="126.0" width="312.0" height="298.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="880.0" y="162.0" font-size="17.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">本体统一身份标识</text>
+<path d="M744.0 178.0 L1016.0 178.0" fill="none" stroke="#F5F4EF" stroke-width="1" opacity="0.3"/>
+<rect x="744.0" y="198.0" width="272.0" height="58.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1" rx="5"/>
+<text x="758.0" y="220.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="start">Internal ID（内部稳定标识）</text>
+<text x="758.0" y="242.0" font-size="14.5" fill="#F5F4EF" font-weight="600" text-anchor="start">obj_cust_9f82a10c</text>
+<rect x="744.0" y="270.0" width="272.0" height="58.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1" rx="5"/>
+<text x="758.0" y="292.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="start">Business Key（业务主键）</text>
+<text x="758.0" y="314.0" font-size="14.5" fill="#F5F4EF" font-weight="600" text-anchor="start">CUST-2026-00018</text>
+<rect x="744.0" y="342.0" width="272.0" height="58.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1" rx="5"/>
+<text x="758.0" y="364.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="start">Canonical URI</text>
+<text x="758.0" y="386.0" font-size="14.5" fill="#F5F4EF" font-weight="600" text-anchor="start">Customer:A001</text>
+<path d="M40 460 L1040 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">清晰区分 Internal ID、Business Key 与 Source ID，防止 AI 把同一客户误判为多人</text>
+<text x="1040" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

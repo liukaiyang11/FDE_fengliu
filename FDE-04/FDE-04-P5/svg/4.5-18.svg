@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="大模型、Agent、Runtime 与 Harness 的职责关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>大模型、Agent、Runtime 与 Harness 的职责关系</title>
+<defs><marker id="m4.518O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.518N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.518G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">大模型、Agent、Runtime 与 Harness 的职责关系</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">嵌套层级</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="98.0" width="972.0" height="326.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.8" rx="10"/>
+<text x="68.0" y="128.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">Harness（企业智能体运行治理层）</text>
+<text x="992.0" y="128.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="end">权限策略 · 动态发现 · 审批门控 · 审计评估</text>
+<rect x="76.0" y="146.0" width="908.0" height="256.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.6" rx="8"/>
+<text x="100.0" y="174.0" font-size="15.5" fill="#D96C37" font-weight="700" text-anchor="start">Agent Runtime（运行时引擎）</text>
+<text x="960.0" y="174.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="end">状态持久化 · Checkpoint · 重试恢复 · 沙箱调度</text>
+<rect x="108.0" y="192.0" width="844.0" height="188.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="132.0" y="220.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">Agent（智能体任务循环）</text>
+<text x="928.0" y="220.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="end">意图拆解 · 规划 · 工具调用 · 反思与总结</text>
+<rect x="144.0" y="240.0" width="772.0" height="118.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="280.5" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">Foundation LLM（基础大模型）</text>
+<text x="530.0" y="308.3" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">语义理解 · 逻辑推理 · 结构化输出生成</text>
+<text x="530.0" y="327.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">核心原则：模型只产出建议与调用请求，不直接拥有企业执行权</text>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">模型负责思考，Agent 负责任务循环，Runtime 负责执行调度，Harness 负责企业级治理与边界控制。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

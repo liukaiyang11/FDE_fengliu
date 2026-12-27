@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="550" viewBox="0 0 1060 550" role="img" aria-label="企业 Agent 的分层验收体系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 Agent 的分层验收体系</title>
+<defs><marker id="m4.612O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.612N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.612G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="550" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 Agent 的分层验收体系</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分层验收金字塔</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="330.0" y="110.0" width="400.0" height="74.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="137.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">L4 · 业务价值验收</text>
+<text x="530.0" y="164.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">效率提升、采纳率、可兑现 ROI 达标</text>
+<rect x="260.0" y="198.0" width="540.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="225.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">L3 · 端到端任务与异常验收</text>
+<text x="530.0" y="252.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">真实评测集、模糊问法、缺失数据降级、多跳准确</text>
+<rect x="190.0" y="286.0" width="680.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="313.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L2 · 工具、权限与安全验收</text>
+<text x="530.0" y="340.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">越权拦截、写操作审批绑定、幂等性与审计日志</text>
+<rect x="120.0" y="374.0" width="820.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="401.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L1 · 数据与语义事实验收</text>
+<text x="530.0" y="428.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">主数据对齐准确、指标与财务口径一致、对象关系无断裂</text>
+<path d="M78.0 435.0 L78.0 125.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.612O)"/>
+<text x="55.0" y="248.1" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">逐</text>
+<text x="55.0" y="269.4" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">层</text>
+<text x="55.0" y="290.6" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">签</text>
+<text x="55.0" y="311.9" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">收</text>
+<path d="M40 490 L1020 490" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="526" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">企业级验收绝不只是「回答看起来像对的」，必须自底向上通过数据、能力、安全与业务四层门禁。</text>
+<text x="1020" y="526" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

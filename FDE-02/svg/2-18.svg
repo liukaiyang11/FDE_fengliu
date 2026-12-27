@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="654" viewBox="0 0 1000 654" role="img" aria-label="AI 项目风险矩阵示例，具体概率需按项目重新评估" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI 项目风险矩阵示例，具体概率需按项目重新评估</title>
+<defs><marker id="a18D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a18172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a1856616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="654" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–18</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">AI 项目风险矩阵示例，具体概率需按项目重新评估</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">风险评估</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<text x="310" y="526.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">低</text>
+<text x="136" y="199.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">高</text>
+<text x="558" y="526.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">中</text>
+<text x="136" y="319.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">中</text>
+<text x="806" y="526.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">高</text>
+<text x="136" y="439.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">低</text>
+<rect x="188" y="134" width="242" height="114" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="2" rx="0"/>
+<text x="309" y="198.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">零星界面调整</text>
+<rect x="436" y="134" width="242" height="114" fill="#D96C37" fill-opacity="0.32" stroke="none" stroke-width="2" rx="0"/>
+<text x="557" y="198.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">频繁变更需求</text>
+<rect x="684" y="134" width="242" height="114" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="805" y="198.70" font-size="22" fill="#F5F4EF" font-weight="600" text-anchor="middle">范围持续扩大</text>
+<rect x="684" y="134" width="7" height="114" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="188" y="254" width="242" height="114" fill="#172B3A" fill-opacity="0.12" stroke="none" stroke-width="2" rx="0"/>
+<text x="309" y="318.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">培训排期变化</text>
+<rect x="436" y="254" width="242" height="114" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="2" rx="0"/>
+<text x="557" y="318.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">接口联调延期</text>
+<rect x="684" y="254" width="242" height="114" fill="#D96C37" fill-opacity="0.32" stroke="none" stroke-width="2" rx="0"/>
+<text x="805" y="318.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">验收与回款受阻</text>
+<rect x="188" y="374" width="242" height="114" fill="#172B3A" fill-opacity="0.05" stroke="none" stroke-width="2" rx="0"/>
+<text x="309" y="438.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">文档小幅修订</text>
+<rect x="436" y="374" width="242" height="114" fill="#172B3A" fill-opacity="0.12" stroke="none" stroke-width="2" rx="0"/>
+<text x="557" y="438.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">局部服务中断</text>
+<rect x="684" y="374" width="242" height="114" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="805" y="438.70" font-size="22" fill="#F5F4EF" font-weight="600" text-anchor="middle">数据泄露</text>
+<rect x="684" y="374" width="7" height="114" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="546" y="569.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="middle">影响程度  →</text>
+<text x="70" y="248.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">↑</text>
+<text x="70" y="282.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">发</text>
+<text x="70" y="316.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">生</text>
+<text x="70" y="350.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">概</text>
+<text x="70" y="384.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="middle">率</text>
+<path d="M40 588 L960 588" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="626.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">示意落点  /  深色表示优先控制。重大合规与数据风险即使低概率也须严格管控。</text>
+<text x="960" y="625.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

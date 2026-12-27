@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="三种规模下的数据治理技术组合参考" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>三种规模下的数据治理技术组合参考</title>
+<defs><marker id="m4.227O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.227N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.227G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–27</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">三种规模下的数据治理技术组合参考</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">选型矩阵</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="122.0" width="316.0" height="372.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<rect x="252.0" y="110.0" width="92.0" height="24.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="298.0" y="126.0" font-size="12.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">本实验采用</text>
+<text x="198.0" y="160.0" font-size="17.5" fill="#D96C37" font-weight="700" text-anchor="middle">方案 A · 轻量级 / 实验室</text>
+<text x="198.0" y="186.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="middle">推荐用于本实验与中小团队</text>
+<path d="M60.0 202.0 L336.0 202.0" fill="none" stroke="#D96C37" stroke-width="1" opacity="0.35"/>
+<rect x="58.0" y="220.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="72.0" y="245.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">连接：TypeScript + REST/PG</text>
+<rect x="58.0" y="272.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="72.0" y="297.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">存储：PostgreSQL 分层 Schema</text>
+<rect x="58.0" y="324.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="72.0" y="349.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">算法：Python 脚本校验</text>
+<rect x="58.0" y="376.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="72.0" y="401.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">门禁：声明式 YAML + 轻工作台</text>
+<rect x="58.0" y="428.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="72.0" y="453.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">优势：零重型依赖，快速验证机制</text>
+<rect x="382.0" y="122.0" width="316.0" height="372.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="540.0" y="160.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="middle">方案 B · 中型经营企业</text>
+<text x="540.0" y="186.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="middle">已有数仓与专职数据团队</text>
+<path d="M402.0 202.0 L678.0 202.0" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.35"/>
+<rect x="400.0" y="220.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="414.0" y="245.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">同步：Airbyte / Fivetran / API</text>
+<rect x="400.0" y="272.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="414.0" y="297.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">建模：dbt + 现代数据仓库</text>
+<rect x="400.0" y="324.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="414.0" y="349.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">质量：Great Expectations / Soda</text>
+<rect x="400.0" y="376.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="414.0" y="401.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">目录：DataHub + OpenLineage</text>
+<rect x="400.0" y="428.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="414.0" y="453.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">优势：标准化工程协作，易维护</text>
+<rect x="724.0" y="122.0" width="316.0" height="372.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="882.0" y="160.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="middle">方案 C · 大型行业企业</text>
+<text x="882.0" y="186.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="middle">电力 / 金融 / 制造等复杂场景</text>
+<path d="M744.0 202.0 L1020.0 202.0" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.35"/>
+<rect x="742.0" y="220.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="756.0" y="245.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">同步：Debezium CDC + Kafka</text>
+<rect x="742.0" y="272.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="756.0" y="297.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">计算：Flink / Spark 湖仓一体</text>
+<rect x="742.0" y="324.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="756.0" y="349.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">主数据：企业级 MDM + 审批流</text>
+<rect x="742.0" y="376.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="756.0" y="401.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">安全：细粒度行列脱敏与专网隔离</text>
+<rect x="742.0" y="428.0" width="280.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="756.0" y="453.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="start">优势：高吞吐、强合规与跨领域治理</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">不盲目堆砌重型组件：按企业规模与业务复杂度选择轻量实验、中型数仓或大型平台化组合。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

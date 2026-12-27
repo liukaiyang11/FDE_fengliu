@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-label="以企业本体为核心语义基础的企业 AI 参考架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>以企业本体为核心语义基础的企业 AI 参考架构</title>
+<defs><marker id="m4.328O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.328N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.328G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="620" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–28</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">以企业本体为核心语义基础的企业 AI 参考架构</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">全景架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="992.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="125.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">上层行业 AI 应用：客服协办 / 异常核查 / 经营分析 / 自主业务流程</text>
+<text x="540.0" y="151.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">面向真实岗位场景的端到端交付物</text>
+<rect x="44.0" y="186.0" width="992.0" height="94.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="212.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="start">运行与能力编排层（PART 05）</text>
+<rect x="64.0" y="224.0" width="304.0" height="44.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="216.0" y="244.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">MCP 协议层</text>
+<text x="216.0" y="261.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.88">标准化工具与上下文接入</text>
+<rect x="388.0" y="224.0" width="304.0" height="44.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="540.0" y="244.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">Skills 技能层</text>
+<text x="540.0" y="261.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.88">行业方法与处理经验复用</text>
+<rect x="712.0" y="224.0" width="304.0" height="44.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="864.0" y="244.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">Agent Harness</text>
+<text x="864.0" y="261.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.88">状态·上下文·工具护栏编排</text>
+<rect x="44.0" y="298.0" width="992.0" height="134.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2.2" rx="8"/>
+<text x="64.0" y="324.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="start">企业语义与知识中枢（PART 03 + PART 04）</text>
+<rect x="64.0" y="338.0" width="356.0" height="78.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="242.0" y="368.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">Enterprise Ontology（核心语义基础）</text>
+<text x="242.0" y="391.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Object · Temporal Link · Action · Policy</text>
+<rect x="436.0" y="338.0" width="184.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="528.0" y="368.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">RAG 知识检索</text>
+<text x="528.0" y="391.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">制度·合同·非结构化</text>
+<rect x="636.0" y="338.0" width="184.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="728.0" y="368.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Knowledge Graph</text>
+<text x="728.0" y="391.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">多跳实体关联推理</text>
+<rect x="836.0" y="338.0" width="180.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="926.0" y="368.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Semantic Layer</text>
+<text x="926.0" y="391.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">统一指标与智能问数</text>
+<rect x="44.0" y="450.0" width="992.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="477.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">企业数据接入、质量治理与主数据底座（PART 01 + PART 02）</text>
+<text x="540.0" y="502.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">ERP · CRM · 电力营销 · 工单系统 · 数据仓库 · MDM · 数据质量与安全合规</text>
+<path d="M240.0 186.0 L240.0 170.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.328N)"/>
+<path d="M240.0 298.0 L240.0 282.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.328O)"/>
+<path d="M240.0 450.0 L240.0 434.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.328O)"/>
+<path d="M540.0 186.0 L540.0 170.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.328N)"/>
+<path d="M540.0 298.0 L540.0 282.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.328O)"/>
+<path d="M540.0 450.0 L540.0 434.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.328O)"/>
+<path d="M840.0 186.0 L840.0 170.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.328N)"/>
+<path d="M840.0 298.0 L840.0 282.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.328O)"/>
+<path d="M840.0 450.0 L840.0 434.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.328O)"/>
+<path d="M40 560 L1040 560" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="596" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Ontology 不替代 RAG、KG、MCP 或 Skills，而是为所有 AI 能力提供共同的业务语义底座</text>
+<text x="1040" y="596" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

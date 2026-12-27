@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="单业务场景 MVP 的六周交付计划示意" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>单业务场景 MVP 的六周交付计划示意</title>
+<defs><marker id="m4.615O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.615N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.615G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–15</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">单业务场景 MVP 的六周交付计划示意</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">六周甘特图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="108.0" width="216.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="152.0" y="132.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">交付阶段 / 里程碑</text>
+<rect x="260.0" y="108.0" width="124.3" height="38.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="322.2" y="132.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">第 1 周 (W1)</text>
+<path d="M260.0 146.0 L260.0 468.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.35" stroke-dasharray="3 3"/>
+<rect x="388.3" y="108.0" width="124.3" height="38.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="450.5" y="132.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">第 2 周 (W2)</text>
+<path d="M388.3 146.0 L388.3 468.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.35" stroke-dasharray="3 3"/>
+<rect x="516.7" y="108.0" width="124.3" height="38.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="578.8" y="132.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">第 3 周 (W3)</text>
+<path d="M516.7 146.0 L516.7 468.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.35" stroke-dasharray="3 3"/>
+<rect x="645.0" y="108.0" width="124.3" height="38.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="707.2" y="132.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">第 4 周 (W4)</text>
+<path d="M645.0 146.0 L645.0 468.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.35" stroke-dasharray="3 3"/>
+<rect x="773.3" y="108.0" width="124.3" height="38.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="835.5" y="132.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">第 5 周 (W5)</text>
+<path d="M773.3 146.0 L773.3 468.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.35" stroke-dasharray="3 3"/>
+<rect x="901.7" y="108.0" width="124.3" height="38.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="963.8" y="132.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">第 6 周 (W6)</text>
+<path d="M901.7 146.0 L901.7 468.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.35" stroke-dasharray="3 3"/>
+<text x="52.0" y="179.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">01 业务边界与范围确认</text>
+<rect x="260.0" y="162.0" width="124.3" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="322.2" y="179.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">范围说明书签字</text>
+<text x="52.0" y="217.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">02 系统资产盘点与授权</text>
+<rect x="324.2" y="200.0" width="162.8" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="405.6" y="217.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">系统地图+只读权限</text>
+<text x="52.0" y="255.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">03 数据质量剖析与修复</text>
+<rect x="414.0" y="238.0" width="201.3" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="514.7" y="255.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">质量诊断报告</text>
+<text x="52.0" y="293.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">04 业务语义抽取与确认</text>
+<rect x="516.7" y="276.0" width="150.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="591.7" y="293.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">术语与规则清单</text>
+<text x="52.0" y="331.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">05 最小可用本体建模</text>
+<rect x="619.3" y="314.0" width="175.7" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="707.2" y="331.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">MVO v0.1 注册</text>
+<text x="52.0" y="369.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">06 能力与 MCP 封装</text>
+<rect x="722.0" y="352.0" width="162.8" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="803.4" y="369.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">Tool + Skill 就绪</text>
+<text x="52.0" y="407.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">07 Agent 评测与价值验收</text>
+<rect x="837.5" y="390.0" width="162.8" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="918.9" y="407.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">评测+ROI 验收</text>
+<text x="52.0" y="445.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">08 持续治理交接上线</text>
+<rect x="888.8" y="428.0" width="137.2" height="26.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="957.4" y="445.0" font-size="12" fill="#F5F4EF" font-weight="600" text-anchor="middle">运营看板与 SOP</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">以六周为一个受控交付周期，前两周锁定边界与质量，中间两周建本体与封装，后两周评测验收。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

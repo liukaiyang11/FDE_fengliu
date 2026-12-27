@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="812" viewBox="0 0 1000 812" role="img" aria-label="一个 30 万元 AI 项目的模拟成本结构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>一个 30 万元 AI 项目的模拟成本结构</title>
+<defs><marker id="a10D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a10172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a1056616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="812" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–10</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">一个 30 万元 AI 项目的模拟成本结构</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">模拟项目</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<text x="42" y="145.40" font-size="24" fill="#172B3A" font-weight="500" text-anchor="start">合同收入</text>
+<text x="168" y="149.60" font-size="36" fill="#172B3A" font-weight="700" text-anchor="start">¥300,000</text>
+<text x="958" y="144.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="end">不含增值税口径</text>
+<rect x="42" y="189" width="641.2" height="60" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="683.2" y="189" width="274.8" height="60" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="363" y="227.40" font-size="24" fill="#F5F4EF" font-weight="600" text-anchor="middle">预计项目成本   ¥210,000</text>
+<text x="820" y="227.05" font-size="23" fill="#F5F4EF" font-weight="650" text-anchor="middle">贡献利润   ¥90,000</text>
+<text x="42" y="296.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">成本明细</text>
+<text x="958" y="296.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="end">预计项目贡献利润率  30%</text>
+<text x="42" y="352.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">研发与实施人力</text>
+<rect x="246" y="335" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="335" width="540" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="352.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">90,000 元</text>
+<text x="42" y="403.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">数据治理</text>
+<rect x="246" y="386" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="386" width="150" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="403.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">25,000 元</text>
+<text x="42" y="454.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">业务调研与方案</text>
+<rect x="246" y="437" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="437" width="120" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="454.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">20,000 元</text>
+<text x="42" y="505.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">项目管理与培训</text>
+<rect x="246" y="488" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="488" width="120" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="505.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">20,000 元</text>
+<text x="42" y="556.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">测试与部署</text>
+<rect x="246" y="539" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="539" width="90" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="556.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">15,000 元</text>
+<text x="42" y="607.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">商务与渠道成本</text>
+<rect x="246" y="590" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="590" width="90" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="607.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">15,000 元</text>
+<text x="42" y="658.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">风险预留</text>
+<rect x="246" y="641" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="641" width="90" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="658.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">15,000 元</text>
+<text x="42" y="709.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">模型与基础设施</text>
+<rect x="246" y="692" width="540" height="20" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2" rx="0"/>
+<rect x="246" y="692" width="60" height="20" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="954" y="709.70" font-size="22" fill="#172B3A" font-weight="600" text-anchor="end">10,000 元</text>
+<path d="M40 746 L960 746" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="784.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">每条横柱按金额等比例绘制。项目贡献利润尚未扣除全部公共管理费用及所得税。</text>
+<text x="960" y="783.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

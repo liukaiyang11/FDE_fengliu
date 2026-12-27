@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="基于 Ontology 的企业 Agent Harness 完整参考架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于 Ontology 的企业 Agent Harness 完整参考架构</title>
+<defs><marker id="m4.520O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.520N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.520G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">基于 Ontology 的企业 Agent Harness 完整参考架构</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双平面架构</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="98.0" width="976.0" height="146.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="42.0" y="98.0" width="170.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="127.0" y="119.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">Control Plane 控制平面</text>
+<rect x="60.0" y="144.0" width="224.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="172.0" y="176.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Ontology &amp; Semantic</text>
+<text x="172.0" y="198.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">对象/关系/动作/指标</text>
+<rect x="298.0" y="144.0" width="224.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="410.0" y="176.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Tool &amp; MCP Registry</text>
+<text x="410.0" y="198.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">工具契约/版本/权限</text>
+<rect x="536.0" y="144.0" width="224.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="648.0" y="176.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Skill Registry</text>
+<text x="648.0" y="198.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">行业技能/依赖/评测</text>
+<rect x="774.0" y="144.0" width="224.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="886.0" y="176.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Policy &amp; Approval</text>
+<text x="886.0" y="198.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">OPA 策略/审批规则</text>
+<path d="M172.0 244.0 L172.0 276.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.520O)"/>
+<path d="M410.0 244.0 L410.0 276.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.520O)"/>
+<path d="M648.0 244.0 L648.0 276.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.520O)"/>
+<path d="M886.0 244.0 L886.0 276.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.520O)"/>
+<rect x="42.0" y="280.0" width="976.0" height="200.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<rect x="42.0" y="280.0" width="180.0" height="32.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1" rx="4"/>
+<text x="132.0" y="301.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">Execution Plane 执行平面</text>
+<rect x="60.0" y="324.0" width="300.0" height="68.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="210.0" y="349.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Context Engine</text>
+<text x="210.0" y="372.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">本体切片 · 7 维上下文装配</text>
+<rect x="376.0" y="324.0" width="300.0" height="68.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="526.0" y="349.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Dynamic Discovery</text>
+<text x="526.0" y="372.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">权限过滤 · 工具/技能动态裁剪</text>
+<rect x="692.0" y="324.0" width="300.0" height="68.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="842.0" y="349.4" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent Runtime</text>
+<text x="842.0" y="372.5" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">规划推理 · 长任务 Checkpoint</text>
+<rect x="60.0" y="404.0" width="300.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="210.0" y="426.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Action Engine（动作治理）</text>
+<text x="210.0" y="448.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">前置校验 · 乐观锁 · 幂等键 · 人工审批</text>
+<rect x="376.0" y="404.0" width="300.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="526.0" y="426.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Memory &amp; Evidence（记忆与证据）</text>
+<text x="526.0" y="448.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">五类记忆分层 · 证据链绑定与溯源</text>
+<rect x="692.0" y="404.0" width="300.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="842.0" y="426.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Observability &amp; Eval（观测与评估）</text>
+<text x="842.0" y="448.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">全链路 Trace · 确定性安全回归评测</text>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">控制平面管定义、资产与策略，执行平面管上下文、发现、动作与审计，二者以企业本体为统一语义底座。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-label="基于风险策略的业务动作人工审批（HITL）流程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于风险策略的业务动作人工审批（HITL）流程</title>
+<defs><marker id="m4.320O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.320N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.320G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">基于风险策略的业务动作人工审批（HITL）流程</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">审批流程</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="210.0" width="140.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="110.0" y="238.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Action 请求</text>
+<text x="110.0" y="261.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">参数+上下文</text>
+<path d="M180.0 247.0 L212.0 247.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.320N)"/>
+<polygon points="282.0,195.0 350.0,247.0 282.0,299.0 214.0,247.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8"/>
+<text x="282.0" y="243.1" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">初始权限与</text>
+<text x="282.0" y="260.0" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">业务校验?</text>
+<path d="M282.0 299.0 L282.0 392.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.320O)"/>
+<text x="294.0" y="348.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">失败</text>
+<rect x="204.0" y="396.0" width="156.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="282.0" y="417.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">直接拒绝</text>
+<text x="282.0" y="440.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">不进入审批流程</text>
+<path d="M350.0 247.0 L404.0 247.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.320N)"/>
+<text x="376.0" y="236.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">通过</text>
+<rect x="408.0" y="206.0" width="134.0" height="82.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="475.0" y="237.8" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">风险分级路由</text>
+<text x="475.0" y="261.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">L1 / L2 / L3 / L4</text>
+<path d="M542 222 C572 222, 572 134, 608 134" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.320N)"/>
+<rect x="612.0" y="106.0" width="174.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="699.0" y="125.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">L1 低风险自动执行</text>
+<text x="699.0" y="147.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">无需人工介入</text>
+<path d="M786 134 L1012 134 L1012 202" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.320N)"/>
+<path d="M542.0 247.0 L608.0 247.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.320O)"/>
+<rect x="612.0" y="194.0" width="174.0" height="106.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="699.0" y="221.5" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">L2 确认 / L3 审批</text>
+<text x="699.0" y="243.9" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">展示对象·参数·证据</text>
+<text x="699.0" y="260.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">展示预期影响与风险</text>
+<text x="699.0" y="277.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">人工同意或驳回</text>
+<path d="M786.0 247.0 L818.0 247.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.320O)"/>
+<rect x="822.0" y="202.0" width="108.0" height="90.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="876.0" y="220.6" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">重校验</text>
+<text x="876.0" y="239.1" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">业务状态</text>
+<text x="876.0" y="261.6" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">防审批期间</text>
+<text x="876.0" y="278.4" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">状态变化</text>
+<path d="M930.0 247.0 L956.0 247.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.320O)"/>
+<rect x="960.0" y="206.0" width="104.0" height="82.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="1012.0" y="238.4" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">可靠执行</text>
+<text x="1012.0" y="261.5" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">&amp; 写入审计</text>
+<path d="M542 272 C572 272, 572 414, 608 414" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="5 3" marker-end="url(#m4.320O)"/>
+<rect x="612.0" y="384.0" width="240.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="732.0" y="406.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">L4 极高风险：禁止自主执行</text>
+<text x="732.0" y="428.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">仅允许人工在业务系统处理</text>
+<path d="M40 500 L1060 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">初始校验失败直接拒绝；审批人须看到证据与影响，审批通过后还需重校验业务状态</text>
+<text x="1060" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

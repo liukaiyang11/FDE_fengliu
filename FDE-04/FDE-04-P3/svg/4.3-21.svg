@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-label="网络超时与 Action 幂等性保护机制对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>网络超时与 Action 幂等性保护机制对比</title>
+<defs><marker id="m4.321O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.321N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.321G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="550" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–21</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">网络超时与 Action 幂等性保护机制对比</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">幂等机制</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="108.0" width="992.0" height="166.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.6" rx="8"/>
+<text x="64.0" y="136.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">场景 A：未启用幂等保护（网络超时触发 Agent 重试）</text>
+<rect x="64.0" y="154.0" width="174.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="192.9" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Agent 第 1 次提交</text>
+<text x="151.0" y="215.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">写库成功但响应超时</text>
+<path d="M238.0 202.0 L286.0 202.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.321O)"/>
+<rect x="290.0" y="154.0" width="196.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="388.0" y="192.9" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Agent 自主重试</text>
+<text x="388.0" y="215.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">未携带幂等键再次请求</text>
+<path d="M486.0 202.0 L534.0 202.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.321O)"/>
+<rect x="538.0" y="154.0" width="210.0" height="96.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="643.0" y="193.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务系统重复写入</text>
+<text x="643.0" y="216.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">创建第 2 张重复工单</text>
+<path d="M748.0 202.0 L796.0 202.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.321O)"/>
+<rect x="800.0" y="154.0" width="216.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="908.0" y="183.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">结果：数据污染</text>
+<text x="908.0" y="206.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">API 调用：2 次</text>
+<text x="908.0" y="224.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">实际工单：2 张 ✕</text>
+<rect x="44.0" y="298.0" width="992.0" height="168.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.8" rx="8"/>
+<text x="64.0" y="326.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">场景 B：启用幂等键（Idempotency Key + 业务唯一性约束）</text>
+<rect x="64.0" y="344.0" width="174.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="383.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Agent 携带幂等键</text>
+<text x="151.0" y="405.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">tenant:action:E001:req1</text>
+<path d="M238.0 392.0 L286.0 392.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.321N)"/>
+<rect x="290.0" y="344.0" width="196.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="388.0" y="382.9" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">服务端持久化键</text>
+<text x="388.0" y="405.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">记录摘要·状态·执行结果</text>
+<path d="M486.0 392.0 L534.0 392.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.321N)"/>
+<rect x="538.0" y="344.0" width="210.0" height="96.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="643.0" y="383.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">重试命中幂等记录</text>
+<text x="643.0" y="406.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">摘要一致直接返回原结果</text>
+<path d="M748.0 392.0 L796.0 392.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.321N)"/>
+<rect x="800.0" y="344.0" width="216.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="908.0" y="373.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">结果：安全一致</text>
+<text x="908.0" y="396.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">API 调用：2 次</text>
+<text x="908.0" y="414.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">实际工单：1 张 ✓</text>
+<path d="M40 490 L1040 490" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="526" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过持久化 Idempotency Key 与请求摘要，确保 Agent 重试不会重复创建工单</text>
+<text x="1040" y="526" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

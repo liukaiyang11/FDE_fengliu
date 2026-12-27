@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="通用本体核心与行业业务扩展之间的关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>通用本体核心与行业业务扩展之间的关系</title>
+<defs><marker id="m4.629O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.629N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.629G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–29</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">通用本体核心与行业业务扩展之间的关系</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">平台复用架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="114.0" width="312.0" height="168.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="56.0" y="103.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="97.0" y="118.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">行业包 01</text>
+<text x="202.0" y="169.9" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">电力营销业务包</text>
+<text x="202.0" y="196.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Customer / Account / Meter</text>
+<text x="202.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Bill / Payment / Dispute</text>
+<text x="202.0" y="234.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">场景：欠费诊断与防误催缴</text>
+<path d="M202.0 282.0 L202.0 336.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.629O)"/>
+<rect x="386.0" y="114.0" width="312.0" height="168.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="396.0" y="103.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="437.0" y="118.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">行业包 02</text>
+<text x="542.0" y="169.9" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">销售供应链业务包</text>
+<text x="542.0" y="196.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Supplier / SKU / Warehouse</text>
+<text x="542.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Order / Shipment / Claim</text>
+<text x="542.0" y="234.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">场景：履约延期根因分析</text>
+<path d="M542.0 282.0 L542.0 336.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.629N)"/>
+<rect x="726.0" y="114.0" width="312.0" height="168.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="736.0" y="103.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="777.0" y="118.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">行业包 03</text>
+<text x="882.0" y="169.9" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">教育转化业务包</text>
+<text x="882.0" y="196.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Lead / Student / Course</text>
+<text x="882.0" y="215.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">TrialClass / Order / Refund</text>
+<text x="882.0" y="234.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">场景：线索转化漏斗诊断</text>
+<path d="M882.0 282.0 L882.0 336.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.629N)"/>
+<rect x="46.0" y="338.0" width="992.0" height="120.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="327.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="91.5" y="342.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">通用平台层</text>
+<text x="542.0" y="388.6" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">enterprise-ontology-lab 通用核心底座（跨行业 100% 复用）</text>
+<text x="542.0" y="416.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Ontology Core &amp; Registry  ｜  Object &amp; Link Service  ｜  Semantic Layer  ｜  Action Engine  ｜  MCP Server  ｜  Agent Harness</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">一套稳定的通用本体核心底座，通过声明式行业包即可快速适配电力、供应链与教育等不同领域。</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

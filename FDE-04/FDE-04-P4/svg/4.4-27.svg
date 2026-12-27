@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="企业经营分析的三个深度层次" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业经营分析的三个深度层次</title>
+<defs><marker id="m4.427O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.427N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.427G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-27</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业经营分析的三个深度层次</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">相关性 · 贡献度 · 因果关系</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="360.0" y="108.0" width="280.0" height="102.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="500.0" y="140.8" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">L3  因果关系（Causality）</text>
+<text x="500.0" y="166.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">证明某干预措施真正导致指标变化</text>
+<text x="500.0" y="184.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">方法：A/B 测试 / 准实验 / 业务现场验证</text>
+<rect x="210.0" y="232.0" width="580.0" height="102.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="500.0" y="264.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">L2  数学贡献度（Contribution）</text>
+<text x="500.0" y="290.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">量化各子环节对整体指标变化的数学分摊</text>
+<text x="500.0" y="308.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">方法：漏斗分解 / Shapley Value / 因素拆解</text>
+<rect x="60.0" y="356.0" width="880.0" height="102.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="500.0" y="388.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">L1  相关性与共现（Correlation）</text>
+<text x="500.0" y="414.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">发现两个现象在时间或维度上同步发生（可能受混杂因素影响）</text>
+<text x="500.0" y="432.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">方法：趋势对比 / 同期监测 / 异常告警</text>
+<path d="M500.0 356.0 L500.0 338.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.427O)"/>
+<path d="M500.0 232.0 L500.0 214.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.427O)"/>
+<text x="90.0" y="150.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="start">证据要求 ↗</text>
+<text x="90.0" y="174.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="start">分析深度 ↗</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">漏斗分解与贡献度计算只能定位变化环节，不能替代 A/B 实验或业务取证直接下因果结论</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

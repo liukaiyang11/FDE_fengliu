@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540" role="img" aria-label="企业数字化向 AI 原生化演进的概念模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数字化向 AI 原生化演进的概念模型</title>
+<defs><marker id="m4.101O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.101N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.101G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–01</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数字化向 AI 原生化演进的概念模型</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">演进模型</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="128.0" width="216.0" height="286.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="58.0" y="115.0" width="86.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="101.0" y="133.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 01</text>
+<text x="152.0" y="180.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">纸质与人工协同</text>
+<text x="152.0" y="206.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">电话 / Excel / 纸质单据</text>
+<path d="M64.0 226.0 L240.0 226.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="70.0" cy="255.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="84.0" y="260.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">依赖个人经验</text>
+<circle cx="70.0" cy="301.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="84.0" y="306.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">信息孤岛严重</text>
+<circle cx="70.0" cy="347.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="84.0" y="352.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">难以量化复用</text>
+<path d="M264.0 271.0 L292.0 271.0" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m4.101N)"/>
+<rect x="296.0" y="128.0" width="216.0" height="286.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="310.0" y="115.0" width="86.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="353.0" y="133.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 02</text>
+<text x="404.0" y="180.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">传统企业数字化</text>
+<text x="404.0" y="206.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">ERP / CRM / MES / BI</text>
+<path d="M316.0 226.0 L492.0 226.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="322.0" cy="255.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="260.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">人的操作搬进软件</text>
+<circle cx="322.0" cy="301.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="306.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">沉淀结构化业务数据</text>
+<circle cx="322.0" cy="347.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="352.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">系统间语义割裂</text>
+<path d="M516.0 271.0 L544.0 271.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.101O)"/>
+<rect x="548.0" y="128.0" width="216.0" height="286.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="562.0" y="115.0" width="86.0" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="605.0" y="133.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 03</text>
+<text x="656.0" y="180.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">语义化与本体中枢</text>
+<text x="656.0" y="206.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">数据治理 + Ontology</text>
+<path d="M568.0 226.0 L744.0 226.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="574.0" cy="255.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="260.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">统一业务对象与关系</text>
+<circle cx="574.0" cy="301.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="306.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">指标口径与权限对齐</text>
+<circle cx="574.0" cy="347.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="352.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">连接文档与结构化数据</text>
+<path d="M768.0 271.0 L796.0 271.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.101O)"/>
+<rect x="800.0" y="128.0" width="216.0" height="286.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="6"/>
+<rect x="814.0" y="115.0" width="86.0" height="26.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="857.0" y="133.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 04</text>
+<text x="908.0" y="180.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">AI 原生化企业</text>
+<text x="908.0" y="206.0" font-size="13.5" fill="#D96C37" font-weight="600" text-anchor="middle">MCP + Skills + Agent</text>
+<path d="M820.0 226.0 L996.0 226.0" fill="none" stroke="#F5F4EF" stroke-width="1" opacity="0.35"/>
+<circle cx="826.0" cy="255.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="840.0" y="260.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">理解并推理复杂业务</text>
+<circle cx="826.0" cy="301.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="840.0" y="306.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">在授权边界内执行动作</text>
+<circle cx="826.0" cy="347.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="840.0" y="352.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">人机协同持续演进</text>
+<rect x="44.0" y="434.0" width="972.0" height="34.0" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="530.0" y="456.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="middle">关键认知：传统数字化与 AI 原生化并非替代关系，而是「可信业务底座 → 统一语义层 → 智能执行层」的演进</text>
+<path d="M40 480 L1020 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">AI 原生化不是在旧系统上加聊天框，而是补齐业务语义层让机器可理解、可推理、可执行</text>
+<text x="1020" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

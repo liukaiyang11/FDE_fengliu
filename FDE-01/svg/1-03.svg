@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="610" viewBox="0 0 1020 610" role="img" aria-label="AI 产业价值链六层结构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI 产业价值链六层结构</title>
+<defs><marker id="m103O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m103N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m103G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">AI 产业价值链六层结构</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">产业链分层</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="50.0" y="104.0" width="68.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="84.0" y="142.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">06</text>
+<rect x="124.0" y="104.0" width="736.0" height="62.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.7" rx="5"/>
+<text x="148.0" y="133.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">企业业务与交付层</text>
+<text x="148.0" y="155.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">FDE · 行业解决方案 · 项目费 / 服务费</text>
+<rect x="50.0" y="178.0" width="68.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="84.0" y="216.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">05</text>
+<rect x="124.0" y="178.0" width="736.0" height="62.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.7" rx="5"/>
+<text x="148.0" y="207.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">AI 应用层</text>
+<text x="148.0" y="229.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">行业 Agent · AI SaaS · GEO · 订阅 / 效果收费</text>
+<rect x="50.0" y="252.0" width="68.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="84.0" y="290.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">04</text>
+<rect x="124.0" y="252.0" width="736.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="148.0" y="281.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">模型服务与工程平台层</text>
+<text x="148.0" y="303.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">API 网关 · 推理服务 · Token 差价 / 托管费</text>
+<rect x="50.0" y="326.0" width="68.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="84.0" y="364.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">03</text>
+<rect x="124.0" y="326.0" width="736.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="148.0" y="355.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">基础模型层</text>
+<text x="148.0" y="377.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">模型训练与推理 · API / 订阅 / 授权</text>
+<rect x="50.0" y="400.0" width="68.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="84.0" y="438.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">02</text>
+<rect x="124.0" y="400.0" width="736.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="148.0" y="429.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">算力与硬件层</text>
+<text x="148.0" y="451.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">GPU · AI 芯片 · 硬件销售 / 算力租赁</text>
+<rect x="50.0" y="474.0" width="68.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="84.0" y="512.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">01</text>
+<rect x="124.0" y="474.0" width="736.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="148.0" y="503.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">能源与基础设施层</text>
+<text x="148.0" y="525.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">电力 · 数据中心 · 基础设施服务</text>
+<rect x="882.0" y="104.0" width="96.0" height="432.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.2" stroke-opacity="0.3" rx="6"/>
+<path d="M910.0 510.0 L910.0 126.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m103O)"/>
+<text x="948.0" y="248.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">越</text>
+<text x="948.0" y="274.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">靠</text>
+<text x="948.0" y="300.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">近</text>
+<text x="948.0" y="326.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">业</text>
+<text x="948.0" y="352.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">务</text>
+<text x="948.0" y="378.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">价</text>
+<text x="948.0" y="404.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">值</text>
+<path d="M40 550 L980 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">越接近真实业务场景，技术价值就越需要通过业务指标证明；FDE 正处于技术向价值转化的关键层。</text>
+<text x="980" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="基于业务对象关系的多跳检索" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于业务对象关系的多跳检索</title>
+<defs><marker id="m4.407O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.407N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.407G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">基于业务对象关系的多跳检索</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">GraphRAG · 教学示意</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="52.0" y="220.0" width="144.0" height="88.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="124.0" y="255.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">客户 C001</text>
+<text x="124.0" y="278.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">提问入口实体</text>
+<rect x="246.0" y="220.0" width="152.0" height="88.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="322.0" y="255.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">用电账户 A001</text>
+<text x="322.0" y="278.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">本月电费 ¥18,000</text>
+<rect x="448.0" y="220.0" width="152.0" height="88.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="524.0" y="255.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">计量点 MP01</text>
+<text x="524.0" y="278.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">关联合同与表计</text>
+<rect x="650.0" y="132.0" width="160.0" height="82.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="730.0" y="164.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">计量设备 M002</text>
+<text x="730.0" y="187.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">倍率 20 → 40</text>
+<rect x="650.0" y="308.0" width="160.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="730.0" y="340.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">历史账单集</text>
+<text x="730.0" y="363.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">上月 ¥10,000</text>
+<rect x="838.0" y="132.0" width="124.0" height="82.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="900.0" y="154.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">换表工单</text>
+<text x="900.0" y="173.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">WO-88</text>
+<text x="900.0" y="196.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">待核审批单</text>
+<rect x="838.0" y="308.0" width="124.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="900.0" y="330.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">核查规范</text>
+<text x="900.0" y="349.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Doc-4.2</text>
+<text x="900.0" y="372.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">RAG 证据</text>
+<path d="M196.0 264.0 L242.0 264.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.407N)"/>
+<rect x="197.0" y="227.2" width="44.0" height="21.5" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.1" rx="4"/>
+<text x="219.0" y="242.0" font-size="11.5" fill="#172B3A" font-weight="600" text-anchor="middle">拥有</text>
+<path d="M398.0 264.0 L444.0 264.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.407N)"/>
+<rect x="399.0" y="227.2" width="44.0" height="21.5" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.1" rx="4"/>
+<text x="421.0" y="242.0" font-size="11.5" fill="#172B3A" font-weight="600" text-anchor="middle">绑定</text>
+<path d="M600 248 L646 173" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.407O)"/>
+<rect x="593.0" y="181.2" width="44.0" height="21.5" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.1" rx="4"/>
+<text x="615.0" y="196.0" font-size="11.5" fill="#D96C37" font-weight="600" text-anchor="middle">安装</text>
+<path d="M600 280 L646 349" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.407G)"/>
+<rect x="593.0" y="321.2" width="44.0" height="21.5" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.1" rx="4"/>
+<text x="615.0" y="336.0" font-size="11.5" fill="#172B3A" font-weight="600" text-anchor="middle">产生</text>
+<path d="M810.0 173.0 L834.0 173.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.407O)"/>
+<path d="M810.0 349.0 L834.0 349.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.407G)"/>
+<text x="124.0" y="456.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="middle">0-Hop 入口</text>
+<text x="322.0" y="456.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="middle">1-Hop 账户</text>
+<text x="524.0" y="456.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="middle">2-Hop 计量点</text>
+<text x="730.0" y="456.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">3-Hop 设备/账单</text>
+<text x="900.0" y="456.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="middle">4-Hop 工单/制度</text>
+<path d="M60.0 434.0 L940.0 434.0" fill="none" stroke="#56616C" stroke-width="1.2" opacity="1" stroke-dasharray="4 3"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">沿着业务对象图谱展开多跳查询，找到文本相似度无法直接发现的隐含异常线索</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

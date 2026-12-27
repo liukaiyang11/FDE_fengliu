@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="指标注册中心与统一执行架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>指标注册中心与统一执行架构</title>
+<defs><marker id="m4.414O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.414N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.414G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-14</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">指标注册中心与统一执行架构</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Metric Registry · 工程化落地</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="118.0" width="200.0" height="116.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="146.0" y="149.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">指标代码化定义</text>
+<text x="146.0" y="173.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">YAML / DSL 配置</text>
+<text x="146.0" y="190.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">分子·分母·过滤·同期群</text>
+<text x="146.0" y="208.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Git 版本控制与评审</text>
+<rect x="296.0" y="118.0" width="224.0" height="116.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="408.0" y="148.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Metric Registry</text>
+<text x="408.0" y="168.7" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">指标注册中心</text>
+<text x="408.0" y="193.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">统一目录与别名映射</text>
+<text x="408.0" y="210.6" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">口径版本管理与血缘</text>
+<rect x="570.0" y="118.0" width="174.0" height="116.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="657.0" y="149.6" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">统一查询 API</text>
+<text x="657.0" y="173.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">query_metric()</text>
+<text x="657.0" y="190.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">标准化入参校验</text>
+<text x="657.0" y="208.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">权限与上下文注入</text>
+<rect x="792.0" y="118.0" width="162.0" height="116.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="873.0" y="149.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">消费方</text>
+<text x="873.0" y="173.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">企业 Agent</text>
+<text x="873.0" y="190.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">BI 看板</text>
+<text x="873.0" y="208.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">经营报表</text>
+<path d="M246.0 176.0 L292.0 176.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.414O)"/>
+<path d="M520.0 176.0 L566.0 176.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.414O)"/>
+<path d="M744.0 176.0 L788.0 176.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.414N)"/>
+<rect x="140.0" y="316.0" width="220.0" height="116.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="250.0" y="356.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">确定性 SQL 编译器</text>
+<text x="250.0" y="380.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">按口径动态生成安全 SQL</text>
+<text x="250.0" y="397.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">自动预聚合防 Fanout</text>
+<rect x="416.0" y="316.0" width="220.0" height="116.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="526.0" y="356.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">数据执行与缓存层</text>
+<text x="526.0" y="380.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">数仓/OLAP 引擎执行</text>
+<text x="526.0" y="397.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">高频指标结果缓存</text>
+<rect x="692.0" y="316.0" width="220.0" height="116.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="802.0" y="356.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">证据与审计回传</text>
+<text x="802.0" y="380.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">返回数值 + 口径版本</text>
+<text x="802.0" y="397.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">SQL 快照 + 数据时点</text>
+<path d="M657 234 L657 274 L250 274 L250 312" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.414N)"/>
+<rect x="399.0" y="263.0" width="110.0" height="22.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.1" rx="4"/>
+<text x="454.0" y="278.2" font-size="12" fill="#172B3A" font-weight="600" text-anchor="middle">下发编译任务</text>
+<path d="M360.0 374.0 L412.0 374.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.414N)"/>
+<path d="M636.0 374.0 L688.0 374.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.414O)"/>
+<path d="M802 316 L802 274 L873 274 L873 238" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.414O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将指标配置代码化、注册中心化、执行参数化，实现 AI 与 BI 的同源受控查询</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

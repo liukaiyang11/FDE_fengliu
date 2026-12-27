@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" role="img" aria-label="基于企业本体的智能体能力发现机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于企业本体的智能体能力发现机制</title>
+<defs><marker id="m4.519O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.519N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.519G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–19</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">基于企业本体的智能体能力发现机制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">本体索引</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="206.0" width="176.0" height="96.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="130.0" y="236.3" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">用户任务请求</text>
+<text x="130.0" y="260.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">分析客户 C001</text>
+<text x="130.0" y="277.6" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">欠费与催缴建议</text>
+<path d="M218.0 254.0 L260.0 254.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.519O)"/>
+<rect x="264.0" y="108.0" width="360.0" height="296.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<text x="444.0" y="136.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">企业业务本体图谱（局部遍历）</text>
+<rect x="286.0" y="160.0" width="130.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="351.0" y="177.6" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">Customer</text>
+<text x="351.0" y="200.1" font-size="11.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">客户对象</text>
+<rect x="470.0" y="160.0" width="130.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="535.0" y="177.6" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Account</text>
+<text x="535.0" y="200.1" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">用电账户</text>
+<rect x="286.0" y="260.0" width="130.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="351.0" y="277.6" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Bill</text>
+<text x="351.0" y="300.1" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">电费账单</text>
+<rect x="470.0" y="260.0" width="130.0" height="52.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="535.0" y="277.6" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Dispute</text>
+<text x="535.0" y="300.1" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">账单争议</text>
+<rect x="378.0" y="336.0" width="140.0" height="50.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="448.0" y="352.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">CollectionTask</text>
+<text x="448.0" y="374.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">催缴动作</text>
+<path d="M416.0 186.0 L470.0 186.0" fill="none" stroke="#172B3A" stroke-width="1.6" opacity="1" marker-end="url(#m4.519N)"/>
+<path d="M535.0 212.0 L351.0 260.0" fill="none" stroke="#172B3A" stroke-width="1.6" opacity="1" marker-end="url(#m4.519N)"/>
+<path d="M416.0 286.0 L470.0 286.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.519O)"/>
+<path d="M351.0 312.0 L418.0 336.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" marker-end="url(#m4.519G)"/>
+<path d="M624.0 175.0 L686.0 142.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.519N)"/>
+<rect x="690.0" y="112.0" width="328.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="854.0" y="133.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Semantic Metrics</text>
+<text x="854.0" y="156.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">欠费金额 · 逾期天数口径</text>
+<path d="M624.0 225.0 L686.0 216.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.519N)"/>
+<rect x="690.0" y="186.0" width="328.0" height="60.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="854.0" y="207.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">MCP Tools</text>
+<text x="854.0" y="230.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">余额 / 缴费 / 争议查询工具</text>
+<path d="M624.0 275.0 L686.0 290.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.519O)"/>
+<rect x="690.0" y="260.0" width="328.0" height="60.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="854.0" y="281.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Matched Skills</text>
+<text x="854.0" y="304.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">customer-overdue-diagnosis</text>
+<path d="M624.0 325.0 L686.0 364.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.519O)"/>
+<rect x="690.0" y="334.0" width="328.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="854.0" y="355.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Action Policies</text>
+<text x="854.0" y="378.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">存在未决争议禁止直接催缴</text>
+<path d="M40 430 L1020 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Harness 不只按关键词找工具，而是顺着企业本体对象关系图，精准索引相关指标、工具、技能与规则。</text>
+<text x="1020" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

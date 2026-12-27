@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="第二阶段工程架构：企业数据治理工作台" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>第二阶段工程架构：企业数据治理工作台</title>
+<defs><marker id="m4.226O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.226N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.226G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">第二阶段工程架构：企业数据治理工作台</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工程架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="108.0" width="1000.0" height="114.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="64.0" y="138.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="start">展示与交互层 · Governance Studio Web 工作台（复用 Phase 01 Discovery Studio）</text>
+<rect x="64.0" y="154.0" width="180.0" height="50.0" fill="#F5F4EF" fill-opacity="0.16" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="154.0" y="184.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">数据接入配置</text>
+<rect x="258.0" y="154.0" width="180.0" height="50.0" fill="#F5F4EF" fill-opacity="0.16" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="348.0" y="184.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">数据剖析视图</text>
+<rect x="452.0" y="154.0" width="180.0" height="50.0" fill="#F5F4EF" fill-opacity="0.16" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="542.0" y="184.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">质量规则与门禁</text>
+<rect x="646.0" y="154.0" width="180.0" height="50.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="736.0" y="184.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">主数据与人工审核</text>
+<rect x="840.0" y="154.0" width="180.0" height="50.0" fill="#F5F4EF" fill-opacity="0.16" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="930.0" y="184.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">端到端血缘图</text>
+<rect x="40.0" y="246.0" width="1000.0" height="128.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.6" rx="8"/>
+<text x="64.0" y="276.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">治理核心服务层 · TypeScript 引擎 + Python 算法沙盒</text>
+<rect x="64.0" y="294.0" width="224.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="176.0" y="317.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">统一连接器框架</text>
+<text x="176.0" y="340.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">PG / REST API / File</text>
+<rect x="306.0" y="294.0" width="224.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="418.0" y="317.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">规则引擎与门禁</text>
+<text x="418.0" y="340.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">YAML 规则 / 一票否决</text>
+<rect x="548.0" y="294.0" width="224.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="660.0" y="317.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">清洗与标准化 Pipeline</text>
+<text x="660.0" y="340.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">任务状态机 / DAG</text>
+<rect x="790.0" y="294.0" width="224.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="317.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">实体匹配与血缘服务</text>
+<text x="902.0" y="340.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Python 算法校验 / 追溯</text>
+<rect x="40.0" y="398.0" width="1000.0" height="98.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="64.0" y="428.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">持久化存储层 · PostgreSQL 分层 Schema（无需过早引入重型中台组件）</text>
+<rect x="64.0" y="442.0" width="180.0" height="40.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="154.0" y="466.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">raw.* 原始区</text>
+<rect x="258.0" y="442.0" width="180.0" height="40.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="348.0" y="466.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">clean.* 标准区</text>
+<rect x="452.0" y="442.0" width="180.0" height="40.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="542.0" y="466.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">master.* 主数据/映射</text>
+<rect x="646.0" y="442.0" width="180.0" height="40.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="736.0" y="466.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">quality.* 规则与门禁</text>
+<rect x="840.0" y="442.0" width="180.0" height="40.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="930.0" y="466.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">lineage.* 血缘与审计</text>
+<path d="M540.0 224.0 L540.0 244.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.226N)"/>
+<path d="M540.0 376.0 L540.0 396.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.226O)"/>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">延续第一阶段 enterprise-ontology-lab 工程，以 TypeScript 为主、Python 为辅，轻量落地治理闭环。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

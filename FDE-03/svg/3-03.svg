@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="600" viewBox="0 0 1020 600" role="img" aria-label="行业 Know-how 六维研究框架" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>行业 Know-how 六维研究框架</title>
+<defs><marker id="m303O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m303N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m303G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="600" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">行业 Know-how 六维研究框架</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">研究框架</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<polygon points="594.9,266.0 594.9,364.0 510.0,413.0 425.1,364.0 425.1,266.0 510.0,217.0" fill="#172B3A" fill-opacity="1" stroke="#D96C37" stroke-width="2.5"/>
+<text x="510.0" y="293.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">行业</text>
+<text x="510.0" y="319.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">Know-how</text>
+<text x="510.0" y="345.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">六维框架</text>
+<path d="M338.0 163.0 L424.0 251.2" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="4 3"/>
+<circle cx="338.0" cy="163.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="48.0" y="114.0" width="290.0" height="98.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="142.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">01 产业结构</text>
+<text x="64.0" y="168.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">谁是上游/下游？谁掌握定价权？</text>
+<text x="64.0" y="193.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">来源：行业协会、上市公司年报</text>
+<path d="M682.0 163.0 L596.0 251.2" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="4 3"/>
+<circle cx="682.0" cy="163.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="682.0" y="114.0" width="290.0" height="98.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="698.0" y="142.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">02 商业模式</text>
+<text x="698.0" y="168.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">靠什么赚钱？钱花在什么地方？</text>
+<text x="698.0" y="193.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">来源：财报、招股书、企业访谈</text>
+<path d="M338.0 315.0 L424.0 315.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1"/>
+<circle cx="338.0" cy="315.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="48.0" y="266.0" width="290.0" height="98.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="294.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">03 业务流程</text>
+<text x="64.0" y="320.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">一笔业务从开始到结束经历什么？</text>
+<text x="64.0" y="345.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">来源：行业 SOP、招聘 JD、演示</text>
+<path d="M682.0 315.0 L596.0 315.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="4 3"/>
+<circle cx="682.0" cy="315.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="682.0" y="266.0" width="290.0" height="98.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="698.0" y="294.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">04 经营指标</text>
+<text x="698.0" y="320.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">管理层每天关注哪些核心数字？</text>
+<text x="698.0" y="345.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">来源：经营报表、财报、管理访谈</text>
+<path d="M338.0 467.0 L424.0 378.8" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="4 3"/>
+<circle cx="338.0" cy="467.0" r="4.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="48.0" y="418.0" width="290.0" height="98.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="446.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">05 数字化现状</text>
+<text x="64.0" y="472.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">行业普遍使用什么软件与系统？</text>
+<text x="64.0" y="497.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">来源：厂商官网、产品手册、API</text>
+<path d="M682.0 467.0 L596.0 378.8" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1"/>
+<circle cx="682.0" cy="467.0" r="4.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="682.0" y="418.0" width="290.0" height="98.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="698.0" y="446.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">06 行业约束</text>
+<text x="698.0" y="472.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">哪些不能做？哪些必须人工审核？</text>
+<text x="698.0" y="497.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="start">来源：政策文件、监管与企业制度</text>
+<path d="M40 540 L980 540" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="576" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">系统化建立行业认知底座，避免仅靠 AI 生成泛化报告而遗漏真实业务规则与约束。</text>
+<text x="980" y="576" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

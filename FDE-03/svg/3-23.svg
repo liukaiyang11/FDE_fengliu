@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540" role="img" aria-label="FDE 人机协同自主程度分级模型（本文设计）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 人机协同自主程度分级模型（本文设计）</title>
+<defs><marker id="m323O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m323N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m323G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–23</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 人机协同自主程度分级模型（本文设计）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分级模型</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="342.0" width="176.0" height="110.0" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="46.0" y="342.0" width="176.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="134.0" y="368.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L0 · 纯人工执行</text>
+<text x="134.0" y="407.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">AI 不介入</text>
+<text x="134.0" y="428.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">依赖传统规则与人工</text>
+<path d="M224.0 362.0 L242.0 362.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m323G)"/>
+<rect x="244.0" y="297.0" width="176.0" height="155.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="244.0" y="297.0" width="176.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="332.0" y="323.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L1 · AI 辅助建议</text>
+<text x="332.0" y="362.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">AI 生成摘要/草稿</text>
+<text x="332.0" y="383.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">人工判断并操作</text>
+<text x="332.0" y="287.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="middle">★ 推荐试点起点</text>
+<path d="M422.0 317.0 L440.0 317.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m323O)"/>
+<rect x="442.0" y="247.0" width="176.0" height="205.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="442.0" y="247.0" width="176.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="530.0" y="273.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L2 · 人审后执行</text>
+<text x="530.0" y="312.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">AI 准备动作与参数</text>
+<text x="530.0" y="333.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">人工审批后触发</text>
+<text x="530.0" y="237.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="middle">★ 推荐试点起点</text>
+<path d="M620.0 267.0 L638.0 267.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m323O)"/>
+<rect x="640.0" y="192.0" width="176.0" height="260.0" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="640.0" y="192.0" width="176.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="728.0" y="218.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L3 · 受控自动执行</text>
+<text x="728.0" y="257.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">规则内自动执行</text>
+<text x="728.0" y="278.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">异常与高风险转人工</text>
+<path d="M818.0 212.0 L836.0 212.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m323G)"/>
+<rect x="838.0" y="132.0" width="176.0" height="320.0" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="838.0" y="132.0" width="176.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="926.0" y="158.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">L4 · 高度自主运行</text>
+<text x="926.0" y="197.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">端到端闭环运行</text>
+<text x="926.0" y="218.5" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">持续审计与人工抽检</text>
+<path d="M40 480 L1020 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">新项目建议从 L1–L2 启动验证，再逐步向 L3–L4 演进；重大风险节点须长期保留人工审批。</text>
+<text x="1020" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

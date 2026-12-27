@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="面向企业 AI 的数据治理分层设计" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>面向企业 AI 的数据治理分层设计</title>
+<defs><marker id="m4.606O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.606N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.606G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–06</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">面向企业 AI 的数据治理分层设计</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分层架构图</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="60.0" y="112.0" width="760.0" height="76.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<rect x="70.0" y="101.0" width="104.0" height="22.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="122.0" y="116.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Agent 消费</text>
+<text x="440.0" y="140.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">L4 · AI 服务层（Serving Layer）</text>
+<text x="440.0" y="167.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">面向 Agent 的只读视图、受控指标视图、RAG 知识索引</text>
+<path d="M440.0 208.0 L440.0 188.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.606O)"/>
+<rect x="60.0" y="208.0" width="760.0" height="76.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="70.0" y="197.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="100.0" y="212.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">业务语义</text>
+<text x="440.0" y="236.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">L3 · 标准业务对象层（Ontology Object Layer）</text>
+<text x="440.0" y="263.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">实体对齐后的主数据、统一业务对象实例与关系表</text>
+<path d="M440.0 304.0 L440.0 284.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.606N)"/>
+<rect x="60.0" y="304.0" width="760.0" height="76.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="70.0" y="293.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="100.0" y="308.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">质量修复</text>
+<text x="440.0" y="332.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L2 · 清洗与治理层（Cleansed / Silver Layer）</text>
+<text x="440.0" y="359.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">类型标准化、空值/异常标记、业务规则校验与问题分级</text>
+<path d="M440.0 400.0 L440.0 380.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.606N)"/>
+<rect x="60.0" y="400.0" width="760.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="70.0" y="389.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="111.0" y="404.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">只追加不覆盖</text>
+<text x="440.0" y="428.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L1 · 原始贴源层（Raw / Bronze Layer）</text>
+<text x="440.0" y="455.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">保留 CRM / 营销 / 财务 / 工单原始快照与同步血缘</text>
+<rect x="850.0" y="112.0" width="165.0" height="364.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="932.5" y="236.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">全链路治理</text>
+<text x="932.5" y="257.8" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">横切能力</text>
+<text x="932.5" y="283.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">数据血缘追踪</text>
+<text x="932.5" y="302.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">质量门禁监控</text>
+<text x="932.5" y="321.4" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">脱敏与权限控制</text>
+<text x="932.5" y="340.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">版本审计日志</text>
+<text x="932.5" y="359.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">异常回滚机制</text>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">保留原始数据可追溯性，通过清洗、标准对象化与 AI 服务化逐层提纯，绝不直接覆盖历史底账。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

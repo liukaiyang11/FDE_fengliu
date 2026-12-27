@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-label="FDE 企业数据资产调研的五个视角" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 企业数据资产调研的五个视角</title>
+<defs><marker id="m4.106O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.106N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.106G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–06</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 企业数据资产调研的五个视角</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">多维调研</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<circle cx="520.0" cy="304.0" r="86.0" fill="#172B3A" fill-opacity="1" stroke="#D96C37" stroke-width="3"/>
+<text x="520.0" y="283.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE</text>
+<text x="520.0" y="308.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">数据资产调研</text>
+<text x="520.0" y="333.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">五维协同</text>
+<path d="M520.0 216.0 L520.0 171.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.106O)"/>
+<rect x="392.0" y="89.0" width="256.0" height="78.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="118.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">01 · 业务视角</text>
+<text x="520.0" y="144.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">业务人员：定义含义、流程与规则</text>
+<path d="M605.4 283.0 L713.0 236.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.106N)"/>
+<rect x="717.0" y="185.0" width="256.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="845.0" y="214.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">02 · 系统视角</text>
+<text x="845.0" y="240.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">系统负责人：系统边界与接口能力</text>
+<path d="M597.5 345.7 L696.4 401.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.106N)"/>
+<rect x="652.0" y="405.0" width="256.0" height="78.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="780.0" y="434.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">03 · 数据视角</text>
+<text x="780.0" y="460.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">DBA/数治：表结构、粒度与血缘</text>
+<path d="M442.5 345.7 L343.6 401.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.106N)"/>
+<rect x="132.0" y="405.0" width="256.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="260.0" y="434.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">04 · 安全视角</text>
+<text x="260.0" y="460.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">信息安全：密级、脱敏与授权范围</text>
+<path d="M434.6 283.0 L327.0 236.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.106O)"/>
+<rect x="67.0" y="185.0" width="256.0" height="78.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="195.0" y="214.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">05 · AI 场景视角</text>
+<text x="195.0" y="240.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">FDE：目标对象、指标与可行动作</text>
+<path d="M40 520 L1000 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">FDE 的核心职责是在业务、系统、数据治理与安全角色之间建立语义与责任连接</text>
+<text x="1000" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

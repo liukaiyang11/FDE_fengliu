@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-label="用电账户的简化有限状态机（FSM）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>用电账户的简化有限状态机（FSM）</title>
+<defs><marker id="m4.309O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.309N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.309G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">用电账户的简化有限状态机（FSM）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">状态机</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<circle cx="68.0" cy="250.0" r="10.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<path d="M78.0 250.0 L118.0 250.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.309O)"/>
+<rect x="112.0" y="206.0" width="154.0" height="88.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="189.0" y="241.1" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">pending</text>
+<text x="189.0" y="267.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">待启用（初始态）</text>
+<rect x="388.0" y="206.0" width="176.0" height="88.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="476.0" y="241.1" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">active</text>
+<text x="476.0" y="267.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">正常用电（运行态）</text>
+<rect x="682.0" y="114.0" width="176.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="770.0" y="146.1" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">suspended</text>
+<text x="770.0" y="172.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">暂停用电（受限态）</text>
+<rect x="856.0" y="326.0" width="176.0" height="86.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="944.0" y="360.1" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">closed</text>
+<text x="944.0" y="386.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">已销户（终态）</text>
+<path d="M266.0 250.0 L384.0 250.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.309O)"/>
+<text x="325.0" y="234.0" font-size="12.5" fill="#172B3A" font-weight="700" text-anchor="middle">activateAccount</text>
+<path d="M548 206 C586 150, 624 140, 678 140" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.309N)"/>
+<text x="592.0" y="134.0" font-size="12.5" fill="#172B3A" font-weight="700" text-anchor="middle">suspendAccount</text>
+<path d="M682 178 C640 200, 610 218, 568 234" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.309O)"/>
+<text x="654.0" y="232.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="middle">restoreAccount</text>
+<path d="M476 294 C476 370, 680 370, 852 370" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.309N)"/>
+<text x="648.0" y="356.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">closeAccount</text>
+<path d="M858 155 C944 155, 944 250, 944 322" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.309N)"/>
+<text x="956.0" y="248.0" font-size="12.5" fill="#172B3A" font-weight="700" text-anchor="start">closeAccount</text>
+<rect x="44.0" y="418.0" width="490.0" height="34.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.2" rx="4"/>
+<text x="289.0" y="440.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">约束：closed 为终态，禁止直接跳转回 active（拦截越权状态篡改）</text>
+<path d="M40 460 L1040 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">业务状态的合法转换必须由确定性状态机与显式 Action 控制，禁止 AI 随意篡改状态</text>
+<text x="1040" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

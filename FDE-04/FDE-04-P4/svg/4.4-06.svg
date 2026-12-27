@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="本体、知识图谱与 RAG 的职责关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本体、知识图谱与 RAG 的职责关系</title>
+<defs><marker id="m4.406O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.406N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.406G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-06</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本体、知识图谱与 RAG 的职责关系</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">非强制部署层级 · 三角协同</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="50.0" y="108.0" width="276.0" height="312.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="50.0" y="108.0" width="276.0" height="58.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="188.0" y="134.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Ontology（业务本体）</text>
+<text x="188.0" y="156.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">定义“业务世界由什么组成”</text>
+<text x="68.0" y="198.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 核心对象：Object / Link / Action</text>
+<text x="68.0" y="250.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 关注点：概念语义、状态机、业务规则</text>
+<text x="68.0" y="302.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 解决：消除跨部门业务歧义</text>
+<text x="68.0" y="354.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 示例：客户–账户–计量点模型</text>
+<rect x="362.0" y="108.0" width="276.0" height="312.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.8" rx="6"/>
+<rect x="362.0" y="108.0" width="276.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="500.0" y="134.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Knowledge Graph（知识图谱）</text>
+<text x="500.0" y="156.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">表达“具体实体及其关系网络”</text>
+<text x="380.0" y="198.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 核心对象：实体节点与有向关系边</text>
+<text x="380.0" y="250.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 关注点：实例关系存储与多跳遍历</text>
+<text x="380.0" y="302.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 解决：复杂关联追踪与链路推理</text>
+<text x="380.0" y="354.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 示例：C001→A001→M002→WO88</text>
+<rect x="674.0" y="108.0" width="276.0" height="312.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.8" rx="6"/>
+<rect x="674.0" y="108.0" width="276.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="812.0" y="134.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">RAG（检索增强生成）</text>
+<text x="812.0" y="156.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">提供“非结构化文本与经验证据”</text>
+<text x="692.0" y="198.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 核心对象：制度条款、SOP、历史案例</text>
+<text x="692.0" y="250.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 关注点：语义召回、权限过滤、溯源</text>
+<text x="692.0" y="302.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 解决：大模型缺乏企业私有知识</text>
+<text x="692.0" y="354.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">▪ 示例：《电费异常核查规范》第4条</text>
+<path d="M326.0 260.0 L358.0 260.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.406O)"/>
+<path d="M638.0 260.0 L670.0 260.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.406N)"/>
+<rect x="50.0" y="438.0" width="900.0" height="48.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="500.0" y="466.9" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">协同模式：Ontology 提供语义骨架  +  KG 提供实体多跳路径  +  RAG 补充制度与案例证据  →  可信企业 Agent</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Ontology 定义业务世界，KG 承载实体关系实例，RAG 检索非结构化证据，三者互补</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

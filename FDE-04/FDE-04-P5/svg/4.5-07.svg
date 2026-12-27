@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="原子工具与复合业务工具的设计差异" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>原子工具与复合业务工具的设计差异</title>
+<defs><marker id="m4.507O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.507N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.507G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">原子工具与复合业务工具的设计差异</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">粒度对比</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="102.0" width="476.0" height="322.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="8"/>
+<rect x="42.0" y="102.0" width="476.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="280.0" y="130.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">方案 A：细粒度原子工具（串行多轮）</text>
+<rect x="62.0" y="166.0" width="208.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="166.0" y="192.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">1. get_customer</text>
+<rect x="286.0" y="166.0" width="208.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="390.0" y="192.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">2. list_accounts</text>
+<rect x="62.0" y="226.0" width="208.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="166.0" y="252.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">3. get_overdue_bills</text>
+<rect x="286.0" y="226.0" width="208.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="390.0" y="252.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">4. get_payments</text>
+<rect x="62.0" y="286.0" width="208.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="166.0" y="312.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">5. get_disputes</text>
+<rect x="286.0" y="286.0" width="208.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="390.0" y="312.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">6. get_collections</text>
+<rect x="62.0" y="352.0" width="436.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.2" rx="5"/>
+<text x="280.0" y="370.8" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">优点：极高复用性、自由组合</text>
+<text x="280.0" y="389.2" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">代价：7 轮模型推理 · 延迟 7.40 s · 易漏查关键关联对象</text>
+<rect x="542.0" y="102.0" width="476.0" height="322.0" fill="#D96C37" fill-opacity="0.06" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<rect x="542.0" y="102.0" width="476.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="780.0" y="130.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">方案 B：面向场景的复合业务工具（服务内并发）</text>
+<rect x="572.0" y="166.0" width="416.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="780.0" y="184.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">get_customer_overdue_snapshot(customer_id)</text>
+<text x="780.0" y="206.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Agent 仅需 1 次调用（共 2 轮推理）</text>
+<path d="M780.0 220.0 L780.0 246.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.507O)"/>
+<rect x="572.0" y="250.0" width="416.0" height="86.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.4" rx="6"/>
+<text x="780.0" y="274.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="middle">服务端内部并发聚合 + 统一口径 + 权限裁剪</text>
+<rect x="584.0" y="288.0" width="90.0" height="36.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="629.0" y="310.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">客户/账户</text>
+<rect x="682.0" y="288.0" width="90.0" height="36.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="727.0" y="310.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">欠费账单</text>
+<rect x="780.0" y="288.0" width="90.0" height="36.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="825.0" y="310.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">缴费历史</text>
+<rect x="878.0" y="288.0" width="90.0" height="36.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="923.0" y="310.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">争议/催缴</text>
+<rect x="572.0" y="352.0" width="416.0" height="56.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1.2" rx="5"/>
+<text x="780.0" y="370.8" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">优势：延迟 2.30 s（降幅 68.9%）· 不漏查争议字段</text>
+<text x="780.0" y="389.2" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">最佳实践：底层保留原子服务，高频场景封装复合工具</text>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">复合工具的价值不只是降延迟，更在于把稳定的业务聚合、权限过滤与容错收口到确定性服务。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

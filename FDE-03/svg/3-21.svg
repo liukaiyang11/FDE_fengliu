@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="业务任务类型与技术方案映射" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务任务类型与技术方案映射</title>
+<defs><marker id="m321O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m321N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m321G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–21</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务任务类型与技术方案映射</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技术选型</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="108.0" width="250.0" height="66.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="169.0" y="146.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">01 确定性规则任务</text>
+<path d="M294.0 141.0 L338.0 141.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m321G)"/>
+<rect x="340.0" y="108.0" width="330.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="505.0" y="146.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">字段校验、价格计算、权限判断</text>
+<path d="M670.0 141.0 L720.0 141.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m321N)"/>
+<rect x="722.0" y="108.0" width="274.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="859.0" y="146.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">规则引擎 / API / SQL</text>
+<rect x="44.0" y="188.0" width="250.0" height="66.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="169.0" y="226.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">02 重复性操作任务</text>
+<path d="M294.0 221.0 L338.0 221.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m321G)"/>
+<rect x="340.0" y="188.0" width="330.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="505.0" y="226.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">数据同步、表单录入、任务分配</text>
+<path d="M670.0 221.0 L720.0 221.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m321N)"/>
+<rect x="722.0" y="188.0" width="274.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="859.0" y="226.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Workflow / RPA</text>
+<rect x="44.0" y="268.0" width="250.0" height="66.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="169.0" y="306.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">03 非结构化信息任务</text>
+<path d="M294.0 301.0 L338.0 301.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m321G)"/>
+<rect x="340.0" y="268.0" width="330.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="505.0" y="306.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">文档理解、录音分析、知识问答</text>
+<path d="M670.0 301.0 L720.0 301.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m321O)"/>
+<rect x="722.0" y="268.0" width="274.0" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="859.0" y="306.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">LLM / RAG / ASR</text>
+<rect x="44.0" y="348.0" width="250.0" height="66.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="169.0" y="386.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">04 动态决策与执行任务</text>
+<path d="M294.0 381.0 L338.0 381.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m321G)"/>
+<rect x="340.0" y="348.0" width="330.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="505.0" y="386.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">根据上下文选择工具并完成业务</text>
+<path d="M670.0 381.0 L720.0 381.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m321O)"/>
+<rect x="722.0" y="348.0" width="274.0" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="859.0" y="386.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent / Tool Calling</text>
+<rect x="44.0" y="428.0" width="250.0" height="66.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="169.0" y="466.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">05 高风险与复杂判断任务</text>
+<path d="M294.0 461.0 L338.0 461.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m321G)"/>
+<rect x="340.0" y="428.0" width="330.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="505.0" y="466.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">重大审批、复杂谈判、责任决策</text>
+<path d="M670.0 461.0 L720.0 461.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m321N)"/>
+<rect x="722.0" y="428.0" width="274.0" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="859.0" y="466.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">人工主导 + AI 辅助</text>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">先判断业务问题与所需能力，再匹配技术方案；并非所有任务都需要 Agent 或多智能体。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

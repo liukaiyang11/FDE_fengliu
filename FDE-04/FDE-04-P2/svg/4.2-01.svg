@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" role="img" aria-label="企业数据接入与治理工程总体架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据接入与治理工程总体架构</title>
+<defs><marker id="m4.201O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.201N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.201G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="640" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–01</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据接入与治理工程总体架构</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">总体架构</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="128.0" width="186.0" height="360.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="52.0" y="142.0" width="162.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="133.0" y="168.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">源业务系统</text>
+<rect x="54.0" y="204.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="133.0" y="235.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">ERP / CRM / 财务</text>
+<rect x="54.0" y="270.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="133.0" y="301.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">电力营销 2.0</text>
+<rect x="54.0" y="336.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="133.0" y="367.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">计量采集 / 设备台账</text>
+<rect x="54.0" y="402.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="133.0" y="433.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">企业文档与遗留库</text>
+<path d="M228.0 308.0 L246.0 308.0" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m4.201N)"/>
+<rect x="248.0" y="128.0" width="186.0" height="360.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="260.0" y="142.0" width="162.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="341.0" y="168.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">受控数据接入</text>
+<rect x="262.0" y="204.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="341.0" y="235.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">业务 API / 只读副本</text>
+<rect x="262.0" y="270.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="341.0" y="301.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">CDC 增量 / 消息队列</text>
+<rect x="262.0" y="336.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="341.0" y="367.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">ETL &amp; ELT 批量同步</text>
+<rect x="262.0" y="402.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="341.0" y="433.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">权限与脱敏边界</text>
+<path d="M436.0 308.0 L454.0 308.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.201O)"/>
+<rect x="456.0" y="128.0" width="186.0" height="360.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="8"/>
+<rect x="468.0" y="142.0" width="162.0" height="42.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="549.0" y="168.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">质量检测与门禁</text>
+<rect x="470.0" y="204.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="549.0" y="235.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">Data Profiling 剖析</text>
+<rect x="470.0" y="270.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="549.0" y="301.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">六维质量规则引擎</text>
+<rect x="470.0" y="336.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="549.0" y="367.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">关键规则一票否决</text>
+<rect x="470.0" y="402.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="549.0" y="433.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">异常隔离与整改闭环</text>
+<path d="M644.0 308.0 L662.0 308.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.201O)"/>
+<rect x="664.0" y="128.0" width="186.0" height="360.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="676.0" y="142.0" width="162.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="757.0" y="168.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">标准化与主数据</text>
+<rect x="678.0" y="204.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="757.0" y="235.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">字段/单位/时间/状态</text>
+<rect x="678.0" y="270.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="757.0" y="301.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">实体对齐与人工审核</text>
+<rect x="678.0" y="336.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="757.0" y="367.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">属性级黄金记录</text>
+<rect x="678.0" y="402.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.55" rx="5"/>
+<text x="757.0" y="433.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">SCD2 历史与全血缘</text>
+<path d="M852.0 308.0 L870.0 308.0" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m4.201N)"/>
+<rect x="872.0" y="128.0" width="186.0" height="360.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="8"/>
+<rect x="884.0" y="142.0" width="162.0" height="42.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="965.0" y="168.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">可信数据与 AI 消费</text>
+<rect x="886.0" y="204.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.35" rx="5"/>
+<text x="965.0" y="235.0" font-size="14" fill="#F5F4EF" font-weight="550" text-anchor="middle">可信数据资产目录</text>
+<rect x="886.0" y="270.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.35" rx="5"/>
+<text x="965.0" y="301.0" font-size="14" fill="#F5F4EF" font-weight="550" text-anchor="middle">Ontology 业务本体</text>
+<rect x="886.0" y="336.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.35" rx="5"/>
+<text x="965.0" y="367.0" font-size="14" fill="#F5F4EF" font-weight="550" text-anchor="middle">MCP 工具 / Skills</text>
+<rect x="886.0" y="402.0" width="158.0" height="52.0" fill="#F5F4EF" fill-opacity="0.12" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.35" rx="5"/>
+<text x="965.0" y="433.0" font-size="14" fill="#F5F4EF" font-weight="550" text-anchor="middle">可控 Agent 执行</text>
+<rect x="40.0" y="506.0" width="1020.0" height="42.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.2" rx="5" stroke-dasharray="5 4"/>
+<text x="550.0" y="532.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="middle">横切底座：数据安全与六层纵深防御  ·  端到端数据血缘（表→对象→指标→Agent Trace）  ·  FDE 七阶段交付 SOP</text>
+<path d="M40 580 L1060 580" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="616" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">发现数据只是起点：必须经过受控接入、质量门禁、标准化与主数据治理，才能成为可信 AI 资产。</text>
+<text x="1060" y="616" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="企业业务事件与 Agent 任务触发机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业业务事件与 Agent 任务触发机制</title>
+<defs><marker id="m4.210O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.210N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.210G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–10</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业业务事件与 Agent 任务触发机制</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">事件驱动架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="140.0" y="104.0" width="800.0" height="74.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<text x="540.0" y="134.0" font-size="16.5" fill="#D96C37" font-weight="700" text-anchor="middle">防循环与防风暴护栏（Event Guardrails）</text>
+<text x="540.0" y="160.0" font-size="13.5" fill="#172B3A" font-weight="550" text-anchor="middle">事件幂等去重  ·  触发来源标识 (source=agent 禁再触发)  ·  最大重试次数  ·  人工介入熔断</text>
+<rect x="40.0" y="240.0" width="175.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="127.5" y="284.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务异常事件</text>
+<text x="127.5" y="309.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">计量设备异常</text>
+<text x="127.5" y="327.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">欠费逾期告警</text>
+<path d="M217.0 303.0 L252.0 303.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.210N)"/>
+<rect x="256.0" y="240.0" width="175.0" height="126.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="343.5" y="284.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">消息队列总线</text>
+<text x="343.5" y="309.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">异步解耦缓冲</text>
+<text x="343.5" y="327.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">按主题路由</text>
+<path d="M433.0 303.0 L468.0 303.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.210O)"/>
+<rect x="472.0" y="240.0" width="175.0" height="126.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="559.5" y="284.7" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">规则过滤网关</text>
+<text x="559.5" y="309.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">业务阈值判定</text>
+<text x="559.5" y="327.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">去重与限流</text>
+<path d="M649.0 303.0 L684.0 303.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.210O)"/>
+<rect x="688.0" y="240.0" width="175.0" height="126.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="775.5" y="284.7" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent 诊断任务</text>
+<text x="775.5" y="309.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">拉取上下文与血缘</text>
+<text x="775.5" y="327.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">生成诊断与建议</text>
+<path d="M865.0 303.0 L900.0 303.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.210N)"/>
+<rect x="904.0" y="240.0" width="136.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="972.0" y="284.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">受控输出</text>
+<text x="972.0" y="309.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">审批工单</text>
+<text x="972.0" y="327.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">通知人工</text>
+<path d="M559.0 178.0 L559.0 236.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.210O)"/>
+<path d="M775.0 178.0 L775.0 236.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.210O)"/>
+<path d="M972 366 L972 440 L343 440 L343 370" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="6 4" marker-end="url(#m4.210G)"/>
+<rect x="470.0" y="422.0" width="360.0" height="36.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="4"/>
+<text x="650.0" y="445.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">回写事件强制携带 trigger_source 标识，阻断自激环路</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">事件驱动让 Agent 主动响应异常，但必须内置去重、来源标识与执行上限，防止自触发无限循环。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

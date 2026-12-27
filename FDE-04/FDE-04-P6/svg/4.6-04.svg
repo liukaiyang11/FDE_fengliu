@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="企业数字化系统资产地图示例" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数字化系统资产地图示例</title>
+<defs><marker id="m4.604O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.604N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.604G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–04</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数字化系统资产地图示例</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">系统资产地图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="112.0" width="310.0" height="78.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="101.0" width="115.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="113.5" y="116.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">权威源 · 主数据</text>
+<text x="201.0" y="142.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">CRM 客户关系系统</text>
+<text x="201.0" y="167.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">权威：客户基础资料、联系人</text>
+<path d="M356.0 151.0 L442.0 275.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.604O)"/>
+<rect x="46.0" y="206.0" width="310.0" height="78.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="195.0" width="126.0" height="22.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="119.0" y="210.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">权威源 · 核心业务</text>
+<text x="201.0" y="236.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">营销业务系统</text>
+<text x="201.0" y="261.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">权威：供电账户、计量点、抄表</text>
+<path d="M356.0 245.0 L442.0 275.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.604O)"/>
+<rect x="46.0" y="300.0" width="310.0" height="78.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="289.0" width="126.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="119.0" y="304.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">权威源 · 资金事实</text>
+<text x="201.0" y="330.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">财务计费系统</text>
+<text x="201.0" y="355.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">权威：电费账单、应收、实收</text>
+<path d="M356.0 339.0 L442.0 275.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.604N)"/>
+<rect x="46.0" y="394.0" width="310.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="383.0" width="126.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="119.0" y="398.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">权威源 · 协作事件</text>
+<text x="201.0" y="424.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">客服工单系统</text>
+<text x="201.0" y="449.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">权威：争议记录、投诉、催缴单</text>
+<path d="M356.0 433.0 L442.0 275.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.604N)"/>
+<rect x="444.0" y="155.0" width="220.0" height="240.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="554.0" y="227.8" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">数据接入与资产目录</text>
+<text x="554.0" y="249.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Asset Catalog</text>
+<text x="554.0" y="275.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 接口方式：只读库/API/CDC</text>
+<text x="554.0" y="293.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 更新频次：T+1 / 准实时</text>
+<text x="554.0" y="311.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 权限审批与脱敏策略</text>
+<text x="554.0" y="330.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 跨系统 ID 映射台账</text>
+<path d="M664.0 275.0 L744.0 175.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.604N)"/>
+<rect x="746.0" y="135.0" width="286.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="889.0" y="165.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">主数据对齐域</text>
+<text x="889.0" y="191.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Customer ↔ Account ↔ Meter</text>
+<path d="M664.0 275.0 L744.0 277.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.604N)"/>
+<rect x="746.0" y="237.0" width="286.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="889.0" y="267.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务事实聚合域</text>
+<text x="889.0" y="293.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Bill × Payment × Dispute</text>
+<path d="M664.0 275.0 L744.0 379.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.604N)"/>
+<rect x="746.0" y="339.0" width="286.0" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="889.0" y="369.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">非结构化知识域</text>
+<text x="889.0" y="395.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">制度规范 / 历史工单案例</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">系统资产盘点的核心不是罗列系统名，而是标清每类核心业务事实的「权威来源」与流向。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

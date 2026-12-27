@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="经营指标变化的数学贡献分解" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>经营指标变化的数学贡献分解</title>
+<defs><marker id="m4.428O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.428N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.428G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-28</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">经营指标变化的数学贡献分解</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">两因素 Shapley 分解 · 贡献度 ≠ 因果效应</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M80.0 428.0 L920.0 428.0" fill="none" stroke="#172B3A" stroke-width="1.6" opacity="1"/>
+<path d="M80.0 428.0 L920.0 428.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 3"/>
+<text x="70.0" y="433.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="end">0%</text>
+<path d="M80.0 376.0 L920.0 376.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 3"/>
+<text x="70.0" y="381.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="end">2%</text>
+<path d="M80.0 324.0 L920.0 324.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 3"/>
+<text x="70.0" y="329.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="end">4%</text>
+<path d="M80.0 272.0 L920.0 272.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 3"/>
+<text x="70.0" y="277.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="end">6%</text>
+<path d="M80.0 220.0 L920.0 220.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 3"/>
+<text x="70.0" y="225.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="end">8%</text>
+<path d="M80.0 168.0 L920.0 168.0" fill="none" stroke="#56616C" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 3"/>
+<text x="70.0" y="173.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="end">10%</text>
+<rect x="139.0" y="173.2" width="112.0" height="254.8" fill="#172B3A" fill-opacity="0.95" stroke="#172B3A" stroke-width="1.4" rx="4"/>
+<text x="195.0" y="163.2" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">9.80%</text>
+<text x="195.0" y="454.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">上月整体转化率</text>
+<rect x="339.0" y="156.8" width="112.0" height="16.4" fill="#172B3A" fill-opacity="0.72" stroke="#172B3A" stroke-width="1.4" rx="4"/>
+<text x="395.0" y="146.8" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">+0.63 pp</text>
+<text x="395.0" y="454.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">接通率提升贡献</text>
+<rect x="539.0" y="156.8" width="112.0" height="52.8" fill="#D96C37" fill-opacity="0.95" stroke="#D96C37" stroke-width="1.4" rx="4"/>
+<text x="595.0" y="146.8" font-size="15.5" fill="#D96C37" font-weight="700" text-anchor="middle">-2.03 pp</text>
+<text x="595.0" y="454.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">到课率下降贡献</text>
+<rect x="739.0" y="209.6" width="112.0" height="218.4" fill="#D96C37" fill-opacity="0.85" stroke="#D96C37" stroke-width="1.4" rx="4"/>
+<text x="795.0" y="199.6" font-size="15.5" fill="#D96C37" font-weight="700" text-anchor="middle">8.40%</text>
+<text x="795.0" y="454.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">本月整体转化率</text>
+<path d="M251.0 173.2 L339.0 173.2" fill="none" stroke="#56616C" stroke-width="1.2" opacity="1" stroke-dasharray="4 3"/>
+<path d="M451.0 156.8 L539.0 156.8" fill="none" stroke="#56616C" stroke-width="1.2" opacity="1" stroke-dasharray="4 3"/>
+<path d="M651.0 209.6 L739.0 209.6" fill="none" stroke="#56616C" stroke-width="1.2" opacity="1" stroke-dasharray="4 3"/>
+<rect x="690.0" y="104.0" width="240.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="810.0" y="123.5" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">整体净变化：-1.40 pp</text>
+<text x="810.0" y="147.2" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Shapley 对称贡献度</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">接通率提升贡献 +0.63 pp，到课率下降贡献 -2.03 pp，净变化 -1.40 pp（9.80% → 8.40%）</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="698" viewBox="0 0 1120 698" role="img" aria-label="AI 技术选型决策树" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI 技术选型决策树</title>
+<defs><marker id="m3M2O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m3M2N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m3M2G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1120" height="698" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–M2</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">AI 技术选型决策树</text>
+<text x="1080" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">决策树</text>
+<path d="M40 80 L1080 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="430.0" y="96.0" width="260.0" height="48.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="560.0" y="125.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">待解决的业务任务</text>
+<path d="M560.0 144.0 L560.0 174.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m3M2N)"/>
+<polygon points="560.0,174.0 690.0,212.0 560.0,250.0 430.0,212.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8"/>
+<text x="560.0" y="207.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务规则是否</text>
+<text x="560.0" y="225.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">明确且稳定？</text>
+<path d="M430 212 L255 212 L255 268" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m3M2N)"/>
+<text x="350.0" y="202.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">是</text>
+<polygon points="255.0,268.0 373.0,306.0 255.0,344.0 137.0,306.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8"/>
+<text x="255.0" y="302.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否需要</text>
+<text x="255.0" y="319.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">跨系统操作？</text>
+<path d="M137 306 L112 306 L112 384" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m3M2G)"/>
+<text x="124.0" y="296.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="start">否</text>
+<rect x="40.0" y="386.0" width="176.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="128.0" y="417.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">规则引擎或传统软件</text>
+<path d="M373 306 L396 306 L396 384" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m3M2N)"/>
+<text x="385.0" y="296.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="start">是</text>
+<rect x="248.0" y="386.0" width="198.0" height="54.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="347.0" y="417.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">API Workflow 或 RPA</text>
+<path d="M690 212 L845 212 L845 268" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m3M2O)"/>
+<text x="766.0" y="202.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">否</text>
+<polygon points="845.0,268.0 973.0,306.0 845.0,344.0 717.0,306.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.8"/>
+<text x="845.0" y="302.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否需要理解</text>
+<text x="845.0" y="319.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">非结构化信息？</text>
+<path d="M973 306 L1012 306 L1012 384" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m3M2G)"/>
+<text x="994.0" y="296.0" font-size="13" fill="#56616C" font-weight="700" text-anchor="start">否</text>
+<rect x="922.0" y="386.0" width="166.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="1005.0" y="412.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">进一步分析传统</text>
+<text x="1005.0" y="431.2" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">算法或人工方案</text>
+<path d="M845.0 344.0 L845.0 386.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m3M2O)"/>
+<text x="858.0" y="368.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">是</text>
+<path d="M845 344 L845 366 L675 366 L675 386" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m3M2O)"/>
+<text x="858.0" y="358.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">是</text>
+<polygon points="675.0,386.0 787.0,422.0 675.0,458.0 563.0,422.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.8"/>
+<text x="675.0" y="418.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否依赖</text>
+<text x="675.0" y="435.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">企业知识？</text>
+<path d="M563 422 L530 422 L530 476" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m3M2O)"/>
+<text x="546.0" y="412.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">是</text>
+<rect x="448.0" y="478.0" width="166.0" height="46.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="531.0" y="505.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">RAG 或知识检索</text>
+<path d="M787 422 L818 422 L818 476" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m3M2O)"/>
+<text x="802.0" y="412.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="start">否</text>
+<rect x="734.0" y="478.0" width="168.0" height="46.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="818.0" y="505.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">LLM 分类与信息提取</text>
+<path d="M530 524 L530 546 L675 546 L675 554" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1"/>
+<path d="M818 524 L818 546 L675 546" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1"/>
+<rect x="555.0" y="554.0" width="240.0" height="48.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="675.0" y="569.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">是否需要动态选择执行步骤？</text>
+<text x="675.0" y="591.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">是 → 受控 Agent  |  否 → 固定流</text>
+<path d="M555.0 578.0 L456.0 578.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m3M2O)"/>
+<rect x="230.0" y="552.0" width="224.0" height="52.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="342.0" y="569.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">涉及高风险决策 → 人工审核</text>
+<text x="342.0" y="591.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">强制权限控制与 HITL 审批</text>
+<path d="M795.0 578.0 L868.0 578.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m3M2N)"/>
+<rect x="870.0" y="552.0" width="218.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="979.0" y="569.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">低风险 → 有限自动化</text>
+<text x="979.0" y="591.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">评测通过后受控执行</text>
+<path d="M40 638 L1080 638" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="674" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">真实企业级系统通常是规则引擎、Workflow、RAG、Agent 与人工审核的组合架构。</text>
+<text x="1080" y="674" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

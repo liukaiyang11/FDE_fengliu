@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-label="FDE 数据治理与本体工程八阶段交付闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 数据治理与本体工程八阶段交付闭环</title>
+<defs><marker id="m4.602O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.602N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.602G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–02</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 数据治理与本体工程八阶段交付闭环</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">八阶段闭环图</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="128.0" width="225.0" height="118.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="117.0" width="71.0" height="22.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="91.5" y="132.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 01</text>
+<text x="158.5" y="177.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务边界确认</text>
+<text x="158.5" y="205.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">北极星指标与范围</text>
+<path d="M271.0 187.0 L307.0 187.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.602O)"/>
+<rect x="307.0" y="128.0" width="225.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="317.0" y="117.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="352.5" y="132.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 02</text>
+<text x="419.5" y="177.9" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">系统资产盘点</text>
+<text x="419.5" y="205.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">系统地图与授权</text>
+<path d="M532.0 187.0 L568.0 187.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.602N)"/>
+<rect x="568.0" y="128.0" width="225.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="578.0" y="117.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="613.5" y="132.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 03</text>
+<text x="680.5" y="177.9" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">数据质量诊断</text>
+<text x="680.5" y="205.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">剖析与问题分级</text>
+<path d="M793.0 187.0 L829.0 187.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.602N)"/>
+<rect x="829.0" y="128.0" width="225.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="839.0" y="117.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="874.5" y="132.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 04</text>
+<text x="941.5" y="177.9" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务语义抽取</text>
+<text x="941.5" y="205.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">术语对象与规则</text>
+<path d="M941.5 246.0 L941.5 330.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.602N)"/>
+<rect x="46.0" y="330.0" width="225.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="56.0" y="319.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="91.5" y="334.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 08</text>
+<text x="158.5" y="379.9" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">持续治理</text>
+<text x="158.5" y="407.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">监控、归因与复盘</text>
+<rect x="307.0" y="330.0" width="225.0" height="118.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="317.0" y="319.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="352.5" y="334.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 07</text>
+<text x="419.5" y="379.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent 场景验证</text>
+<text x="419.5" y="407.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">评测与价值验收</text>
+<path d="M307.0 389.0 L271.0 389.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.602O)"/>
+<rect x="568.0" y="330.0" width="225.0" height="118.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="578.0" y="319.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="613.5" y="334.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 06</text>
+<text x="680.5" y="379.9" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">能力封装</text>
+<text x="680.5" y="407.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">MCP、指标与 Skills</text>
+<path d="M568.0 389.0 L532.0 389.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.602O)"/>
+<rect x="829.0" y="330.0" width="225.0" height="118.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="839.0" y="319.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="874.5" y="334.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">阶段 05</text>
+<text x="941.5" y="379.9" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">本体建模</text>
+<text x="941.5" y="407.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">最小可用本体 MVO</text>
+<path d="M829.0 389.0 L793.0 389.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.602N)"/>
+<path d="M158.5 330.0 L158.5 246.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" stroke-dasharray="6 4" marker-end="url(#m4.602O)"/>
+<rect x="172.5" y="272.0" width="198.0" height="32.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.2" rx="4"/>
+<text x="271.5" y="293.0" font-size="13" fill="#D96C37" font-weight="650" text-anchor="middle">Bad Case 归因与新一轮迭代</text>
+<rect x="380.0" y="270.0" width="505.0" height="36.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="1.2" rx="4" stroke-dasharray="4 3"/>
+<text x="632.0" y="293.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">每个阶段均设标准交付物与退出条件（Exit Criteria） · 避免无边界返工</text>
+<path d="M40 500 L1060 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">交付不是一次性瀑布上线，而是从业务边界出发、以持续治理反哺下一轮迭代的闭环工程。</text>
+<text x="1060" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="面向企业 AI 的三层数据质量模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>面向企业 AI 的三层数据质量模型</title>
+<defs><marker id="m4.213O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.213N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.213G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">面向企业 AI 的三层数据质量模型</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分层模型</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="160.0" y="118.0" width="760.0" height="112.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="164.6" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">第三层 · AI 任务适用性（Fitness for AI Task）</text>
+<text x="540.0" y="192.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">数据是否满足当前 Agent 任务的时效水位、权限范围、可追溯血缘与风险发布门禁？</text>
+<rect x="100.0" y="254.0" width="880.0" height="112.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="300.6" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">第二层 · 业务质量（Business Quality）</text>
+<text x="540.0" y="328.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">业务口径是否一致？跨系统实体映射是否正确？账单与缴费核销、设备关系是否真实有效？</text>
+<rect x="40.0" y="390.0" width="1000.0" height="112.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="436.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">第一层 · 技术质量（Technical Quality）</text>
+<text x="540.0" y="464.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">字段类型是否正确？主键是否唯一？必填项是否非空？时间格式与编码枚举是否合法？</text>
+<path d="M540.0 388.0 L540.0 368.0" fill="none" stroke="#172B3A" stroke-width="2.5" opacity="1" marker-end="url(#m4.213N)"/>
+<path d="M540.0 252.0 L540.0 232.0" fill="none" stroke="#D96C37" stroke-width="2.5" opacity="1" marker-end="url(#m4.213O)"/>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">字段非空只代表技术质量合格；面向 AI 还必须满足业务语义一致与当前任务的时效、权限要求。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

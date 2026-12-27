@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="本体驱动的企业能力配置生成机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本体驱动的企业能力配置生成机制</title>
+<defs><marker id="m4.525O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.525N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.525G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–25</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本体驱动的企业能力配置生成机制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">自动生成骨架</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="108.0" width="286.0" height="250.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="62.0" y="138.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="start">Ontology Object YAML</text>
+<text x="62.0" y="166.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">object_type: Customer</text>
+<text x="62.0" y="185.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">version: "2.1.0"</text>
+<text x="62.0" y="204.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">properties:</text>
+<text x="62.0" y="223.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">  customer_id, customer_type</text>
+<text x="62.0" y="242.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">links:</text>
+<text x="62.0" y="261.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">  owns_accounts -&gt; Account</text>
+<text x="62.0" y="280.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">  has_collection_tasks</text>
+<text x="62.0" y="299.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">actions:</text>
+<text x="62.0" y="318.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">  propose_collection_task</text>
+<text x="62.0" y="337.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="start">  execute (approval: true)</text>
+<path d="M328.0 233.0 L384.0 233.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.525O)"/>
+<rect x="388.0" y="170.0" width="210.0" height="126.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="493.0" y="206.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">能力配置生成器</text>
+<text x="493.0" y="231.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">解析对象属性/关系/动作</text>
+<text x="493.0" y="248.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">输出标准化工程骨架</text>
+<text x="493.0" y="266.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">提升 FDE 交付效率</text>
+<path d="M598.0 233.0 L654.0 144.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.525N)"/>
+<rect x="658.0" y="108.0" width="360.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="838.0" y="127.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Tool Schema 骨架</text>
+<text x="838.0" y="150.8" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">get_customer / list_customer_accounts</text>
+<text x="838.0" y="166.9" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">propose_collection_task</text>
+<path d="M598.0 233.0 L654.0 234.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.525N)"/>
+<rect x="658.0" y="198.0" width="360.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="838.0" y="217.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">MCP Resource 描述</text>
+<text x="838.0" y="240.8" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">ontology://objects/Customer</text>
+<text x="838.0" y="256.9" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">ontology://links/Customer.owns_accounts</text>
+<path d="M598.0 233.0 L654.0 324.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.525N)"/>
+<rect x="658.0" y="288.0" width="360.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="838.0" y="307.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Skill 基础骨架</text>
+<text x="838.0" y="330.8" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">预填业务对象、推荐工具与权限声明</text>
+<text x="838.0" y="346.9" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">（待业务专家补全诊断方法）</text>
+<rect x="42.0" y="378.0" width="976.0" height="44.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="405.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="middle">重要边界：自动生成仅解决结构与约束声明，无法自动产生行业诊断策略，也绝不能自动授予业务执行权限</text>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本体可自动生成工具契约、MCP 资源与技能骨架提升工程效率，但不能自动替代专家经验与人工授权。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "series_name": "FDE 交付实战",
+  "series_code": "FDE",
+  "brand_footer": "风柳骑士  /  FDE 交付实战",
+  "mode": "essay",
+  "file_pattern": "FDE-0N",
+  "features": {
+    "two_level_toc": false,
+    "chapter_bar": false,
+    "dark_code_copy": true,
+    "mathml": false,
+    "quiz": false,
+    "lab": false
+  }
+}

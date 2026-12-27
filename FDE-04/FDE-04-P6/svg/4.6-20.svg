@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="500" viewBox="0 0 1080 500" role="img" aria-label="本体注册与版本发布生命周期" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本体注册与版本发布生命周期</title>
+<defs><marker id="m4.620O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.620N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.620G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本体注册与版本发布生命周期</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">状态生命周期图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="165.0" width="210.0" height="145.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="208.5" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">DRAFT</text>
+<text x="151.0" y="230.3" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">草稿编辑态</text>
+<text x="151.0" y="256.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">本地编写 YAML</text>
+<text x="151.0" y="274.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">尚未进入注册中心</text>
+<path d="M256.0 237.0 L306.0 237.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.620N)"/>
+<rect x="306.0" y="165.0" width="210.0" height="145.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="411.0" y="208.5" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">VALIDATED</text>
+<text x="411.0" y="230.3" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">校验通过态</text>
+<text x="411.0" y="256.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">通过 Schema 与</text>
+<text x="411.0" y="274.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">引用完整性检查</text>
+<path d="M516.0 237.0 L566.0 237.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.620O)"/>
+<rect x="566.0" y="165.0" width="210.0" height="145.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="671.0" y="208.5" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">PUBLISHED</text>
+<text x="671.0" y="230.3" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">线上发布态</text>
+<text x="671.0" y="256.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">版本号不可变锁定</text>
+<text x="671.0" y="274.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">供全链路服务读取</text>
+<path d="M776.0 237.0 L826.0 237.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.620N)"/>
+<rect x="826.0" y="165.0" width="210.0" height="145.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="931.0" y="208.5" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">DEPRECATED</text>
+<text x="931.0" y="230.3" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">历史弃用态</text>
+<text x="931.0" y="256.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">保留审计与兼容</text>
+<text x="931.0" y="274.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">不再用于新能力</text>
+<path d="M671 310 Q412 415 151 312" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="6 4" marker-end="url(#m4.620G)"/>
+<rect x="320.0" y="368.0" width="340.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="4"/>
+<text x="490.0" y="390.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">语义演进：基于新版本号（v1.1 → v1.2）重新发布</text>
+<path d="M40 440 L1040 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本体变更等同于企业语义契约变更：必须经历草稿、校验、发布与弃用，严禁覆盖线上活跃版本。</text>
+<text x="1040" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

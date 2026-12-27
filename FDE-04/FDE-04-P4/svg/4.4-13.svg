@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="指标时间口径与同期群观察窗口" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>指标时间口径与同期群观察窗口</title>
+<defs><marker id="m4.413O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.413N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.413G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">指标时间口径与同期群观察窗口</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Cohort Analysis · 时间语义对比</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M90.0 148.0 L920.0 148.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.413N)"/>
+<circle cx="160.0" cy="148.0" r="5.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="160.0" y="120.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">11月1日</text>
+<circle cx="360.0" cy="148.0" r="5.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="360.0" y="112.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">11月25日</text>
+<text x="360.0" y="128.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">(线索进入)</text>
+<circle cx="530.0" cy="148.0" r="5.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="120.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">12月1日</text>
+<circle cx="640.0" cy="148.0" r="5.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="640.0" y="112.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">12月3日</text>
+<text x="640.0" y="128.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">(完成报名)</text>
+<circle cx="840.0" cy="148.0" r="5.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="840.0" y="112.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">12月25日</text>
+<text x="840.0" y="128.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">(30天观察期满)</text>
+<rect x="56.0" y="198.0" width="888.0" height="122.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="78.0" y="226.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">口径 A：同期群观察窗口（Cohort Policy · 按线索创建日归属）</text>
+<rect x="360.0" y="246.0" width="480.0" height="38.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="600.0" y="270.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">11 月线索同期群 30 天转化观察窗（分子分母同源）</text>
+<text x="78.0" y="306.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">回答问题：11 月获取的这批线索，在 30 天成熟期内最终转化了多少？</text>
+<rect x="56.0" y="344.0" width="888.0" height="122.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<text x="78.0" y="372.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">口径 B：行为发生时间统计（Event Date · 按报名发生日归属）</text>
+<rect x="530.0" y="392.0" width="370.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="715.0" y="416.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">12 月当月实际发生的全部报名事件（含跨月线索）</text>
+<text x="78.0" y="452.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">回答问题：12 月实际产生了多少报名业绩？（若直接除以 12 月新线索数则口径错配）</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">“11月线索转化率”与“12月报名量”回答的是不同业务问题，必须明确时间轴与成熟期</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

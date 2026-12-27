@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="470" viewBox="0 0 1060 470" role="img" aria-label="企业智能体长任务的暂停、持久化与恢复机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业智能体长任务的暂停、持久化与恢复机制</title>
+<defs><marker id="m4.529O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.529N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.529G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="470" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–29</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业智能体长任务的暂停、持久化与恢复机制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">断点恢复</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="158.0" width="144.0" height="114.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="116.0" y="206.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">1. 执行与分析</text>
+<text x="116.0" y="228.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">完成诊断并提议动作</text>
+<path d="M190.0 215.0 L206.0 215.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.529N)"/>
+<rect x="208.0" y="158.0" width="144.0" height="114.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="280.0" y="206.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">2. 命中审批门控</text>
+<text x="280.0" y="228.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">触发 Suspend 挂起</text>
+<path d="M354.0 215.0 L370.0 215.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.529O)"/>
+<rect x="372.0" y="158.0" width="144.0" height="114.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="444.0" y="206.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">3. 持久化快照</text>
+<text x="444.0" y="228.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">保存 Checkpoint 状态</text>
+<path d="M518.0 215.0 L534.0 215.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.529N)"/>
+<rect x="536.0" y="158.0" width="144.0" height="114.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="608.0" y="206.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">4. 异步人工审批</text>
+<text x="608.0" y="228.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">耗时数小时 / 数天</text>
+<path d="M682.0 215.0 L698.0 215.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.529O)"/>
+<rect x="700.0" y="158.0" width="144.0" height="114.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="772.0" y="206.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">5. 唤醒并重验</text>
+<text x="772.0" y="228.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">重查权限/版本/有效期</text>
+<path d="M846.0 215.0 L862.0 215.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.529O)"/>
+<rect x="864.0" y="158.0" width="144.0" height="114.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="936.0" y="206.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">6. 受控恢复执行</text>
+<text x="936.0" y="228.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">带幂等键落库并审计</text>
+<rect x="44.0" y="314.0" width="972.0" height="86.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<text x="530.0" y="342.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="middle">Step 5 恢复执行前的四项强制重验（缺一不可）</text>
+<rect x="60.0" y="354.0" width="224.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="172.0" y="375.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">① 发起人权限未被撤销</text>
+<rect x="298.0" y="354.0" width="224.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="410.0" y="375.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">② 业务对象版本未变更</text>
+<rect x="536.0" y="354.0" width="224.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="648.0" y="375.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">③ 审批单在有效期内且参数一致</text>
+<rect x="774.0" y="354.0" width="224.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="886.0" y="375.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">④ 不存在重复已执行动作</text>
+<path d="M40 410 L1020 410" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="446" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">企业审批往往耗时数小时甚至数天：恢复执行时不可直接续跑，必须重验权限、状态与审批有效期。</text>
+<text x="1020" y="446" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="664" viewBox="0 0 1000 664" role="img" aria-label="企业级 AI 项目的典型商业生态" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业级 AI 项目的典型商业生态</title>
+<defs><marker id="a4D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a4172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a456616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="664" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–04</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">企业级 AI 项目的典型商业生态</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">合作关系</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<rect x="340.0" y="112.0" width="320" height="90" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="500" y="149.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">甲方</text>
+<text x="500" y="182.65" font-size="19" fill="#F5F4EF" font-weight="500" text-anchor="middle">提出需求、采购与验收</text>
+<rect x="340.0" y="363.0" width="320" height="90" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="5"/>
+<text x="500" y="400.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">乙方</text>
+<text x="500" y="433.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">提供产品与交付服务</text>
+<rect x="51.0" y="232.0" width="232" height="90" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="167" y="269.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">渠道商</text>
+<text x="167" y="302.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">客户资源与商务合作</text>
+<rect x="717.0" y="232.0" width="232" height="90" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="833" y="269.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">系统集成商</text>
+<text x="833" y="302.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">综合方案与项目管理</text>
+<rect x="185.0" y="501.0" width="630" height="66" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="500" y="542.05" font-size="23" fill="#F5F4EF" font-weight="650" text-anchor="middle">底层供应商  ·  模型、算力与基础设施</text>
+<path d="M167 232 L167 157" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M167 322 L167 408" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M833 232 L833 157" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M833 322 L833 408" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M167 157H340" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none" marker-end="url(#a456616C)"/>
+<path d="M167 408H340" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none" marker-end="url(#a456616C)"/>
+<path d="M833 157H660" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none" marker-end="url(#a456616C)"/>
+<path d="M660 408H833" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none" marker-end="url(#a456616C)"/>
+<path d="M500 360 L500 206" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a4D96C37)"/>
+<path d="M500 500 L500 456" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a4D96C37)"/>
+<text x="246" y="140.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">触达客户</text>
+<text x="246" y="389.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">引荐商机</text>
+<text x="754" y="140.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">总包交付</text>
+<text x="754" y="389.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">专业分包</text>
+<text x="566" y="285.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">直接交付</text>
+<text x="566" y="485.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">资源供给</text>
+<path d="M40 598 L960 598" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="636.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">示意不同合作路径，箭头表示服务或资源流向。同一公司可兼任多个角色。</text>
+<text x="960" y="635.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

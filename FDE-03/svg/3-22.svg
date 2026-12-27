@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-label="业务价值与 AI 落地可行性矩阵" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务价值与 AI 落地可行性矩阵</title>
+<defs><marker id="m322O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m322N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m322G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务价值与 AI 落地可行性矩阵</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">优先级矩阵</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="112.0" width="395.0" height="190.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="0"/>
+<rect x="525.0" y="112.0" width="395.0" height="190.0" fill="#D96C37" fill-opacity="0.11" stroke="#D96C37" stroke-width="1.6" stroke-opacity="0.6" rx="0"/>
+<rect x="130.0" y="302.0" width="395.0" height="190.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="0"/>
+<rect x="525.0" y="302.0" width="395.0" height="190.0" fill="#172B3A" fill-opacity="0.03" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="0"/>
+<text x="148.0" y="142.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="start">战略攻关区（高价值 · 低可行）</text>
+<text x="543.0" y="142.0" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="start">优先落地区（高价值 · 高可行）</text>
+<text x="148.0" y="332.0" font-size="14.5" fill="#56616C" font-weight="700" text-anchor="start">暂缓 / 非 AI 方案（低价值 · 低可行）</text>
+<text x="543.0" y="332.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="start">轻量试点区（低价值 · 高可行）</text>
+<path d="M130.0 492.0 L944.0 492.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m322N)"/>
+<path d="M130.0 492.0 L130.0 96.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m322N)"/>
+<text x="938.0" y="520.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="end">AI 落地可行性 →</text>
+<text x="116.0" y="108.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="end">业务价值 ↑</text>
+<circle cx="775.0" cy="190.0" r="10.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="775.0" y="174.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">AI 首次触达与意向识别</text>
+<circle cx="685.0" cy="250.0" r="10.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="685.0" y="234.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">通话结构化摘要回写</text>
+<circle cx="325.0" cy="214.0" r="10.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="325.0" y="198.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">全自动复杂异议谈判</text>
+<circle cx="395.0" cy="266.0" r="10.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="395.0" y="250.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">跨系统全自动排课定价</text>
+<circle cx="735.0" cy="406.0" r="10.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="735.0" y="390.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">常见问题内部检索</text>
+<circle cx="315.0" cy="420.0" r="10.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="315.0" y="404.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">强主观情感安抚与客诉</text>
+<path d="M40 520 L960 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">FDE 进入客户现场应优先锁定“高价值、高可行性”节点，先跑通最小价值闭环再逐步扩展。</text>
+<text x="960" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

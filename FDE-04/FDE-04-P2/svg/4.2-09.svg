@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="基于 CDC 的企业数据增量同步架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于 CDC 的企业数据增量同步架构</title>
+<defs><marker id="m4.209O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.209N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.209G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">基于 CDC 的企业数据增量同步架构</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">近实时同步</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="155.0" width="175.0" height="130.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="127.5" y="202.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">生产业务数据库</text>
+<text x="127.5" y="226.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">PG WAL / MySQL Binlog</text>
+<text x="127.5" y="244.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">低侵入变更日志</text>
+<path d="M217.0 220.0 L254.0 220.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.209N)"/>
+<rect x="258.0" y="155.0" width="175.0" height="130.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="345.5" y="202.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">CDC 捕获引擎</text>
+<text x="345.5" y="226.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Debezium 等连接器</text>
+<text x="345.5" y="244.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">解析 INSERT/UPDATE</text>
+<path d="M435.0 220.0 L472.0 220.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.209O)"/>
+<rect x="476.0" y="155.0" width="175.0" height="130.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="563.5" y="202.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">事件消息总线</text>
+<text x="563.5" y="226.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Kafka / Topic 分区</text>
+<text x="563.5" y="244.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">削峰填谷与缓冲</text>
+<path d="M653.0 220.0 L690.0 220.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.209O)"/>
+<rect x="694.0" y="155.0" width="175.0" height="130.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="781.5" y="202.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">消费与语义治理</text>
+<text x="781.5" y="226.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">去重 / 幂等 / 乱序处理</text>
+<text x="781.5" y="244.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">映射业务事件语义</text>
+<path d="M871.0 220.0 L908.0 220.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.209N)"/>
+<rect x="912.0" y="155.0" width="128.0" height="130.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="976.0" y="202.4" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">下游消费</text>
+<text x="976.0" y="226.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">治理库 / 缓存</text>
+<text x="976.0" y="244.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Agent 告警</text>
+<rect x="40.0" y="342.0" width="1000.0" height="126.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.4" rx="8"/>
+<text x="64.0" y="374.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">生产级 CDC 四大工程保障</text>
+<rect x="64.0" y="392.0" width="224.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="176.0" y="413.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">同步延迟与水位监控</text>
+<text x="176.0" y="435.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">记录 source_ts 与 lag</text>
+<rect x="306.0" y="392.0" width="224.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="418.0" y="413.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Schema 演进兼容</text>
+<text x="418.0" y="435.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">源表加减列不中断消费</text>
+<rect x="548.0" y="392.0" width="224.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="660.0" y="413.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">死信队列 (DLQ)</text>
+<text x="660.0" y="435.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">脏消息隔离防阻塞主链</text>
+<rect x="790.0" y="392.0" width="224.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="413.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">全量快照与回溯</text>
+<text x="902.0" y="435.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">支持断点续传与重放</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">CDC 捕获数据库日志变更而非直接产出业务事件：下游必须处理乱序、去重、幂等与同步延迟水位。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

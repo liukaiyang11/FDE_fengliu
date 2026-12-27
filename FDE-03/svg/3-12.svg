@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" viewBox="0 0 1040 440" role="img" aria-label="从业务现象到候选解决方案的诊断链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从业务现象到候选解决方案的诊断链路</title>
+<defs><marker id="m312O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m312N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m312G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="440" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从业务现象到候选解决方案的诊断链路</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">诊断链路</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M258.0 232.0 L285.0 232.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m312N)"/>
+<rect x="40.0" y="120.0" width="216.0" height="224.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<text x="148.0" y="156.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">01 业务现象</text>
+<text x="148.0" y="184.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">客户口述的表面状态</text>
+<path d="M60.0 204.0 L236.0 204.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="148.0" y="232.0" font-size="12" fill="#D96C37" font-weight="700" text-anchor="middle">教育案例</text>
+<text x="148.0" y="278.0" font-size="15" fill="#172B3A" font-weight="600" text-anchor="middle">销售人员每天非常忙</text>
+<path d="M506.0 232.0 L533.0 232.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m312O)"/>
+<rect x="288.0" y="120.0" width="216.0" height="224.0" fill="#172B3A" fill-opacity="0.08" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<text x="396.0" y="156.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">02 业务问题</text>
+<text x="396.0" y="184.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">可度量的业务损失</text>
+<path d="M308.0 204.0 L484.0 204.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="396.0" y="232.0" font-size="12" fill="#D96C37" font-weight="700" text-anchor="middle">教育案例</text>
+<text x="396.0" y="278.0" font-size="15" fill="#172B3A" font-weight="600" text-anchor="middle">大量有效线索未能及时跟进</text>
+<path d="M754.0 232.0 L781.0 232.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m312O)"/>
+<rect x="536.0" y="120.0" width="216.0" height="224.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<text x="644.0" y="156.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">03 潜在根因</text>
+<text x="644.0" y="184.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">需经数据验证的成因</text>
+<path d="M556.0 204.0 L732.0 204.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="644.0" y="232.0" font-size="12" fill="#D96C37" font-weight="700" text-anchor="middle">教育案例</text>
+<text x="644.0" y="266.5" font-size="15" fill="#172B3A" font-weight="600" text-anchor="middle">分配机制不合理</text>
+<text x="644.0" y="289.5" font-size="15" fill="#172B3A" font-weight="600" text-anchor="middle">重复工作多、响应不足</text>
+<rect x="784.0" y="120.0" width="216.0" height="224.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<text x="892.0" y="156.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">04 候选解决方案</text>
+<text x="892.0" y="184.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.85">多元方案对比择优</text>
+<path d="M804.0 204.0 L980.0 204.0" fill="none" stroke="#F5F4EF" stroke-width="1" opacity="0.35"/>
+<text x="892.0" y="232.0" font-size="12" fill="#D96C37" font-weight="700" text-anchor="middle">教育案例</text>
+<text x="892.0" y="266.5" font-size="15" fill="#F5F4EF" font-weight="600" text-anchor="middle">优化分配规则 / 自动化</text>
+<text x="892.0" y="289.5" font-size="15" fill="#F5F4EF" font-weight="600" text-anchor="middle">AI 辅助邀约</text>
+<path d="M40 380 L1000 380" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="416" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">切忌把现象当问题、把熟悉的技术当方案；若调整规则即可解决，不应强行引入大模型。</text>
+<text x="1000" y="416" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

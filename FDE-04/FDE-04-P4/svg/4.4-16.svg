@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="业务本体与指标语义层的协同关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务本体与指标语义层的协同关系</title>
+<defs><marker id="m4.416O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.416N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.416G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-16</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务本体与指标语义层的协同关系</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Ontology × Semantic Layer</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="106.0" width="384.0" height="280.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="2" rx="6"/>
+<rect x="44.0" y="106.0" width="384.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="236.0" y="134.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">Ontology（企业业务本体）</text>
+<rect x="64.0" y="168.0" width="344.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="236.0" y="187.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Object 业务对象</text>
+<text x="236.0" y="210.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">客户、账户、计量点、校区、线索</text>
+<rect x="64.0" y="236.0" width="344.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="236.0" y="255.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Link 对象关系</text>
+<text x="236.0" y="278.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">拥有、安装、归属、触发（含时态）</text>
+<rect x="64.0" y="304.0" width="344.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="236.0" y="323.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Action 业务动作</text>
+<text x="236.0" y="346.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">发起核查工单、冻结账户、审批流</text>
+<rect x="572.0" y="106.0" width="384.0" height="280.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="2" rx="6"/>
+<rect x="572.0" y="106.0" width="384.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="764.0" y="134.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">Semantic Layer（指标语义层）</text>
+<rect x="592.0" y="168.0" width="344.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="764.0" y="187.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Metric 指标定义</text>
+<text x="764.0" y="210.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">转化率、环比电费、净成交额</text>
+<rect x="592.0" y="236.0" width="344.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="764.0" y="255.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Dimension 分析维度</text>
+<text x="764.0" y="278.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">区域、校区、渠道、时间同期群</text>
+<rect x="592.0" y="304.0" width="344.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="764.0" y="323.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Aggregation 聚合规则</text>
+<text x="764.0" y="346.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">可加/半可加/不可加与防膨胀</text>
+<path d="M428.0 224.0 L568.0 224.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.416O)"/>
+<path d="M572.0 276.0 L432.0 276.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.416N)"/>
+<rect x="442.0" y="187.2" width="116.0" height="21.5" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.1" rx="4"/>
+<text x="500.0" y="202.0" font-size="11.5" fill="#D96C37" font-weight="600" text-anchor="middle">提供对象与粒度</text>
+<rect x="442.0" y="291.2" width="116.0" height="21.5" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.1" rx="4"/>
+<text x="500.0" y="306.0" font-size="11.5" fill="#172B3A" font-weight="600" text-anchor="middle">回填指标状态</text>
+<rect x="48.0" y="414.0" width="904.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="500.0" y="450.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">共享底座：主数据管理 (MDM) · 统一实体 ID · 数据治理与血缘 · 企业权限中心</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Ontology 定义业务世界与可执行动作，Semantic Layer 定义统一可计算经营指标，两者共享主数据底座</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

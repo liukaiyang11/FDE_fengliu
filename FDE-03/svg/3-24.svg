@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="550" viewBox="0 0 1060 550" role="img" aria-label="从业务流程到人机协同 AI 工程架构的映射" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从业务流程到人机协同 AI 工程架构的映射</title>
+<defs><marker id="m324O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m324N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m324G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="550" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–24</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从业务流程到人机协同 AI 工程架构的映射</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">架构映射</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="410.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="249.0" y="128.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">业务流程设计层（业务语言）</text>
+<rect x="586.0" y="102.0" width="430.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="801.0" y="128.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">人机协同 AI 工程架构层（系统语言）</text>
+<rect x="44.0" y="158.0" width="410.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="249.0" y="188.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">结构化业务节点  ·  触发条件 / 输入 / 输出 / 规则</text>
+<path d="M456.0 184.0 L582.0 184.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m324N)"/>
+<text x="519.0" y="176.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="middle">映射为</text>
+<rect x="586.0" y="158.0" width="430.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="801.0" y="188.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">LangGraph Node（执行节点）  ·  模型推理、检索或确定性函数</text>
+<rect x="44.0" y="222.0" width="410.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="249.0" y="252.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">业务条件分支  ·  高意向 / 拒绝 / 异常分流</text>
+<path d="M456.0 248.0 L582.0 248.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m324N)"/>
+<text x="519.0" y="240.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="middle">映射为</text>
+<rect x="586.0" y="222.0" width="430.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="801.0" y="252.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Conditional Edge（条件边）  ·  基于规则校验与状态路由</text>
+<rect x="44.0" y="286.0" width="410.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="249.0" y="316.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">业务上下文信息  ·  客户画像 / 通话历史 / 意图</text>
+<path d="M456.0 312.0 L582.0 312.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m324N)"/>
+<text x="519.0" y="304.0" font-size="12" fill="#56616C" font-weight="600" text-anchor="middle">映射为</text>
+<rect x="586.0" y="286.0" width="430.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="801.0" y="316.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Graph State（统一状态对象）  ·  跨节点共享与结构化约束</text>
+<rect x="44.0" y="350.0" width="410.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="249.0" y="380.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">人工审核与接管  ·  高风险审批 / 不确定转人工</text>
+<path d="M456.0 376.0 L582.0 376.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m324O)"/>
+<text x="519.0" y="368.0" font-size="12" fill="#D96C37" font-weight="600" text-anchor="middle">映射为</text>
+<rect x="586.0" y="350.0" width="430.0" height="52.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="801.0" y="380.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Interrupt + Checkpointer  ·  中断挂起、状态持久化与恢复</text>
+<rect x="44.0" y="414.0" width="410.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="249.0" y="444.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">核心业务系统回写  ·  预约确认 / 写回 CRM / 派单</text>
+<path d="M456.0 440.0 L582.0 440.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m324O)"/>
+<text x="519.0" y="432.0" font-size="12" fill="#D96C37" font-weight="600" text-anchor="middle">映射为</text>
+<rect x="586.0" y="414.0" width="430.0" height="52.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="801.0" y="444.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">受控工具调用 + 幂等与审计  ·  防重复执行、权限校验与日志</text>
+<path d="M40 490 L1020 490" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="526" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">业务节点与工程组件一一对应；状态恢复还须配合幂等机制、操作确认与审计日志。</text>
+<text x="1020" y="526" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="510" viewBox="0 0 1040 510" role="img" aria-label="一人公司单位经济与复用利润模型（UNIT ECONOMICS）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>一人公司单位经济与复用利润模型（UNIT ECONOMICS）</title>
+<defs><marker id="m114O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m114N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m114G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="510" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–14</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">一人公司单位经济与复用利润模型（UNIT ECONOMICS）</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">利润模型</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="106.0" width="948.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="72.0" y="140.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="start">01 基准参数：项目报价 10,000 元   ·   工时成本 150 元/小时   ·   其他直接成本 1,000 元</text>
+<rect x="46.0" y="186.0" width="444.0" height="214.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<rect x="46.0" y="186.0" width="444.0" height="44.0" fill="#172B3A" fill-opacity="0.9" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="268.0" y="214.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">02 首次定制交付（60 小时）</text>
+<text x="268.0" y="268.0" font-size="15" fill="#56616C" font-weight="500" text-anchor="middle">工时成本 ¥9,000 + 直接成本 ¥1,000</text>
+<text x="268.0" y="326.0" font-size="34" fill="#172B3A" font-weight="700" text-anchor="middle">贡献利润 ¥0</text>
+<text x="268.0" y="368.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="middle">盈亏平衡 · 核心产出为可复用资产</text>
+<path d="M494.0 293.0 L546.0 293.0" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#m114O)"/>
+<text x="520.0" y="278.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="middle">复用</text>
+<rect x="550.0" y="186.0" width="444.0" height="214.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="2" rx="6"/>
+<rect x="550.0" y="186.0" width="444.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="772.0" y="214.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">03 资产复用后交付（30 小时 · 节省 50%）</text>
+<text x="772.0" y="268.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="middle">工时成本 ¥4,500 + 直接成本 ¥1,000</text>
+<text x="772.0" y="326.0" font-size="34" fill="#D96C37" font-weight="700" text-anchor="middle">贡献利润 ¥4,500</text>
+<text x="772.0" y="368.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="middle">利润率跃升至 45% · 未计税费、获客及固定成本</text>
+<path d="M40 450 L1000 450" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="486" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">首次交付打磨方法论往往利润微薄，真正的盈利杠杆在于将工时压缩 50% 以上的可复用资产。</text>
+<text x="1000" y="486" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

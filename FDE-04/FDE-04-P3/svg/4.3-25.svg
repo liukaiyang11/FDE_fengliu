@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="Core / Domain / Customer 三层本体复用架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Core / Domain / Customer 三层本体复用架构</title>
+<defs><marker id="m4.325O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.325N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.325G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–25</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Core / Domain / Customer 三层本体复用架构</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">跨行业复用</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="372.0" width="992.0" height="110.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="68.0" y="404.0" font-size="17.5" fill="#D96C37" font-weight="700" text-anchor="start">L1 · Core Ontology（核心通用本体）</text>
+<text x="68.0" y="430.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="start">跨行业共享的基础业务抽象与工程规范：Party（参与方）、Account（账户）、Asset（资产）、Event（事件）、Order（单据）</text>
+<text x="68.0" y="456.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.88">内置工程底座：统一身份映射 · 双时态关系 · FSM 状态机 · RBAC/ABAC 权限 · Action 幂等与审计引擎</text>
+<rect x="44.0" y="224.0" width="992.0" height="122.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2.0" rx="8"/>
+<text x="68.0" y="254.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="start">L2 · Domain Ontology（行业领域本体）</text>
+<rect x="68.0" y="270.0" width="304.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="220.0" y="291.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">电力营销本体</text>
+<text x="220.0" y="314.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">用电账户 · 计量点 · 电表 · 线损 · 核查工单</text>
+<rect x="388.0" y="270.0" width="304.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="291.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">销售供应链本体</text>
+<text x="540.0" y="314.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">商机 · 订单 · 库存 · 运单 · 应收账款</text>
+<rect x="708.0" y="270.0" width="304.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="860.0" y="291.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">教育获客本体</text>
+<text x="860.0" y="314.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">线索 · 学员 · 试听预约 · 课程合约</text>
+<rect x="44.0" y="102.0" width="992.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="68.0" y="132.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="start">L3 · Customer Extension（客户个性化扩展）</text>
+<rect x="68.0" y="146.0" width="224.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="180.0" y="169.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">地方特色审批流与规则</text>
+<rect x="308.0" y="146.0" width="224.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="420.0" y="169.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">老旧遗留系统字段映射</text>
+<rect x="548.0" y="146.0" width="224.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="660.0" y="169.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">客户专属组织与区域权限</text>
+<rect x="788.0" y="146.0" width="224.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="900.0" y="169.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">个性化指标与扩展属性</text>
+<path d="M240.0 370.0 L240.0 348.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.325O)"/>
+<path d="M240.0 222.0 L240.0 200.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.325N)"/>
+<path d="M540.0 370.0 L540.0 348.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.325O)"/>
+<path d="M540.0 222.0 L540.0 200.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.325N)"/>
+<path d="M840.0 370.0 L840.0 348.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.325O)"/>
+<path d="M840.0 222.0 L840.0 200.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.325N)"/>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">用分层扩展替代从零重写：通用能力平台化、行业语义模块沉淀、客户差异外置适配</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

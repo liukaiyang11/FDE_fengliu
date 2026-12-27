@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-label="数据库、数据模型、图谱、本体、语义层与 API 对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>数据库、数据模型、图谱、本体、语义层与 API 对比</title>
+<defs><marker id="m4.304O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.304N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.304G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="590" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–04</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">数据库、数据模型、图谱、本体、语义层与 API 对比</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力矩阵</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="112.0" width="316.0" height="186.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="62.0" y="148.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">01 数据库（Database）</text>
+<text x="62.0" y="176.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">物理存储与事务引擎</text>
+<path d="M62.0 194.0 L342.0 194.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.3"/>
+<text x="62.0" y="226.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">核心元素：行/列/索引/ACID</text>
+<text x="62.0" y="260.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">工程定位：面向系统存储与读写性能</text>
+<rect x="382.0" y="112.0" width="316.0" height="186.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="400.0" y="148.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">02 数据模型（Data Model）</text>
+<text x="400.0" y="176.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">表结构与主外键设计</text>
+<path d="M400.0 194.0 L680.0 194.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.3"/>
+<text x="400.0" y="226.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">核心元素：ER 关系 / 星型模型</text>
+<text x="400.0" y="260.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">工程定位：面向单系统或数仓建模</text>
+<rect x="720.0" y="112.0" width="316.0" height="186.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="738.0" y="148.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">03 知识图谱（KG）</text>
+<text x="738.0" y="176.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">实体与多跳关联网络</text>
+<path d="M738.0 194.0 L1018.0 194.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.3"/>
+<text x="738.0" y="226.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">核心元素：节点 + 边 + 路径查询</text>
+<text x="738.0" y="260.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">工程定位：擅长复杂关系发现与推理</text>
+<rect x="44.0" y="322.0" width="316.0" height="186.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="62.0" y="358.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">04 语义层（Semantic Layer）</text>
+<text x="62.0" y="386.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">统一指标与维度口径</text>
+<path d="M62.0 404.0 L342.0 404.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.3"/>
+<text x="62.0" y="436.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">核心元素：指标定义 / SQL 生成</text>
+<text x="62.0" y="470.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">工程定位：保障智能问数计算一致</text>
+<rect x="382.0" y="322.0" width="316.0" height="186.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2.0" rx="6"/>
+<text x="400.0" y="358.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">05 业务本体（Ontology）</text>
+<text x="400.0" y="386.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">对象 · 关系 · 动作统一抽象</text>
+<path d="M400.0 404.0 L680.0 404.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.3"/>
+<text x="400.0" y="436.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">核心元素：Object / Link / Action</text>
+<text x="400.0" y="470.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">工程定位：面向 AI 理解与受控执行</text>
+<rect x="720.0" y="322.0" width="316.0" height="186.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="738.0" y="358.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="start">06 业务 API / Tool</text>
+<text x="738.0" y="386.0" font-size="14" fill="#D96C37" font-weight="600" text-anchor="start">系统功能调用入口</text>
+<path d="M738.0 404.0 L1018.0 404.0" fill="none" stroke="#F5F4EF" stroke-width="1" opacity="0.3"/>
+<text x="738.0" y="436.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="start">核心元素：REST / RPC / MCP</text>
+<text x="738.0" y="470.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="start">工程定位：提供底层执行与查询通道</text>
+<path d="M40 530 L1040 530" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="566" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">六种抽象各司其职、相互配合：数据存得住、图谱连得上、语义算得准、本体管得清</text>
+<text x="1040" y="566" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

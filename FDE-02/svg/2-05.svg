@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-label="企业 AI 项目的五类潜在预算来源" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 AI 项目的五类潜在预算来源</title>
+<defs><marker id="a5D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a5172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a556616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="570" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–05</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">企业 AI 项目的五类潜在预算来源</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">预算归属</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<rect x="53.0" y="251.0" width="218" height="88" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="162" y="287.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">AI 项目预算</text>
+<text x="162" y="320.65" font-size="19" fill="#F5F4EF" font-weight="500" text-anchor="middle">潜在来源</text>
+<path d="M271 295H320M320 146V446" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M320 146 L374 146" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a5D96C37)"/>
+<text x="391" y="153.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="start">信息化部门</text>
+<text x="612" y="153.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">架构安全、稳定性与集成能力</text>
+<path d="M388 183 L960 183" fill="none" stroke="#56616C" stroke-width="1" opacity="0.28" stroke-dasharray="none"/>
+<path d="M320 221 L374 221" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a5D96C37)"/>
+<text x="391" y="228.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="start">销售部门</text>
+<text x="612" y="228.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">获客成本、转化率与收入</text>
+<path d="M388 258 L960 258" fill="none" stroke="#56616C" stroke-width="1" opacity="0.28" stroke-dasharray="none"/>
+<path d="M320 296 L374 296" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a5D96C37)"/>
+<text x="391" y="303.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="start">创新专项</text>
+<text x="612" y="303.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">技术探索、试点成果与扩展空间</text>
+<path d="M388 333 L960 333" fill="none" stroke="#56616C" stroke-width="1" opacity="0.28" stroke-dasharray="none"/>
+<path d="M320 371 L374 371" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a5D96C37)"/>
+<text x="391" y="378.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="start">客服运营（示例）</text>
+<text x="612" y="378.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">单次服务成本与服务质量</text>
+<path d="M388 408 L960 408" fill="none" stroke="#56616C" stroke-width="1" opacity="0.28" stroke-dasharray="none"/>
+<path d="M320 446 L374 446" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a5D96C37)"/>
+<text x="391" y="453.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="start">培训经费（示例）</text>
+<text x="612" y="453.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">培训周期与知识获取效率</text>
+<path d="M40 504 L960 504" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="542.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">后两项据文中既有支出举例，实际预算归属需向客户确认。</text>
+<text x="960" y="541.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

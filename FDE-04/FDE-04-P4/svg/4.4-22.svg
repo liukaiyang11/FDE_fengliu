@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="多来源业务证据统一建模" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多来源业务证据统一建模</title>
+<defs><marker id="m4.422O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.422N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.422G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">多来源业务证据统一建模</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Unified Evidence Model · 可审计闭环</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="104.0" width="260.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="174.0" y="132.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">文档片段证据</text>
+<text x="174.0" y="155.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">document_chunk · 版本/条款/页码</text>
+<path d="M304.0 141.0 L366.0 278.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.422N)"/>
+<rect x="44.0" y="196.0" width="260.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="174.0" y="224.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">指标查询证据</text>
+<text x="174.0" y="247.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">metric_result · 口径/SQL/时点</text>
+<path d="M304.0 233.0 L366.0 278.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.422N)"/>
+<rect x="44.0" y="288.0" width="260.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="174.0" y="316.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">对象关系证据</text>
+<text x="174.0" y="339.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">graph_relation · 实体路径/有效期</text>
+<path d="M304.0 325.0 L366.0 278.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.422N)"/>
+<rect x="44.0" y="380.0" width="260.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="174.0" y="408.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">实时 API 证据</text>
+<text x="174.0" y="431.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">api_snapshot · 系统名/请求时间</text>
+<path d="M304.0 417.0 L366.0 278.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.422N)"/>
+<rect x="370.0" y="116.0" width="294.0" height="330.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="6"/>
+<rect x="370.0" y="116.0" width="294.0" height="42.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="517.0" y="143.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">统一 Evidence Model</text>
+<text x="390.0" y="190.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ evidence_id:  E-001</text>
+<text x="390.0" y="226.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ evidence_type:  metric | doc | graph</text>
+<text x="390.0" y="262.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ source_system:  语义层 / RAG / 图谱</text>
+<text x="390.0" y="298.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ data_timestamp:  2026-08-01T08:00Z</text>
+<text x="390.0" y="334.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ payload:  结构化事实数据</text>
+<text x="390.0" y="370.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ confidence &amp; status:  已验证 / 待核查</text>
+<text x="390.0" y="406.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.95">▪ acl_scope:  访问权限标签</text>
+<rect x="716.0" y="134.0" width="238.0" height="82.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="835.0" y="166.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">跨源交叉校验</text>
+<text x="835.0" y="189.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">识别事实冲突与证据缺口</text>
+<path d="M664.0 278.0 L712.0 175.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.422O)"/>
+<rect x="716.0" y="242.0" width="238.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="835.0" y="274.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">带引用答案生成</text>
+<text x="835.0" y="297.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">每条结论绑定 E-001/E-002</text>
+<path d="M664.0 278.0 L712.0 283.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.422O)"/>
+<rect x="716.0" y="350.0" width="238.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="835.0" y="382.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">合规与事后审计</text>
+<text x="835.0" y="405.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">完整留痕支持人工复核</text>
+<path d="M664.0 278.0 L712.0 391.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.422O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将异构工具输出统一封装为标准 Evidence Schema，才能实现跨源交叉验证与合规审计</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

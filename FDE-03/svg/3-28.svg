@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="560" viewBox="0 0 1020 560" role="img" aria-label="FDE 项目经验与知识资产复用飞轮" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 项目经验与知识资产复用飞轮</title>
+<defs><marker id="m328O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m328N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m328G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–28</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 项目经验与知识资产复用飞轮</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">价值飞轮</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<circle cx="510.0" cy="304.0" r="144.0" fill="none" fill-opacity="1" stroke="#D96C37" stroke-width="2.0"/>
+<circle cx="510.0" cy="304.0" r="68.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="286.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">OPC + FDE</text>
+<text x="510.0" y="308.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">长期复利</text>
+<text x="510.0" y="330.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">知识飞轮</text>
+<path d="M614 204 A144 144 0 0 1 650 272" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#m328O)"/>
+<path d="M650 338 A144 144 0 0 1 614 406" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#m328O)"/>
+<path d="M406 406 A144 144 0 0 1 370 338" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#m328O)"/>
+<path d="M370 272 A144 144 0 0 1 406 204" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#m328O)"/>
+<rect x="392.0" y="100.0" width="236.0" height="76.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="510.0" y="120.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 客户现场交付</text>
+<text x="510.0" y="144.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">解决真实业务问题</text>
+<text x="510.0" y="162.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">积累一手行业实践</text>
+<rect x="680.0" y="266.0" width="236.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="798.0" y="286.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 方法沉淀 Skills</text>
+<text x="798.0" y="310.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">提炼通用 SOP、提示词</text>
+<text x="798.0" y="328.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">与证据追踪 Schema</text>
+<rect x="392.0" y="432.0" width="236.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="510.0" y="452.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 模板与工具积累</text>
+<text x="510.0" y="476.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">流程模板、指标模型</text>
+<text x="510.0" y="494.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">与系统集成连接器</text>
+<rect x="104.0" y="266.0" width="236.0" height="76.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="222.0" y="286.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">04 下一项目加速</text>
+<text x="222.0" y="310.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">更快定位核心瓶颈</text>
+<text x="222.0" y="328.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">降低交付边际成本</text>
+<path d="M40 500 L980 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">跨客户复用须严格区分通用方法论与客户专有数据，未经授权严禁沉淀客户商业秘密。</text>
+<text x="980" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="530" viewBox="0 0 1080 530" role="img" aria-label="基于业务本体的企业知识检索机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于业务本体的企业知识检索机制</title>
+<defs><marker id="m4.626O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.626N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.626G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="530" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">基于业务本体的企业知识检索机制</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">本体关联 RAG</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="175.0" width="230.0" height="155.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="161.0" y="225.2" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务问题与对象上下文</text>
+<text x="161.0" y="250.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">当前对象：Bill</text>
+<text x="161.0" y="268.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">状态：UNDER_DISPUTE</text>
+<text x="161.0" y="286.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">场景：欠费诊断</text>
+<path d="M276.0 225.0 L360.0 175.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.626O)"/>
+<path d="M276.0 280.0 L360.0 335.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.626N)"/>
+<rect x="362.0" y="120.0" width="315.0" height="112.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="372.0" y="109.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="407.5" y="124.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">结构化锚定</text>
+<text x="519.5" y="157.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">本体标签过滤检索</text>
+<text x="519.5" y="183.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">按 objectType=Bill &amp; tag=争议</text>
+<text x="519.5" y="201.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">精准命中《争议账单处理规范》</text>
+<rect x="362.0" y="278.0" width="315.0" height="112.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="372.0" y="267.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="402.0" y="282.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">语义召回</text>
+<text x="519.5" y="315.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">全文 / 向量混合检索</text>
+<text x="519.5" y="341.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">召回相似历史争议案例与工单</text>
+<text x="519.5" y="359.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">补充一线专家处置经验</text>
+<path d="M677.0 176.0 L756.0 240.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.626O)"/>
+<path d="M677.0 334.0 L756.0 270.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.626N)"/>
+<rect x="758.0" y="175.0" width="276.0" height="155.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="896.0" y="225.2" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">带对象引用的可信证据包</text>
+<text x="896.0" y="250.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">制度条款 + 生效版本</text>
+<text x="896.0" y="268.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">历史案例 + 对象 ID 锚点</text>
+<text x="896.0" y="286.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">注入 Agent Harness 上下文</text>
+<path d="M40 470 L1040 470" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="506" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将非结构化制度与历史案例绑定到具体对象类型和业务状态，消除传统纯向量检索的语义错配。</text>
+<text x="1040" y="506" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

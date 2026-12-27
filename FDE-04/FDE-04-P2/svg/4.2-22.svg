@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="主数据管理与统一业务身份的建立过程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>主数据管理与统一业务身份的建立过程</title>
+<defs><marker id="m4.222O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.222N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.222G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">主数据管理与统一业务身份的建立过程</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">主数据架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="122.0" width="215.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="147.5" y="149.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">CRM 系统</text>
+<text x="147.5" y="174.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">客户号：CRM-C001</text>
+<path d="M255 159 L310 159 L310 296 L346 296" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<rect x="40.0" y="218.0" width="215.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="147.5" y="245.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">ERP 系统</text>
+<text x="147.5" y="270.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">往来户：ERP-E028</text>
+<path d="M255 255 L310 255 L310 296 L346 296" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.222N)"/>
+<rect x="40.0" y="314.0" width="215.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="147.5" y="341.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">营销计费系统</text>
+<text x="147.5" y="366.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">用电户：ELEC-9012</text>
+<path d="M255 351 L310 351 L310 296 L346 296" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<rect x="40.0" y="410.0" width="215.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="147.5" y="437.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">财务核销系统</text>
+<text x="147.5" y="462.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">结算户：FIN-3304</text>
+<path d="M255 447 L310 447 L310 296 L346 296" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<rect x="350.0" y="214.0" width="215.0" height="164.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="457.5" y="258.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">身份映射表</text>
+<text x="457.5" y="284.9" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Crosswalk</text>
+<text x="457.5" y="303.8" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">统一全局 ID</text>
+<text x="457.5" y="322.7" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">CUSTOMER-0001</text>
+<text x="457.5" y="341.6" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">记录来源与有效期</text>
+<path d="M566.0 296.0 L616.0 296.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.222O)"/>
+<rect x="620.0" y="170.0" width="220.0" height="252.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="730.0" y="259.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">属性级黄金记录</text>
+<text x="730.0" y="285.5" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">法定名称 ← 工商/CRM</text>
+<text x="730.0" y="303.7" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">信用额度 ← 财务审批</text>
+<text x="730.0" y="321.9" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">用电账户 ← 营销 2.0</text>
+<text x="730.0" y="340.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">保留来源与版本证据</text>
+<path d="M842.0 296.0 L886.0 296.0" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m4.222N)"/>
+<rect x="890.0" y="214.0" width="150.0" height="164.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="965.0" y="268.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">统一业务对象</text>
+<text x="965.0" y="293.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Ontology Object</text>
+<text x="965.0" y="312.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">跨系统关系</text>
+<text x="965.0" y="330.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">一致口径查询</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">MDM 不是把所有数据塞进一个库，而是建立跨系统统一身份映射（Crosswalk）与属性级黄金记录。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="错误实体合并的可逆拆分机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>错误实体合并的可逆拆分机制</title>
+<defs><marker id="m4.224O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.224N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.224G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–24</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">错误实体合并的可逆拆分机制</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">可逆治理</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="170.0" width="210.0" height="140.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="145.0" y="221.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">错误合并实体 M-001</text>
+<text x="145.0" y="247.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">CRM-C001 + ERP-E028</text>
+<text x="145.0" y="265.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">历史误判为同一法人</text>
+<rect x="296.0" y="170.0" width="205.0" height="140.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="398.5" y="221.8" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">人工审核 / Split 指令</text>
+<text x="398.5" y="247.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">发现统一信用代码冲突</text>
+<text x="398.5" y="265.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">写入拆分审计与时间戳</text>
+<rect x="556.0" y="118.0" width="224.0" height="96.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="668.0" y="148.4" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">独立实体 CUST-A</text>
+<text x="668.0" y="172.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">绑定 CRM-C001</text>
+<text x="668.0" y="190.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">失效旧映射 · 生成新版本</text>
+<rect x="556.0" y="260.0" width="224.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="668.0" y="290.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">独立实体 CUST-B</text>
+<text x="668.0" y="314.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">绑定 ERP-E028</text>
+<text x="668.0" y="332.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">独立黄金记录与归属</text>
+<rect x="836.0" y="150.0" width="204.0" height="180.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="938.0" y="205.0" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">下游影响重算</text>
+<text x="938.0" y="230.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">1. 订单与账单重归属</text>
+<text x="938.0" y="247.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">2. 财务欠费指标重算</text>
+<text x="938.0" y="265.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">3. 历史 Agent 结论标记</text>
+<text x="938.0" y="282.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">4. 通知关联业务工单</text>
+<path d="M250.0 240.0 L294.0 240.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.224O)"/>
+<path d="M501 240 L528 240 L528 166 L552 166" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.224N)"/>
+<path d="M501 240 L528 240 L528 308 L552 308" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.224N)"/>
+<path d="M780 166 L808 166 L808 240 L832 240" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.224O)"/>
+<path d="M780 308 L808 308 L808 240" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1"/>
+<rect x="40.0" y="396.0" width="1000.0" height="68.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.2" rx="6"/>
+<text x="540.0" y="435.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="middle">关键工程前提：从第一阶段即保存源记录快照、映射表 valid_from / valid_to 与操作者证据，确保任何合并均可无损回滚</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">实体对齐不是一次性不可逆操作：必须保留版本、映射有效期与变更记录，支持随时拆分与下游重算。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

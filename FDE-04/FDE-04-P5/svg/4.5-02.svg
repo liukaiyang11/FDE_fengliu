@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="620" viewBox="0 0 1060 620" role="img" aria-label="面向企业 AI 的业务能力逻辑分层" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>面向企业 AI 的业务能力逻辑分层</title>
+<defs><marker id="m4.502O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.502N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.502G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="620" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–02</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">面向企业 AI 的业务能力逻辑分层</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">七层参考模型</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="790.0" height="56.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<rect x="54.0" y="114.0" width="46.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="135.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L7</text>
+<text x="116.0" y="127.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">Harness（智能体运行治理层）</text>
+<text x="116.0" y="147.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.92">上下文引擎 · 动态发现 · 策略审批 · 状态恢复 · 审计评估</text>
+<rect x="44.0" y="168.0" width="790.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="54.0" y="180.0" width="46.0" height="32.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="201.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L6</text>
+<text x="116.0" y="193.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">Agent（智能体任务执行层）</text>
+<text x="116.0" y="213.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.92">任务理解 · 多步规划 · 推理综合 · 证据报告生成</text>
+<rect x="44.0" y="234.0" width="790.0" height="56.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<rect x="54.0" y="246.0" width="46.0" height="32.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="267.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L5</text>
+<text x="116.0" y="259.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">Skills / Workflow（经验与流程复用层）</text>
+<text x="116.0" y="279.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">专家诊断 SOP · 柔性指导（Skills） · 强约束状态流转（Workflow）</text>
+<rect x="44.0" y="300.0" width="790.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="54.0" y="312.0" width="46.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="333.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L4</text>
+<text x="116.0" y="325.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">MCP / Tool Adapter（AI 能力接入层）</text>
+<text x="116.0" y="345.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">标准协议适配 · Schema 契约 · 权限透传 · 错误标准化</text>
+<rect x="44.0" y="366.0" width="790.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="54.0" y="378.0" width="46.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="399.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L3</text>
+<text x="116.0" y="391.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">Ontology / Semantic Layer（业务语义层）</text>
+<text x="116.0" y="411.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">对象/关系/动作模型 · 统一业务指标口径 · 知识图谱与制度</text>
+<rect x="44.0" y="432.0" width="790.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.4" rx="6"/>
+<rect x="54.0" y="444.0" width="46.0" height="32.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="465.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L2</text>
+<text x="116.0" y="457.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">Business Service / API（业务服务与接口）</text>
+<text x="116.0" y="477.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">ERP / CRM / 营销 / 财务核心交易服务 · 事务与规则校验</text>
+<rect x="44.0" y="498.0" width="790.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.4" rx="6"/>
+<rect x="54.0" y="510.0" width="46.0" height="32.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="531.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">L1</text>
+<text x="116.0" y="523.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">Data / Infrastructure（数据与基础设施）</text>
+<text x="116.0" y="543.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">业务数据库 · 数据湖仓 · 主数据 · 权限身份与消息队列</text>
+<rect x="856.0" y="102.0" width="162.0" height="452.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="937.0" y="134.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="middle">贯穿全层的底座能力</text>
+<rect x="868.0" y="158.0" width="138.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="937.0" y="188.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">身份与权限体系</text>
+<text x="937.0" y="210.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">IAM / RBAC / ABAC</text>
+<rect x="868.0" y="252.0" width="138.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="937.0" y="282.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">统一可观测性</text>
+<text x="937.0" y="304.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">Trace / Audit / Cost</text>
+<rect x="868.0" y="346.0" width="138.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="937.0" y="376.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">版本与评测体系</text>
+<text x="937.0" y="398.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">Registry / Eval / CI</text>
+<rect x="868.0" y="440.0" width="138.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="937.0" y="470.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">数据安全与合规</text>
+<text x="937.0" y="492.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">脱敏 / 加密 / 边界</text>
+<path d="M40 560 L1020 560" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="596" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将不同职责清晰分层，避免把协议接入、业务规则、任务经验与执行治理混为一谈。</text>
+<text x="1020" y="596" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="470" viewBox="0 0 1060 470" role="img" aria-label="企业业务动作从提议到确认的状态生命周期" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业业务动作从提议到确认的状态生命周期</title>
+<defs><marker id="m4.526O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.526N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.526G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="470" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业业务动作从提议到确认的状态生命周期</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">动作状态机</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="150.0" width="142.0" height="84.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="117.0" y="183.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Proposed</text>
+<text x="117.0" y="207.2" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">模型提议动作</text>
+<path d="M190.0 192.0 L208.0 192.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.526N)"/>
+<rect x="210.0" y="150.0" width="142.0" height="84.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="281.0" y="183.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Validated</text>
+<text x="281.0" y="207.2" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">前置与权限通过</text>
+<path d="M354.0 192.0 L372.0 192.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.526N)"/>
+<rect x="374.0" y="150.0" width="142.0" height="84.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="445.0" y="183.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Pending</text>
+<text x="445.0" y="207.2" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">等待人工审批</text>
+<path d="M518.0 192.0 L536.0 192.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.526O)"/>
+<rect x="538.0" y="150.0" width="142.0" height="84.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="609.0" y="183.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Approved</text>
+<text x="609.0" y="207.2" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">审批有效绑定</text>
+<path d="M682.0 192.0 L700.0 192.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.526O)"/>
+<rect x="702.0" y="150.0" width="142.0" height="84.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="773.0" y="183.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">Executing</text>
+<text x="773.0" y="207.2" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">带幂等键执行</text>
+<path d="M846.0 192.0 L864.0 192.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.526O)"/>
+<rect x="866.0" y="150.0" width="142.0" height="84.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="937.0" y="183.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">Confirmed</text>
+<text x="937.0" y="207.2" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">权威系统确认</text>
+<rect x="210.0" y="304.0" width="190.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="305.0" y="333.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Rejected（拒绝）</text>
+<text x="305.0" y="356.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">校验不通过或审批驳回</text>
+<rect x="460.0" y="304.0" width="210.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="565.0" y="333.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Expired / Stale</text>
+<text x="565.0" y="356.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">审批过期或业务版本变更</text>
+<rect x="730.0" y="304.0" width="240.0" height="76.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="850.0" y="333.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Reconciling（对账）</text>
+<text x="850.0" y="356.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">网络超时结果未知 → 查状态</text>
+<path d="M280.0 234.0 L280.0 304.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.526G)"/>
+<path d="M444.0 234.0 L340.0 304.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.526G)"/>
+<path d="M608.0 234.0 L565.0 304.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.526G)"/>
+<path d="M772.0 234.0 L830.0 304.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.526O)"/>
+<path d="M40 410 L1020 410" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="446" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">从“模型建议执行”到“业务确认落库”之间存在严格的状态机门控，超时未知必须对账而非盲目重试。</text>
+<text x="1020" y="446" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

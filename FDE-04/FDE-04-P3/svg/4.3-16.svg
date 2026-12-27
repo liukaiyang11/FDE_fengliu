@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="Agent 沿业务对象关系进行受控上下文遍历" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Agent 沿业务对象关系进行受控上下文遍历</title>
+<defs><marker id="m4.316O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.316N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.316G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–16</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Agent 沿业务对象关系进行受控上下文遍历</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">关系遍历</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="992.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="130.0" font-size="14.5" fill="#F5F4EF" font-weight="600" text-anchor="middle">用户提问：「分析示例企业 A 最近一次异常用电事件，关联了哪些设备，是否已建核查工单？」</text>
+<rect x="44.0" y="214.0" width="160.0" height="86.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="124.0" y="237.8" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">Hop 0 · 根节点</text>
+<text x="124.0" y="260.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Customer</text>
+<text x="124.0" y="279.1" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">示例企业 A</text>
+<path d="M204.0 257.0 L246.0 257.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.316O)"/>
+<rect x="250.0" y="214.0" width="176.0" height="86.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="338.0" y="237.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Hop 1 · 拥有</text>
+<text x="338.0" y="260.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">ElectricityAccount</text>
+<text x="338.0" y="279.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">户号 A001</text>
+<path d="M426.0 257.0 L468.0 257.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.316O)"/>
+<rect x="472.0" y="214.0" width="176.0" height="86.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="560.0" y="237.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Hop 2 · 关联异常</text>
+<text x="560.0" y="260.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">AnomalyEvent</text>
+<text x="560.0" y="279.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">E001（2026-03）</text>
+<path d="M648 238 C684 238, 684 194, 720 194" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.316N)"/>
+<path d="M648 276 C684 276, 684 320, 720 320" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.316O)"/>
+<rect x="724.0" y="156.0" width="312.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="880.0" y="183.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Hop 3A · Temporal Link 回溯</text>
+<text x="880.0" y="206.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">计量点 MP001 → 2026-03 有效设备 M001</text>
+<rect x="724.0" y="282.0" width="312.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="880.0" y="309.7" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Hop 3B · 检查工单关联</text>
+<text x="880.0" y="332.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">InspectionWorkOrder → 当前无未关闭工单</text>
+<rect x="44.0" y="404.0" width="992.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.2" rx="6"/>
+<rect x="64.0" y="416.0" width="224.0" height="32.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="176.0" y="437.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">最大深度限制 maxDepth=3</text>
+<rect x="306.0" y="416.0" width="224.0" height="32.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="418.0" y="437.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">单跳节点上限 maxNodes=50</text>
+<rect x="548.0" y="416.0" width="224.0" height="32.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="660.0" y="437.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">关系白名单 allowLinks</text>
+<rect x="790.0" y="416.0" width="224.0" height="32.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="902.0" y="437.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">每跳强制权限过滤</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过统一对象接口按跳数预算与权限过滤逐跳展开，避免关系查询无限扩张</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

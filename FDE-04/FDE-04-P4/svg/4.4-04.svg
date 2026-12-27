@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="父子块检索机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>父子块检索机制</title>
+<defs><marker id="m4.404O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.404N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.404G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-04</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">父子块检索机制</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">教学示例 · 精度与上下文平衡</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="45.0" y="102.0" width="310.0" height="376.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.8" rx="6"/>
+<rect x="45.0" y="102.0" width="310.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="200.0" y="128.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">父块 Parent Chunk（完整业务条款）</text>
+<text x="62.0" y="166.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="start">《电费异常核查规范》第 4.2 条</text>
+<rect x="62.0" y="186.0" width="276.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="200.0" y="214.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">子块 C1 · 触发条件</text>
+<text x="200.0" y="237.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">当月电费环比涨幅 ≥ 50% 时触发核查</text>
+<rect x="62.0" y="274.0" width="276.0" height="74.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<rect x="72.0" y="263.0" width="38.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="91.0" y="278.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">命中</text>
+<text x="200.0" y="302.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">子块 C2 · 倍率变更核查</text>
+<text x="200.0" y="325.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">若存在计量倍率调整，须先核查审批单</text>
+<rect x="62.0" y="362.0" width="276.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="200.0" y="390.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">子块 C3 · 例外与豁免</text>
+<text x="200.0" y="413.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">季节性复产且有备案的不发起现场工单</text>
+<rect x="410.0" y="118.0" width="220.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="146.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">用户提问 Query</text>
+<text x="520.0" y="169.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">“倍率改了电费暴涨怎么查？”</text>
+<rect x="410.0" y="240.0" width="220.0" height="82.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="263.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">子块向量索引库</text>
+<text x="520.0" y="287.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">粒度小 · 语义聚焦</text>
+<text x="520.0" y="304.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">精确命中子块 C2</text>
+<rect x="410.0" y="368.0" width="220.0" height="92.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="396.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">父子 ID 映射回溯</text>
+<text x="520.0" y="420.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">parent_id = DOC04_4.2</text>
+<text x="520.0" y="437.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">拉取完整条款 + 例外规则</text>
+<path d="M520.0 192.0 L520.0 236.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.404O)"/>
+<path d="M410.0 281.0 L342.0 311.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.404O)"/>
+<path d="M520.0 322.0 L520.0 364.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.404N)"/>
+<path d="M355 414 L406 414" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.404N)"/>
+<rect x="686.0" y="175.0" width="268.0" height="250.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="820.0" y="254.5" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">供给大模型的完整证据</text>
+<text x="820.0" y="279.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">① 命中依据：子块 C2 核查步骤</text>
+<text x="820.0" y="297.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">② 触发门槛：子块 C1 ≥50% 规则</text>
+<text x="820.0" y="316.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">③ 边界豁免：子块 C3 季节性备案</text>
+<text x="820.0" y="334.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">④ 元数据：版本 v3.2 · 生效中</text>
+<text x="820.0" y="352.5" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">→ 避免断章取义与误判</text>
+<rect x="686.0" y="175.0" width="268.0" height="8.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<path d="M630.0 414.0 L682.0 330.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.404O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">子块负责高精度语义命中，父块负责还原完整条款与例外条件供给大模型</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

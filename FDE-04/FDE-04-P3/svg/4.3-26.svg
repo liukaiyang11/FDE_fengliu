@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="本体模型变更与下游 AI 能力的依赖影响分析" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本体模型变更与下游 AI 能力的依赖影响分析</title>
+<defs><marker id="m4.326O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.326N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.326G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本体模型变更与下游 AI 能力的依赖影响分析</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">影响分析</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="212.0" width="236.0" height="130.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="162.0" y="240.5" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">变更源 · 本体 Schema</text>
+<text x="162.0" y="265.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">示例变更：</text>
+<text x="162.0" y="283.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">ElectricityAccount.status</text>
+<text x="162.0" y="301.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">新增/修改状态枚举值</text>
+<text x="162.0" y="319.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">版本：v1.4 → v2.0</text>
+<rect x="340.0" y="228.0" width="174.0" height="98.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="427.0" y="249.6" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Impact Analyzer</text>
+<text x="427.0" y="274.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">静态依赖图扫描</text>
+<text x="427.0" y="292.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">破坏性变更检测</text>
+<text x="427.0" y="310.5" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">灰度兼容检查</text>
+<path d="M280.0 277.0 L336.0 277.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.326O)"/>
+<path d="M514 277 C568 277, 568 138, 616 138" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.326O)"/>
+<rect x="620.0" y="108.0" width="416.0" height="60.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="828.0" y="129.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Action 契约与前置校验</text>
+<text x="828.0" y="152.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">检查状态机转换条件与业务校验器</text>
+<path d="M514 277 C568 277, 568 212, 616 212" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.326O)"/>
+<rect x="620.0" y="182.0" width="416.0" height="60.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="828.0" y="203.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">MCP Tools 接口契约</text>
+<text x="828.0" y="226.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">检查暴露给 Agent 的输入输出 Schema</text>
+<path d="M514 277 C568 277, 568 286, 616 286" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.326N)"/>
+<rect x="620.0" y="256.0" width="416.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="828.0" y="277.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">行业 FDE Skills</text>
+<text x="828.0" y="300.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">检查依赖该状态分支的处置流程指引</text>
+<path d="M514 277 C568 277, 568 360, 616 360" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.326N)"/>
+<rect x="620.0" y="330.0" width="416.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="828.0" y="351.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">自动化 Workflow</text>
+<text x="828.0" y="374.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">检查审批触发条件与状态路由节点</text>
+<path d="M514 277 C568 277, 568 434, 616 434" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.326N)"/>
+<rect x="620.0" y="404.0" width="416.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="828.0" y="425.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">权限与审计策略</text>
+<text x="828.0" y="448.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">检查基于对象状态的 ABAC 访问规则</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本体是企业级共享资产，任何 Schema 或状态枚举变更前必须执行全链路依赖影响评估</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="470" viewBox="0 0 1060 470" role="img" aria-label="FDE 项目经验向可复用行业资产的演进" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 项目经验向可复用行业资产的演进</title>
+<defs><marker id="m4.517O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.517N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.517G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="470" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 项目经验向可复用行业资产的演进</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">资产沉淀</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="54.0" y="278.0" width="290.0" height="120.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="199.0" y="310.6" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">阶段 1 · 单项目现场交付</text>
+<text x="199.0" y="335.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">解决单一客户具体痛点</text>
+<text x="199.0" y="353.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">定制脚本与零散提示词</text>
+<text x="199.0" y="371.5" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">复用度低 · 强依赖个人</text>
+<rect x="385.0" y="198.0" width="290.0" height="200.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="261.5" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">阶段 2 · 标准化能力抽象</text>
+<text x="530.0" y="286.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">提炼行业通用 Ontology</text>
+<text x="530.0" y="304.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">统一 MCP 工具契约</text>
+<text x="530.0" y="322.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">沉淀核心诊断 Skills</text>
+<text x="530.0" y="340.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">跨项目复制效率显著提升</text>
+<rect x="716.0" y="118.0" width="290.0" height="280.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="861.0" y="221.5" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">阶段 3 · 行业能力资产库</text>
+<text x="861.0" y="246.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">教育 / 电力 / 制造行业包</text>
+<text x="861.0" y="264.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">本体 + 指标 + Skills + 评测集</text>
+<text x="861.0" y="282.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">新客户仅需差异化配置</text>
+<text x="861.0" y="300.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">从人力外包走向产品化复利</text>
+<path d="M344.0 300.0 L385.0 260.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.517N)"/>
+<path d="M675.0 220.0 L716.0 180.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.517O)"/>
+<path d="M40 410 L1020 410" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="446" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">FDE 的长期复利不在于反复写一次性提示词，而在于把单客户交付沉淀为行业本体、工具契约与 Skills。</text>
+<text x="1020" y="446" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

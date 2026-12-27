@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="Skills 与 MCP 协同完成企业业务诊断的逻辑时序" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Skills 与 MCP 协同完成企业业务诊断的逻辑时序</title>
+<defs><marker id="m4.512O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.512N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.512G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Skills 与 MCP 协同完成企业业务诊断的逻辑时序</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">协同时序</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="32.0" y="100.0" width="156.0" height="46.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="110.0" y="127.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务用户</text>
+<path d="M110.0 146.0 L110.0 480.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" stroke-dasharray="4 4"/>
+<rect x="237.0" y="100.0" width="156.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="315.0" y="127.9" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent / Harness</text>
+<path d="M315.0 146.0 L315.0 480.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" stroke-dasharray="4 4"/>
+<rect x="452.0" y="100.0" width="156.0" height="46.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="127.9" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">欠费诊断 Skill</text>
+<path d="M530.0 146.0 L530.0 480.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" stroke-dasharray="4 4"/>
+<rect x="667.0" y="100.0" width="156.0" height="46.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="745.0" y="127.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">MCP Server</text>
+<path d="M745.0 146.0 L745.0 480.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" stroke-dasharray="4 4"/>
+<rect x="872.0" y="100.0" width="156.0" height="46.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="950.0" y="127.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">企业业务系统</text>
+<path d="M950.0 146.0 L950.0 480.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" stroke-dasharray="4 4"/>
+<path d="M110.0 180.0 L315.0 180.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.512O)"/>
+<rect x="42.5" y="158.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="212.5" y="173.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">1. 提问：分析客户 C001 欠费原因并判断是否催缴</text>
+<path d="M315.0 226.0 L530.0 226.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.512O)"/>
+<rect x="252.5" y="204.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="422.5" y="219.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">2. 匹配并加载 customer-overdue-diagnosis (SKILL.md)</text>
+<path d="M530.0 266.0 L315.0 266.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.512N)"/>
+<rect x="252.5" y="244.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="422.5" y="259.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">3. 返回诊断步骤、必需工具清单与禁止越权规则</text>
+<path d="M315.0 314.0 L745.0 314.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.512O)"/>
+<rect x="360.0" y="292.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="530.0" y="307.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">4. 依次调用 MCP Tools（欠费 / 缴费 / 争议 / 制度）</text>
+<path d="M745.0 356.0 L950.0 356.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.512N)"/>
+<rect x="677.5" y="334.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="847.5" y="349.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">5. 透传权限查询 ERP / 语义层 / 制度库</text>
+<path d="M950.0 394.0 L745.0 394.0" fill="none" stroke="#56616C" stroke-width="2.0" opacity="1" marker-end="url(#m4.512G)"/>
+<rect x="677.5" y="372.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="847.5" y="387.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">6. 返回实时事实与证据（含 6,000 元未解决争议）</text>
+<path d="M745.0 430.0 L315.0 430.0" fill="none" stroke="#172B3A" stroke-width="2.0" opacity="1" marker-end="url(#m4.512N)"/>
+<rect x="360.0" y="408.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="530.0" y="423.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">7. 汇总结构化事实 → 触发规则拦截普通催缴</text>
+<path d="M315.0 468.0 L110.0 468.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.512O)"/>
+<rect x="42.5" y="446.0" width="340.0" height="20.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="212.5" y="461.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">8. 输出带证据编号的诊断报告（建议转争议核查）</text>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Skill 告诉 Agent 怎么查、怎么判、何时停；MCP 负责把标准化请求安全路由到企业权威系统。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

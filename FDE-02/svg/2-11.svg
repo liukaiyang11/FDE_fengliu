@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="522" viewBox="0 0 1000 522" role="img" aria-label="能力复用带来的潜在成本变化" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>能力复用带来的潜在成本变化</title>
+<defs><marker id="a11D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a11172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a1156616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="522" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–11</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">能力复用带来的潜在成本变化</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">趋势示意</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M118 387 L936 387" fill="none" stroke="#56616C" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a1156616C)"/>
+<path d="M118 387 L118 124" fill="none" stroke="#56616C" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a1156616C)"/>
+<path d="M119 148C380 148 320 305 897 310" fill="none" stroke="#172B3A" stroke-width="5" opacity="1" stroke-dasharray="none"/>
+<path d="M119 355C380 355 320 198 897 193" fill="none" stroke="#D96C37" stroke-width="5" opacity="1" stroke-dasharray="none"/>
+<text x="67" y="154.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">高</text>
+<text x="67" y="358.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">低</text>
+<text x="154" y="429.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="start">首次定制</text>
+<text x="914" y="429.00" font-size="20" fill="#56616C" font-weight="500" text-anchor="end">同类项目持续复用</text>
+<text x="800" y="158.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">项目贡献利润</text>
+<circle cx="697" cy="150" r="7" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="800" y="355.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">交付成本</text>
+<circle cx="722" cy="347" r="7" fill="#172B3A" stroke="none" stroke-width="2" fill-opacity="1"/>
+<path d="M40 456 L960 456" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="494.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">每个项目收入均为 30 万元。曲线仅示意方向，交点和斜率均不代表实测值。</text>
+<text x="960" y="493.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

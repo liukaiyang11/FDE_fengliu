@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540" role="img" aria-label="属性级权威数据来源（SoR）映射示例" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>属性级权威数据来源（SoR）映射示例</title>
+<defs><marker id="m4.107O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.107N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.107G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">属性级权威数据来源（SoR）映射示例</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">主数据映射</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="118.0" width="290.0" height="102.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="44.0" y="118.0" width="290.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="58.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="start">CRM 客户系统</text>
+<text x="322.0" y="139.0" font-size="11.5" fill="#F5F4EF" font-weight="400" text-anchor="end" opacity="0.85">客户业务部门负责</text>
+<text x="60.0" y="176.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">crm.customer.name</text>
+<text x="60.0" y="200.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">crm.customer.phone</text>
+<rect x="44.0" y="252.0" width="290.0" height="102.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="44.0" y="252.0" width="290.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="58.0" y="274.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="start">ERP 运营系统</text>
+<text x="322.0" y="273.0" font-size="11.5" fill="#F5F4EF" font-weight="400" text-anchor="end" opacity="0.85">运营管理部门负责</text>
+<text x="60.0" y="310.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">erp.customer.code</text>
+<text x="60.0" y="334.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">（编码与主档）</text>
+<rect x="44.0" y="386.0" width="290.0" height="102.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="44.0" y="386.0" width="290.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="58.0" y="408.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="start">FMS 财务系统</text>
+<text x="322.0" y="407.0" font-size="11.5" fill="#F5F4EF" font-weight="400" text-anchor="end" opacity="0.85">财务管理部门负责</text>
+<text x="60.0" y="444.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="start">finance.customer_credit.limit</text>
+<text x="60.0" y="468.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">（信用与授信）</text>
+<rect x="510.0" y="114.0" width="506.0" height="376.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="8"/>
+<rect x="510.0" y="114.0" width="506.0" height="48.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="7"/>
+<text x="530.0" y="145.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="start">object: Customer   （global_id: customer_id）</text>
+<rect x="528.0" y="180.0" width="470.0" height="58.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="1.2" rx="5"/>
+<text x="542.0" y="204.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">customer_name</text>
+<text x="542.0" y="225.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">source: crm.customer.name</text>
+<text x="984.0" y="214.0" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="end">owner: customer_dept</text>
+<rect x="528.0" y="252.0" width="470.0" height="58.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="542.0" y="276.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">contact_phone</text>
+<text x="542.0" y="297.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">source: crm.customer.phone</text>
+<text x="984.0" y="286.0" font-size="12.5" fill="#D96C37" font-weight="650" text-anchor="end">policy: masked_by_default</text>
+<rect x="528.0" y="324.0" width="470.0" height="58.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="1.2" rx="5"/>
+<text x="542.0" y="348.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">customer_code</text>
+<text x="542.0" y="369.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">source: erp.customer.code</text>
+<text x="984.0" y="358.0" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="end">owner: operations_dept</text>
+<rect x="528.0" y="396.0" width="470.0" height="58.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="542.0" y="420.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">credit_limit</text>
+<text x="542.0" y="441.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">source: finance.customer_credit.limit</text>
+<text x="984.0" y="430.0" font-size="12.5" fill="#D96C37" font-weight="650" text-anchor="end">owner: finance_dept</text>
+<path d="M336 168 C410 168, 430 208, 524 208" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.107N)"/>
+<path d="M336 186 C410 186, 430 280, 524 280" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.107O)"/>
+<path d="M336 303 C415 303, 435 352, 524 352" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.107N)"/>
+<path d="M336 436 C415 436, 435 424, 524 424" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.107O)"/>
+<path d="M40 480 L1020 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">权威来源应细化到「属性级」而非「对象级」，冲突裁决靠业务职责而非时间戳或大模型猜测</text>
+<text x="1020" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

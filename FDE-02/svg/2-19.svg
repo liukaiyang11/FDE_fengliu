@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="722" viewBox="0 0 1000 722" role="img" aria-label="OPC + FDE 的长期商业经营闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>OPC + FDE 的长期商业经营闭环</title>
+<defs><marker id="a19D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a19172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a1956616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="722" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–19</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">OPC + FDE 的长期商业经营闭环</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">经营闭环</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M638 161 Q806 161 806 207" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none" marker-end="url(#a19D96C37)"/>
+<path d="M806 313V446" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none" marker-end="url(#a19D96C37)"/>
+<path d="M806 552Q806 591 638 591" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none" marker-end="url(#a19D96C37)"/>
+<path d="M362 591Q194 591 194 552" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none" marker-end="url(#a19D96C37)"/>
+<path d="M194 446V313" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none" marker-end="url(#a19D96C37)"/>
+<path d="M194 207Q194 161 362 161" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none" marker-end="url(#a19D96C37)"/>
+<rect x="367.0" y="115.0" width="266" height="92" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="500" y="153.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">建立专业影响力</text>
+<text x="500" y="186.65" font-size="19" fill="#F5F4EF" font-weight="500" text-anchor="middle">内容、课程与行业研究</text>
+<rect x="673.0" y="214.0" width="266" height="92" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="806" y="252.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">获得商机</text>
+<text x="806" y="285.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">直客与渠道合作</text>
+<rect x="673.0" y="453.0" width="266" height="92" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="806" y="491.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">调研与立项</text>
+<text x="806" y="524.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">确认需求、预算与回报</text>
+<rect x="367.0" y="545.0" width="266" height="92" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="500" y="583.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">建设与交付</text>
+<text x="500" y="616.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">技术实现与价值验证</text>
+<rect x="61.0" y="453.0" width="266" height="92" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="194" y="491.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">持续运营</text>
+<text x="194" y="524.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">跟踪效果与客户反馈</text>
+<rect x="61.0" y="214.0" width="266" height="92" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="5"/>
+<text x="194" y="252.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">沉淀长期资产</text>
+<text x="194" y="285.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">复用经验与通用能力</text>
+<circle cx="500" cy="377" r="129" fill="#F5F4EF" stroke="#172B3A" stroke-width="2" fill-opacity="1"/>
+<circle cx="500" cy="377" r="119" fill="#172B3A" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="500" y="367.85" font-size="31" fill="#F5F4EF" font-weight="700" text-anchor="middle">OPC + FDE</text>
+<text x="500" y="414.35" font-size="21" fill="#F5F4EF" font-weight="500" text-anchor="middle">长期商业经营</text>
+<path d="M40 656 L960 656" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="694.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">将已获授权的经验用于行业研究与能力建设，为下一轮商机积累基础。</text>
+<text x="960" y="693.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

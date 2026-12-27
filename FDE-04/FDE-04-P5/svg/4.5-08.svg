@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="480" viewBox="0 0 1060 480" role="img" aria-label="企业只读工具与写入工具的差异化治理" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业只读工具与写入工具的差异化治理</title>
+<defs><marker id="m4.508O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.508N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.508G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="480" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业只读工具与写入工具的差异化治理</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">安全分级</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="104.0" width="976.0" height="138.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<rect x="60.0" y="122.0" width="184.0" height="102.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="152.0" y="155.7" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Read Tool</text>
+<text x="152.0" y="182.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">只读查询工具</text>
+<text x="152.0" y="199.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">风险：数据泄露/口径偏差</text>
+<rect x="276.0" y="134.0" width="162.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="357.0" y="164.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">身份与行级权限</text>
+<text x="357.0" y="186.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">仅返回授权辖区</text>
+<path d="M438.0 173.0 L460.0 173.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.508N)"/>
+<rect x="460.0" y="134.0" width="162.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="541.0" y="164.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">敏感字段脱敏</text>
+<text x="541.0" y="186.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">手机号/证件掩码</text>
+<path d="M622.0 173.0 L644.0 173.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.508N)"/>
+<rect x="644.0" y="134.0" width="162.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="725.0" y="164.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">指标口径校验</text>
+<text x="725.0" y="186.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">走 Semantic Layer</text>
+<path d="M806.0 173.0 L828.0 173.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.508N)"/>
+<rect x="828.0" y="134.0" width="162.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="909.0" y="164.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">缓存与限流</text>
+<text x="909.0" y="186.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">防慢查询拖垮主库</text>
+<path d="M244.0 173.0 L276.0 173.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.508N)"/>
+<rect x="42.0" y="264.0" width="976.0" height="146.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<rect x="60.0" y="282.0" width="184.0" height="110.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="152.0" y="319.7" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Write Tool</text>
+<text x="152.0" y="346.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">业务写入/动作工具</text>
+<text x="152.0" y="363.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">风险：资金/合规/不可逆</text>
+<rect x="276.0" y="296.0" width="162.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="357.0" y="328.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">服务端权限重验</text>
+<text x="357.0" y="350.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">独立于 Prompt 指令</text>
+<path d="M438.0 337.0 L460.0 337.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.508O)"/>
+<rect x="460.0" y="296.0" width="162.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="541.0" y="328.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">前置状态与版本</text>
+<text x="541.0" y="350.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">乐观锁防过期状态</text>
+<path d="M622.0 337.0 L644.0 337.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.508O)"/>
+<rect x="644.0" y="296.0" width="162.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="725.0" y="328.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">审批与幂等键</text>
+<text x="725.0" y="350.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">高风险必须人工签批</text>
+<path d="M806.0 337.0 L828.0 337.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.508O)"/>
+<rect x="828.0" y="296.0" width="162.0" height="82.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="909.0" y="328.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">事务执行与审计</text>
+<text x="909.0" y="350.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">留痕/对账/可补偿</text>
+<path d="M244.0 337.0 L276.0 337.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.508O)"/>
+<path d="M40 420 L1020 420" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="456" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">MCP 注解仅作宿主提示，不能替代安全控制；写入工具必须在服务端强制执行状态、权限与审批校验。</text>
+<text x="1020" y="456" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

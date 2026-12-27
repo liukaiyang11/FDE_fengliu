@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" role="img" aria-label="从技术实现到商业立项的三重判断" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从技术实现到商业立项的三重判断</title>
+<defs><marker id="a1D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a1172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a156616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="452" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–01</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">从技术实现到商业立项的三重判断</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">决策路径</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M220 159 L460 159" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a1D96C37)"/>
+<circle cx="181" cy="159" r="24" fill="#172B3A" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="181" y="166.35" font-size="21" fill="#F5F4EF" font-weight="700" text-anchor="middle">01</text>
+<text x="181" y="236.75" font-size="25" fill="#56616C" font-weight="500" text-anchor="middle">技术可行性</text>
+<text x="181" y="294.50" font-size="30" fill="#172B3A" font-weight="650" text-anchor="middle">能不能实现？</text>
+<text x="181" y="344.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">数据、模型与系统集成</text>
+<path d="M539 159 L779 159" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a1D96C37)"/>
+<circle cx="500" cy="159" r="24" fill="#172B3A" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="500" y="166.35" font-size="21" fill="#F5F4EF" font-weight="700" text-anchor="middle">02</text>
+<text x="500" y="236.75" font-size="25" fill="#56616C" font-weight="500" text-anchor="middle">客户商业价值</text>
+<text x="500" y="294.50" font-size="30" fill="#172B3A" font-weight="650" text-anchor="middle">客户为什么付钱？</text>
+<text x="500" y="344.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">经营收益与预算来源</text>
+<circle cx="819" cy="159" r="24" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="819" y="166.35" font-size="21" fill="#F5F4EF" font-weight="700" text-anchor="middle">03</text>
+<text x="819" y="236.75" font-size="25" fill="#56616C" font-weight="500" text-anchor="middle">交付方回报</text>
+<text x="819" y="294.50" font-size="30" fill="#172B3A" font-weight="650" text-anchor="middle">值得承接吗？</text>
+<text x="819" y="344.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">利润、回款与能力复用</text>
+<path d="M40 386 L960 386" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="424.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">立项前，先确认技术条件，再分别评估客户与交付方的收益。</text>
+<text x="960" y="423.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="企业数据清洗与可追溯治理流程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据清洗与可追溯治理流程</title>
+<defs><marker id="m4.220O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.220N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.220G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据清洗与可追溯治理流程</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">可追溯流程</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="175.0" width="190.0" height="124.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="135.0" y="218.8" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">原始数据区 (Raw)</text>
+<text x="135.0" y="244.0" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">保留源系统原值</text>
+<text x="135.0" y="262.2" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">绝不直接覆盖删除</text>
+<rect x="274.0" y="175.0" width="220.0" height="124.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="384.0" y="218.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">可追溯标准化转换</text>
+<text x="384.0" y="244.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">字段/时间/单位/枚举</text>
+<text x="384.0" y="262.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">绑定 rule_version</text>
+<polygon points="606.0,175.0 680.0,237.0 606.0,299.0 532.0,237.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.8"/>
+<text x="606.0" y="232.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">规则与质量</text>
+<text x="606.0" y="251.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">校验通过?</text>
+<rect x="748.0" y="126.0" width="290.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="893.0" y="155.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">标准可信区 (Clean)</text>
+<text x="893.0" y="181.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">保留原值 + 标准值 + 版本</text>
+<text x="893.0" y="199.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">支持规则变更后全量重算</text>
+<rect x="748.0" y="268.0" width="290.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="893.0" y="297.8" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">异常隔离区 (Quarantine)</text>
+<text x="893.0" y="323.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">记录失败规则与错误原因</text>
+<text x="893.0" y="341.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">人工确认或源头修复后重放</text>
+<path d="M230.0 237.0 L272.0 237.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.220N)"/>
+<path d="M494.0 237.0 L529.0 237.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.220N)"/>
+<path d="M680 237 L714 237 L714 174 L744 174" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.220N)"/>
+<text x="712.0" y="166.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="end">通过</text>
+<path d="M680 237 L714 237 L714 316 L744 316" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.220O)"/>
+<text x="712.0" y="336.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="end">异常</text>
+<path d="M893 366 L893 438 L384 438 L384 303" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.220G)"/>
+<rect x="510.0" y="420.0" width="260.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="4"/>
+<text x="640.0" y="442.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">规则升级或修复后支持可重算回放</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">清洗不等于删改原表：保留不可变原始业务事实，所有纠错、补全与单位转换均记录规则版本。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

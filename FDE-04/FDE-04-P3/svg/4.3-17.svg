@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-label="从知识理解到企业业务执行的能力演进" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从知识理解到企业业务执行的能力演进</title>
+<defs><marker id="m4.317O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.317N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.317G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从知识理解到企业业务执行的能力演进</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力跃迁</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="314.0" width="224.0" height="110.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="156.0" y="341.9" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L1 知识问答</text>
+<text x="156.0" y="368.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">RAG 文档检索</text>
+<text x="156.0" y="386.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">回答制度、流程与规则依据</text>
+<text x="156.0" y="404.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">只读 · 非结构化</text>
+<path d="M272.0 369.0 L294.0 346.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.317O)"/>
+<rect x="298.0" y="268.0" width="224.0" height="156.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="410.0" y="318.9" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L2 数据查询</text>
+<text x="410.0" y="345.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Semantic Layer / SQL</text>
+<text x="410.0" y="363.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">精准统计指标、账单与明细</text>
+<text x="410.0" y="381.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">只读 · 结构化</text>
+<path d="M526.0 346.0 L548.0 323.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.317O)"/>
+<rect x="552.0" y="222.0" width="224.0" height="202.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="664.0" y="295.9" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">L3 业务分析</text>
+<text x="664.0" y="322.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Object + Link 推理</text>
+<text x="664.0" y="340.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">跨系统串联对象、状态与历史</text>
+<text x="664.0" y="358.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">只读 · 语义推理</text>
+<path d="M780.0 323.0 L802.0 300.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.317O)"/>
+<rect x="806.0" y="176.0" width="224.0" height="248.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="918.0" y="272.9" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">L4 受控执行</text>
+<text x="918.0" y="299.4" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Action + Policy + HITL</text>
+<text x="918.0" y="317.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">在权限审批下创建工单与变更</text>
+<text x="918.0" y="335.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">写入 · 业务闭环</text>
+<rect x="44.0" y="440.0" width="992.0" height="28.0" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="540.0" y="459.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">工程原则：Query（只读）与 Command（写入）严格分离，写入动作必须纳入 Action 契约治理</text>
+<path d="M40 460 L1040 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Action 是企业 AI 从「只读问答分析」迈向「受控业务操作」的关键分水岭</text>
+<text x="1040" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="ETL 与 ELT 的处理顺序对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>ETL 与 ELT 的处理顺序对比</title>
+<defs><marker id="m4.207O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.207N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.207G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">ETL 与 ELT 的处理顺序对比</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">范式对比</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="112.0" width="1000.0" height="174.0" fill="#172B3A" fill-opacity="0.04" stroke="#172B3A" stroke-width="1.4" rx="8"/>
+<rect x="58.0" y="128.0" width="120.0" height="32.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="118.0" y="149.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">ETL 模式</text>
+<text x="196.0" y="149.0" font-size="14.5" fill="#56616C" font-weight="550" text-anchor="start">先转换、后加载 · 适合目标库算力有限、模型稳定的轻量场景</text>
+<rect x="58.0" y="176.0" width="270.0" height="88.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="193.0" y="210.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Extract 抽取</text>
+<text x="193.0" y="236.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">从源业务系统抽取</text>
+<path d="M330.0 220.0 L384.0 220.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.207N)"/>
+<rect x="388.0" y="176.0" width="270.0" height="88.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="523.0" y="210.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Transform 转换</text>
+<text x="523.0" y="236.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">在中间引擎清洗映射</text>
+<path d="M660.0 220.0 L714.0 220.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.207N)"/>
+<rect x="718.0" y="176.0" width="270.0" height="88.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="853.0" y="210.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Load 加载</text>
+<text x="853.0" y="236.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">写入目标数仓/分析库</text>
+<rect x="40.0" y="310.0" width="1000.0" height="174.0" fill="#D96C37" fill-opacity="0.06" stroke="#D96C37" stroke-width="1.6" rx="8"/>
+<rect x="58.0" y="326.0" width="120.0" height="32.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="118.0" y="347.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">ELT 模式</text>
+<text x="196.0" y="347.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="start">先落原始区、后转换 · 保留不可变原始事实，支持重复建模与规则重算（推荐）</text>
+<rect x="58.0" y="374.0" width="270.0" height="88.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="193.0" y="408.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Extract 抽取</text>
+<text x="193.0" y="434.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">从多源系统抽取</text>
+<path d="M330.0 418.0 L384.0 418.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.207O)"/>
+<rect x="388.0" y="374.0" width="270.0" height="88.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="523.0" y="408.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Load 加载 Raw</text>
+<text x="523.0" y="434.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">原样落入受控原始数据区</text>
+<path d="M660.0 418.0 L714.0 418.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.207O)"/>
+<rect x="718.0" y="374.0" width="270.0" height="88.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="853.0" y="408.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Transform 转换</text>
+<text x="853.0" y="434.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">在目标平台分层治理建模</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">ETL 在入库前完成清洗转换，适合轻量确定场景；ELT 先保留不可变原始数据，更利于反复建模与追溯。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

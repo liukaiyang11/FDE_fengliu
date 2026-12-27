@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="典型销售业务跨系统流转示意" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>典型销售业务跨系统流转示意</title>
+<defs><marker id="m4.102O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.102N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.102G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–02</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">典型销售业务跨系统流转示意</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">跨系统流程</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="112.0" width="1000.0" height="58.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="4"/>
+<rect x="40.0" y="112.0" width="108.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="94.0" y="138.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">CRM</text>
+<text x="94.0" y="158.0" font-size="12" fill="#F5F4EF" font-weight="400" text-anchor="middle" opacity="0.88">客户与销售</text>
+<rect x="40.0" y="184.0" width="1000.0" height="58.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="4"/>
+<rect x="40.0" y="184.0" width="108.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="94.0" y="210.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">ERP</text>
+<text x="94.0" y="230.0" font-size="12" fill="#F5F4EF" font-weight="400" text-anchor="middle" opacity="0.88">订单与库存</text>
+<rect x="40.0" y="256.0" width="1000.0" height="58.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="4"/>
+<rect x="40.0" y="256.0" width="108.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="94.0" y="282.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">WMS</text>
+<text x="94.0" y="302.0" font-size="12" fill="#F5F4EF" font-weight="400" text-anchor="middle" opacity="0.88">仓储作业</text>
+<rect x="40.0" y="328.0" width="1000.0" height="58.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="4"/>
+<rect x="40.0" y="328.0" width="108.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="94.0" y="354.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">TMS</text>
+<text x="94.0" y="374.0" font-size="12" fill="#F5F4EF" font-weight="400" text-anchor="middle" opacity="0.88">物流运输</text>
+<rect x="40.0" y="400.0" width="1000.0" height="58.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="4"/>
+<rect x="40.0" y="400.0" width="108.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="94.0" y="426.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">FMS</text>
+<text x="94.0" y="446.0" font-size="12" fill="#F5F4EF" font-weight="400" text-anchor="middle" opacity="0.88">财务资金</text>
+<rect x="170.0" y="121.0" width="120.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="230.0" y="145.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">线索获取与跟进</text>
+<rect x="316.0" y="121.0" width="120.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="376.0" y="145.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">商机转化/签约</text>
+<rect x="462.0" y="193.0" width="124.0" height="40.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="524.0" y="217.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">创建销售订单</text>
+<rect x="612.0" y="193.0" width="112.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="668.0" y="217.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">实时库存检查</text>
+<rect x="612.0" y="265.0" width="112.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="668.0" y="289.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">拣货与商品出库</text>
+<rect x="750.0" y="337.0" width="118.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="809.0" y="361.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">运单与物流配送</text>
+<rect x="894.0" y="409.0" width="128.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="958.0" y="433.8" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">开票与回款核销</text>
+<path d="M292.0 141.0 L314.0 141.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.102N)"/>
+<path d="M438.0 141.0 L449.0 141.0 L449.0 213.0 L460.0 213.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.102O)"/>
+<path d="M588.0 213.0 L610.0 213.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.102O)"/>
+<path d="M668.0 235.0 L668.0 263.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.102O)"/>
+<path d="M726.0 285.0 L737.0 285.0 L737.0 357.0 L748.0 357.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.102O)"/>
+<path d="M870.0 357.0 L881.0 357.0 L881.0 429.0 L892.0 429.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.102O)"/>
+<rect x="40.0" y="468.0" width="1000.0" height="30.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.2" rx="4"/>
+<text x="540.0" y="488.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">AI 治理焦点：CRM ID ↔ ERP 编码对齐  ｜  订单 ↔ 发票 ↔ 多笔回款关系  ｜  库存实时性口径  ｜  信用额度权限边界</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">一笔销售业务跨越 5 个异构系统，AI 必须打通 ID 对齐、多对多关联、时效性与权限四道关</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

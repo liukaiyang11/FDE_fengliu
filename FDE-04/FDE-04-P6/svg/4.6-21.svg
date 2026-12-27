@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="530" viewBox="0 0 1080 530" role="img" aria-label="本体对象类型与业务对象实例之间的关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本体对象类型与业务对象实例之间的关系</title>
+<defs><marker id="m4.621O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.621N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.621G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="530" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–21</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本体对象类型与业务对象实例之间的关系</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">类型-实例映射</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="120.0" y="110.0" width="840.0" height="118.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="130.0" y="99.0" width="115.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="187.5" y="114.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">本体定义（1 份）</text>
+<text x="540.0" y="150.4" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">ObjectType（元数据层）：Bill · 电费账单</text>
+<text x="540.0" y="177.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">primaryKey: billId  ｜  properties: accountId, billingPeriod, overdueAmount, status</text>
+<text x="540.0" y="196.4" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">links: belongsTo(Account), hasDispute(Dispute)  ｜  version: v1.0.0</text>
+<path d="M540.0 228.0 L205.0 306.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.621O)"/>
+<rect x="60.0" y="308.0" width="290.0" height="138.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="70.0" y="297.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="100.0" y="312.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">对象实例</text>
+<text x="205.0" y="348.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Bill:B-202601-001</text>
+<text x="205.0" y="373.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">accountId: ACCT-1001</text>
+<text x="205.0" y="392.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">overdueAmount: ¥6,000</text>
+<text x="205.0" y="411.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">status: UNDER_DISPUTE</text>
+<path d="M540.0 228.0 L540.0 306.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.621N)"/>
+<rect x="395.0" y="308.0" width="290.0" height="138.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="405.0" y="297.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="435.0" y="312.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">对象实例</text>
+<text x="540.0" y="348.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Bill:B-202602-002</text>
+<text x="540.0" y="373.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">accountId: ACCT-1001</text>
+<text x="540.0" y="392.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">overdueAmount: ¥2,000</text>
+<text x="540.0" y="411.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">status: OVERDUE</text>
+<path d="M540.0 228.0 L875.0 306.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.621N)"/>
+<rect x="730.0" y="308.0" width="290.0" height="138.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="740.0" y="297.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="770.0" y="312.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">对象实例</text>
+<text x="875.0" y="348.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Bill:B-202603-003</text>
+<text x="875.0" y="373.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">accountId: ACCT-2048</text>
+<text x="875.0" y="392.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">overdueAmount: ¥0</text>
+<text x="875.0" y="411.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">status: PAID</text>
+<text x="540.0" y="276.0" font-size="13.5" fill="#56616C" font-weight="650" text-anchor="middle">instanceOf（受控约束与统一查询入口）</text>
+<path d="M40 470 L1040 470" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="506" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Ontology Registry 定义「类与约束」（元数据），Object Service 管理「真实业务实体」（数据实例）。</text>
+<text x="1040" y="506" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

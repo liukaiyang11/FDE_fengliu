@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="企业数据质量六维诊断模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据质量六维诊断模型</title>
+<defs><marker id="m4.605O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.605N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.605G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据质量六维诊断模型</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">六维诊断模型</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<polygon points="330.0,247.2 371.4,271.1 371.4,318.9 330.0,342.9 288.6,318.9 288.6,271.1" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="330.0,199.3 412.9,247.2 412.9,342.9 330.0,390.7 247.1,342.9 247.1,247.1" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="330.0,150.0 455.6,222.5 455.6,367.5 330.0,440.0 204.4,367.5 204.4,222.5" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1.1"/>
+<path d="M330.0 295.0 L330.0 150.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="330.0" y="126.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">完整性 96%</text>
+<path d="M330.0 295.0 L455.6 222.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="505.6" y="216.5" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">唯一性 99%</text>
+<path d="M330.0 295.0 L455.6 367.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="505.6" y="379.5" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">有效性 91%</text>
+<path d="M330.0 295.0 L330.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="330.0" y="468.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">及时性 70%</text>
+<path d="M330.0 295.0 L204.4 367.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="152.4" y="379.5" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">一致性 78%</text>
+<path d="M330.0 295.0 L204.4 222.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="152.4" y="216.5" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">准确性 85%</text>
+<polygon points="330.0,155.8 454.3,223.2 444.3,361.0 330.0,396.5 232.1,351.6 223.3,233.4" fill="#D96C37" fill-opacity="0.22" stroke="#D96C37" stroke-width="2.4"/>
+<circle cx="330.0" cy="155.8" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="454.3" cy="223.2" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="444.3" cy="361.0" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="330.0" cy="396.5" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="232.1" cy="351.6" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="223.3" cy="233.4" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<rect x="570.0" y="118.0" width="440.0" height="165.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="580.0" y="107.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="610.0" y="122.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">脚本剖析</text>
+<text x="790.0" y="162.8" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">自动化规则可测维度（4 项）</text>
+<text x="790.0" y="188.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 完整性：必填字段非空率（示例 96%）</text>
+<text x="790.0" y="207.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 唯一性：主键与业务键去重率（示例 99%）</text>
+<text x="790.0" y="226.4" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 有效性：值域、格式与逻辑规则（示例 91%）</text>
+<text x="790.0" y="245.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 及时性：是否满足场景 SLA 时效（示例 70%）</text>
+<rect x="570.0" y="308.0" width="440.0" height="155.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="580.0" y="297.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="610.0" y="312.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">事实核验</text>
+<text x="790.0" y="357.3" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">需业务证据交叉验证维度（2 项）</text>
+<text x="790.0" y="383.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 跨系统一致性：CRM / 营销 / 财务口径比对</text>
+<text x="790.0" y="402.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 业务准确性：与真实业务事实及票据核验</text>
+<text x="790.0" y="420.9" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">• 原则：不做虚假估算，必须引入业务对账证据</text>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">完整性、唯一性、有效性、及时性可由规则自动化检测；准确性与一致性则需外部事实与跨系统校验。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

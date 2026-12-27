@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="企业技能激活前的依赖解析与兼容性验证" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业技能激活前的依赖解析与兼容性验证</title>
+<defs><marker id="m4.524O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.524N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.524G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–24</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业技能激活前的依赖解析与兼容性验证</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">依赖解析图</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="212.0" width="216.0" height="94.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="152.0" y="241.3" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">候选 Skill 激活请求</text>
+<text x="152.0" y="264.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">customer-overdue-</text>
+<text x="152.0" y="281.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">diagnosis v2.1</text>
+<path d="M260.0 240.0 L316.0 174.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.524O)"/>
+<path d="M260.0 278.0 L316.0 340.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.524N)"/>
+<rect x="320.0" y="108.0" width="340.0" height="134.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="8"/>
+<text x="490.0" y="134.0" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="middle">Required Capability（必要依赖）</text>
+<rect x="336.0" y="148.0" width="148.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="410.0" y="177.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">本体版本兼容</text>
+<text x="410.0" y="199.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">Customer &gt;= 2.0</text>
+<rect x="496.0" y="148.0" width="148.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="570.0" y="177.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">核心只读工具</text>
+<text x="570.0" y="199.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">欠费+争议查询权</text>
+<rect x="320.0" y="266.0" width="340.0" height="134.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="490.0" y="292.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="middle">Optional Capability（可选依赖）</text>
+<rect x="336.0" y="306.0" width="148.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="410.0" y="335.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">历史催缴记录</text>
+<text x="410.0" y="357.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">缺失可标注待核实</text>
+<rect x="496.0" y="306.0" width="148.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="570.0" y="335.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">外部信用评分</text>
+<text x="570.0" y="357.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">缺失可降级分析</text>
+<path d="M660.0 175.0 L728.0 152.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.524N)"/>
+<rect x="732.0" y="116.0" width="284.0" height="72.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="874.0" y="143.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">完整激活运行</text>
+<text x="874.0" y="167.2" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">全部必要与可选依赖满足</text>
+<path d="M660.0 332.0 L728.0 260.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.524N)"/>
+<rect x="732.0" y="224.0" width="284.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="874.0" y="251.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">受控降级运行</text>
+<text x="874.0" y="275.2" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">必要满足 · 可选缺失并显式披露</text>
+<path d="M660.0 175.0 L728.0 368.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.524O)"/>
+<rect x="732.0" y="332.0" width="284.0" height="72.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="874.0" y="359.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">阻止激活</text>
+<text x="874.0" y="383.2" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">必要权限/工具缺失或版本不兼容</text>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">技能激活前必须检查必要能力与本体版本兼容性：必要依赖缺失时阻止激活，可选依赖缺失时受控降级。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

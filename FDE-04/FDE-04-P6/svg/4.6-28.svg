@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-label="enterprise-ontology-lab 企业本体工作台交互原型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>enterprise-ontology-lab 企业本体工作台交互原型</title>
+<defs><marker id="m4.628O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.628N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.628G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–28</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">enterprise-ontology-lab 企业本体工作台交互原型</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">产品原型线框图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="992.0" height="384.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="8"/>
+<rect x="44.0" y="102.0" width="992.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="68.0" y="129.0" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="start">Ontology Lab · Enterprise Semantic Workbench  |  空间切换：[ 电力营销 ▾ ] [ 销售供应链 ] [ 教育转化 ]</text>
+<rect x="44.0" y="144.0" width="185.0" height="342.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="1" rx="5"/>
+<rect x="54.0" y="160.0" width="165.0" height="34.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="70.0" y="182.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="start">▸ 业务总览</text>
+<text x="70.0" y="226.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">数据治理</text>
+<text x="70.0" y="270.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">本体对象</text>
+<text x="70.0" y="314.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">关系图谱</text>
+<text x="70.0" y="358.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">指标语义</text>
+<text x="70.0" y="402.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">业务动作</text>
+<text x="70.0" y="446.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">Agent 调试</text>
+<rect x="248.0" y="160.0" width="178.0" height="84.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="5"/>
+<text x="262.0" y="184.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">业务对象类型</text>
+<text x="262.0" y="224.0" font-size="24" fill="#172B3A" font-weight="700" text-anchor="start">6</text>
+<rect x="440.0" y="160.0" width="178.0" height="84.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="5"/>
+<text x="454.0" y="184.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">对象实例总数</text>
+<text x="454.0" y="224.0" font-size="24" fill="#172B3A" font-weight="700" text-anchor="start">26,801</text>
+<rect x="632.0" y="160.0" width="178.0" height="84.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="5"/>
+<text x="646.0" y="184.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">模拟质量均分</text>
+<text x="646.0" y="224.0" font-size="24" fill="#D96C37" font-weight="700" text-anchor="start">97.3%</text>
+<rect x="824.0" y="160.0" width="178.0" height="84.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.2" rx="5"/>
+<text x="838.0" y="184.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">已映射关系</text>
+<text x="838.0" y="224.0" font-size="24" fill="#172B3A" font-weight="700" text-anchor="start">5</text>
+<rect x="248.0" y="262.0" width="370.0" height="204.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="433.0" y="327.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">业务系统接入概览（4 套模拟源）</text>
+<text x="433.0" y="351.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">CRM · 客户主数据</text>
+<text x="433.0" y="369.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">营销系统 · 账户与计量</text>
+<text x="433.0" y="387.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">财务系统 · 账单与实收</text>
+<text x="433.0" y="405.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">工单系统 · 争议与催缴</text>
+<rect x="636.0" y="262.0" width="378.0" height="204.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="825.0" y="327.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">核心业务指标 &amp; 关系探索</text>
+<text x="825.0" y="351.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">逾期欠费金额：¥8,000</text>
+<text x="825.0" y="369.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">最长逾期天数：45 天</text>
+<text x="825.0" y="387.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">争议涉及金额：¥6,000</text>
+<text x="825.0" y="405.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">→ 支持一键切换关系图谱与 Agent 轨迹</text>
+<path d="M40 500 L1040 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">不止展示聊天框，而是让业务、数据、工程与 FDE 在同一工作台共享对象、质量、指标与执行轨迹。</text>
+<text x="1040" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

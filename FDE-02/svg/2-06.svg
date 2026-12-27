@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="502" viewBox="0 0 1000 502" role="img" aria-label="存量预算与增量预算的商业逻辑（示意）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>存量预算与增量预算的商业逻辑（示意）</title>
+<defs><marker id="a6D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a6172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a656616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="502" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–06</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">存量预算与增量预算的商业逻辑（示意）</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">投资逻辑</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<text x="265" y="154.05" font-size="23" fill="#56616C" font-weight="500" text-anchor="middle">存量预算</text>
+<path d="M265 179 L265 221" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a6D96C37)"/>
+<text x="265" y="275.90" font-size="34" fill="#172B3A" font-weight="650" text-anchor="middle">替代与优化</text>
+<text x="265" y="330.00" font-size="20" fill="#172B3A" font-weight="500" text-anchor="middle">从已经存在的成本中寻找可被优化的部分。</text>
+<text x="265" y="397.70" font-size="22" fill="#56616C" font-weight="500" text-anchor="middle">原有支出能否实际减少？</text>
+<text x="735" y="154.05" font-size="23" fill="#56616C" font-weight="500" text-anchor="middle">增量预算</text>
+<path d="M735 179 L735 221" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a6D96C37)"/>
+<text x="735" y="275.90" font-size="34" fill="#172B3A" font-weight="650" text-anchor="middle">新增价值</text>
+<text x="735" y="330.00" font-size="20" fill="#172B3A" font-weight="500" text-anchor="middle">通过新增投资，创造此前不存在的经营价值。</text>
+<text x="735" y="397.70" font-size="22" fill="#56616C" font-weight="500" text-anchor="middle">新增收益能否覆盖投入？</text>
+<path d="M500 120 L500 409" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="none"/>
+<path d="M40 436 L960 436" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="474.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">示意  /  两种预算对应不同的比较基线，均需要可验证的经营结果。</text>
+<text x="960" y="473.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

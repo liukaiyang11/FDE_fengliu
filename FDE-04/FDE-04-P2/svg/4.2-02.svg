@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="企业数据接入的五个核心问题" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据接入的五个核心问题</title>
+<defs><marker id="m4.202O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.202N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.202G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–02</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据接入的五个核心问题</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">第一性原理</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="340.0" y="106.0" width="400.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="134.2" font-size="19" fill="#F5F4EF" font-weight="650" text-anchor="middle">企业数据接入第一性原理</text>
+<text x="540.0" y="163.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">在授权范围内持续获取合规、稳定、可信的数据</text>
+<path d="M540 180 L540 212 L134.0 212 L134.0 246" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.202O)"/>
+<rect x="40.0" y="250.0" width="188.0" height="224.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="50.0" y="239.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="85.5" y="254.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">问题 01</text>
+<text x="134.0" y="333.0" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">业务目的</text>
+<text x="134.0" y="360.8" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">先建业务需求映射</text>
+<text x="134.0" y="380.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">严守最小必要原则</text>
+<text x="134.0" y="400.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">拒绝全库开放</text>
+<path d="M540 180 L540 212 L337.0 212 L337.0 246" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.202N)"/>
+<rect x="243.0" y="250.0" width="188.0" height="224.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="253.0" y="239.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="288.5" y="254.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">问题 02</text>
+<text x="337.0" y="333.0" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">权威来源</text>
+<text x="337.0" y="360.8" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">锁定唯一权威系统</text>
+<text x="337.0" y="380.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">核对业务统计口径</text>
+<text x="337.0" y="400.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">避免多头不一致</text>
+<path d="M540 180 L540 212 L540.0 212 L540.0 246" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.202N)"/>
+<rect x="446.0" y="250.0" width="188.0" height="224.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="456.0" y="239.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="491.5" y="254.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">问题 03</text>
+<text x="540.0" y="333.0" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">时效 SLA</text>
+<text x="540.0" y="360.8" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">区分秒级/分钟/天级</text>
+<text x="540.0" y="380.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">匹配查询与执行场景</text>
+<text x="540.0" y="400.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">暴露数据新鲜度</text>
+<path d="M540 180 L540 212 L743.0 212 L743.0 246" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.202N)"/>
+<rect x="649.0" y="250.0" width="188.0" height="224.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="659.0" y="239.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="694.5" y="254.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">问题 04</text>
+<text x="743.0" y="333.0" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">安全合规</text>
+<text x="743.0" y="360.8" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">三元主体身份认证</text>
+<text x="743.0" y="380.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">行/列级与脱敏策略</text>
+<text x="743.0" y="400.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">全链路审计追溯</text>
+<path d="M540 180 L540 212 L946.0 212 L946.0 246" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.202N)"/>
+<rect x="852.0" y="250.0" width="188.0" height="224.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="862.0" y="239.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="897.5" y="254.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">问题 05</text>
+<text x="946.0" y="333.0" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">系统稳定</text>
+<text x="946.0" y="360.8" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">隔离生产交易库</text>
+<text x="946.0" y="380.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">限流熔断与超时</text>
+<text x="946.0" y="400.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">防止 AI 拖垮业务</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">接入不是简单连库：先界定业务目的与最小数据范围，再定权威来源、时效 SLA、安全边界与稳定性。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

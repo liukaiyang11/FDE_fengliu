@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="Ontology Runtime Lab：运行层决策要素联动示意" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Ontology Runtime Lab：运行层决策要素联动示意</title>
+<defs><marker id="m4.324O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.324N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.324G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–24</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Ontology Runtime Lab：运行层决策要素联动示意</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">运行实验</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="102.0" width="992.0" height="48.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="132.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">TARGET OBJECT: ElectricityAccount:A001（示例企业 A · 异常事件 E001）</text>
+<rect x="44.0" y="174.0" width="306.0" height="250.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="197.0" y="253.5" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">01 业务对象与上下文</text>
+<text x="197.0" y="278.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 账户状态：Active / Suspended / Closed</text>
+<text x="197.0" y="296.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 异常发生月份：2026-03 vs 2026-08</text>
+<text x="197.0" y="315.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• Temporal Link 自动定位：</text>
+<text x="197.0" y="333.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">  3月→M001（换表前）</text>
+<text x="197.0" y="351.5" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">  8月→M002（换表后）</text>
+<path d="M350.0 299.0 L384.0 299.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.324N)"/>
+<rect x="388.0" y="174.0" width="306.0" height="250.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="541.0" y="253.5" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">02 权限与业务规则</text>
+<text x="541.0" y="278.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 权限：workorder:create</text>
+<text x="541.0" y="296.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 唯一性：是否已有未关闭工单</text>
+<text x="541.0" y="315.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">• 风险等级策略：</text>
+<text x="541.0" y="333.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">  L1 自动 / L2 确认</text>
+<text x="541.0" y="351.5" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">  L3 强审批 / L4 禁止</text>
+<path d="M694.0 299.0 L728.0 299.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.324O)"/>
+<rect x="732.0" y="174.0" width="304.0" height="250.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="884.0" y="253.5" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">03 Action 运行结果</text>
+<text x="884.0" y="278.7" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">createInspectionWorkOrder</text>
+<text x="884.0" y="296.9" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">• 校验不通过 → 直接拒绝</text>
+<text x="884.0" y="315.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">• L1 → 自动创建并记录审计</text>
+<text x="884.0" y="333.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">• L2/L3 → 进入人工确认/审批</text>
+<text x="884.0" y="351.5" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">• L4 → 拦截并转人工处理</text>
+<rect x="44.0" y="440.0" width="992.0" height="28.0" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="540.0" y="459.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">提示：离线 HTML 版提供可交互模拟器，可自由切换状态、月份、权限与风险等级实时观察结果</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">对象状态、历史关系、用户权限、唯一性约束与风险等级共同决定 Action 的最终命运</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

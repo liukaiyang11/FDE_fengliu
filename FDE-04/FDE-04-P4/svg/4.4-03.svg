@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="从原始文档到可持续运营的企业知识资产" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从原始文档到可持续运营的企业知识资产</title>
+<defs><marker id="m4.403O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.403N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.403G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从原始文档到可持续运营的企业知识资产</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Knowledge Pipeline · 6 阶段</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="110.0" width="142.0" height="326.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<rect x="42.0" y="110.0" width="142.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="113.0" y="136.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">STAGE 01</text>
+<text x="113.0" y="173.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">知识盘点</text>
+<text x="113.0" y="195.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">与采集</text>
+<path d="M56.0 218.0 L170.0 218.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.4"/>
+<text x="113.0" y="250.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">盘点来源与权威性</text>
+<text x="113.0" y="292.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">明确维护责任人</text>
+<text x="113.0" y="334.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">确定更新频率</text>
+<path d="M185.0 260.0 L196.0 260.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.403O)"/>
+<rect x="198.0" y="110.0" width="142.0" height="326.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<rect x="198.0" y="110.0" width="142.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="269.0" y="136.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">STAGE 02</text>
+<text x="269.0" y="173.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">解析清洗</text>
+<text x="269.0" y="195.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">与去噪</text>
+<path d="M212.0 218.0 L326.0 218.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.4"/>
+<text x="269.0" y="250.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">PDF/Word/表格解析</text>
+<text x="269.0" y="292.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">页眉页脚去噪</text>
+<text x="269.0" y="334.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">结构化还原</text>
+<path d="M341.0 260.0 L352.0 260.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.403O)"/>
+<rect x="354.0" y="110.0" width="142.0" height="326.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<rect x="354.0" y="110.0" width="142.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="425.0" y="136.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">STAGE 03</text>
+<text x="425.0" y="173.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">语义切片</text>
+<text x="425.0" y="195.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">与父子块</text>
+<path d="M368.0 218.0 L482.0 218.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.4"/>
+<text x="425.0" y="250.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">按条款/章节切分</text>
+<text x="425.0" y="292.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">表格感知切片</text>
+<text x="425.0" y="334.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">父子块映射</text>
+<path d="M497.0 260.0 L508.0 260.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.403O)"/>
+<rect x="510.0" y="110.0" width="142.0" height="326.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<rect x="510.0" y="110.0" width="142.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="581.0" y="136.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">STAGE 04</text>
+<text x="581.0" y="173.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">Metadata</text>
+<text x="581.0" y="195.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">治理增强</text>
+<path d="M524.0 218.0 L638.0 218.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.4"/>
+<text x="581.0" y="250.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">版本/生效时间</text>
+<text x="581.0" y="292.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">适用地区与对象</text>
+<text x="581.0" y="334.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">密级与访问权限</text>
+<path d="M653.0 260.0 L664.0 260.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.403O)"/>
+<rect x="666.0" y="110.0" width="142.0" height="326.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" rx="6"/>
+<rect x="666.0" y="110.0" width="142.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="737.0" y="136.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">STAGE 05</text>
+<text x="737.0" y="173.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">多路索引</text>
+<text x="737.0" y="195.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">与图谱关联</text>
+<path d="M680.0 218.0 L794.0 218.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.4"/>
+<text x="737.0" y="250.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">BM25 倒排索引</text>
+<text x="737.0" y="292.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">向量 Embedding</text>
+<text x="737.0" y="334.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">关联业务实体</text>
+<path d="M809.0 260.0 L820.0 260.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.403O)"/>
+<rect x="822.0" y="110.0" width="142.0" height="326.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<rect x="822.0" y="110.0" width="142.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="893.0" y="136.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">STAGE 06</text>
+<text x="893.0" y="173.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">持续运营</text>
+<text x="893.0" y="195.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">与质量评估</text>
+<path d="M836.0 218.0 L950.0 218.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.4"/>
+<text x="893.0" y="250.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">变更触发重建</text>
+<text x="893.0" y="292.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">过期知识下线</text>
+<text x="893.0" y="334.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">召回与准确率监控</text>
+<path d="M890 442 L890 462 L113 462 L113 442" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.403N)"/>
+<rect x="320.0" y="450.5" width="360.0" height="23.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.1" rx="4"/>
+<text x="500.0" y="466.6" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">业务变更 / 失效告警 / 评测反馈闭环驱动知识持续更新</text>
+<path d="M40 480 L960 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">交付的不是一次性向量库，而是可审计、可更新、带权限的知识加工流水线</text>
+<text x="960" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

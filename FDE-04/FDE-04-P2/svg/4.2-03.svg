@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-label="企业多源异构数据接入参考架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业多源异构数据接入参考架构</title>
+<defs><marker id="m4.203O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.203N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.203G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="620" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业多源异构数据接入参考架构</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">接入架构</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="108.0" width="220.0" height="424.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="150.0" y="136.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="middle">企业异构数据源</text>
+<rect x="56.0" y="156.0" width="188.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="150.0" y="183.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">核心业务系统</text>
+<text x="150.0" y="207.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">ERP / CRM / 营销 2.0</text>
+<rect x="56.0" y="246.0" width="188.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="150.0" y="273.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">生产交易数据库</text>
+<text x="150.0" y="297.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">PostgreSQL / Oracle / MySQL</text>
+<rect x="56.0" y="336.0" width="188.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="150.0" y="363.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">事件与消息总线</text>
+<text x="150.0" y="387.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">业务工单 / 设备告警</text>
+<rect x="56.0" y="426.0" width="188.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="150.0" y="453.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">文档与遗留系统</text>
+<text x="150.0" y="477.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">制度 PDF / 历史老系统</text>
+<rect x="300.0" y="108.0" width="490.0" height="424.0" fill="#D96C37" fill-opacity="0.06" stroke="#D96C37" stroke-width="1.5" rx="8"/>
+<text x="545.0" y="136.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="middle">八种标准数据接入通道（组合选型）</text>
+<rect x="320.0" y="156.0" width="218.0" height="72.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="429.0" y="183.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">1. 业务 API</text>
+<text x="429.0" y="206.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">实时状态查询 / 业务动作</text>
+<rect x="552.0" y="156.0" width="218.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="661.0" y="183.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">2. 只读数据库</text>
+<text x="661.0" y="206.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">受控视图 / 经营问数</text>
+<rect x="320.0" y="246.0" width="218.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="429.0" y="273.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">3. ETL 批量</text>
+<text x="429.0" y="296.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">先转换后入库 / 轻量</text>
+<rect x="552.0" y="246.0" width="218.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="661.0" y="273.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">4. ELT 湖仓</text>
+<text x="661.0" y="296.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">先落原始区再建模</text>
+<rect x="320.0" y="336.0" width="218.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="429.0" y="363.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">5. CDC 同步</text>
+<text x="429.0" y="386.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">WAL/Binlog 近实时增量</text>
+<rect x="552.0" y="336.0" width="218.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="661.0" y="363.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">6. 消息队列</text>
+<text x="661.0" y="386.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">事件驱动触发 Agent</text>
+<rect x="320.0" y="426.0" width="218.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="429.0" y="453.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">7. 文件交换</text>
+<text x="429.0" y="476.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">CSV / PDF / 知识文档</text>
+<rect x="552.0" y="426.0" width="218.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="661.0" y="453.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">8. RPA 补充</text>
+<text x="661.0" y="476.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">无接口遗留系统兜底</text>
+<rect x="830.0" y="108.0" width="230.0" height="424.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<text x="945.0" y="136.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">受控数据治理区</text>
+<rect x="846.0" y="156.0" width="198.0" height="72.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="945.0" y="186.0" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">安全网关与契约</text>
+<text x="945.0" y="208.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.9">鉴权 / 限流 / 脱敏 / 审计</text>
+<rect x="846.0" y="246.0" width="198.0" height="72.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="945.0" y="276.0" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Raw 原始数据区</text>
+<text x="945.0" y="298.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.9">保留不可变业务事实</text>
+<rect x="846.0" y="336.0" width="198.0" height="72.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="945.0" y="366.0" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Clean &amp; Master</text>
+<text x="945.0" y="388.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.9">标准化 / 主数据 / 血缘</text>
+<rect x="846.0" y="426.0" width="198.0" height="72.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.2" stroke-opacity="0.4" rx="5"/>
+<text x="945.0" y="456.0" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">AI 消费接口</text>
+<text x="945.0" y="478.0" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.9">Ontology / MCP / RAG</text>
+<path d="M260.0 192.0 L298.0 192.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.203N)"/>
+<path d="M790.0 192.0 L828.0 192.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.203O)"/>
+<path d="M260.0 282.0 L298.0 282.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.203N)"/>
+<path d="M790.0 282.0 L828.0 282.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.203O)"/>
+<path d="M260.0 372.0 L298.0 372.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.203N)"/>
+<path d="M790.0 372.0 L828.0 372.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.203O)"/>
+<path d="M260.0 462.0 L298.0 462.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.203N)"/>
+<path d="M790.0 462.0 L828.0 462.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.203O)"/>
+<path d="M40 560 L1060 560" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="596" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">八种接入方式并非互相替代，而是按实时性、写入需求与系统形态组合协同。</text>
+<text x="1060" y="596" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

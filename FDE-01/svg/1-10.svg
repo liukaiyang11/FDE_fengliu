@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="AI Coding 时代软件生产瓶颈的迁移" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI Coding 时代软件生产瓶颈的迁移</title>
+<defs><marker id="m110O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m110N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m110G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–10</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">AI Coding 时代软件生产瓶颈的迁移</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">对比条图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="108.0" width="456.0" height="368.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.45" rx="6"/>
+<rect x="46.0" y="108.0" width="456.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="274.0" y="137.0" font-size="17.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">传统软件生产投入分布</text>
+<text x="66.0" y="178.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">业务理解</text>
+<text x="482.0" y="178.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">35%</text>
+<rect x="66.0" y="188.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="66.0" y="188.0" width="145.6" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="66.0" y="236.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">需求与方案</text>
+<text x="482.0" y="236.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">45%</text>
+<rect x="66.0" y="246.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="66.0" y="246.0" width="187.2" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="66.0" y="294.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">代码实现（原主瓶颈）</text>
+<text x="482.0" y="294.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="end">95%</text>
+<rect x="66.0" y="304.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="66.0" y="304.0" width="395.2" height="18.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="66.0" y="352.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">测试与部署</text>
+<text x="482.0" y="352.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">65%</text>
+<rect x="66.0" y="362.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="66.0" y="362.0" width="270.4" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="66.0" y="410.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">效果运营</text>
+<text x="482.0" y="410.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">55%</text>
+<rect x="66.0" y="420.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="66.0" y="420.0" width="228.8" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<path d="M506.0 292.0 L534.0 292.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m110O)"/>
+<rect x="538.0" y="108.0" width="456.0" height="368.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.2" stroke-opacity="0.45" rx="6"/>
+<rect x="538.0" y="108.0" width="456.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="766.0" y="137.0" font-size="17.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">AI 辅助软件生产投入分布</text>
+<text x="558.0" y="178.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">业务理解（新核心）</text>
+<text x="974.0" y="178.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">75%</text>
+<rect x="558.0" y="188.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="558.0" y="188.0" width="312.0" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="558.0" y="236.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">需求与方案（新核心）</text>
+<text x="974.0" y="236.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">80%</text>
+<rect x="558.0" y="246.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="558.0" y="246.0" width="332.8" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="558.0" y="294.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">代码实现（效率提升）</text>
+<text x="974.0" y="294.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="end">40%</text>
+<rect x="558.0" y="304.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="558.0" y="304.0" width="166.4" height="18.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="558.0" y="352.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">测试与部署</text>
+<text x="974.0" y="352.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="end">55%</text>
+<rect x="558.0" y="362.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="558.0" y="362.0" width="228.8" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="558.0" y="410.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">效果运营（新核心）</text>
+<text x="974.0" y="410.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">80%</text>
+<rect x="558.0" y="420.0" width="416.0" height="18.0" fill="#56616C" fill-opacity="0.14" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="558.0" y="420.0" width="332.8" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">代码实现成本大幅压缩后，真正的稀缺瓶颈已迁移至业务理解、需求方案定义与持续效果运营。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

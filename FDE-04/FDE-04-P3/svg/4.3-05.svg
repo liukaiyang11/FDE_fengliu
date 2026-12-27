@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="企业本体的三层工程架构（参考模型）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业本体的三层工程架构（参考模型）</title>
+<defs><marker id="m4.305O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.305N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.305G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业本体的三层工程架构（参考模型）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分层架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="108.0" width="792.0" height="120.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2.0" rx="6"/>
+<text x="64.0" y="140.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="start">L3 运行层 · Runtime Layer</text>
+<text x="64.0" y="164.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">面向 AI 与应用的查询、遍历、校验与执行服务</text>
+<rect x="64.0" y="180.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="154.0" y="202.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">Object Query Service</text>
+<rect x="254.0" y="180.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="344.0" y="202.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">Link Traversal Engine</text>
+<rect x="444.0" y="180.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="534.0" y="202.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">Action Engine + HITL</text>
+<rect x="634.0" y="180.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="724.0" y="202.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">Policy &amp; Audit Guard</text>
+<path d="M440.0 248.0 L440.0 231.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.305O)"/>
+<rect x="44.0" y="250.0" width="792.0" height="120.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="282.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="start">L2 实例层 · Instance Layer</text>
+<text x="64.0" y="306.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">将多源系统数据映射为真实业务对象与关系实例</text>
+<rect x="64.0" y="322.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="154.0" y="344.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">跨系统 ID 对齐（MDM）</text>
+<rect x="254.0" y="322.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="344.0" y="344.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">属性级权威来源（SoR）</text>
+<rect x="444.0" y="322.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="534.0" y="344.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">双时态关系实例化</text>
+<rect x="634.0" y="322.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.95" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="724.0" y="344.0" font-size="12.5" fill="#172B3A" font-weight="600" text-anchor="middle">对象状态与血缘追踪</text>
+<path d="M440.0 390.0 L440.0 373.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.305O)"/>
+<rect x="44.0" y="392.0" width="792.0" height="120.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="424.0" font-size="17.5" fill="#F5F4EF" font-weight="700" text-anchor="start">L1 定义层 · Definition Layer</text>
+<text x="64.0" y="448.0" font-size="13.5" fill="#D96C37" font-weight="500" text-anchor="start">形式化描述企业业务世界的 Schema 与规则契约</text>
+<rect x="64.0" y="464.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="154.0" y="486.0" font-size="12.5" fill="#F5F4EF" font-weight="600" text-anchor="middle">Object Type / Property</text>
+<rect x="254.0" y="464.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="344.0" y="486.0" font-size="12.5" fill="#F5F4EF" font-weight="600" text-anchor="middle">Link Type / Cardinality</text>
+<rect x="444.0" y="464.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="534.0" y="486.0" font-size="12.5" fill="#F5F4EF" font-weight="600" text-anchor="middle">FSM 状态机与约束</text>
+<rect x="634.0" y="464.0" width="180.0" height="34.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" rx="4"/>
+<text x="724.0" y="486.0" font-size="12.5" fill="#F5F4EF" font-weight="600" text-anchor="middle">Action Schema &amp; 风险分级</text>
+<rect x="858.0" y="108.0" width="178.0" height="190.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="947.0" y="166.6" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">底层混合存储</text>
+<text x="947.0" y="191.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">关系数据库（核心）</text>
+<text x="947.0" y="210.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">图引擎（按需）</text>
+<text x="947.0" y="228.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">向量索引（文档）</text>
+<text x="947.0" y="246.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">缓存与审计日志</text>
+<rect x="858.0" y="318.0" width="178.0" height="194.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="947.0" y="378.6" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">全层治理能力</text>
+<text x="947.0" y="403.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">版本与变更影响</text>
+<text x="947.0" y="422.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">租户与行级权限</text>
+<text x="947.0" y="440.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">数据血缘追溯</text>
+<text x="947.0" y="458.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">可观测性与监控</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">定义层管语义契约、实例层管数据映射、运行层管查询与受控执行，避免重造数据底座</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

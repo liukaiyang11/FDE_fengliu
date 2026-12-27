@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="企业本体与 AI 能力的持续治理闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业本体与 AI 能力的持续治理闭环</title>
+<defs><marker id="m4.613O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.613N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.613G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业本体与 AI 能力的持续治理闭环</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">持续治理飞轮</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="390.0" y="108.0" width="280.0" height="78.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="138.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">1. 运行监控与数据巡检</text>
+<text x="530.0" y="163.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">质量评分、时效 SLA、调用轨迹</text>
+<rect x="735.0" y="232.0" width="275.0" height="86.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="872.5" y="266.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">2. 异常捕获与 Bad Case</text>
+<text x="872.5" y="291.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">线上报错、人工修正、业务反馈</text>
+<rect x="390.0" y="368.0" width="280.0" height="78.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="398.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">3. 四维根因归因</text>
+<text x="530.0" y="423.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">数据 / 本体 / 工具 / 策略定位</text>
+<rect x="50.0" y="232.0" width="275.0" height="86.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="187.5" y="266.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">4. 受控变更与回归发布</text>
+<text x="187.5" y="291.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">语义版本升级 + 评测集全量回归</text>
+<path d="M670 147 Q872 147 872 230" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.613O)"/>
+<path d="M872 318 Q872 407 672 407" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.613N)"/>
+<path d="M390 407 Q188 407 188 320" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.613N)"/>
+<path d="M188 232 Q188 147 388 147" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.613O)"/>
+<circle cx="530.0" cy="275.0" r="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="2"/>
+<text x="530.0" y="263.6" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">持续治理</text>
+<text x="530.0" y="286.4" font-size="16" fill="#172B3A" font-weight="700" text-anchor="middle">防语义漂移</text>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">上线只是第一天；只有把线上监控、Bad Case 归因与回归评测连成闭环，系统才不会随业务变化腐化。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

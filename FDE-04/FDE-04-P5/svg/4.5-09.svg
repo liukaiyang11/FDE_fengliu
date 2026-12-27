@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="440" viewBox="0 0 1060 440" role="img" aria-label="企业专家经验向 Agent Skills 的转化过程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业专家经验向 Agent Skills 的转化过程</title>
+<defs><marker id="m4.509O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.509N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.509G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="440" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业专家经验向 Agent Skills 的转化过程</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">经验工程化</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="128.0" width="224.0" height="196.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="156.0" y="197.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">01 专家隐性经验</text>
+<text x="156.0" y="222.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">资深员工判断直觉</text>
+<text x="156.0" y="241.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">历史处理案例</text>
+<text x="156.0" y="260.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">零散 SOP 文档</text>
+<path d="M271.0 226.0 L290.0 226.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.509N)"/>
+<rect x="293.0" y="128.0" width="224.0" height="196.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="405.0" y="197.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">02 结构化业务拆解</text>
+<text x="405.0" y="222.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">明确适用场景</text>
+<text x="405.0" y="241.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">拆解诊断步骤</text>
+<text x="405.0" y="260.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">区分事实与假设</text>
+<path d="M520.0 226.0 L539.0 226.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.509O)"/>
+<rect x="542.0" y="128.0" width="224.0" height="196.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="654.0" y="197.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">03 Skill 资产封装</text>
+<text x="654.0" y="222.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">SKILL.md 主说明</text>
+<text x="654.0" y="241.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">制度 references</text>
+<text x="654.0" y="260.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">脚本与测试集</text>
+<path d="M769.0 226.0 L788.0 226.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.509O)"/>
+<rect x="791.0" y="128.0" width="224.0" height="196.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="903.0" y="197.7" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">04 Agent 按需复用</text>
+<text x="903.0" y="222.8" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">渐进式上下文加载</text>
+<text x="903.0" y="241.7" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">组合调用 MCP 工具</text>
+<text x="903.0" y="260.6" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">持续迭代与沉淀</text>
+<path d="M904 324 L904 358 L392 358 L392 328" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.509G)"/>
+<text x="648.0" y="350.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="middle">Bad Case 复盘与制度更新 → 反哺 Skill 版本升级</text>
+<path d="M40 380 L1020 380" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="416" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Skills 把散落在老师傅头脑与文档中的隐性经验，转化为结构化、可按需加载、可评测的企业资产。</text>
+<text x="1020" y="416" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

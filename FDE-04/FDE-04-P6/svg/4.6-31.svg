@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-label="enterprise-ontology-lab 开源项目版本演进路线" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>enterprise-ontology-lab 开源项目版本演进路线</title>
+<defs><marker id="m4.631O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.631N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.631G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–31</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">enterprise-ontology-lab 开源项目版本演进路线</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">版本演进路线图</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M60.0 265.0 L1040.0 265.0" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#m4.631N)"/>
+<circle cx="135.0" cy="265.0" r="11.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<path d="M135.0 254.0 L135.0 224.0" fill="none" stroke="#56616C" stroke-width="1.5" opacity="1"/>
+<rect x="41.0" y="114.0" width="188.0" height="110.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="135.0" y="151.3" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">v0.1 · 本体核心与注册</text>
+<text x="135.0" y="174.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">YAML 加载/校验</text>
+<text x="135.0" y="191.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Object/Link 原型</text>
+<circle cx="340.0" cy="265.0" r="11.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<path d="M340.0 276.0 L340.0 306.0" fill="none" stroke="#56616C" stroke-width="1.5" opacity="1"/>
+<rect x="246.0" y="308.0" width="188.0" height="110.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="340.0" y="345.3" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">v0.2 · 数据治理与指标</text>
+<text x="340.0" y="368.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Python 剖析清洗</text>
+<text x="340.0" y="385.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Semantic Layer</text>
+<circle cx="545.0" cy="265.0" r="11.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<path d="M545.0 254.0 L545.0 224.0" fill="none" stroke="#56616C" stroke-width="1.5" opacity="1"/>
+<rect x="451.0" y="114.0" width="188.0" height="110.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="545.0" y="151.3" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">v0.3 · 动作与 MCP/Harness</text>
+<text x="545.0" y="174.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">审批动作引擎</text>
+<text x="545.0" y="191.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">最小 Agent 闭环</text>
+<circle cx="750.0" cy="265.0" r="11.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<path d="M750.0 276.0 L750.0 306.0" fill="none" stroke="#56616C" stroke-width="1.5" opacity="1"/>
+<rect x="656.0" y="308.0" width="188.0" height="110.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="750.0" y="345.3" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">v0.4 · 可视化工作台</text>
+<text x="750.0" y="368.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">浏览对象、关系</text>
+<text x="750.0" y="385.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">指标与执行轨迹</text>
+<circle cx="955.0" cy="265.0" r="11.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<path d="M955.0 254.0 L955.0 224.0" fill="none" stroke="#56616C" stroke-width="1.5" opacity="1"/>
+<rect x="861.0" y="114.0" width="188.0" height="110.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="955.0" y="151.3" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">v0.5+ · 多行业模板与评测</text>
+<text x="955.0" y="174.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">3 行业包复用</text>
+<text x="955.0" y="191.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">自动化评测体系</text>
+<path d="M40 460 L1060 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">坚持小步快跑、每版可运行验证：从 v0.1 本体核心起步，逐步演进至多行业可复用平台。</text>
+<text x="1060" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

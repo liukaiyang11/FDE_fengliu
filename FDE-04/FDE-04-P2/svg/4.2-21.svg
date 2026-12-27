@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580" role="img" aria-label="业务状态标准化与生命周期建模" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务状态标准化与生命周期建模</title>
+<defs><marker id="m4.221O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.221N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.221G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–21</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务状态标准化与生命周期建模</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">生命周期状态机</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="108.0" width="1020.0" height="96.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.4" rx="8"/>
+<text x="64.0" y="136.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">异构源系统原始状态编码（语义易冲突）</text>
+<rect x="64.0" y="150.0" width="232.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="180.0" y="174.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">CRM：已成交 (签约)</text>
+<rect x="310.0" y="150.0" width="232.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="426.0" y="174.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">ERP：已完成 (已交付)</text>
+<rect x="556.0" y="150.0" width="232.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="672.0" y="174.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">营销2.0：正常用电 / 欠费停电</text>
+<rect x="802.0" y="150.0" width="232.0" height="40.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="918.0" y="174.6" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">财务：未核销 / 部分核销 / 已结清</text>
+<path d="M550.0 206.0 L550.0 248.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.221O)"/>
+<text x="566.0" y="233.0" font-size="13.5" fill="#D96C37" font-weight="650" text-anchor="start">按业务生命周期语义映射（保留细粒度状态）</text>
+<rect x="40.0" y="256.0" width="176.0" height="108.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="128.0" y="301.1" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">已签约</text>
+<text x="128.0" y="327.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">CONTRACTED</text>
+<path d="M218.0 310.0 L247.0 310.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.221N)"/>
+<rect x="251.0" y="256.0" width="176.0" height="108.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="339.0" y="301.1" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">履约 / 供能中</text>
+<text x="339.0" y="327.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">ACTIVE</text>
+<path d="M429.0 310.0 L458.0 310.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.221N)"/>
+<rect x="462.0" y="256.0" width="176.0" height="108.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="550.0" y="301.1" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">已出账</text>
+<text x="550.0" y="327.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">BILLED</text>
+<path d="M640.0 310.0 L669.0 310.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.221N)"/>
+<rect x="673.0" y="256.0" width="176.0" height="108.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="761.0" y="301.1" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">部分核销</text>
+<text x="761.0" y="327.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">PARTIAL_PAID</text>
+<path d="M851.0 310.0 L880.0 310.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.221N)"/>
+<rect x="884.0" y="256.0" width="176.0" height="108.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="972.0" y="301.1" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">已结清</text>
+<text x="972.0" y="327.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">SETTLED</text>
+<rect x="340.0" y="412.0" width="420.0" height="76.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="550.0" y="441.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">异常 / 逾期状态（OVERDUE / SUSPENDED）</text>
+<text x="550.0" y="465.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">作为 Ontology Action 前置守卫：例如仅允许对已核实逾期账单触发催缴</text>
+<path d="M550 364 L550 408" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.221O)"/>
+<path d="M716.0 364.0 L716.0 408.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.221O)"/>
+<path d="M40 520 L1060 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">不同系统同名状态未必同义：必须映射到统一业务生命周期，为后续 Ontology Action 提供前置条件。</text>
+<text x="1060" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

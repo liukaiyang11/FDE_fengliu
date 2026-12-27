@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="企业 AI 业务理解能力的分层架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 AI 业务理解能力的分层架构</title>
+<defs><marker id="m4.401O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.401N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.401G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-01</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 AI 业务理解能力的分层架构</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">概念示意 · 四层演进</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="50.0" y="100.0" width="900.0" height="92.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="72.0" y="126.0" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="start">L4  企业业务智能应用层</text>
+<rect x="72.0" y="138.0" width="203.5" height="40.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" stroke-opacity="0.5" rx="4"/>
+<text x="173.8" y="163.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="middle">复杂经营归因诊断</text>
+<rect x="289.5" y="138.0" width="203.5" height="40.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" stroke-opacity="0.5" rx="4"/>
+<text x="391.2" y="163.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="middle">电力异常核查助手</text>
+<rect x="507.0" y="138.0" width="203.5" height="40.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" stroke-opacity="0.5" rx="4"/>
+<text x="608.8" y="163.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="middle">统一业务问答 Copilot</text>
+<rect x="724.5" y="138.0" width="203.5" height="40.0" fill="#F5F4EF" fill-opacity="0.14" stroke="#F5F4EF" stroke-width="1" stroke-opacity="0.5" rx="4"/>
+<text x="826.2" y="163.0" font-size="14" fill="#F5F4EF" font-weight="600" text-anchor="middle">受控工单决策建议</text>
+<rect x="50.0" y="206.0" width="900.0" height="110.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="6"/>
+<text x="72.0" y="233.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">L3  企业统一业务语义基础设施（本部分核心）</text>
+<rect x="72.0" y="246.0" width="273.3" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="208.7" y="265.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">企业知识资产 &amp; RAG</text>
+<text x="208.7" y="289.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">第 11 章 · 非结构化知识与经验</text>
+<rect x="363.3" y="246.0" width="273.3" height="56.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="500.0" y="265.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Ontology 业务本体 &amp; KG</text>
+<text x="500.0" y="289.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">第 11/13 章 · 对象、关系与多跳</text>
+<rect x="654.7" y="246.0" width="273.3" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="791.3" y="265.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">Semantic Layer 指标语义层</text>
+<text x="791.3" y="289.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">第 12 章 · 统一口径与可计算指标</text>
+<rect x="50.0" y="330.0" width="900.0" height="84.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<text x="72.0" y="355.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">L2  数据治理与主数据底座（前序基础）</text>
+<rect x="72.0" y="366.0" width="274.7" height="36.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="209.3" y="388.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">数据质量清洗与标准化</text>
+<rect x="362.7" y="366.0" width="274.7" height="36.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="500.0" y="388.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">主数据管理 (MDM)</text>
+<rect x="653.3" y="366.0" width="274.7" height="36.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="790.7" y="388.8" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">跨系统实体识别与对齐</text>
+<rect x="50.0" y="428.0" width="900.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.3" rx="6" stroke-dasharray="5 3"/>
+<text x="72.0" y="451.0" font-size="14.5" fill="#56616C" font-weight="700" text-anchor="start">L1  企业原始数据与文档资产</text>
+<text x="173.8" y="474.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">▪ 制度文档 / SOP</text>
+<text x="391.2" y="474.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">▪ ERP / CRM / 营销业务库</text>
+<text x="608.8" y="474.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">▪ 数仓 / 湖仓</text>
+<text x="826.2" y="474.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">▪ 日志与历史工单</text>
+<path d="M500.0 428.0 L500.0 414.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.401O)"/>
+<path d="M500.0 330.0 L500.0 316.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.401O)"/>
+<path d="M500.0 206.0 L500.0 192.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.401O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">语义基础设施让大模型跨越单纯问答，真正理解企业知识、指标与业务关系</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

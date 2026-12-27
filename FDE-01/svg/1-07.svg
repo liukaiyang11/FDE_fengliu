@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="510" viewBox="0 0 1020 510" role="img" aria-label="AI 产品经理与 FDE 的能力交集与职责边界" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI 产品经理与 FDE 的能力交集与职责边界</title>
+<defs><marker id="m107O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m107N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m107G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="510" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">AI 产品经理与 FDE 的能力交集与职责边界</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">角色对比</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="118.0" width="300.0" height="294.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="46.0" y="118.0" width="300.0" height="50.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="150.0" font-size="18.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">AI 产品经理（PM）</text>
+<rect x="74.0" y="190.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="214.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">产品规划</text>
+<rect x="74.0" y="240.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="264.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">需求优先级</text>
+<rect x="74.0" y="290.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="314.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">用户体验</text>
+<rect x="74.0" y="340.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="364.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">产品生命周期</text>
+<rect x="360.0" y="106.0" width="300.0" height="318.0" fill="#D96C37" fill-opacity="0.11" stroke="#D96C37" stroke-width="2.2" rx="8"/>
+<rect x="360.0" y="106.0" width="300.0" height="54.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="510.0" y="140.0" font-size="19" fill="#F5F4EF" font-weight="700" text-anchor="middle">共同核心能力交集</text>
+<rect x="388.0" y="184.0" width="244.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="510.0" y="210.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">业务理解</text>
+<rect x="388.0" y="238.0" width="244.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="510.0" y="264.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">价值定义</text>
+<rect x="388.0" y="292.0" width="244.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="510.0" y="318.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">方案设计</text>
+<rect x="388.0" y="346.0" width="244.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="510.0" y="372.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">效果验证</text>
+<rect x="674.0" y="118.0" width="300.0" height="294.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="674.0" y="118.0" width="300.0" height="50.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="824.0" y="150.0" font-size="18.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE（前线部署工程师）</text>
+<rect x="702.0" y="190.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="824.0" y="214.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">系统集成</text>
+<rect x="702.0" y="240.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="824.0" y="264.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">工程开发</text>
+<rect x="702.0" y="290.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="824.0" y="314.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">生产部署</text>
+<rect x="702.0" y="340.0" width="244.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="824.0" y="364.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">现场排障</text>
+<path d="M40 450 L980 450" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="486" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">两者在业务理解、价值定义与效果验证上高度交集，但主责重心分别偏向产品规划与工程交付。</text>
+<text x="980" y="486" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

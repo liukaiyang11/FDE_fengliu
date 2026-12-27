@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="企业智能问数能力的演进模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业智能问数能力的演进模型</title>
+<defs><marker id="m4.421O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.421N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.421G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-21</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业智能问数能力的演进模型</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Text-to-SQL → Text-to-Metric → 业务诊断</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="340.0" width="212.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="152.0" y="366.5" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">Stage 1</text>
+<text x="152.0" y="386.9" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">固定查询模板</text>
+<text x="152.0" y="411.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">预定义 SQL / API</text>
+<text x="152.0" y="428.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">极高稳定性</text>
+<text x="152.0" y="446.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">灵活性最低</text>
+<path d="M260.0 370.0 L278.0 325.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.421O)"/>
+<rect x="280.0" y="275.0" width="212.0" height="191.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="386.0" y="334.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">Stage 2</text>
+<text x="386.0" y="354.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">自由 Text-to-SQL</text>
+<text x="386.0" y="378.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">LLM 直接写 SQL</text>
+<text x="386.0" y="396.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">易产生口径冲突</text>
+<text x="386.0" y="413.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">易触发 Fanout 膨胀</text>
+<path d="M494.0 305.0 L512.0 255.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.421O)"/>
+<rect x="514.0" y="205.0" width="212.0" height="261.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="620.0" y="299.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">Stage 3</text>
+<text x="620.0" y="319.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">Text-to-Metric</text>
+<text x="620.0" y="343.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">调用指标语义层</text>
+<text x="620.0" y="361.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">口径统一可复用</text>
+<text x="620.0" y="378.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">自动防膨胀与鉴权</text>
+<path d="M728.0 235.0 L746.0 180.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.421O)"/>
+<rect x="748.0" y="130.0" width="212.0" height="336.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="854.0" y="261.5" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Stage 4</text>
+<text x="854.0" y="281.9" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">融合本体与诊断</text>
+<text x="854.0" y="306.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">指标 + 图谱 + RAG</text>
+<text x="854.0" y="323.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">多工具并行归因</text>
+<text x="854.0" y="341.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">输出带证据决策建议</text>
+<text x="50.0" y="118.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="start">业务理解深度与可靠性 ↗</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">核心经营指标优先走 Text-to-Metric 保障口径一致，长尾探索再辅以受控 SQL 生成</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

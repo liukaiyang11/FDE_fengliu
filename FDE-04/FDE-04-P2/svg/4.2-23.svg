@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580" role="img" aria-label="企业跨系统实体对齐的完整处理流程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业跨系统实体对齐的完整处理流程</title>
+<defs><marker id="m4.223O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.223N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.223G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–23</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业跨系统实体对齐的完整处理流程</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">多阶段对齐</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="170.0" width="155.0" height="128.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="117.5" y="216.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">1. 清洗归一化</text>
+<text x="117.5" y="240.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">全半角/空格</text>
+<text x="117.5" y="258.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">后缀规范化</text>
+<path d="M197.0 234.0 L221.0 234.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.223N)"/>
+<rect x="225.0" y="170.0" width="165.0" height="128.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="307.5" y="216.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">2. Blocking 分块</text>
+<text x="307.5" y="240.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">地区/前缀/向量</text>
+<text x="307.5" y="258.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">缩减万倍计算量</text>
+<path d="M392.0 234.0 L416.0 234.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.223N)"/>
+<rect x="420.0" y="170.0" width="175.0" height="128.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="507.5" y="216.4" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">3. 确定性匹配</text>
+<text x="507.5" y="240.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">统一社会信用代码</text>
+<text x="507.5" y="258.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">硬标识优先判定</text>
+<path d="M597.0 234.0 L621.0 234.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.223N)"/>
+<rect x="625.0" y="170.0" width="175.0" height="128.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="712.5" y="216.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">4. 模糊与概率分</text>
+<text x="712.5" y="240.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">编辑距离 / Jaro</text>
+<text x="712.5" y="258.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Fellegi-Sunter</text>
+<rect x="856.0" y="114.0" width="204.0" height="78.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="144.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">高置信：自动合并</text>
+<text x="958.0" y="167.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">标识一致且无冲突</text>
+<path d="M800 234 L828 234 L828 153 L852 153" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.223N)"/>
+<rect x="856.0" y="216.0" width="204.0" height="78.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="246.1" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">不确定：人工审核</text>
+<text x="958.0" y="269.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">缺硬标识或得分居中</text>
+<path d="M800 234 L828 234 L828 255 L852 255" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.223O)"/>
+<rect x="856.0" y="318.0" width="204.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="958.0" y="348.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">冲突：拒绝合并</text>
+<text x="958.0" y="371.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">已核验标识不同</text>
+<path d="M800 234 L828 234 L828 357 L852 357" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.223N)"/>
+<rect x="40.0" y="424.0" width="1020.0" height="56.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.2" rx="6"/>
+<text x="550.0" y="457.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="middle">聚类后置检查：防范传递合并风险（A≈B 且 B≈C 不等于 A=C），全局核验身份冲突并保留可逆拆分日志</text>
+<path d="M40 520 L1060 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">硬性业务标识优先于相似度评分：对高风险企业实体，宁可交人工审核也不盲目自动合并。</text>
+<text x="1060" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

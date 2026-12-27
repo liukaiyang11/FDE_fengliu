@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-label="企业本体运行层中的 Action Engine 参考架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业本体运行层中的 Action Engine 参考架构</title>
+<defs><marker id="m4.322O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.322N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.322G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="590" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业本体运行层中的 Action Engine 参考架构</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">执行引擎</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="232.0" width="138.0" height="120.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="113.0" y="265.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">调用入口</text>
+<text x="113.0" y="289.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">AI Agent</text>
+<text x="113.0" y="306.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">MCP Client</text>
+<text x="113.0" y="324.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">业务工作流</text>
+<path d="M182.0 292.0 L218.0 292.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.322O)"/>
+<rect x="222.0" y="106.0" width="616.0" height="396.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.8" rx="8"/>
+<rect x="240.0" y="94.0" width="224.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="352.0" y="111.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Ontology Action Engine</text>
+<rect x="246.0" y="136.0" width="174.0" height="84.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="333.0" y="169.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">1. Action Registry</text>
+<text x="333.0" y="192.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">动作定义与版本管理</text>
+<path d="M420.0 178.0 L444.0 178.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.322N)"/>
+<rect x="448.0" y="136.0" width="174.0" height="84.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="535.0" y="169.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">2. Policy Engine</text>
+<text x="535.0" y="192.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">身份·权限·风险分级</text>
+<path d="M622.0 178.0 L646.0 178.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.322N)"/>
+<rect x="650.0" y="136.0" width="168.0" height="84.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="734.0" y="169.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">3. Validator</text>
+<text x="734.0" y="192.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">状态机与前置条件</text>
+<path d="M734.0 220.0 L734.0 252.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.322O)"/>
+<rect x="556.0" y="256.0" width="262.0" height="84.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="687.0" y="289.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">4. Approval / HITL Hub</text>
+<text x="687.0" y="312.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">高风险动作挂起 · 人工审批 · 重校验</text>
+<path d="M556.0 298.0 L520.0 298.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.322O)"/>
+<rect x="246.0" y="256.0" width="270.0" height="84.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="381.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">5. Execution Manager</text>
+<text x="381.0" y="312.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">幂等键 · 并发锁 · 重试 · 异常补偿</text>
+<rect x="246.0" y="384.0" width="572.0" height="92.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="532.0" y="420.8" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">6. Audit &amp; Observability Store（全链路审计与回放）</text>
+<text x="532.0" y="444.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">记录请求参数 · 可信用户上下文 · 校验证据 · 审批意见 · 执行前后对象快照</text>
+<path d="M381.0 340.0 L381.0 380.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.322G)"/>
+<path d="M687.0 340.0 L687.0 380.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.322G)"/>
+<path d="M838.0 298.0 L876.0 298.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.322O)"/>
+<rect x="880.0" y="126.0" width="156.0" height="350.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="154.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="middle">System Adapters</text>
+<rect x="894.0" y="172.0" width="128.0" height="44.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="198.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">电力营销系统</text>
+<rect x="894.0" y="230.0" width="128.0" height="44.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="256.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">工单调度系统</text>
+<rect x="894.0" y="288.0" width="128.0" height="44.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="314.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">ERP / 财务</text>
+<rect x="894.0" y="346.0" width="128.0" height="44.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="372.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">CRM / OA</text>
+<rect x="894.0" y="404.0" width="128.0" height="44.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="958.0" y="430.4" font-size="13" fill="#172B3A" font-weight="650" text-anchor="middle">消息通知</text>
+<path d="M40 530 L1040 530" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="566" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">将权限、业务校验、审批、幂等与多系统适配沉淀为确定性引擎，不把可靠性交给模型</text>
+<text x="1040" y="566" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

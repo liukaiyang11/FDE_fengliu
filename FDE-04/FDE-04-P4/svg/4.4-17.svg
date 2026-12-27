@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="从企业原始数据到 AI 回答的指标血缘链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从企业原始数据到 AI 回答的指标血缘链路</title>
+<defs><marker id="m4.417O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.417N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.417G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从企业原始数据到 AI 回答的指标血缘链路</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Data Lineage · 端到端可追溯</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="128.0" width="166.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="125.0" y="169.3" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">01 源系统表</text>
+<text x="125.0" y="193.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">CRM/营销/计费库</text>
+<text x="125.0" y="210.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">同步时间 T-1</text>
+<path d="M208.0 187.0 L227.0 187.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.417N)"/>
+<rect x="229.0" y="128.0" width="166.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="312.0" y="169.3" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">02 数仓加工</text>
+<text x="312.0" y="193.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">ETL 清洗去重</text>
+<text x="312.0" y="210.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">排除测试账号</text>
+<path d="M395.0 187.0 L414.0 187.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.417N)"/>
+<rect x="416.0" y="128.0" width="166.0" height="118.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="499.0" y="169.3" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">03 指标契约</text>
+<text x="499.0" y="193.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Metric v2.1 口径</text>
+<text x="499.0" y="210.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">30天成熟同期群</text>
+<path d="M582.0 187.0 L601.0 187.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.417O)"/>
+<rect x="603.0" y="128.0" width="166.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="686.0" y="169.3" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">04 SQL 执行</text>
+<text x="686.0" y="193.2" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">参数化查询快照</text>
+<text x="686.0" y="210.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">行级权限过滤</text>
+<path d="M769.0 187.0 L788.0 187.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.417O)"/>
+<rect x="790.0" y="128.0" width="166.0" height="118.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="873.0" y="169.3" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">05 AI 结论</text>
+<text x="873.0" y="193.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">8.40%（带证据ID）</text>
+<text x="873.0" y="210.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">支持管理层核验</text>
+<rect x="42.0" y="286.0" width="916.0" height="166.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="64.0" y="316.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">企业级四层血缘追踪矩阵（Audit &amp; Traceability）</text>
+<rect x="62.0" y="336.0" width="208.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="166.0" y="375.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">表级血缘</text>
+<text x="166.0" y="398.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">源表 → DWD → DWS 依赖关系</text>
+<rect x="284.0" y="336.0" width="208.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="388.0" y="375.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">字段级血缘</text>
+<text x="388.0" y="398.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">分子/分母字段的转换逻辑</text>
+<rect x="506.0" y="336.0" width="208.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="610.0" y="375.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">口径级血缘</text>
+<text x="610.0" y="398.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">指标版本号、过滤条件与责任人</text>
+<rect x="728.0" y="336.0" width="208.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="832.0" y="375.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">回答级血缘</text>
+<text x="832.0" y="398.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">AI 对话 ID → 工具调用 → 证据快照</text>
+<path d="M40 480 L960 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">每一个呈现给管理层的 AI 数字，都必须能一键回溯至口径版本、执行 SQL 与源表时点</text>
+<text x="960" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

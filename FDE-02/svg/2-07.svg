@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="FDE 在企业内部的利益相关者关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 在企业内部的利益相关者关系</title>
+<defs><marker id="a7D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a7172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a756616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="600" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–07</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">FDE 在企业内部的利益相关者关系</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">角色关系</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M195 172 L500 312" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="none"/>
+<rect x="55.0" y="124.0" width="280" height="96" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="195" y="164.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">最终使用者</text>
+<text x="195" y="197.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">反馈使用需求</text>
+<path d="M195 312 L500 312" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none"/>
+<rect x="55.0" y="264.0" width="280" height="96" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="5"/>
+<text x="195" y="304.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">内部推动者</text>
+<text x="195" y="337.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">协调组织资源</text>
+<path d="M195 452 L500 312" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="none"/>
+<rect x="55.0" y="404.0" width="280" height="96" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="195" y="444.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">经济决策者</text>
+<text x="195" y="477.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">批准项目预算</text>
+<path d="M805 172 L500 312" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="none"/>
+<rect x="665.0" y="124.0" width="280" height="96" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="805" y="164.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">技术决策者</text>
+<text x="805" y="197.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">审查技术方案</text>
+<path d="M805 312 L500 312" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="none"/>
+<rect x="665.0" y="264.0" width="280" height="96" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="805" y="304.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">采购执行者</text>
+<text x="805" y="337.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">推进采购与合同</text>
+<path d="M805 452 L500 312" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" stroke-dasharray="none"/>
+<rect x="665.0" y="404.0" width="280" height="96" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="805" y="444.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">验收负责人</text>
+<text x="805" y="477.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">确认交付结果</text>
+<circle cx="500" cy="312" r="106" fill="#F5F4EF" stroke="#172B3A" stroke-width="2" fill-opacity="1"/>
+<circle cx="500" cy="312" r="96" fill="#172B3A" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="500" y="307.30" font-size="38" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE</text>
+<text x="500" y="345.00" font-size="20" fill="#F5F4EF" font-weight="500" text-anchor="middle">调研与协同</text>
+<path d="M40 534 L960 534" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="572.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">连线表示沟通关系。六类角色可以由同一人兼任，也可以跨部门分工。</text>
+<text x="960" y="571.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

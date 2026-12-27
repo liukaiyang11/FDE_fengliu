@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="470" viewBox="0 0 1060 470" role="img" aria-label="AI 驱动的客户访谈与业务知识工程流水线" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI 驱动的客户访谈与业务知识工程流水线</title>
+<defs><marker id="m310O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m310N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m310G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="470" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–10</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">AI 驱动的客户访谈与业务知识工程流水线</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">证据工程</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M218.0 214.0 L238.0 214.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m310N)"/>
+<rect x="40.0" y="146.0" width="176.0" height="136.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="128.0" y="195.1" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">01 授权录音采集</text>
+<text x="128.0" y="220.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">明确用途与权限</text>
+<text x="128.0" y="239.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">现场 / 线上访谈</text>
+<path d="M419.0 214.0 L439.0 214.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m310N)"/>
+<rect x="241.0" y="146.0" width="176.0" height="136.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="329.0" y="195.1" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">02 语音转写校正</text>
+<text x="329.0" y="220.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">飞书妙记 / Whisper</text>
+<text x="329.0" y="239.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">私有化与术语校正</text>
+<path d="M620.0 214.0 L640.0 214.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m310O)"/>
+<rect x="442.0" y="146.0" width="176.0" height="136.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="530.0" y="195.1" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">03 结构化信息抽取</text>
+<text x="530.0" y="220.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">九类业务证据</text>
+<text x="530.0" y="239.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">标注发言人时间戳</text>
+<path d="M821.0 214.0 L841.0 214.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m310O)"/>
+<rect x="643.0" y="146.0" width="176.0" height="136.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="731.0" y="195.1" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">04 事实与假设分离</text>
+<text x="731.0" y="220.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">区分事实 / 观点</text>
+<text x="731.0" y="239.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">标记待核验状态</text>
+<rect x="844.0" y="146.0" width="176.0" height="136.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="932.0" y="195.1" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">05 可追溯证据库</text>
+<text x="932.0" y="220.3" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Evidence JSON</text>
+<text x="932.0" y="239.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">支撑流程/需求/SOW</text>
+<rect x="40.0" y="316.0" width="980.0" height="62.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.2" stroke-opacity="0.25" rx="5"/>
+<text x="60.0" y="342.0" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="start">合规与溯源机制：</text>
+<text x="192.0" y="342.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">敏感行业优先本地/私有化转写  ·  每条需求绑定 evidence_id 与原始时间戳  ·  未经数据验证的假设禁止直接写入方案</text>
+<text x="60.0" y="366.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="start">下游复用流向：</text>
+<text x="192.0" y="366.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">→ AS-IS 业务流程图    → 问题证据矩阵    → AI 产品需求卡片（PRD）    → SOW 工作说明书</text>
+<path d="M40 410 L1020 410" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="446" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">AI 最大的价值不是写会议纪要，而是将非结构化访谈转化为可追溯、可验证的业务证据库。</text>
+<text x="1020" y="446" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

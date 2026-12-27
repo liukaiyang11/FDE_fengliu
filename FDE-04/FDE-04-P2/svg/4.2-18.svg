@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="考虑周期性基线的用电量异常检测示意" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>考虑周期性基线的用电量异常检测示意</title>
+<defs><marker id="m4.218O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.218N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.218G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">考虑周期性基线的用电量异常检测示意</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">时序趋势图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M110.0 445.0 L1020.0 445.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.85"/>
+<text x="96.0" y="450.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">0 kWh</text>
+<path d="M110.0 367.5 L1020.0 367.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="372.5" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">200 kWh</text>
+<path d="M110.0 290.0 L1020.0 290.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="295.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">400 kWh</text>
+<path d="M110.0 212.5 L1020.0 212.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="217.5" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">600 kWh</text>
+<path d="M110.0 135.0 L1020.0 135.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="140.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">800 kWh</text>
+<rect x="650.8" y="135.0" width="169.8" height="310.0" fill="#172B3A" fill-opacity="0.05" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="735.6" y="157.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="middle">周末正常低谷区</text>
+<path d="M110.0 220.2 L223.8 212.5 L337.5 216.4 L451.2 208.6 L565.0 218.3 L678.8 332.6 L792.5 340.4 L906.2 214.4 L1020.0 210.6" fill="none" stroke="#56616C" stroke-width="2.4" opacity="1" stroke-dasharray="7 5"/>
+<path d="M110.0 222.2 L223.8 206.7 L337.5 344.2 L451.2 210.6 L565.0 216.4 L678.8 336.5 L792.5 338.4 L906.2 150.5 L1020.0 212.5" fill="none" stroke="#172B3A" stroke-width="3" opacity="1"/>
+<circle cx="110.0" cy="222.2" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="110.0" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">周一</text>
+<circle cx="223.8" cy="206.7" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="223.8" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">周二</text>
+<circle cx="337.5" cy="344.2" r="7.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="337.5" y="471.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="middle">周三</text>
+<circle cx="451.2" cy="210.6" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="451.2" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">周四</text>
+<circle cx="565.0" cy="216.4" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="565.0" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">周五</text>
+<circle cx="678.8" cy="336.5" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="678.8" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">周六</text>
+<circle cx="792.5" cy="338.4" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="792.5" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">周日</text>
+<circle cx="906.2" cy="150.5" r="7.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="906.2" y="471.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="middle">次周一</text>
+<circle cx="1020.0" cy="212.5" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="1020.0" y="471.0" font-size="14" fill="#172B3A" font-weight="550" text-anchor="middle">次周二</text>
+<rect x="259.5" y="362.2" width="156.0" height="46.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="337.5" y="379.4" font-size="12.5" fill="#D96C37" font-weight="650" text-anchor="middle">工作日骤降异常</text>
+<text x="337.5" y="397.1" font-size="12.5" fill="#D96C37" font-weight="650" text-anchor="middle">260 vs 基线 590</text>
+<rect x="690.2" y="132.5" width="196.0" height="44.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="788.2" y="157.5" font-size="12.5" fill="#D96C37" font-weight="650" text-anchor="middle">工作日突增异常 (760 kWh)</text>
+<path d="M886.2 152.5 L898.2 150.5" fill="none" stroke="#D96C37" stroke-width="1.5" opacity="1"/>
+<path d="M120.0 114.0 L156.0 114.0" fill="none" stroke="#172B3A" stroke-width="3" opacity="1"/>
+<text x="166.0" y="119.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="start">实际用电量</text>
+<path d="M270.0 114.0 L306.0 114.0" fill="none" stroke="#56616C" stroke-width="2.4" opacity="1" stroke-dasharray="6 4"/>
+<text x="316.0" y="119.0" font-size="14" fill="#56616C" font-weight="550" text-anchor="start">模拟正常周期基线（STL 趋势+季节性）</text>
+<circle cx="606.0" cy="114.0" r="6.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="620.0" y="119.0" font-size="14" fill="#D96C37" font-weight="650" text-anchor="start">偏离基线的候选异常点</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">周末负荷下降属于正常周期基线，而工作日同等幅度骤降或突增才是需要核查的业务异常。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

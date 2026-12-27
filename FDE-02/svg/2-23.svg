@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1040" viewBox="0 0 1000 1040" role="img" aria-label="企业商业与项目立项完整知识地图" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业商业与项目立项完整知识地图</title>
+<defs><marker id="a23D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a23172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a2356616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1040" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–23</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">企业商业与项目立项完整知识地图</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">全篇索引</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M219 166.0 L258 166.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="260.0" y="135.0" width="172" height="62" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="346" y="174.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">客户价值</text>
+<path d="M432 166.0 L467 166.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 138 L467 194" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 138 L498 138" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="138" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="144.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">01</text>
+<text x="559" y="145.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">企业购买动机</text>
+<text x="724" y="144.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">五类价值与教育外呼漏斗</text>
+<path d="M467 194 L498 194" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="194" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="200.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">02</text>
+<text x="559" y="201.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">商业关系</text>
+<text x="724" y="200.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">市场角色与合作模式</text>
+<path d="M219 317.0 L258 317.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="260.0" y="286.0" width="172" height="62" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="346" y="325.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">采购决策</text>
+<path d="M432 317.0 L467 317.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 261 L467 373" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 261 L498 261" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="261" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="267.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">03</text>
+<text x="559" y="268.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">预算来源</text>
+<text x="724" y="267.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">存量优化与新增价值</text>
+<path d="M467 317 L498 317" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="317" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="323.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">04</text>
+<text x="559" y="324.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">关键人物</text>
+<text x="724" y="323.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">使用、推动、决策与验收</text>
+<path d="M467 373 L498 373" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="373" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="379.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">05</text>
+<text x="559" y="380.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">采购与招投标</text>
+<text x="724" y="379.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">从商机到合同与履约</text>
+<path d="M219 496.0 L258 496.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="260.0" y="465.0" width="172" height="62" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="5"/>
+<text x="346" y="504.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">项目论证</text>
+<path d="M432 496.0 L467 496.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 440 L467 552" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 440 L498 440" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="440" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="446.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">06</text>
+<text x="559" y="447.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">成本结构</text>
+<text x="724" y="446.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">直接投入与能力复用</text>
+<path d="M467 496 L498 496" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="496" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="502.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">07</text>
+<text x="559" y="503.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">投资回报</text>
+<text x="724" y="502.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">收益兑现与回收周期</text>
+<path d="M467 552 L498 552" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="552" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="558.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">08</text>
+<text x="559" y="559.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">概念验证</text>
+<text x="724" y="558.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">验收标准与退出条件</text>
+<path d="M219 675.0 L258 675.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="260.0" y="644.0" width="172" height="62" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="346" y="683.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">经营取舍</text>
+<path d="M432 675.0 L467 675.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 619 L467 731" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 619 L498 619" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="619" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="625.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">09</text>
+<text x="559" y="626.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">项目报价</text>
+<text x="724" y="625.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">成本、市场与价值定价</text>
+<path d="M467 675 L498 675" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="675" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="681.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">10</text>
+<text x="559" y="682.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">风险与现金流</text>
+<text x="724" y="681.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">付款条件与利润敏感性</text>
+<path d="M467 731 L498 731" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="731" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="737.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">11</text>
+<text x="559" y="738.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">商机筛选</text>
+<text x="724" y="737.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">加权评分与一票否决</text>
+<path d="M219 854.0 L258 854.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="260.0" y="823.0" width="172" height="62" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="346" y="862.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">长期经营</text>
+<path d="M432 854.0 L467 854.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 798 L467 910" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M467 798 L498 798" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="798" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="804.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">12</text>
+<text x="559" y="805.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">一人公司</text>
+<text x="724" y="804.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">交付闭环与资产沉淀</text>
+<path d="M467 854 L498 854" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="854" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="860.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">13</text>
+<text x="559" y="861.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">立项工具箱</text>
+<text x="724" y="860.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">八份交付物与检查清单</text>
+<path d="M467 910 L498 910" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<circle cx="498" cy="910" r="4" fill="#D96C37" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="515" y="916.65" font-size="19" fill="#56616C" font-weight="600" text-anchor="start">14</text>
+<text x="559" y="917.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="start">能力延伸</text>
+<text x="724" y="916.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">从技术实现到经营判断</text>
+<path d="M219 166.0 L219 854.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M189 535 L219 535" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="38" y="474" width="151" height="122" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2" rx="5"/>
+<text x="113" y="520.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">企业商业</text>
+<text x="113" y="565.05" font-size="23" fill="#F5F4EF" font-weight="650" text-anchor="middle">与项目立项</text>
+<path d="M40 974 L960 974" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="1012.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">编号对应正文十四章。先理解客户，再评估项目，最后确定是否承接。</text>
+<text x="960" y="1011.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

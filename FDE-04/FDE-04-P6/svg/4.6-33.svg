@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-label="第四篇总览：从企业业务世界到企业智能化业务闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>第四篇总览：从企业业务世界到企业智能化业务闭环</title>
+<defs><marker id="m4.633O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.633N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.633G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–33</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">第四篇总览：从企业业务世界到企业智能化业务闭环</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">全篇总览架构</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="145.0" width="188.0" height="228.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="52.0" y="134.0" width="126.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="115.0" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">PART 01–02</text>
+<text x="136.0" y="231.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">数据与治理底座</text>
+<text x="136.0" y="256.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">多源系统盘点</text>
+<text x="136.0" y="275.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">质量诊断与主数据</text>
+<text x="136.0" y="293.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">跨系统实体对齐</text>
+<path d="M230.0 259.0 L249.0 259.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.633N)"/>
+<rect x="249.0" y="145.0" width="188.0" height="228.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="259.0" y="134.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="305.5" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">PART 03</text>
+<text x="343.0" y="231.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Ontology 本体核心</text>
+<text x="343.0" y="256.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Object / Property</text>
+<text x="343.0" y="275.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Link / Action</text>
+<text x="343.0" y="293.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Lifecycle / Policy</text>
+<path d="M437.0 259.0 L456.0 259.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.633N)"/>
+<rect x="456.0" y="145.0" width="188.0" height="228.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="466.0" y="134.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="512.5" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">PART 04</text>
+<text x="550.0" y="231.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">RAG × 语义层</text>
+<text x="550.0" y="256.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">本体关联知识检索</text>
+<text x="550.0" y="275.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">统一指标注册中心</text>
+<text x="550.0" y="293.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">多源业务证据</text>
+<path d="M644.0 259.0 L663.0 259.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.633O)"/>
+<rect x="663.0" y="145.0" width="188.0" height="228.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="673.0" y="134.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="719.5" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">PART 05</text>
+<text x="757.0" y="231.7" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">MCP × Skills × Harness</text>
+<text x="757.0" y="256.9" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">工具契约与能力包</text>
+<text x="757.0" y="275.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">专家排查流程沉淀</text>
+<text x="757.0" y="293.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">受控智能体运行环境</text>
+<path d="M851.0 259.0 L870.0 259.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.633O)"/>
+<rect x="870.0" y="145.0" width="188.0" height="228.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<rect x="880.0" y="134.0" width="93.0" height="22.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="926.5" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">PART 06</text>
+<text x="964.0" y="231.7" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">FDE 交付与平台</text>
+<text x="964.0" y="256.9" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">八阶段现场 SOP</text>
+<text x="964.0" y="275.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">轻量级开源本体平台</text>
+<text x="964.0" y="293.3" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">持续治理与 ROI 闭环</text>
+<path d="M955 373 L955 432 L136 432 L136 375" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" stroke-dasharray="6 4" marker-end="url(#m4.633O)"/>
+<rect x="355.0" y="414.0" width="390.0" height="34.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.4" rx="4"/>
+<text x="550.0" y="436.0" font-size="13.5" fill="#D96C37" font-weight="650" text-anchor="middle">真实业务反馈与 Bad Case 持续反哺数据治理与本体演进</text>
+<path d="M40 500 L1060 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">全篇六部分十八章构成完整链路：事实治理 → 显式本体 → 双轨证据 → 能力封装 → 受控运行 → 价值闭环。</text>
+<text x="1060" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

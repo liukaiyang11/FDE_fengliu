@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-label="FDE 企业数据资产发现与长期复用闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 企业数据资产发现与长期复用闭环</title>
+<defs><marker id="m4.113O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.113N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.113G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.1–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 企业数据资产发现与长期复用闭环</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">飞轮闭环</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M334 304 A186 186 0 1 0 706 304 A186 186 0 1 0 334 304" fill="none" stroke="#56616C" stroke-width="1.2" opacity="0.28" stroke-dasharray="5 5"/>
+<circle cx="520.0" cy="304.0" r="84.0" fill="#172B3A" fill-opacity="1" stroke="#D96C37" stroke-width="3"/>
+<text x="520.0" y="284.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE 复用飞轮</text>
+<text x="520.0" y="308.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">项目 → 资产</text>
+<text x="520.0" y="332.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">资产 → 复利</text>
+<rect x="396.0" y="88.0" width="248.0" height="76.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="117.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 · 现场业务调研</text>
+<text x="520.0" y="141.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">识别系统、流程与北极星目标</text>
+<rect x="676.0" y="202.0" width="248.0" height="76.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="800.0" y="231.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 · 标准化盘点</text>
+<text x="800.0" y="255.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">沉淀六张清单与属性级 SoR</text>
+<rect x="586.0" y="406.0" width="248.0" height="76.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="710.0" y="435.2" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 · 成熟度与工程建档</text>
+<text x="710.0" y="459.7" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">L1–L5 诊断 + 资产注册中心</text>
+<rect x="206.0" y="406.0" width="248.0" height="76.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="330.0" y="435.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">04 · 沉淀 FDE Skill</text>
+<text x="330.0" y="459.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">方法论 + 采集脚本 + 校验模板</text>
+<rect x="116.0" y="202.0" width="248.0" height="76.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="240.0" y="231.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">05 · 跨客户快速复用</text>
+<text x="240.0" y="255.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">下一家企业冷启动成本指数下降</text>
+<path d="M648 138 Q720 158 756 196" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.113O)"/>
+<path d="M808 282 Q806 352 770 402" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.113O)"/>
+<path d="M582 466 Q520 486 458 466" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.113O)"/>
+<path d="M272 402 Q236 352 234 282" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.113O)"/>
+<path d="M284 196 Q320 158 392 138" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.113O)"/>
+<path d="M40 520 L1000 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">FDE 的长期壁垒不是交付完一个项目，而是每次现场交付都反哺可复用的 Skill、模板与脚本</text>
+<text x="1000" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="比率指标聚合：算术平均 vs 汇总重算" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>比率指标聚合：算术平均 vs 汇总重算</title>
+<defs><marker id="m4.415O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.415N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.415G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-15</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">比率指标聚合：算术平均 vs 汇总重算</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Non-additive 陷阱 · 校区转化率示例</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="108.0" width="494.0" height="356.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.4" rx="6"/>
+<text x="68.0" y="138.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="start">各校区转化率与线索基数（样本量差异悬殊）</text>
+<text x="70.0" y="202.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">A 校区</text>
+<text x="70.0" y="224.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">20 / 100</text>
+<rect x="164.0" y="186.0" width="204.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="378.0" y="209.0" font-size="13" fill="#172B3A" font-weight="650" text-anchor="start">20%  (小基数 · 高转化)</text>
+<text x="70.0" y="288.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">B 校区</text>
+<text x="70.0" y="310.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">30 / 300</text>
+<rect x="164.0" y="272.0" width="102.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="276.0" y="295.0" font-size="13" fill="#172B3A" font-weight="650" text-anchor="start">10%  (中基数 · 中转化)</text>
+<text x="70.0" y="374.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">C 校区</text>
+<text x="70.0" y="396.0" font-size="13" fill="#56616C" font-weight="500" text-anchor="start">30 / 600</text>
+<rect x="164.0" y="358.0" width="51.0" height="34.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="225.0" y="381.0" font-size="13" fill="#172B3A" font-weight="650" text-anchor="start">5%  (大基数 · 低转化)</text>
+<rect x="574.0" y="108.0" width="380.0" height="164.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="584.0" y="97.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="614.0" y="112.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">错误聚合</text>
+<text x="764.0" y="160.4" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">错误做法：直接对转化率求算术平均</text>
+<text x="764.0" y="184.2" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">(20% + 10% + 5%) ÷ 3</text>
+<text x="764.0" y="203.8" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">11.67%</text>
+<text x="764.0" y="223.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">忽略了 C 校区 600 人的权重占比，严重高估</text>
+<rect x="574.0" y="298.0" width="380.0" height="166.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="584.0" y="287.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="625.0" y="302.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">企业整体口径</text>
+<text x="764.0" y="351.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">正确做法：汇总分子与分母后重新计算</text>
+<text x="764.0" y="375.2" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">(20 + 30 + 30) ÷ (100 + 300 + 600) = 80 ÷ 1,000</text>
+<text x="764.0" y="394.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">8.00%</text>
+<text x="764.0" y="414.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">语义层保留基础原子度量，按需动态重算</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">比率类指标属于不可加型指标，企业整体转化率必须汇总分子与分母后再相除</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

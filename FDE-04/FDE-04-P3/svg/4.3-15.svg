@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="双时态建模：Valid Time 与 Transaction Time" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>双时态建模：Valid Time 与 Transaction Time</title>
+<defs><marker id="m4.315O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.315N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.315G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–15</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">双时态建模：Valid Time 与 Transaction Time</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双时态</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="112.0" width="992.0" height="138.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="64.0" y="142.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">1. 业务有效时间（Valid Time）— 真实业务世界何时生效</text>
+<path d="M90.0 194.0 L980.0 194.0" fill="none" stroke="#D96C37" stroke-width="2.8" opacity="1" marker-end="url(#m4.315O)"/>
+<rect x="120.0" y="162.0" width="320.0" height="30.0" fill="#172B3A" fill-opacity="0.14" stroke="#172B3A" stroke-width="1" rx="4"/>
+<text x="280.0" y="182.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="middle">M001 实际运行（1月1日 – 6月30日）</text>
+<rect x="448.0" y="162.0" width="480.0" height="30.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="688.0" y="182.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">M002 实际运行（7月1日现场更换起生效）</text>
+<text x="448.0" y="224.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">7月1日（实际换表日）</text>
+<text x="560.0" y="224.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="start">7月2日问「真实设备」→ 答 M002</text>
+<rect x="44.0" y="276.0" width="992.0" height="138.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.6" rx="6"/>
+<text x="64.0" y="306.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">2. 系统记录时间（Transaction Time）— 系统何时入库知晓</text>
+<path d="M90.0 358.0 L980.0 358.0" fill="none" stroke="#172B3A" stroke-width="2.8" opacity="1" marker-end="url(#m4.315N)"/>
+<rect x="120.0" y="326.0" width="530.0" height="30.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="385.0" y="346.0" font-size="13" fill="#F5F4EF" font-weight="600" text-anchor="middle">系统账面记录仍为 M001（截至 7月4日未补录）</text>
+<rect x="658.0" y="326.0" width="270.0" height="30.0" fill="#D96C37" fill-opacity="0.2" stroke="#D96C37" stroke-width="1.4" rx="4"/>
+<text x="793.0" y="346.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">7月5日录入 M002</text>
+<text x="658.0" y="388.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">7月5日（系统录入日）</text>
+<text x="120.0" y="388.0" font-size="13" fill="#56616C" font-weight="600" text-anchor="start">7月2日审计问「当时系统知道的是哪台」→ 答 M001</text>
+<path d="M546.0 148.0 L546.0 414.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" stroke-dasharray="5 4"/>
+<rect x="496.0" y="426.0" width="100.0" height="26.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="546.0" y="444.0" font-size="12.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">7月2日切片</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">业务有效时间回答「真实世界发生了什么」，系统记录时间回答「当时系统知道什么」</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="520" viewBox="0 0 1060 520" role="img" aria-label="业务能力实现方式与 MCP 接入方式的双维度决策" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务能力实现方式与 MCP 接入方式的双维度决策</title>
+<defs><marker id="m4.514O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.514N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.514G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–14</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务能力实现方式与 MCP 接入方式的双维度决策</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双维决策树</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="100.0" width="620.0" height="344.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="352.0" y="130.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">维度一：业务能力如何实现？（按确定性与经验复杂度）</text>
+<polygon points="170.0,166.0 266.0,210.0 170.0,254.0 74.0,210.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8"/>
+<text x="170.0" y="206.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否强确定性</text>
+<text x="170.0" y="222.5" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">且固定输入输出?</text>
+<path d="M266.0 210.0 L340.0 174.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.514N)"/>
+<text x="294.0" y="182.0" font-size="12.5" fill="#172B3A" font-weight="700" text-anchor="start">是</text>
+<rect x="344.0" y="146.0" width="296.0" height="54.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="492.0" y="164.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">确定性业务服务 / 指标 API</text>
+<text x="492.0" y="186.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">如：查询欠费金额、计算转化率</text>
+<path d="M170.0 254.0 L170.0 296.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.514O)"/>
+<text x="184.0" y="280.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="start">否</text>
+<polygon points="170.0,300.0 266.0,344.0 170.0,388.0 74.0,344.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.8"/>
+<text x="170.0" y="340.2" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">涉及审批或</text>
+<text x="170.0" y="356.5" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">不可逆状态变更?</text>
+<path d="M266.0 344.0 L340.0 306.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.514O)"/>
+<text x="294.0" y="316.0" font-size="12.5" fill="#D96C37" font-weight="700" text-anchor="start">是</text>
+<rect x="344.0" y="276.0" width="296.0" height="56.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="492.0" y="295.2" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Workflow 强流程（+ 可选 Skill 分析）</text>
+<text x="492.0" y="317.0" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">如：审批退款、批量创建营销任务</text>
+<path d="M266.0 356.0 L340.0 392.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.514N)"/>
+<text x="294.0" y="386.0" font-size="12.5" fill="#172B3A" font-weight="700" text-anchor="start">否</text>
+<rect x="344.0" y="362.0" width="296.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="492.0" y="381.2" font-size="13.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent Skill（沉淀专家诊断方法）</text>
+<text x="492.0" y="403.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">如：分析长期欠费原因、转化率诊断</text>
+<rect x="684.0" y="100.0" width="334.0" height="344.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<text x="851.0" y="130.0" font-size="15.5" fill="#D96C37" font-weight="700" text-anchor="middle">维度二：是否用 MCP 暴露？</text>
+<rect x="706.0" y="152.0" width="290.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="851.0" y="171.2" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">满足以下任一条件 → 推荐 MCP</text>
+<text x="851.0" y="193.6" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">跨多宿主/多 Agent 复用</text>
+<text x="851.0" y="211.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">需统一契约、权限与注册治理</text>
+<path d="M851.0 226.0 L851.0 256.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.514O)"/>
+<rect x="706.0" y="260.0" width="290.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="851.0" y="279.2" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">单系统内部简单脚本 → 可直连</text>
+<text x="851.0" y="301.6" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">避免为一次性调用过度抽象</text>
+<text x="851.0" y="319.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">保持底层服务清晰可演进</text>
+<rect x="706.0" y="352.0" width="290.0" height="72.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<text x="851.0" y="378.8" font-size="13" fill="#F5F4EF" font-weight="650" text-anchor="middle">黄金组合范式</text>
+<text x="851.0" y="397.2" font-size="13" fill="#F5F4EF" font-weight="650" text-anchor="middle">MCP 管接入 · Skill 管方法 · Workflow 管风控</text>
+<path d="M40 460 L1020 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">MCP 与 Skills 并非互斥二选一：维度一决定“如何实现能力”，维度二决定“是否用 MCP 标准暴露”。</text>
+<text x="1020" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

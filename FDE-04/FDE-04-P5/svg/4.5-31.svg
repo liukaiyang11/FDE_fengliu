@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="欠费风险诊断模拟业务看板" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>欠费风险诊断模拟业务看板</title>
+<defs><marker id="m4.531O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.531N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.531G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–31</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">欠费风险诊断模拟业务看板</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">教学模拟看板</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="100.0" width="976.0" height="48.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<text x="64.0" y="130.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="start">CUSTOMER C001  |  用电账户 A001  |  工商业客户</text>
+<text x="996.0" y="130.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="end">TASK-001 · 教学模拟</text>
+<rect x="42.0" y="166.0" width="182.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="133.0" y="205.6" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">当前欠费金额</text>
+<text x="133.0" y="228.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">¥8,000</text>
+<text x="133.0" y="254.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">证据 E-001</text>
+<rect x="240.0" y="166.0" width="182.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="331.0" y="205.6" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">最长逾期时间</text>
+<text x="331.0" y="228.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">45 天</text>
+<text x="331.0" y="254.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">超 30 天阈值</text>
+<rect x="438.0" y="166.0" width="182.0" height="118.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="529.0" y="205.6" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">账单争议状态</text>
+<text x="529.0" y="228.0" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">未解决</text>
+<text x="529.0" y="254.5" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">涉争议 ¥6,000 (75%)</text>
+<rect x="636.0" y="166.0" width="182.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="727.0" y="205.6" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">历史六期缴费</text>
+<text x="727.0" y="228.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">4 / 6</text>
+<text x="727.0" y="254.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">按时缴费记录 E-003</text>
+<rect x="834.0" y="166.0" width="182.0" height="118.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="925.0" y="205.6" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">重复催缴任务</text>
+<text x="925.0" y="228.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">0</text>
+<text x="925.0" y="254.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">无进行中任务</text>
+<rect x="42.0" y="304.0" width="620.0" height="112.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="64.0" y="334.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">本体关联发现与策略研判</text>
+<text x="64.0" y="362.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="start">• Bill 对象关联未决 Dispute（争议金额占比 75%），暂不宜归类为恶意拖欠</text>
+<text x="64.0" y="388.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">• Policy Engine 命中规则：存在重大未解决账单争议时，禁止发起普通催缴</text>
+<rect x="684.0" y="304.0" width="334.0" height="112.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="851.0" y="341.1" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">动作执行判定</text>
+<text x="851.0" y="366.3" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">普通催缴任务：未执行（已拦截）</text>
+<text x="851.0" y="385.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">推荐后续流程：账单争议核查</text>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">普通 Agent 只看欠费 ¥8,000 与逾期 45 天易误催缴；本体 Harness 发现 ¥6,000 未决争议并拦截。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

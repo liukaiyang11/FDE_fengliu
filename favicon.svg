@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-label="风柳骑士 · FDE 工作台">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#172B3A"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" stroke="#F5F4EF" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Master geometric mark (scaled slightly to anchor top-left of workbench frame) -->
+  <g transform="translate(10, 10) scale(0.92)">
+    <path fill="#F5F4EF" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/>
+    <path fill="#D96C37" d="M17 28H32L24 38Z"/>
+  </g>
+  <!-- Workbench geometric module corner mark (bottom-right) -->
+  <path d="M44 52H50C51.1 52 52 51.1 52 50V44" stroke="#D96C37" stroke-width="2.5" stroke-linecap="square"/>
+  <rect x="44" y="44" width="4" height="4" fill="#F5F4EF" fill-opacity="0.85"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="562" viewBox="0 0 1000 562" role="img" aria-label="从一次项目交付中沉淀四类长期资产" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从一次项目交付中沉淀四类长期资产</title>
+<defs><marker id="a20D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a20172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a2056616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="562" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–20</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">从一次项目交付中沉淀四类长期资产</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">资产树</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<rect x="292.0" y="114.0" width="416" height="82" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="500" y="147.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">一次项目交付</text>
+<text x="500" y="180.65" font-size="19" fill="#F5F4EF" font-weight="500" text-anchor="middle">识别可沉淀的经验与能力</text>
+<path d="M500 200 L500 231" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a20D96C37)"/>
+<rect x="170.0" y="235.0" width="660" height="66" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="5"/>
+<text x="500" y="275.70" font-size="22" fill="#172B3A" font-weight="650" text-anchor="middle">核实授权、合同约定、知识产权与保密边界</text>
+<path d="M500 302V345M155 345H845" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M155 345 L155 381" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a20D96C37)"/>
+<rect x="48.0" y="385.0" width="214" height="94" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="155" y="424.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">行业知识</text>
+<text x="155" y="457.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">业务流程与痛点</text>
+<path d="M385 345 L385 381" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a20D96C37)"/>
+<rect x="278.0" y="385.0" width="214" height="94" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="385" y="424.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">技术组件</text>
+<text x="385" y="457.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">检索与工具调用</text>
+<path d="M615 345 L615 381" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a20D96C37)"/>
+<rect x="508.0" y="385.0" width="214" height="94" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="615" y="424.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">交付方法</text>
+<text x="615" y="457.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">标准流程与评测</text>
+<path d="M845 345 L845 381" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a20D96C37)"/>
+<rect x="738.0" y="385.0" width="214" height="94" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="845" y="424.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">行业解决方案</text>
+<text x="845" y="457.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">通用方案与模板</text>
+<path d="M40 496 L960 496" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="534.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">四类资产据正文归纳。只沉淀获准复用的通用能力与脱敏经验。</text>
+<text x="960" y="533.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="企业业务认知的四张地图" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业业务认知的四张地图</title>
+<defs><marker id="m305O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m305N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m305G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业业务认知的四张地图</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">认知框架</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="48.0" y="114.0" width="434.0" height="166.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="48.0" y="114.0" width="58.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="143.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="middle">01</text>
+<text x="122.0" y="145.0" font-size="21" fill="#172B3A" font-weight="700" text-anchor="start">商业地图</text>
+<text x="226.0" y="144.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">回答企业如何盈利与增长</text>
+<path d="M66.0 172.0 L464.0 172.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="74.0" cy="204.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="88.0" y="209.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">客户是谁、收入从哪里来、成本花在哪里</text>
+<circle cx="74.0" cy="240.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="88.0" y="245.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">决定 AI 应作用于收入端还是成本端</text>
+<rect x="518.0" y="114.0" width="434.0" height="166.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="518.0" y="114.0" width="58.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="547.0" y="143.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="middle">02</text>
+<text x="592.0" y="145.0" font-size="21" fill="#172B3A" font-weight="700" text-anchor="start">组织地图</text>
+<text x="696.0" y="144.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">回答权力、责任与决策机制</text>
+<path d="M536.0 172.0 L934.0 172.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="544.0" cy="204.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="209.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">谁决策、谁执行、谁负责结果、谁承担风险</text>
+<circle cx="544.0" cy="240.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="245.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">识别项目发起人 Sponsor 与业务负责人 Owner</text>
+<rect x="48.0" y="306.0" width="434.0" height="166.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="48.0" y="306.0" width="58.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="77.0" y="335.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="middle">03</text>
+<text x="122.0" y="337.0" font-size="21" fill="#172B3A" font-weight="700" text-anchor="start">业务地图</text>
+<text x="226.0" y="336.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">回答端到端价值链如何流转</text>
+<path d="M66.0 364.0 L464.0 364.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="74.0" cy="396.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="88.0" y="401.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">业务如何流转、部门如何协同、价值如何产生</text>
+<circle cx="74.0" cy="432.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="88.0" y="437.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">从全局视角定位局部 AI 需求的上下游约束</text>
+<rect x="518.0" y="306.0" width="434.0" height="166.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="518.0" y="306.0" width="58.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="547.0" y="335.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="middle">04</text>
+<text x="592.0" y="337.0" font-size="21" fill="#172B3A" font-weight="700" text-anchor="start">系统地图</text>
+<text x="696.0" y="336.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">回答数据、接口与工程可行性</text>
+<path d="M536.0 364.0 L934.0 364.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="544.0" cy="396.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="401.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">系统如何连接、数据在哪里、接口是否开放</text>
+<circle cx="544.0" cy="432.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="437.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">明确数据归属、更新频率、权限与测试环境</text>
+<circle cx="500.0" cy="293.0" r="34.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="4"/>
+<text x="500.0" y="287.5" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">企业</text>
+<text x="500.0" y="306.5" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">画像</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">进入具体企业后，通过商业、组织、业务与系统四张地图建立完整且可落地的企业画像。</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

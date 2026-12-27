@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="600" viewBox="0 0 1040 600" role="img" aria-label="从商业目标到工程验收的需求分解模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从商业目标到工程验收的需求分解模型</title>
+<defs><marker id="m317O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m317N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m317G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="600" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从商业目标到工程验收的需求分解模型</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">需求分层</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="76.0" y="104.0" width="64.0" height="58.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="108.0" y="140.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">L1</text>
+<rect x="146.0" y="104.0" width="710.0" height="58.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="168.0" y="131.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">商业目标</text>
+<text x="168.0" y="152.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">提升净贡献利润 / 降低获客与人力成本</text>
+<text x="838.0" y="139.0" font-size="13" fill="#D96C37" font-weight="600" text-anchor="end">对应文档：BRD / 商业立项</text>
+<path d="M108.0 162.0 L108.0 174.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1"/>
+<rect x="76.0" y="174.0" width="64.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="108.0" y="210.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">L2</text>
+<rect x="146.0" y="174.0" width="710.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="168.0" y="201.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">业务需求</text>
+<text x="168.0" y="222.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">缩短线索首次响应时间，提升有效试听到课人数</text>
+<text x="838.0" y="209.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="end">对应文档：业务诊断报告</text>
+<path d="M108.0 232.0 L108.0 244.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1"/>
+<rect x="76.0" y="244.0" width="64.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="108.0" y="280.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">L3</text>
+<rect x="146.0" y="244.0" width="710.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="168.0" y="271.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">用户与场景需求</text>
+<text x="168.0" y="292.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">合规新增线索的自动初筛、邀约与高意向转接</text>
+<text x="838.0" y="279.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="end">对应文档：TO-BE 流程图</text>
+<path d="M108.0 302.0 L108.0 314.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1"/>
+<rect x="76.0" y="314.0" width="64.0" height="58.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="108.0" y="350.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">L4</text>
+<rect x="146.0" y="314.0" width="710.0" height="58.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="168.0" y="341.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">功能与 AI 行为需求</text>
+<text x="168.0" y="362.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">意向分类、拒答边界、转人工条件与结构化输出</text>
+<text x="838.0" y="349.0" font-size="13" fill="#D96C37" font-weight="600" text-anchor="end">对应文档：AI PRD 需求卡片</text>
+<path d="M108.0 372.0 L108.0 384.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1"/>
+<rect x="76.0" y="384.0" width="64.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="108.0" y="420.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">L5</text>
+<rect x="146.0" y="384.0" width="710.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="168.0" y="411.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">系统与数据需求</text>
+<text x="168.0" y="432.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">CRM 读写接口、余位查询、权限脱敏与测试环境</text>
+<text x="838.0" y="419.0" font-size="13" fill="#172B3A" font-weight="600" text-anchor="end">对应文档：TRD / 接口文档</text>
+<path d="M108.0 442.0 L108.0 454.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1"/>
+<rect x="76.0" y="454.0" width="64.0" height="58.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="108.0" y="490.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">L6</text>
+<rect x="146.0" y="454.0" width="710.0" height="58.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="168.0" y="481.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="start">评测与验收标准</text>
+<text x="168.0" y="502.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">高意向召回率 ≥90%、宏平均 F1 ≥85%、试点对照</text>
+<text x="838.0" y="489.0" font-size="13" fill="#D96C37" font-weight="600" text-anchor="end">对应文档：评测集 / SOW</text>
+<rect x="890.0" y="104.0" width="114.0" height="412.0" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<path d="M910.0 128.0 L910.0 492.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m317O)"/>
+<path d="M984.0 492.0 L984.0 128.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m317N)"/>
+<text x="947.0" y="275.5" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">双向</text>
+<text x="947.0" y="298.5" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">需求</text>
+<text x="947.0" y="321.5" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">追踪</text>
+<text x="947.0" y="344.5" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">链路</text>
+<path d="M40 540 L1000 540" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="576" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">六个层级间须建立双向追踪关系；任何无法回溯到业务目标的功能都应审慎评估是否纳入范围。</text>
+<text x="1000" y="576" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

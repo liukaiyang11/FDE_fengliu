@@ -1,0 +1,165 @@
+{
+  "site": {
+    "name": "风柳骑士 (Fengliu) · FDE 企业级 AI 交付实战",
+    "brand": "风柳骑士",
+    "brand_en": "Fengliu · Knowledge Visualization",
+    "author": "风柳骑士 (Fengliu)",
+    "series_kicker": "FDE Engineering Series · 01 — 08",
+    "headline": "FDE 企业级 AI 交付实战",
+    "description": "从大模型产业链与商业立项，到现场业务诊断、企业数据治理与 Ontology 本体工程，直至 Agent 生产级运行与规模化交付——一套面向前线部署工程师（Forward Deployed Engineer）的开源知识可视化专著。",
+    "language": "zh-CN",
+    "default_site_url": "https://liukaiyang11.github.io/FDE_fengliu/"
+  },
+  "volumes": [
+    {
+      "id": "FDE-01",
+      "num": "01",
+      "short": "为什么需要 FDE",
+      "title": "为什么 AI 时代需要 FDE？从大模型产业链到企业交付",
+      "summary": "拆解产业价值链、企业落地鸿沟、FDE 能力模型，以及从单兵工程师到一人 AI 交付公司的演进路径。",
+      "type": "essay",
+      "status": "published",
+      "entry": "FDE-01/FDE-01.html",
+      "md": "FDE-01/FDE-01.md",
+      "svg_count": 16,
+      "tool_count": 1
+    },
+    {
+      "id": "FDE-02",
+      "num": "02",
+      "short": "商业与项目立项",
+      "title": "企业商业与项目立项：一个 AI 项目到底值不值得做？",
+      "summary": "穿透技术可行性、企业采购与招投标逻辑、真实成本结构，建立项目利润与立项评估决策框架。",
+      "type": "essay",
+      "status": "published",
+      "entry": "FDE-02/FDE-02.html",
+      "md": "FDE-02/FDE-02.md",
+      "svg_count": 25,
+      "tool_count": 4
+    },
+    {
+      "id": "FDE-03",
+      "num": "03",
+      "short": "业务诊断与需求",
+      "title": "业务诊断与需求分析：从客户现场到可执行方案",
+      "summary": "行业调研、客户深度访谈工具链、真实业务流程建模与北极星指标设计，形成可验收的项目蓝图。",
+      "type": "essay",
+      "status": "published",
+      "entry": "FDE-03/FDE-03.html",
+      "md": "FDE-03/FDE-03.md",
+      "svg_count": 32,
+      "tool_count": 4
+    },
+    {
+      "id": "FDE-04",
+      "num": "04",
+      "short": "数据治理与本体工程",
+      "title": "从企业数字化到 AI 原生化：数据治理与 Ontology 本体工程实战",
+      "summary": "以电力营销 2.0、销售供应链与教育获客转化为主线，完整构建可被 AI 理解、推理和受控执行的企业业务世界。",
+      "type": "monograph",
+      "badge": "六册专刊",
+      "status": "published",
+      "entry": "FDE-04/index.html",
+      "svg_count": 174,
+      "tool_count": 44,
+      "chapter_count": 18,
+      "parts": [
+        {
+          "code": "04.1",
+          "part_label": "PART 01",
+          "title": "企业数字化系统与数据资产诊断",
+          "chapters": "第 1–3 章",
+          "svg_count": 14,
+          "entry": "FDE-04/FDE-04-P1/FDE-04-P1.html",
+          "md": "FDE-04/FDE-04-P1/FDE-04-P1.md"
+        },
+        {
+          "code": "04.2",
+          "part_label": "PART 02",
+          "title": "企业数据接入与数据治理工程",
+          "chapters": "第 4–6 章",
+          "svg_count": 32,
+          "entry": "FDE-04/FDE-04-P2/FDE-04-P2.html",
+          "md": "FDE-04/FDE-04-P2/FDE-04-P2.md"
+        },
+        {
+          "code": "04.3",
+          "part_label": "PART 03",
+          "title": "Ontology 企业业务本体建模",
+          "chapters": "第 7–10 章",
+          "svg_count": 28,
+          "entry": "FDE-04/FDE-04-P3/FDE-04-P3.html",
+          "md": "FDE-04/FDE-04-P3/FDE-04-P3.md"
+        },
+        {
+          "code": "04.4",
+          "part_label": "PART 04",
+          "title": "RAG、知识图谱与智能问数融合",
+          "chapters": "第 11–13 章",
+          "svg_count": 32,
+          "entry": "FDE-04/FDE-04-P4/FDE-04-P4.html",
+          "md": "FDE-04/FDE-04-P4/FDE-04-P4.md"
+        },
+        {
+          "code": "04.5",
+          "part_label": "PART 05",
+          "title": "MCP、Skills 与 Agent Harness",
+          "chapters": "第 14–16 章",
+          "svg_count": 34,
+          "entry": "FDE-04/FDE-04-P5/FDE-04-P5.html",
+          "md": "FDE-04/FDE-04-P5/FDE-04-P5.md"
+        },
+        {
+          "code": "04.6",
+          "part_label": "PART 06",
+          "title": "FDE 现场交付 SOP 与轻量本体平台",
+          "chapters": "第 17–18 章",
+          "svg_count": 34,
+          "entry": "FDE-04/FDE-04-P6/FDE-04-P6.html",
+          "md": "FDE-04/FDE-04-P6/FDE-04-P6.md"
+        }
+      ],
+      "lab": {
+        "name": "enterprise-ontology-lab",
+        "desc": "第四篇配套开源实战工程（TypeScript 契约 + 资产目录 + 轻量本体服务）",
+        "url": ""
+      }
+    },
+    {
+      "id": "FDE-05",
+      "num": "05",
+      "short": "Agent 工程与多智能体",
+      "title": "企业级 Agent 工程与多智能体协同实战",
+      "summary": "规划篇目：复杂任务编排、长程状态管理、人机协同审批流与异构系统集成。",
+      "type": "essay",
+      "status": "upcoming"
+    },
+    {
+      "id": "FDE-06",
+      "num": "06",
+      "short": "生产评测与安全护栏",
+      "title": "生产级评测、可观测性与安全护栏体系",
+      "summary": "规划篇目：Golden Dataset 评测、全链路 Trace 追踪、权限隔离与合规审计。",
+      "type": "essay",
+      "status": "upcoming"
+    },
+    {
+      "id": "FDE-07",
+      "num": "07",
+      "short": "交付治理与规模推广",
+      "title": "现场交付治理、客户成功与组织规模化",
+      "summary": "规划篇目：从 POC 到生产上线、业务采纳度量、交付资产复用与跨客户复制。",
+      "type": "essay",
+      "status": "upcoming"
+    },
+    {
+      "id": "FDE-08",
+      "num": "08",
+      "short": "交付资产与商业复利",
+      "title": "从单次项目到可复用 AI 交付方法论与商业复利",
+      "summary": "规划篇目：FDE 能力沉淀、行业 Skills 资产库与轻量化 AI 交付团队演进。",
+      "type": "essay",
+      "status": "upcoming"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="665" viewBox="0 0 1000 665" role="img" aria-label="相同合同利润，不同付款条件产生的现金流差异" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>相同合同利润，不同付款条件产生的现金流差异</title>
+<defs><marker id="a17D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a17172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a1756616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="665" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–17</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">相同合同利润，不同付款条件产生的现金流差异</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">模拟现金流</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M204 134 L249 134" fill="none" stroke="#172B3A" stroke-width="4" opacity="1" stroke-dasharray="none"/>
+<text x="264" y="141.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">方案 A：40 / 40 / 20</text>
+<path d="M539 134 L584 134" fill="none" stroke="#D96C37" stroke-width="4" opacity="1" stroke-dasharray="9 5"/>
+<text x="599" y="141.35" font-size="21" fill="#172B3A" font-weight="500" text-anchor="start">方案 B：10 / 60 / 30</text>
+<text x="47" y="140.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="start">万元</text>
+<path d="M100 201 L944 201" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="none"/>
+<text x="80" y="207.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="end">12</text>
+<path d="M100 273 L944 273" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="none"/>
+<text x="80" y="279.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="end">6</text>
+<path d="M100 345 L944 345" fill="none" stroke="#56616C" stroke-width="1.8" opacity="0.7" stroke-dasharray="none"/>
+<text x="80" y="351.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="end">0</text>
+<path d="M100 417 L944 417" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="none"/>
+<text x="80" y="423.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="end">-6</text>
+<path d="M100 489 L944 489" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="none"/>
+<text x="80" y="495.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="end">-12</text>
+<text x="125" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">签约</text>
+<text x="257" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">第 1 月</text>
+<text x="389" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">第 2 月</text>
+<text x="521" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">第 3 月</text>
+<text x="653" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">第 4 月</text>
+<text x="785" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">第 5 月</text>
+<text x="917" y="541.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">第 6 月</text>
+<path d="M125 201 L257 285 L389 225 L521 237 L653 237 L785 237 L917 237" fill="none" stroke="#172B3A" stroke-width="4" opacity="1" stroke-dasharray="none"/>
+<circle cx="125" cy="201" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="125" y="183.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">12</text>
+<circle cx="257" cy="285" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="257" y="267.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">5</text>
+<circle cx="389" cy="225" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="389" y="207.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">10</text>
+<circle cx="521" cy="237" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="521" y="219.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">9</text>
+<circle cx="653" cy="237" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="653" y="219.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">9</text>
+<circle cx="785" cy="237" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="785" y="219.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">9</text>
+<circle cx="917" cy="237" r="7" fill="#F5F4EF" stroke="#172B3A" stroke-width="4" fill-opacity="1"/>
+<text x="917" y="219.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">9</text>
+<path d="M125 309 L257 393 L389 477 L521 345 L653 345 L785 345 L917 237" fill="none" stroke="#D96C37" stroke-width="4" opacity="1" stroke-dasharray="10 6"/>
+<rect x="119" y="303" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="125" y="342.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">3</text>
+<rect x="251" y="387" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="257" y="426.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">-4</text>
+<rect x="383" y="471" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="389" y="510.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">-11</text>
+<rect x="515" y="339" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="521" y="378.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">0</text>
+<rect x="647" y="339" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="653" y="378.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">0</text>
+<rect x="779" y="339" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="785" y="378.35" font-size="21" fill="#172B3A" font-weight="650" text-anchor="middle">0</text>
+<rect x="911" y="231" width="12" height="12" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="500" y="580.35" font-size="21" fill="#172B3A" font-weight="600" text-anchor="middle">最大月末资金缺口　　方案 A　0 元　　　方案 B　110,000 元</text>
+<path d="M40 599 L960 599" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="637.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">示例假设  /  第 2 月阶段交付，第 3 月验收，第 6 月收尾款。月末按收支净额计算。</text>
+<text x="960" y="636.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

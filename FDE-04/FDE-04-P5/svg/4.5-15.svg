@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" role="img" aria-label="企业 Skills 资产目录与业务领域分类" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 Skills 资产目录与业务领域分类</title>
+<defs><marker id="m4.515O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.515N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.515G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–15</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 Skills 资产目录与业务领域分类</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技能注册中心</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="280.0" y="98.0" width="500.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="117.4" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Enterprise Skill Registry（企业技能注册中心）</text>
+<text x="530.0" y="143.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">统一目录 · 权限边界 · 版本管理 · 能力依赖声明</text>
+<path d="M135.0 154.0 L135.0 184.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" marker-end="url(#m4.515G)"/>
+<rect x="44.0" y="188.0" width="182.0" height="152.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="135.0" y="237.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">营销与客户域</text>
+<text x="135.0" y="261.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">客户欠费诊断</text>
+<text x="135.0" y="278.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">大客户流失预警</text>
+<text x="135.0" y="296.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">营销活动复盘</text>
+<path d="M333.0 154.0 L333.0 184.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" marker-end="url(#m4.515G)"/>
+<rect x="242.0" y="188.0" width="182.0" height="152.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="333.0" y="237.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">财务与风控域</text>
+<text x="333.0" y="261.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">账单异常核查</text>
+<text x="333.0" y="278.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">退款合规预审</text>
+<text x="333.0" y="296.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">应收账龄分析</text>
+<path d="M531.0 154.0 L531.0 184.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" marker-end="url(#m4.515G)"/>
+<rect x="440.0" y="188.0" width="182.0" height="152.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="531.0" y="237.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">运营与供应链</text>
+<text x="531.0" y="261.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">履约异常排查</text>
+<text x="531.0" y="278.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">库存周转诊断</text>
+<text x="531.0" y="296.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">工单质检归因</text>
+<path d="M729.0 154.0 L729.0 184.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" marker-end="url(#m4.515G)"/>
+<rect x="638.0" y="188.0" width="182.0" height="152.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="729.0" y="237.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">数据与研发域</text>
+<text x="729.0" y="261.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">指标口径核对</text>
+<text x="729.0" y="278.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">SQL 性能诊断</text>
+<text x="729.0" y="296.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">变更影响评估</text>
+<path d="M927.0 154.0 L927.0 184.0" fill="none" stroke="#56616C" stroke-width="1.6" opacity="1" marker-end="url(#m4.515G)"/>
+<rect x="836.0" y="188.0" width="182.0" height="152.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="927.0" y="237.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">合规与法务域</text>
+<text x="927.0" y="261.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">合同条款比对</text>
+<text x="927.0" y="278.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">制度变更影响</text>
+<text x="927.0" y="296.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">审计证据归档</text>
+<rect x="44.0" y="362.0" width="972.0" height="56.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<text x="530.0" y="384.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="middle">每个 Skill 在注册中心必须声明的标准化元数据</text>
+<text x="530.0" y="405.0" font-size="12.5" fill="#56616C" font-weight="600" text-anchor="middle">skill_id  |  version  |  domain  |  owner  |  required_objects  |  required_tools  |  allowed_roles  |  eval_score</text>
+<path d="M40 430 L1020 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">当企业拥有数十上百个 Skills 时，必须按业务域分类并建立带版本、权限与依赖元数据的注册中心。</text>
+<text x="1020" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

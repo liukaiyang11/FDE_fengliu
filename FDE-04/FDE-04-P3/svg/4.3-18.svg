@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="企业业务动作（Action）的十项核心契约" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业业务动作（Action）的十项核心契约</title>
+<defs><marker id="m4.318O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.318N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.318G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业业务动作（Action）的十项核心契约</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">契约全景</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="108.0" width="316.0" height="392.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<rect x="44.0" y="108.0" width="316.0" height="46.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="202.0" y="137.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">一、如何被调用（接口契约）</text>
+<rect x="58.0" y="168.0" width="288.0" height="72.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="202.0" y="195.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 动作标识与语义</text>
+<text x="202.0" y="218.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">名称、版本、业务目标</text>
+<rect x="58.0" y="252.0" width="288.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="202.0" y="279.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 目标业务对象</text>
+<text x="202.0" y="302.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">绑定的 Object 类型与实例</text>
+<rect x="58.0" y="336.0" width="288.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="202.0" y="363.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 输入参数契约</text>
+<text x="202.0" y="386.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">JSON Schema 类型与约束</text>
+<rect x="58.0" y="420.0" width="288.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="202.0" y="447.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">04 输出结果契约</text>
+<text x="202.0" y="470.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">结构化返回值与错误码</text>
+<rect x="382.0" y="108.0" width="316.0" height="392.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="8"/>
+<rect x="382.0" y="108.0" width="316.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="540.0" y="137.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">二、能否被执行（治理门禁）</text>
+<rect x="396.0" y="168.0" width="288.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="207.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 权限策略</text>
+<text x="540.0" y="230.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">RBAC + ABAC 可信授权</text>
+<rect x="396.0" y="280.0" width="288.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="319.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">06 业务前置条件</text>
+<text x="540.0" y="342.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">对象状态机与唯一性校验</text>
+<rect x="396.0" y="392.0" width="288.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="431.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">07 风险与 HITL 审批</text>
+<text x="540.0" y="454.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">L1–L4 风险分级与人工确认</text>
+<rect x="720.0" y="108.0" width="316.0" height="392.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.8" rx="8"/>
+<rect x="720.0" y="108.0" width="316.0" height="46.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="878.0" y="137.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">三、如何可靠落库（工程保障）</text>
+<rect x="734.0" y="168.0" width="288.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="878.0" y="207.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">08 执行与编排策略</text>
+<text x="878.0" y="230.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">同步/异步、补偿与事务边界</text>
+<rect x="734.0" y="280.0" width="288.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="878.0" y="319.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">09 幂等性保障</text>
+<text x="878.0" y="342.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">Idempotency Key 防重试重复</text>
+<rect x="734.0" y="392.0" width="288.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="878.0" y="431.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">10 全链路审计</text>
+<text x="878.0" y="454.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">操作人、证据、前后快照追溯</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">完整的企业 Action 不是裸 API，而是集接口契约、治理规则与可靠执行于一体的工程单元</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

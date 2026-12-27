@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="622" viewBox="0 0 1000 622" role="img" aria-label="企业购买 AI 的五类核心价值" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业购买 AI 的五类核心价值</title>
+<defs><marker id="a2D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a2172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a256616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="622" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–02</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">企业购买 AI 的五类核心价值</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">价值模型</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M500 325 L500.0 162.0" fill="none" stroke="#56616C" stroke-width="2" opacity="0.6" stroke-dasharray="none"/>
+<rect x="388.0" y="116.5" width="224" height="91" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="500.0" y="154.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">降本</text>
+<text x="500.0" y="187.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">单次服务成本</text>
+<path d="M500 325 L818.6039329588764 274.6302299168836" fill="none" stroke="#56616C" stroke-width="2" opacity="0.6" stroke-dasharray="none"/>
+<rect x="706.6039329588764" y="229.1302299168836" width="224" height="91" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="818.6039329588764" y="267.03" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">增收</text>
+<text x="818.6039329588764" y="300.28" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">成交率与利润</text>
+<path d="M500 325 L696.9080595179785 456.86977008311646" fill="none" stroke="#56616C" stroke-width="2" opacity="0.6" stroke-dasharray="none"/>
+<rect x="584.9080595179785" y="411.36977008311646" width="224" height="91" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="696.9080595179785" y="449.27" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">增效</text>
+<text x="696.9080595179785" y="482.52" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">任务处理时长</text>
+<path d="M500 325 L303.0919404820215 456.86977008311646" fill="none" stroke="#56616C" stroke-width="2" opacity="0.6" stroke-dasharray="none"/>
+<rect x="191.09194048202153" y="411.36977008311646" width="224" height="91" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="303.0919404820215" y="449.27" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">风控</text>
+<text x="303.0919404820215" y="482.52" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">错误率与风险损失</text>
+<path d="M500 325 L181.3960670411235 274.6302299168836" fill="none" stroke="#56616C" stroke-width="2" opacity="0.6" stroke-dasharray="none"/>
+<rect x="69.3960670411235" y="229.1302299168836" width="224" height="91" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="181.3960670411235" y="267.03" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">战略建设</text>
+<text x="181.3960670411235" y="300.28" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">能力复用</text>
+<circle cx="500" cy="325" r="108" fill="#F5F4EF" stroke="#D96C37" stroke-width="2" fill-opacity="1"/>
+<circle cx="500" cy="325" r="98" fill="#172B3A" stroke="none" stroke-width="2" fill-opacity="1"/>
+<text x="500" y="318.50" font-size="30" fill="#F5F4EF" font-weight="650" text-anchor="middle">经营结果</text>
+<text x="500" y="358.00" font-size="20" fill="#F5F4EF" font-weight="500" text-anchor="middle">主要价值锚点</text>
+<path d="M40 556 L960 556" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="594.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">一个项目可以创造多种价值。立项时先明确最重要的经营指标。</text>
+<text x="960" y="593.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-label="同一家企业，为什么会出现四种转化率？" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>同一家企业，为什么会出现四种转化率？</title>
+<defs><marker id="m4.410O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.410N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.410G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-10</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">同一家企业，为什么会出现四种转化率？</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">教学模拟 · 指标口径冲突</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="168.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="130.0" y="131.5" font-size="19" fill="#172B3A" font-weight="650" text-anchor="middle">1,500 人</text>
+<text x="130.0" y="160.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">全部线索</text>
+<path d="M216.0 140.0 L229.0 140.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.410G)"/>
+<rect x="231.0" y="104.0" width="168.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="315.0" y="131.5" font-size="19" fill="#172B3A" font-weight="650" text-anchor="middle">1,000 人</text>
+<text x="315.0" y="160.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">有效线索</text>
+<path d="M401.0 140.0 L414.0 140.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.410G)"/>
+<rect x="416.0" y="104.0" width="168.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="500.0" y="131.5" font-size="19" fill="#172B3A" font-weight="650" text-anchor="middle">210 人</text>
+<text x="500.0" y="160.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">实际到课</text>
+<path d="M586.0 140.0 L599.0 140.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.410G)"/>
+<rect x="601.0" y="104.0" width="168.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="685.0" y="131.5" font-size="19" fill="#172B3A" font-weight="650" text-anchor="middle">84 人</text>
+<text x="685.0" y="160.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">正式报名</text>
+<path d="M771.0 140.0 L784.0 140.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.410G)"/>
+<rect x="786.0" y="104.0" width="168.0" height="72.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="870.0" y="131.5" font-size="19" fill="#172B3A" font-weight="650" text-anchor="middle">72 人</text>
+<text x="870.0" y="160.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">净成交口径</text>
+<text x="500.0" y="206.0" font-size="14.5" fill="#56616C" font-weight="600" text-anchor="middle">同一批去重线索，四个部门各自计算“招生转化率”：</text>
+<rect x="46.0" y="228.0" width="212.0" height="262.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.8" rx="6"/>
+<rect x="46.0" y="228.0" width="212.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="152.0" y="253.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">市场部门</text>
+<text x="152.0" y="296.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">市场获客转化率</text>
+<text x="152.0" y="356.0" font-size="36" fill="#172B3A" font-weight="700" text-anchor="middle">5.6%</text>
+<rect x="74.0" y="376.0" width="156.0" height="30.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="152.0" y="396.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="middle">84 ÷ 1,500</text>
+<text x="152.0" y="450.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">评估投放拉新整体效率</text>
+<rect x="278.0" y="228.0" width="212.0" height="262.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="278.0" y="228.0" width="212.0" height="38.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="384.0" y="253.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">销售部门</text>
+<text x="384.0" y="296.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">有效线索转化率</text>
+<text x="384.0" y="356.0" font-size="36" fill="#D96C37" font-weight="700" text-anchor="middle">8.4%</text>
+<rect x="306.0" y="376.0" width="156.0" height="30.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="384.0" y="396.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="middle">84 ÷ 1,000</text>
+<text x="384.0" y="450.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">评估销售团队跟进转化</text>
+<rect x="510.0" y="228.0" width="212.0" height="262.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.8" rx="6"/>
+<rect x="510.0" y="228.0" width="212.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="616.0" y="253.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">教务部门</text>
+<text x="616.0" y="296.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">教务到课报名率</text>
+<text x="616.0" y="356.0" font-size="36" fill="#172B3A" font-weight="700" text-anchor="middle">40.0%</text>
+<rect x="538.0" y="376.0" width="156.0" height="30.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="616.0" y="396.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="middle">84 ÷ 210</text>
+<text x="616.0" y="450.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">评估试听课体验与承接</text>
+<rect x="742.0" y="228.0" width="212.0" height="262.0" fill="#172B3A" fill-opacity="0.05" stroke="#172B3A" stroke-width="1.8" rx="6"/>
+<rect x="742.0" y="228.0" width="212.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="848.0" y="253.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">财务部门</text>
+<text x="848.0" y="296.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">财务净成交转化率</text>
+<text x="848.0" y="356.0" font-size="36" fill="#172B3A" font-weight="700" text-anchor="middle">7.2%</text>
+<rect x="770.0" y="376.0" width="156.0" height="30.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" rx="4"/>
+<text x="848.0" y="396.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="middle">72 ÷ 1,000</text>
+<text x="848.0" y="450.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">排除全额退款后的净收入</text>
+<path d="M40 520 L960 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">指标名称相似，但分子、分母和业务目的不同；SQL 正确不等于业务口径正确</text>
+<text x="960" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

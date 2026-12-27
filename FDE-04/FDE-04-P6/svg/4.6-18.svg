@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580" role="img" aria-label="enterprise-ontology-lab 完整逻辑参考架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>enterprise-ontology-lab 完整逻辑参考架构</title>
+<defs><marker id="m4.618O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.618N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.618G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">enterprise-ontology-lab 完整逻辑参考架构</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">总体技术架构</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="1008.0" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="550.0" y="142.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">交互与接入层：企业本体工作台（Workbench UI） ｜ CLI 工具 ｜ 外部 AI Client</text>
+<rect x="46.0" y="188.0" width="492.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="292.0" y="216.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent Harness（最小运行环境）</text>
+<text x="292.0" y="240.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">意图路由 · 上下文装配 · 工具调用 · 轨迹审计</text>
+<rect x="562.0" y="188.0" width="492.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="808.0" y="216.2" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">MCP Server（统一能力暴露层）</text>
+<text x="808.0" y="240.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">只读查询工具 · 指标查询工具 · 受控动作工具</text>
+<rect x="46.0" y="282.0" width="190.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="141.0" y="314.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Object Service</text>
+<text x="141.0" y="337.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">对象检索与过滤</text>
+<rect x="250.5" y="282.0" width="190.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="345.5" y="314.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Link Service</text>
+<text x="345.5" y="337.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">受控多跳关系</text>
+<rect x="455.0" y="282.0" width="190.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="550.0" y="314.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Semantic Layer</text>
+<text x="550.0" y="337.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">指标注册与执行</text>
+<rect x="659.5" y="282.0" width="190.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="754.5" y="314.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Action Engine</text>
+<text x="754.5" y="337.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">审批与幂等执行</text>
+<rect x="864.0" y="282.0" width="190.0" height="82.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="959.0" y="314.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Knowledge Svc</text>
+<text x="959.0" y="337.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">本体关联 RAG</text>
+<rect x="46.0" y="382.0" width="650.0" height="62.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="371.0" y="418.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Ontology Core &amp; Registry（YAML 定义 · JSON Schema/Ajv 校验 · 版本注册中心）</text>
+<rect x="714.0" y="382.0" width="340.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="884.0" y="417.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Python Governance Pipeline（剖析/清洗/对齐）</text>
+<rect x="46.0" y="460.0" width="1008.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="550.0" y="490.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">数据基础设施：PostgreSQL（对象表 / 关系表 / 指标视图 / 审批与审计日志） + 模拟多源企业系统 Fixtures</text>
+<path d="M292.0 170.0 L292.0 186.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.618N)"/>
+<path d="M808.0 170.0 L808.0 186.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.618N)"/>
+<path d="M538.0 225.0 L560.0 225.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.618O)"/>
+<path d="M550.0 262.0 L550.0 280.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.618N)"/>
+<path d="M550.0 364.0 L550.0 380.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.618N)"/>
+<path d="M550.0 444.0 L550.0 458.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.618N)"/>
+<path d="M40 520 L1060 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">层次表示职责分工，不代表所有请求必须依次经过每一层；共享 PostgreSQL 与统一语义契约。</text>
+<text x="1060" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

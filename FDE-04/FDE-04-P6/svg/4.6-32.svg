@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-label="从开源项目沉淀六类 FDE 长期工程资产" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从开源项目沉淀六类 FDE 长期工程资产</title>
+<defs><marker id="m4.632O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.632N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.632G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="550" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–32</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从开源项目沉淀六类 FDE 长期工程资产</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">六类资产沉淀</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="118.0" width="316.0" height="152.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="200.0" y="184.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 · 行业本体模板库</text>
+<text x="200.0" y="210.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">电力 / 供应链 / 教育标准对象与关系</text>
+<rect x="382.0" y="118.0" width="316.0" height="152.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="184.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 · 数据治理规则集</text>
+<text x="540.0" y="210.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">通用剖析脚本、清洗规则与对齐基准</text>
+<rect x="722.0" y="118.0" width="316.0" height="152.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="880.0" y="184.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 · 指标与策略字典</text>
+<text x="880.0" y="210.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">标准口径定义、防膨胀模板与安全红线</text>
+<rect x="42.0" y="298.0" width="316.0" height="152.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="200.0" y="364.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">04 · MCP 与动作封装包</text>
+<text x="200.0" y="390.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">强类型只读/受控写工具及审计中间件</text>
+<rect x="382.0" y="298.0" width="316.0" height="152.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="364.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 · Delivery Skills 库</text>
+<text x="540.0" y="390.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">八阶段现场交付 SOP 与检查清单</text>
+<rect x="722.0" y="298.0" width="316.0" height="152.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="880.0" y="364.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">06 · 业务评测与回归集</text>
+<text x="880.0" y="390.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">真实 Bad Case 库、验收指标与 ROI 模型</text>
+<path d="M40 490 L1040 490" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="526" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">把个人项目经验结构化为六类可复用资产，FDE 才能从单次交付者成长为行业方案建设者。</text>
+<text x="1040" y="526" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

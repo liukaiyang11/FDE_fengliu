@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-label="企业 AI 应用的四个能力阶段" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 AI 应用的四个能力阶段</title>
+<defs><marker id="m105O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m105N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m105G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 AI 应用的四个能力阶段</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力演进</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M258.0 248.0 L285.0 248.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m105N)"/>
+<rect x="40.0" y="114.0" width="216.0" height="304.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="40.0" y="114.0" width="216.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="62.0" y="148.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="start">01</text>
+<text x="96.0" y="148.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="start">RAG</text>
+<text x="148.0" y="198.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">让 AI 知道企业有什么</text>
+<path d="M58.0 214.0 L238.0 214.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="68.0" cy="246.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="82.0" y="251.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">知识治理</text>
+<circle cx="68.0" cy="286.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="82.0" y="291.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">混合检索</text>
+<circle cx="68.0" cy="326.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="82.0" y="331.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">重排序</text>
+<circle cx="68.0" cy="366.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="82.0" y="371.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">引用与拒答</text>
+<path d="M506.0 248.0 L533.0 248.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m105N)"/>
+<rect x="288.0" y="114.0" width="216.0" height="304.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="6"/>
+<rect x="288.0" y="114.0" width="216.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="310.0" y="148.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="start">02</text>
+<text x="344.0" y="148.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="start">Workflow</text>
+<text x="396.0" y="198.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">让 AI 按业务流程做事</text>
+<path d="M306.0 214.0 L486.0 214.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="316.0" cy="246.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="330.0" y="251.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">任务拆解</text>
+<circle cx="316.0" cy="286.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="330.0" y="291.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">工具调用</text>
+<circle cx="316.0" cy="326.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="330.0" y="331.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">结构化输出</text>
+<circle cx="316.0" cy="366.0" r="3.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="330.0" y="371.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">异常处理</text>
+<path d="M754.0 248.0 L781.0 248.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m105O)"/>
+<rect x="536.0" y="114.0" width="216.0" height="304.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.7" rx="6"/>
+<rect x="536.0" y="114.0" width="216.0" height="54.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="558.0" y="148.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="start">03</text>
+<text x="592.0" y="148.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="start">Agent</text>
+<text x="644.0" y="198.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">让 AI 在约束下自主执行</text>
+<path d="M554.0 214.0 L734.0 214.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="564.0" cy="246.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="578.0" y="251.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">任务规划</text>
+<circle cx="564.0" cy="286.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="578.0" y="291.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">状态管理</text>
+<circle cx="564.0" cy="326.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="578.0" y="331.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">动态工具选择</text>
+<circle cx="564.0" cy="366.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="578.0" y="371.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">人工审核</text>
+<rect x="784.0" y="114.0" width="216.0" height="304.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.7" rx="6"/>
+<rect x="784.0" y="114.0" width="216.0" height="54.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="806.0" y="148.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="start">04</text>
+<text x="840.0" y="148.0" font-size="20" fill="#F5F4EF" font-weight="700" text-anchor="start">Harness</text>
+<text x="892.0" y="198.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">让 AI 能力稳定运行</text>
+<path d="M802.0 214.0 L982.0 214.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="812.0" cy="246.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="251.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">上下文治理</text>
+<circle cx="812.0" cy="286.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="291.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">工具权限控制</text>
+<circle cx="812.0" cy="326.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="331.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">Skills 与记忆</text>
+<circle cx="812.0" cy="366.0" r="3.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="371.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">持续评测</text>
+<path d="M40 460 L1000 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">从 RAG 知识检索到 Workflow、Agent，再到 Harness 治理底座，能力越强对工程与治理要求越高。</text>
+<text x="1000" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

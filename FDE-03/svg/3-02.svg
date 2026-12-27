@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-label="FDE 的五维业务诊断思维" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 的五维业务诊断思维</title>
+<defs><marker id="m302O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m302N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m302G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–02</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 的五维业务诊断思维</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力模型</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<polygon points="500.0,176.0 642.7,279.6 588.2,447.4 411.8,447.4 357.3,279.6" fill="none" fill-opacity="0" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="500.0,218.0 602.7,292.6 563.5,413.4 436.5,413.4 397.3,292.6" fill="none" fill-opacity="0" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="500.0,260.0 562.8,305.6 538.8,379.4 461.2,379.4 437.2,305.6" fill="none" fill-opacity="0" stroke="#56616C" stroke-width="1.1"/>
+<polygon points="500.0,188.0 622.7,286.1 577.6,432.8 420.6,435.2 365.9,282.4" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37" stroke-width="2.4"/>
+<path d="M500.0 326.0 L500.0 176.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="500.0" cy="188.0" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="370.0" y="98.0" width="260.0" height="68.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="500.0" y="113.5" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">商业思维</text>
+<text x="500.0" y="141.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">决定项目有没有价值</text>
+<text x="500.0" y="160.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">收入、成本与 ROI</text>
+<path d="M500.0 326.0 L642.7 279.6" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="622.7" cy="286.1" r="6.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="706.0" y="214.0" width="254.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="833.0" y="234.5" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">行业思维</text>
+<text x="833.0" y="262.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">决定是否真正理解客户</text>
+<text x="833.0" y="281.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">规则、Know-how 与约束</text>
+<path d="M500.0 326.0 L588.2 447.4" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="577.6" cy="432.8" r="6.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="658.0" y="434.0" width="272.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="794.0" y="454.5" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">产品思维</text>
+<text x="794.0" y="482.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">决定能否发现真实需求</text>
+<text x="794.0" y="501.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">痛点拆解与指标定义</text>
+<path d="M500.0 326.0 L411.8 447.4" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="420.6" cy="435.2" r="6.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="70.0" y="434.0" width="272.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="206.0" y="454.5" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">工程思维</text>
+<text x="206.0" y="482.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">决定方案能否稳定落地</text>
+<text x="206.0" y="501.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">数据、接口与系统架构</text>
+<path d="M500.0 326.0 L357.3 279.6" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<circle cx="365.9" cy="282.4" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<rect x="40.0" y="214.0" width="254.0" height="78.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="167.0" y="234.5" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">组织思维</text>
+<text x="167.0" y="262.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">决定系统能否被真正使用</text>
+<text x="167.0" y="281.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">权力、激励与利益协同</text>
+<circle cx="500.0" cy="326.0" r="48.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="500.0" y="319.5" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE</text>
+<text x="500.0" y="340.5" font-size="16" fill="#F5F4EF" font-weight="700" text-anchor="middle">业务诊断</text>
+<path d="M40 550 L960 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">技术能力决定能否做出系统，而商业、行业、产品与组织思维共同决定系统能否创造真实价值。</text>
+<text x="960" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

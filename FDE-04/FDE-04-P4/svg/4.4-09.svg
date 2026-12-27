@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="企业知识资产生命周期" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业知识资产生命周期</title>
+<defs><marker id="m4.409O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.409N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.409G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业知识资产生命周期</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Knowledge Lifecycle · 版本与失效治理</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="162.0" width="160.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="126.0" y="207.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">草稿 Draft</text>
+<text x="126.0" y="231.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">业务/FDE 录入</text>
+<text x="126.0" y="249.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">初版结构化</text>
+<path d="M206.0 225.0 L226.0 225.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.409N)"/>
+<rect x="228.0" y="162.0" width="160.0" height="126.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="308.0" y="207.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">审核 Review</text>
+<text x="308.0" y="231.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">专家口径校验</text>
+<text x="308.0" y="249.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">权限与密级标记</text>
+<path d="M388.0 225.0 L408.0 225.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.409N)"/>
+<rect x="410.0" y="162.0" width="160.0" height="126.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="490.0" y="207.4" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">生效 Active</text>
+<text x="490.0" y="231.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">写入混合索引</text>
+<text x="490.0" y="249.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">供 Agent 检索</text>
+<path d="M570.0 225.0 L590.0 225.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.409N)"/>
+<rect x="592.0" y="162.0" width="160.0" height="126.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="672.0" y="207.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">修订 Revise</text>
+<text x="672.0" y="231.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">政策变更触发</text>
+<text x="672.0" y="249.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">生成 vN+1 版本</text>
+<path d="M752.0 225.0 L772.0 225.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.409N)"/>
+<rect x="774.0" y="162.0" width="160.0" height="126.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="854.0" y="207.4" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">归档 Retired</text>
+<text x="854.0" y="231.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">移出默认检索</text>
+<text x="854.0" y="249.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">仅保留审计追溯</text>
+<path d="M672 162 L672 118 L490 118 L490 158" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.409O)"/>
+<rect x="506.0" y="107.0" width="150.0" height="22.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.1" rx="4"/>
+<text x="581.0" y="122.2" font-size="12" fill="#D96C37" font-weight="600" text-anchor="middle">新版本发布替换旧版</text>
+<rect x="46.0" y="344.0" width="908.0" height="86.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="500.0" y="377.8" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">全周期自动化治理护栏（Lifecycle Guardrails）</text>
+<text x="500.0" y="401.6" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">① 到期日自动巡检（effective_to 过期拦截）   ② 源文档变更 Webhook 增量重建   ③ 召回命中率与用户负反馈监控</text>
+<path d="M490.0 344.0 L490.0 292.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.409N)"/>
+<path d="M40 460 L960 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">没有过期淘汰与变更同步机制的知识库，上线半年后就会沦为“过期答案制造机”</text>
+<text x="960" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="550" viewBox="0 0 1060 550" role="img" aria-label="开源本体平台的工程测试金字塔" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>开源本体平台的工程测试金字塔</title>
+<defs><marker id="m4.630O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.630N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.630G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="550" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–30</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">开源本体平台的工程测试金字塔</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工程测试金字塔</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="360.0" y="110.0" width="340.0" height="74.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="138.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L4 · Agent 业务评测</text>
+<text x="530.0" y="163.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">端到端诊断准确率与回归集</text>
+<rect x="285.0" y="198.0" width="490.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="226.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L3 · 权限与动作安全测试</text>
+<text x="530.0" y="251.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">越权拒绝、审批篡改、并发冲突、幂等</text>
+<rect x="205.0" y="286.0" width="650.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="314.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">L2 · 集成与契约测试</text>
+<text x="530.0" y="339.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">PostgreSQL 关系查询、指标编译、MCP 协议</text>
+<rect x="125.0" y="374.0" width="810.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="402.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">L1 · 单元测试（底座）</text>
+<text x="530.0" y="427.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">YAML 解析、JSON Schema 校验、语义引用、对齐规则</text>
+<path d="M40 490 L1020 490" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="526" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">高比例自动化单元测试守住契约底线，上层叠加集成、安全与场景评测，确保开源工程真正可信。</text>
+<text x="1020" y="526" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

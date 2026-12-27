@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="572" viewBox="0 0 1020 572" role="img" aria-label="项目全生命周期各岗位职责热力矩阵" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>项目全生命周期各岗位职责热力矩阵</title>
+<defs><marker id="m108O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m108N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m108G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="572" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">项目全生命周期各岗位职责热力矩阵</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">职责热力图</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="230.0" y="102.0" width="112.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="286.0" y="124.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">业务调研</text>
+<rect x="354.0" y="102.0" width="112.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="410.0" y="124.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">需求定义</text>
+<rect x="478.0" y="102.0" width="112.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="534.0" y="124.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">架构设计</text>
+<rect x="602.0" y="102.0" width="112.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="658.0" y="124.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">工程开发</text>
+<rect x="726.0" y="102.0" width="112.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="782.0" y="124.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">上线部署</text>
+<rect x="850.0" y="102.0" width="112.0" height="34.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="906.0" y="124.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">效果迭代</text>
+<rect x="46.0" y="146.0" width="172.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="132.0" y="178.0" font-size="16.5" fill="#172B3A" font-weight="600" text-anchor="middle">AI 产品经理</text>
+<rect x="230.0" y="146.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="286.0" y="177.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="354.0" y="146.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="410.0" y="177.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="478.0" y="146.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="534.0" y="177.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="602.0" y="146.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="658.0" y="177.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="726.0" y="146.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="782.0" y="177.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="850.0" y="146.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="906.0" y="177.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="46.0" y="208.0" width="172.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="132.0" y="240.0" font-size="16.5" fill="#172B3A" font-weight="600" text-anchor="middle">解决方案架构师</text>
+<rect x="230.0" y="208.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="286.0" y="239.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="354.0" y="208.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="410.0" y="239.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="478.0" y="208.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="534.0" y="239.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="602.0" y="208.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="658.0" y="239.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="726.0" y="208.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="782.0" y="239.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="850.0" y="208.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="906.0" y="239.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="46.0" y="270.0" width="172.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="132.0" y="302.0" font-size="16.5" fill="#172B3A" font-weight="600" text-anchor="middle">研发工程师</text>
+<rect x="230.0" y="270.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="286.0" y="301.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="354.0" y="270.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="410.0" y="301.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="478.0" y="270.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="534.0" y="301.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="602.0" y="270.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="658.0" y="301.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="726.0" y="270.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="782.0" y="301.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="850.0" y="270.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="906.0" y="301.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="46.0" y="332.0" width="172.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="4"/>
+<text x="132.0" y="364.0" font-size="16.5" fill="#172B3A" font-weight="600" text-anchor="middle">实施工程师</text>
+<rect x="230.0" y="332.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="286.0" y="363.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="354.0" y="332.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="410.0" y="363.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="478.0" y="332.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="534.0" y="363.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">辅助参与</text>
+<rect x="602.0" y="332.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="658.0" y="363.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">重要参与</text>
+<rect x="726.0" y="332.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="782.0" y="363.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="850.0" y="332.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="906.0" y="363.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="46.0" y="394.0" width="172.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="4"/>
+<text x="132.0" y="426.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">FDE</text>
+<rect x="230.0" y="394.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="286.0" y="425.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="354.0" y="394.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="410.0" y="425.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="478.0" y="394.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="534.0" y="425.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="602.0" y="394.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="658.0" y="425.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="726.0" y="394.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="782.0" y="425.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="850.0" y="394.0" width="112.0" height="52.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.45" rx="4"/>
+<text x="906.0" y="425.0" font-size="13.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">核心职责</text>
+<rect x="606.0" y="473.0" width="22.0" height="16.0" fill="#D96C37" fill-opacity="0.12" stroke="#D96C37" stroke-width="1" stroke-opacity="0.5" rx="2"/>
+<text x="636.0" y="486.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="start">辅助参与</text>
+<rect x="730.0" y="473.0" width="22.0" height="16.0" fill="#D96C37" fill-opacity="0.45" stroke="#D96C37" stroke-width="1" stroke-opacity="0.5" rx="2"/>
+<text x="760.0" y="486.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="start">重要参与</text>
+<rect x="854.0" y="473.0" width="22.0" height="16.0" fill="#D96C37" fill-opacity="1.0" stroke="#D96C37" stroke-width="1" stroke-opacity="0.5" rx="2"/>
+<text x="884.0" y="486.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="start">核心职责</text>
+<path d="M40 512 L980 512" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="548" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">传统岗位往往分段负责，而 FDE 贯穿业务调研到效果迭代全链路，消除跨角色交接损耗。</text>
+<text x="980" y="548" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

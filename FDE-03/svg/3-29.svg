@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" role="img" aria-label="FDE 从行业认知到工程交付定义的完整链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 从行业认知到工程交付定义的完整链路</title>
+<defs><marker id="m329O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m329N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m329G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1100" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–29</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 从行业认知到工程交付定义的完整链路</text>
+<text x="1060" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">全景总览</text>
+<path d="M40 80 L1060 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M189.0 224.0 L202.0 224.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m329N)"/>
+<rect x="40.0" y="114.0" width="148.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="114.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">01 行业认知</text>
+<rect x="40.0" y="160.0" width="148.0" height="148.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="114.0" y="194.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">六维研究框架</text>
+<text x="114.0" y="236.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">多视角核验</text>
+<text x="114.0" y="278.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">行业研究报告</text>
+<path d="M353.0 224.0 L366.0 224.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m329N)"/>
+<rect x="204.0" y="114.0" width="148.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="278.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">02 企业认知</text>
+<rect x="204.0" y="160.0" width="148.0" height="148.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="278.0" y="194.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">商业/组织地图</text>
+<text x="278.0" y="236.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">业务/系统地图</text>
+<text x="278.0" y="278.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">识别 Sponsor</text>
+<path d="M517.0 224.0 L530.0 224.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m329N)"/>
+<rect x="368.0" y="114.0" width="148.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="442.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">03 业务还原</text>
+<rect x="368.0" y="160.0" width="148.0" height="148.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="442.0" y="194.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">六层追问访谈</text>
+<text x="442.0" y="236.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">证据工程流水线</text>
+<text x="442.0" y="278.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">AS-IS 流程图</text>
+<path d="M681.0 224.0 L694.0 224.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m329O)"/>
+<rect x="532.0" y="114.0" width="148.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="606.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">04 问题诊断</text>
+<rect x="532.0" y="160.0" width="148.0" height="148.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.4" rx="5"/>
+<text x="606.0" y="194.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">问题树与漏斗</text>
+<text x="606.0" y="236.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">问题证据矩阵</text>
+<text x="606.0" y="278.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">利益冲突与 RACI</text>
+<path d="M845.0 224.0 L858.0 224.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m329O)"/>
+<rect x="696.0" y="114.0" width="148.0" height="40.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="770.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">05 方案设计</text>
+<rect x="696.0" y="160.0" width="148.0" height="148.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.4" rx="5"/>
+<text x="770.0" y="194.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">AI 选型决策树</text>
+<text x="770.0" y="236.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">北极星与护栏</text>
+<text x="770.0" y="278.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">HITL 人机协同</text>
+<rect x="860.0" y="114.0" width="148.0" height="40.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="934.0" y="140.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">06 交付定义</text>
+<rect x="860.0" y="160.0" width="148.0" height="148.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.4" rx="5"/>
+<text x="934.0" y="194.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">AI PRD 卡片</text>
+<text x="934.0" y="236.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">可执行 SOW</text>
+<text x="934.0" y="278.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">十天冲刺门禁</text>
+<path d="M1010 224 L1038 224 L1038 318 L948 318 L948 334" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m329O)"/>
+<rect x="40.0" y="336.0" width="750.0" height="102.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.2" stroke-opacity="0.3" rx="6"/>
+<text x="62.0" y="368.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">能力融合底座：AI 产品经理（为什么做 / 做什么）  +  FDE 前线部署工程师（如何做 / 如何部署与验证）</text>
+<text x="62.0" y="398.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">方法论资产化：十天实战 SOP  ·  Discovery Gate 准入检查  ·  FDE Discovery Harness 与可复用 Skills 飞轮</text>
+<text x="62.0" y="424.0" font-size="13.5" fill="#D96C37" font-weight="650" text-anchor="start">核心准绳：先证业务真问题，再定人机协同边界，最后签可测试、分层次的交付验收约定</text>
+<path d="M790.0 387.0 L834.0 387.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m329O)"/>
+<rect x="836.0" y="336.0" width="224.0" height="102.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="948.0" y="358.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">下一阶段衔接</text>
+<text x="948.0" y="379.8" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">解决方案与技术架构</text>
+<text x="948.0" y="405.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">可运行 · 可评测</text>
+<text x="948.0" y="423.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">可部署 · 可持续迭代</text>
+<path d="M40 480 L1060 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">优秀的 FDE 不是强行推销 AI，而是理解问题、定义问题，并在合适环节用合适技术创造真实价值。</text>
+<text x="1060" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="面向企业业务语义的查询路由" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>面向企业业务语义的查询路由</title>
+<defs><marker id="m4.420O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.420N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.420G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">面向企业业务语义的查询路由</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Query Router · 按意图分流</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="232.0" width="160.0" height="96.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="122.0" y="262.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">用户业务提问</text>
+<text x="122.0" y="286.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">+ 角色与权限</text>
+<text x="122.0" y="303.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">+ 对话上下文</text>
+<rect x="236.0" y="232.0" width="174.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="323.0" y="253.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Query</text>
+<text x="323.0" y="272.5" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Understanding</text>
+<text x="323.0" y="295.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">意图分类 / 实体对齐</text>
+<text x="323.0" y="312.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">时间口径识别</text>
+<polygon points="502.0,222.0 576.0,280.0 502.0,338.0 428.0,280.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.8"/>
+<text x="502.0" y="275.5" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">Query</text>
+<text x="502.0" y="295.0" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">Router</text>
+<path d="M202.0 280.0 L232.0 280.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m4.420N)"/>
+<path d="M410.0 280.0 L424.0 280.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.420O)"/>
+<rect x="634.0" y="104.0" width="320.0" height="72.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="794.0" y="131.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">制度 / 流程问答</text>
+<text x="794.0" y="154.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ RAG 混合检索 (search_knowledge)</text>
+<path d="M576 280 C604 280 604 140 630 140" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#m4.420G)"/>
+<rect x="634.0" y="194.0" width="320.0" height="72.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="794.0" y="221.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">实体关系查询</text>
+<text x="794.0" y="244.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 本体图谱多跳 (get_object_links)</text>
+<path d="M576 280 C604 280 604 230 630 230" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#m4.420G)"/>
+<rect x="634.0" y="284.0" width="320.0" height="72.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="794.0" y="311.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">经营指标查询</text>
+<text x="794.0" y="334.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">→ 指标语义层 (query_metric)</text>
+<path d="M576 280 C604 280 604 320 630 320" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.420O)"/>
+<rect x="634.0" y="374.0" width="320.0" height="72.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="794.0" y="401.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">异常归因 / 复合分析</text>
+<text x="794.0" y="424.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">→ LangGraph 多工具并行诊断</text>
+<path d="M576 280 C604 280 604 410 630 410" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m4.420O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">高频确定性问题走规则路由降本提稳，复杂复合诊断问题交由有状态工作流编排</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

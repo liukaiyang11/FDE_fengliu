@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="企业 Agent 失败案例的分层归因与治理" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 Agent 失败案例的分层归因与治理</title>
+<defs><marker id="m4.532O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.532N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.532G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–32</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 Agent 失败案例的分层归因与治理</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Bad Case 归因</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="198.0" width="174.0" height="118.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="129.0" y="239.4" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">线上 Bad Case</text>
+<text x="129.0" y="263.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">错误结论 / 越权动作</text>
+<text x="129.0" y="281.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">工具漏选 / 流程中断</text>
+<path d="M216.0 257.0 L276.0 131.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.532N)"/>
+<rect x="280.0" y="104.0" width="520.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="122.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">数据与口径层</text>
+<text x="540.0" y="144.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">事实错误或指标偏差 → 修复主数据 / Semantic Layer</text>
+<path d="M800.0 131.0 L846.0 257.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" marker-end="url(#m4.532G)"/>
+<path d="M216.0 257.0 L276.0 195.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.532N)"/>
+<rect x="280.0" y="168.0" width="520.0" height="54.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="186.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">本体与知识层</text>
+<text x="540.0" y="208.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">漏看争议对象或制度过期 → 更新 Ontology / RAG 知识库</text>
+<path d="M800.0 195.0 L846.0 257.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" marker-end="url(#m4.532G)"/>
+<path d="M216.0 257.0 L276.0 259.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.532N)"/>
+<rect x="280.0" y="232.0" width="520.0" height="54.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="250.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">工具与 MCP 层</text>
+<text x="540.0" y="272.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">参数歧义或聚合不全 → 优化 Tool Schema 与复合工具</text>
+<path d="M800.0 259.0 L846.0 257.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" marker-end="url(#m4.532G)"/>
+<path d="M216.0 257.0 L276.0 323.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.532O)"/>
+<rect x="280.0" y="296.0" width="520.0" height="54.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="540.0" y="314.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">技能与方法层</text>
+<text x="540.0" y="336.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">分析步骤缺失或逻辑跳跃 → 迭代 SKILL.md 与评测用例</text>
+<path d="M800.0 323.0 L846.0 257.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" marker-end="url(#m4.532G)"/>
+<path d="M216.0 257.0 L276.0 387.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.532O)"/>
+<rect x="280.0" y="360.0" width="520.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="378.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">Harness 治理层</text>
+<text x="540.0" y="400.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">越权调用或过期状态写入 → 立即加固策略与服务端校验</text>
+<path d="M800.0 387.0 L846.0 257.0" fill="none" stroke="#56616C" stroke-width="1.4" opacity="1" marker-end="url(#m4.532G)"/>
+<rect x="850.0" y="186.0" width="168.0" height="142.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="934.0" y="230.6" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">确定性回归集</text>
+<text x="934.0" y="254.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">沉淀为自动化测试</text>
+<text x="934.0" y="271.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">进入 CI 防复发</text>
+<text x="934.0" y="289.4" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">持续进化资产</text>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">切忌把所有失败都归咎于大模型：按数据、本体、工具、技能与 Harness 五层归因才能根治问题。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

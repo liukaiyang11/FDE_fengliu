@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-label="物理数据字段到标准业务语义的转换" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>物理数据字段到标准业务语义的转换</title>
+<defs><marker id="m4.608O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.608N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.608G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">物理数据字段到标准业务语义的转换</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">映射转换图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="125.0" width="290.0" height="295.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="114.0" width="93.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="102.5" y="129.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">源系统物理字段</text>
+<text x="191.0" y="215.9" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">物理表：t_ar_bill_01</text>
+<text x="191.0" y="241.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">cust_no : VARCHAR(32)</text>
+<text x="191.0" y="260.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">acct_id : BIGINT</text>
+<text x="191.0" y="279.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">bill_ym : CHAR(6)</text>
+<text x="191.0" y="298.4" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">amt_due : DECIMAL(12,2)</text>
+<text x="191.0" y="317.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">sts_cd  : '01'/'02'/'09'</text>
+<text x="191.0" y="336.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">disp_flg: 0 / 1</text>
+<rect x="406.0" y="145.0" width="268.0" height="255.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="416.0" y="134.0" width="159.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="495.5" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Mapping Layer</text>
+<text x="540.0" y="208.9" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">语义映射与转换规则</text>
+<text x="540.0" y="234.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">1. 字段重命名与类型统一</text>
+<text x="540.0" y="252.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">2. 枚举码值 → 语义状态</text>
+<text x="540.0" y="271.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">   '02' → OVERDUE（逾期）</text>
+<text x="540.0" y="289.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">3. 组合字段 → 衍生属性</text>
+<text x="540.0" y="307.5" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">   overdue_days = today - due</text>
+<text x="540.0" y="325.7" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">4. 关联标记 → 显式关系</text>
+<text x="540.0" y="343.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">   disp_flg=1 → hasDispute</text>
+<rect x="744.0" y="125.0" width="290.0" height="295.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="754.0" y="114.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="795.0" y="129.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">标准业务语义</text>
+<text x="889.0" y="215.9" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">本体对象：Bill（电费账单）</text>
+<text x="889.0" y="241.7" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">billId : string (PK)</text>
+<text x="889.0" y="260.6" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">accountId : Ref&lt;Account&gt;</text>
+<text x="889.0" y="279.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">billingPeriod : YYYY-MM</text>
+<text x="889.0" y="298.4" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">overdueAmount : Currency</text>
+<text x="889.0" y="317.3" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">status : Enum(OVERDUE)</text>
+<text x="889.0" y="336.2" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">isUnderDispute : boolean</text>
+<path d="M336.0 272.0 L404.0 272.0" fill="none" stroke="#172B3A" stroke-width="2.4" opacity="1" marker-end="url(#m4.608N)"/>
+<path d="M674.0 272.0 L742.0 272.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.608O)"/>
+<path d="M40 460 L1040 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过映射规则与语义字典，将晦涩的物理编码翻译为 Agent 与业务人员共享的标准对象属性。</text>
+<text x="1040" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-label="AI 项目的成本冰山" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>AI 项目的成本冰山</title>
+<defs><marker id="a9D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a9172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a956616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="650" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–09</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">AI 项目的成本冰山</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">成本构成</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<path d="M218 262L395 185L452 199L546 117L735 262Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="1" stroke-dasharray="none"/>
+<path d="M395 185L452 199L546 117L505 217L535 262H376Z" fill="#F5F4EF" stroke="none" stroke-width="0" opacity="0.14" stroke-dasharray="none"/>
+<path d="M218 274H735L702 346L790 403L584 558L347 481L250 392Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="0.12" stroke-dasharray="none"/>
+<path d="M218 274L439 368L584 558L347 481L250 392Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="0.08" stroke-dasharray="none"/>
+<path d="M735 274L702 346L790 403L584 558L609 431Z" fill="#172B3A" stroke="none" stroke-width="0" opacity="0.1" stroke-dasharray="none"/>
+<path d="M40 268 L960 268" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" stroke-dasharray="none"/>
+<text x="500" y="237.05" font-size="23" fill="#F5F4EF" font-weight="650" text-anchor="middle">模型调用</text>
+<text x="52" y="232.70" font-size="22" fill="#56616C" font-weight="500" text-anchor="start">显性费用</text>
+<text x="52" y="317.70" font-size="22" fill="#56616C" font-weight="500" text-anchor="start">隐性投入</text>
+<text x="365" y="328.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">需求理解</text>
+<text x="583" y="328.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">数据治理</text>
+<text x="384" y="396.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">系统集成</text>
+<text x="612" y="396.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">项目管理</text>
+<text x="510" y="470.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">持续维护</text>
+<path d="M40 584 L960 584" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="622.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">冰山仅示意容易被忽略的成本，面积不表示费用占比。</text>
+<text x="960" y="621.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

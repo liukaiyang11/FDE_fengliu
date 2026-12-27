@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="企业 AI 从知识智能化到流程智能化的演进" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 AI 从知识智能化到流程智能化的演进</title>
+<defs><marker id="m4.431O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.431N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.431G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-31</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 AI 从知识智能化到流程智能化的演进</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">FDE 分阶段交付路线图</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="112.0" width="214.0" height="358.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.8" rx="6"/>
+<rect x="42.0" y="112.0" width="214.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="149.0" y="137.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">PHASE 01</text>
+<text x="149.0" y="184.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="middle">知识智能化</text>
+<path d="M60.0 204.0 L238.0 204.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="149.0" y="244.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 制度问答 / 操作指导</text>
+<text x="149.0" y="288.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 知识盘点与清洗</text>
+<text x="149.0" y="332.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 混合检索 + 权限过滤</text>
+<rect x="58.0" y="408.0" width="182.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="149.0" y="434.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">价值：快速见效</text>
+<path d="M256.0 286.0 L274.0 286.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.431O)"/>
+<rect x="276.0" y="112.0" width="214.0" height="358.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="276.0" y="112.0" width="214.0" height="38.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="383.0" y="137.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">PHASE 02</text>
+<text x="383.0" y="184.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="middle">数据与指标智能化</text>
+<path d="M294.0 204.0 L472.0 204.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="383.0" y="244.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 核心指标语义层</text>
+<text x="383.0" y="288.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ Text-to-Metric 问数</text>
+<text x="383.0" y="332.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 口径治理与血缘</text>
+<rect x="292.0" y="408.0" width="182.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="383.0" y="434.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">价值：消除口径打架</text>
+<path d="M490.0 286.0 L508.0 286.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.431O)"/>
+<rect x="510.0" y="112.0" width="214.0" height="358.0" fill="#D96C37" fill-opacity="0.09" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="510.0" y="112.0" width="214.0" height="38.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="617.0" y="137.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">PHASE 03</text>
+<text x="617.0" y="184.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="middle">业务理解与诊断</text>
+<path d="M528.0 204.0 L706.0 204.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5"/>
+<text x="617.0" y="244.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ Ontology + 图谱关联</text>
+<text x="617.0" y="288.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 多工具并行复合查询</text>
+<text x="617.0" y="332.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle" opacity="0.95">▪ 带证据的异常归因</text>
+<rect x="526.0" y="408.0" width="182.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="617.0" y="434.0" font-size="13" fill="#F5F4EF" font-weight="700" text-anchor="middle">价值：辅助经营决策</text>
+<path d="M724.0 286.0 L742.0 286.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.431O)"/>
+<rect x="744.0" y="112.0" width="214.0" height="358.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.8" rx="6"/>
+<rect x="744.0" y="112.0" width="214.0" height="38.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="851.0" y="137.0" font-size="14" fill="#F5F4EF" font-weight="700" text-anchor="middle">PHASE 04</text>
+<text x="851.0" y="184.0" font-size="16.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">流程智能化与执行</text>
+<path d="M762.0 204.0 L940.0 204.0" fill="none" stroke="#D96C37" stroke-width="1" opacity="0.5"/>
+<text x="851.0" y="244.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.95">▪ 受控 Action 契约</text>
+<text x="851.0" y="288.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.95">▪ 人工审批与风控护栏</text>
+<text x="851.0" y="332.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.95">▪ 业务闭环与结果回写</text>
+<rect x="760.0" y="408.0" width="182.0" height="42.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="851.0" y="434.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">价值：进入生产闭环</text>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">不要求客户一次性建齐所有底座，而是从高价值切入点出发，分四阶段滚动沉淀语义资产</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

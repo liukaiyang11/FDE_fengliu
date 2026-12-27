@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="企业操作型本体的三大核心支柱（Object · Link · Action）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业操作型本体的三大核心支柱（Object · Link · Action）</title>
+<defs><marker id="m4.327O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.327N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.327G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–27</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业操作型本体的三大核心支柱（Object · Link · Action）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">核心总结</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="120.0" width="310.0" height="326.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="199.0" y="162.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="middle">01 · Object（业务对象）</text>
+<text x="199.0" y="190.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="middle">解决「业务世界中有什么」</text>
+<path d="M66.0 210.0 L332.0 210.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="74.0" cy="247.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="90.0" y="252.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">统一身份（ID Mapping）</text>
+<circle cx="74.0" cy="295.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="90.0" y="300.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">权威属性与类型系统</text>
+<circle cx="74.0" cy="343.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="90.0" y="348.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">有限状态机（FSM）</text>
+<circle cx="74.0" cy="391.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="90.0" y="396.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">五层权限与数据血缘</text>
+<path d="M358.0 283.0 L381.0 283.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.327O)"/>
+<rect x="385.0" y="120.0" width="310.0" height="326.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2.0" rx="8"/>
+<text x="540.0" y="162.0" font-size="17.5" fill="#172B3A" font-weight="700" text-anchor="middle">02 · Link（业务关系）</text>
+<text x="540.0" y="190.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="middle">解决「对象之间如何关联」</text>
+<path d="M407.0 210.0 L673.0 210.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<circle cx="415.0" cy="247.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="252.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">方向、反向与基数约束</text>
+<circle cx="415.0" cy="295.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="300.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">关系属性（Link Property）</text>
+<circle cx="415.0" cy="343.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="348.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">双时态历史追溯</text>
+<circle cx="415.0" cy="391.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="396.0" font-size="14.5" fill="#172B3A" font-weight="500" text-anchor="start">受控多跳上下文遍历</text>
+<path d="M699.0 283.0 L722.0 283.0" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m4.327O)"/>
+<rect x="726.0" y="120.0" width="310.0" height="326.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="8"/>
+<text x="881.0" y="162.0" font-size="17.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">03 · Action（业务动作）</text>
+<text x="881.0" y="190.0" font-size="14" fill="#D96C37" font-weight="600" text-anchor="middle">解决「AI 能安全做什么」</text>
+<path d="M748.0 210.0 L1014.0 210.0" fill="none" stroke="#F5F4EF" stroke-width="1" opacity="0.35"/>
+<circle cx="756.0" cy="247.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="772.0" y="252.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">读写分离与十项契约</text>
+<circle cx="756.0" cy="295.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="772.0" y="300.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">可信授权上下文隔离</text>
+<circle cx="756.0" cy="343.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="772.0" y="348.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">风险分级与 HITL 审批</text>
+<circle cx="756.0" cy="391.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="772.0" y="396.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="start">幂等性保护与全链路审计</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Object 定义有什么、Link 定义如何关联、Action 定义能做什么，三者闭环构成业务世界</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

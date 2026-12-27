@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="企业级 AI 项目四层指标金字塔" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业级 AI 项目四层指标金字塔</title>
+<defs><marker id="m318O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m318N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m318G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业级 AI 项目四层指标金字塔</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">指标体系</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<polygon points="285.0,112.0 515.0,112.0 580.0,198.0 220.0,198.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="400.0" y="148.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">第一层 · 商业价值层</text>
+<text x="400.0" y="176.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">增量贡献利润、投资回报率（ROI）</text>
+<polygon points="220.0,208.0 580.0,208.0 645.0,294.0 155.0,294.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<text x="400.0" y="244.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">第二层 · 业务结果层</text>
+<text x="400.0" y="272.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">每千条有效线索的实际到课人数（北极星）</text>
+<polygon points="155.0,304.0 645.0,304.0 710.0,390.0 90.0,390.0" fill="#172B3A" fill-opacity="0.86" stroke="none" stroke-width="1.5"/>
+<text x="400.0" y="340.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">第三层 · AI 产品层</text>
+<text x="400.0" y="368.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">有效触达率、任务完成率、人工交接成功率</text>
+<polygon points="90.0,400.0 710.0,400.0 770.0,486.0 30.0,486.0" fill="#172B3A" fill-opacity="0.74" stroke="none" stroke-width="1.5"/>
+<text x="400.0" y="436.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">第四层 · 工程模型层</text>
+<text x="400.0" y="464.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">意向识别准确率、接口成功率、P95 响应延迟</text>
+<rect x="804.0" y="112.0" width="196.0" height="374.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2" rx="6"/>
+<rect x="804.0" y="112.0" width="196.0" height="56.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="902.0" y="134.5" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">风险护栏</text>
+<text x="902.0" y="153.5" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">Guardrail Metrics</text>
+<rect x="818.0" y="186.0" width="168.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="206.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">客户投诉率</text>
+<text x="902.0" y="229.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">监控骚扰与负面体验</text>
+<rect x="818.0" y="258.0" width="168.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="278.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">违规触达事件</text>
+<text x="902.0" y="301.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">拒绝后严禁再次外呼</text>
+<rect x="818.0" y="330.0" width="168.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="350.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">错误承诺事件</text>
+<text x="902.0" y="373.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">严禁虚构价格与优惠</text>
+<rect x="818.0" y="402.0" width="168.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="902.0" y="422.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">未授权操作</text>
+<text x="902.0" y="445.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">越权调用零容忍</text>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">切勿将技术指标当作业务目标；风险护栏指标应贯穿全部四个层级，而非仅作技术验收项。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

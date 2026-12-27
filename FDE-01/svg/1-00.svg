@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="572" viewBox="0 0 1020 572" role="img" aria-label="从模型到业务价值（封面）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从模型到业务价值（封面）</title>
+<defs><marker id="m100O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m100N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m100G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1020" height="572" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–00</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">从模型到业务价值（封面）</text>
+<text x="980" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">主题导图</text>
+<path d="M40 80 L980 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="40.0" y="102.0" width="940.0" height="348.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="80.0" y="152.0" font-size="17" fill="#D96C37" font-weight="700" text-anchor="start">FROM MODEL TO VALUE</text>
+<text x="80.0" y="268.0" font-size="112" fill="#F5F4EF" font-weight="700" text-anchor="start">FDE</text>
+<text x="84.0" y="332.0" font-size="30" fill="#F5F4EF" font-weight="650" text-anchor="start">前线部署工程师（Forward Deployed Engineer）</text>
+<text x="84.0" y="384.0" font-size="22" fill="#F5F4EF" font-weight="500" text-anchor="start" opacity="0.88">从技术能力到客户愿意付费的价值</text>
+<path d="M660 368 L764 368 L890 166" fill="none" stroke="#D96C37" stroke-width="7" opacity="1"/>
+<path d="M660 402 L796 402 L928 194" fill="none" stroke="#D96C37" stroke-width="7" opacity="0.72"/>
+<circle cx="890.0" cy="166.0" r="8.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<circle cx="928.0" cy="194.0" r="6.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<path d="M40 512 L980 512" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="548" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">FROM MODEL TO VALUE  ·  从技术能力到客户愿意付费的真实业务价值。</text>
+<text x="980" y="548" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

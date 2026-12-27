@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="最小可用本体的渐进式扩展模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>最小可用本体的渐进式扩展模型</title>
+<defs><marker id="m4.609O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.609N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.609G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">最小可用本体的渐进式扩展模型</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">同心扩展模型</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<circle cx="350.0" cy="295.0" r="195.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="2"/>
+<circle cx="350.0" cy="295.0" r="140.0" fill="#172B3A" fill-opacity="0.1" stroke="#172B3A" stroke-width="2"/>
+<circle cx="350.0" cy="295.0" r="82.0" fill="#D96C37" fill-opacity="0.18" stroke="#D96C37" stroke-width="2"/>
+<text x="350.0" y="287.0" font-size="24" fill="#D96C37" font-weight="700" text-anchor="middle">MVO</text>
+<text x="350.0" y="313.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">5 对象 · 1 场景</text>
+<text x="350.0" y="190.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Ring 2 · 多场景复用</text>
+<text x="350.0" y="133.0" font-size="14" fill="#56616C" font-weight="650" text-anchor="middle">Ring 3 · 跨业务域平台化</text>
+<rect x="590.0" y="112.0" width="425.0" height="106.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="600.0" y="101.0" width="71.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="635.5" y="116.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">1–6 周</text>
+<text x="802.5" y="137.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">第 1 环：最小可用本体（MVO）</text>
+<text x="802.5" y="162.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">聚焦 1 个高价值场景（如欠费诊断）</text>
+<text x="802.5" y="181.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">仅建 4–6 个核心对象与必要关系</text>
+<text x="802.5" y="199.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">目标：6 周内跑通 MVP 与价值验证</text>
+<path d="M432.0 295.0 L588.0 165.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.609O)"/>
+<rect x="590.0" y="236.0" width="425.0" height="106.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="600.0" y="225.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="641.0" y="240.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">2–6 个月</text>
+<text x="802.5" y="261.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">第 2 环：业务域扩展</text>
+<text x="802.5" y="286.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">复用 Customer / Account / Bill 主干</text>
+<text x="802.5" y="305.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">叠加计量资产、工单、催缴等对象</text>
+<text x="802.5" y="323.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">目标：支撑同部门 3–5 个高频场景</text>
+<path d="M465.0 195.0 L588.0 289.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.609N)"/>
+<rect x="590.0" y="360.0" width="425.0" height="106.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="600.0" y="349.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="630.0" y="364.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">长期演进</text>
+<text x="802.5" y="385.7" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">第 3 环：企业级本体资产</text>
+<text x="802.5" y="410.9" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">形成跨部门统一语义注册中心</text>
+<text x="802.5" y="429.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">沉淀行业模板、指标与 Skills 库</text>
+<text x="802.5" y="447.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">目标：支撑长期多 Agent 协同运营</text>
+<path d="M512.0 138.0 L588.0 413.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.609N)"/>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本体建设切忌「一步建成全企业大百科」；应先围绕单一场景跑通 MVO，再随业务逐环外扩。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

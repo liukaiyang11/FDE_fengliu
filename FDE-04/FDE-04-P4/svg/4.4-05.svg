@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="融合业务语义的企业级混合检索架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>融合业务语义的企业级混合检索架构</title>
+<defs><marker id="m4.405O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.405N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.405G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.4-05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">融合业务语义的企业级混合检索架构</text>
+<text x="960" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Hybrid Retrieval · 多路融合</text>
+<path d="M40 80 L960 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="215.0" width="162.0" height="130.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="123.0" y="253.7" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">用户业务问题</text>
+<text x="123.0" y="278.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">含专业术语/编号</text>
+<text x="123.0" y="295.7" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">自然语言表达</text>
+<text x="123.0" y="313.2" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">+ 用户权限上下文</text>
+<rect x="238.0" y="102.0" width="236.0" height="62.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="356.0" y="124.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">Metadata &amp; 权限前置过滤</text>
+<text x="356.0" y="146.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">状态=生效 · 区域=华东 · 角色可见</text>
+<rect x="238.0" y="194.0" width="236.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="356.0" y="222.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">BM25 关键词检索</text>
+<text x="356.0" y="245.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">精确命中编号/政策名/术语</text>
+<path d="M204.0 280.0 L234.0 231.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.405G)"/>
+<rect x="238.0" y="286.0" width="236.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="356.0" y="314.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">Dense 向量语义检索</text>
+<text x="356.0" y="337.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">理解同义表达与口语化描述</text>
+<path d="M204.0 280.0 L234.0 323.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.405G)"/>
+<rect x="238.0" y="378.0" width="236.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="356.0" y="406.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">实体 / 业务对象检索</text>
+<text x="356.0" y="429.9" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">绑定客户/设备/流程标签</text>
+<path d="M204.0 280.0 L234.0 415.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m4.405G)"/>
+<path d="M204.0 240.0 L234.0 133.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m4.405O)"/>
+<path d="M356.0 164.0 L356.0 190.0" fill="none" stroke="#D96C37" stroke-width="1.6" opacity="1" stroke-dasharray="4 3" marker-end="url(#m4.405O)"/>
+<rect x="522.0" y="220.0" width="162.0" height="122.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="603.0" y="253.4" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">RRF 倒数排名</text>
+<text x="603.0" y="273.2" font-size="15" fill="#F5F4EF" font-weight="650" text-anchor="middle">融合排序</text>
+<text x="603.0" y="297.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">无量纲跨路融合</text>
+<text x="603.0" y="314.6" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">k = 60</text>
+<path d="M474.0 231.0 L518.0 281.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.405N)"/>
+<path d="M474.0 323.0 L518.0 281.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.405N)"/>
+<path d="M474.0 415.0 L518.0 281.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m4.405N)"/>
+<rect x="714.0" y="220.0" width="124.0" height="122.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="776.0" y="254.4" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Reranker</text>
+<text x="776.0" y="273.5" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">交叉精排</text>
+<text x="776.0" y="296.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">Top-K 深度</text>
+<text x="776.0" y="313.5" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">语义重打分</text>
+<path d="M684.0 281.0 L710.0 281.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.405O)"/>
+<rect x="862.0" y="210.0" width="98.0" height="142.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="911.0" y="246.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">高置信</text>
+<text x="911.0" y="265.1" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">证据集</text>
+<text x="911.0" y="288.3" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">带来源</text>
+<text x="911.0" y="305.1" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">带版本</text>
+<text x="911.0" y="321.9" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">可审计</text>
+<path d="M838.0 281.0 L858.0 281.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.405O)"/>
+<path d="M40 500 L960 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">结合元数据过滤、BM25 精确匹配、向量语义召回与 RRF/Rerank，兼顾术语与语义</text>
+<text x="960" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

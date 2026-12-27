@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="500" viewBox="0 0 1080 500" role="img" aria-label="本体定义加载、验证与注册过程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本体定义加载、验证与注册过程</title>
+<defs><marker id="m4.619O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.619N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.619G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–19</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本体定义加载、验证与注册过程</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">加载验证流程</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="145.0" width="215.0" height="118.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="134.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="97.0" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Step 1</text>
+<text x="153.5" y="195.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">YAML 文件读取</text>
+<text x="153.5" y="220.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">objects / links / actions</text>
+<path d="M261.0 204.0 L305.0 204.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.619N)"/>
+<rect x="305.0" y="145.0" width="215.0" height="118.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="315.0" y="134.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="356.0" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Step 2</text>
+<text x="412.5" y="195.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Schema 结构校验</text>
+<text x="412.5" y="220.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">JSON Schema + Ajv</text>
+<path d="M520.0 204.0 L564.0 204.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.619N)"/>
+<rect x="564.0" y="145.0" width="215.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="574.0" y="134.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="615.0" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Step 3</text>
+<text x="671.5" y="195.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">语义一致性校验</text>
+<text x="671.5" y="220.8" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">主键/引用/重名检查</text>
+<path d="M779.0 204.0 L823.0 204.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.619O)"/>
+<rect x="823.0" y="145.0" width="215.0" height="118.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="833.0" y="134.0" width="82.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="874.0" y="149.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">Step 4</text>
+<text x="930.5" y="195.0" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Registry 注册</text>
+<text x="930.5" y="220.8" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">不可变版本号锁定</text>
+<path d="M412.0 263.0 L412.0 340.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.619O)"/>
+<path d="M671.0 263.0 L671.0 340.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="5 4" marker-end="url(#m4.619O)"/>
+<rect x="270.0" y="342.0" width="540.0" height="74.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="369.9" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">拒绝加载并输出结构化诊断错误</text>
+<text x="540.0" y="395.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">如：非法属性类型、悬空关系目标、缺失主键、重复版本号</text>
+<path d="M40 440 L1040 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">TypeScript 接口只在编译期生效；外部 YAML 本体必须在运行时通过结构校验与语义校验双重门禁。</text>
+<text x="1040" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

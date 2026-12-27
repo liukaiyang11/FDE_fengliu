@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="企业业务语义向智能体能力的转化过程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业业务语义向智能体能力的转化过程</title>
+<defs><marker id="m4.611O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.611N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.611G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.6–11</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业业务语义向智能体能力的转化过程</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力转化链路</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="112.0" width="275.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="183.5" y="139.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Object &amp; Link</text>
+<text x="183.5" y="165.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">业务对象与关系定义</text>
+<path d="M321.0 149.0 L412.0 149.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.611N)"/>
+<rect x="414.0" y="112.0" width="175.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="501.5" y="143.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">契约封装</text>
+<text x="501.5" y="164.2" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Schema + 权限</text>
+<path d="M589.0 149.0 L678.0 149.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.611N)"/>
+<rect x="680.0" y="112.0" width="354.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="857.0" y="139.9" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">MCP Query Tools</text>
+<text x="857.0" y="165.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">get_object / traverse_links</text>
+<rect x="46.0" y="204.0" width="275.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="183.5" y="231.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Metric Definition</text>
+<text x="183.5" y="257.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">标准口径与计算维度</text>
+<path d="M321.0 241.0 L412.0 241.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.611N)"/>
+<rect x="414.0" y="204.0" width="175.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="501.5" y="235.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">契约封装</text>
+<text x="501.5" y="256.2" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Schema + 权限</text>
+<path d="M589.0 241.0 L678.0 241.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.611N)"/>
+<rect x="680.0" y="204.0" width="354.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="857.0" y="231.9" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Semantic Metric API</text>
+<text x="857.0" y="257.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">query_metric（防口径漂移）</text>
+<rect x="46.0" y="296.0" width="275.0" height="74.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="183.5" y="323.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Action &amp; Policy</text>
+<text x="183.5" y="349.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">写操作前置条件与审批</text>
+<path d="M321.0 333.0 L412.0 333.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.611O)"/>
+<rect x="414.0" y="296.0" width="175.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="501.5" y="327.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">契约封装</text>
+<text x="501.5" y="348.2" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Schema + 权限</text>
+<path d="M589.0 333.0 L678.0 333.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.611O)"/>
+<rect x="680.0" y="296.0" width="354.0" height="74.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="857.0" y="323.9" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Governed Action API</text>
+<text x="857.0" y="349.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">validate → approve → execute</text>
+<rect x="46.0" y="388.0" width="275.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="183.5" y="415.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Expert Playbook</text>
+<text x="183.5" y="441.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">专家排查步骤与经验</text>
+<path d="M321.0 425.0 L412.0 425.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.611N)"/>
+<rect x="414.0" y="388.0" width="175.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="501.5" y="419.6" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">契约封装</text>
+<text x="501.5" y="440.2" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">Schema + 权限</text>
+<path d="M589.0 425.0 L678.0 425.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.611N)"/>
+<rect x="680.0" y="388.0" width="354.0" height="74.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="857.0" y="415.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">FDE Delivery Skills</text>
+<text x="857.0" y="441.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">可执行诊断 SOP 与检查项</text>
+<path d="M40 480 L1040 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本体模型本身不能被 LLM 直接调用；必须封装为契约清晰的 Tool、Metric、Skill 与 Action。</text>
+<text x="1040" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

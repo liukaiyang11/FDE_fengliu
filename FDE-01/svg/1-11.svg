@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540" role="img" aria-label="FDE 的多元背景来源与三条职业发展路径" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 的多元背景来源与三条职业发展路径</title>
+<defs><marker id="m111O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m111N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m111G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–11</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">FDE 的多元背景来源与三条职业发展路径</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">职业路径图</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="122.0" width="210.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="156.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">AI 开发工程师</text>
+<path d="M256 151 L306 151 L306 277 L344 277" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<rect x="46.0" y="206.0" width="210.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="240.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">技术型产品经理</text>
+<path d="M256 235 L306 235 L306 277 L344 277" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m111G)"/>
+<rect x="46.0" y="290.0" width="210.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="324.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">解决方案架构师</text>
+<path d="M256 319 L306 319 L306 277 L344 277" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<rect x="46.0" y="374.0" width="210.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="151.0" y="408.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">技术实施顾问</text>
+<path d="M256 403 L306 403 L306 277 L344 277" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<rect x="346.0" y="232.0" width="132.0" height="90.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="412.0" y="268.4" font-size="22" fill="#F5F4EF" font-weight="650" text-anchor="middle">FDE</text>
+<text x="412.0" y="301.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">前线部署</text>
+<path d="M478.0 277.0 L528.0 277.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m111O)"/>
+<rect x="530.0" y="232.0" width="184.0" height="90.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="622.0" y="267.6" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">Senior / Lead</text>
+<text x="622.0" y="295.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">FDE 负责人</text>
+<path d="M714 277 L756 277 L756 176 L796 176" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m111N)"/>
+<rect x="798.0" y="142.0" width="218.0" height="68.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="907.0" y="166.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">技术专家路线</text>
+<text x="907.0" y="192.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">架构师 / CTO</text>
+<path d="M714 277 L756 277 L756 282 L796 282" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m111N)"/>
+<rect x="798.0" y="248.0" width="218.0" height="68.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="907.0" y="272.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">组织管理路线</text>
+<text x="907.0" y="298.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">交付负责人 / VP</text>
+<path d="M714 277 L756 277 L756 388 L796 388" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m111O)"/>
+<rect x="798.0" y="354.0" width="218.0" height="68.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="907.0" y="378.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">商业创业路线</text>
+<text x="907.0" y="404.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">行业解决方案 / OPC</text>
+<path d="M40 480 L1020 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">FDE 既是跨界人才进入企业级 AI 落地的汇聚点，也是通向技术架构、交付管理与创业的跳板。</text>
+<text x="1020" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

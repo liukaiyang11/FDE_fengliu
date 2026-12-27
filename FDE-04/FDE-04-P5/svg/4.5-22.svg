@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" role="img" aria-label="完整企业本体与任务专属本体切片" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>完整企业本体与任务专属本体切片</title>
+<defs><marker id="m4.522O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.522N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.522G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">完整企业本体与任务专属本体切片</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">本体切片</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="42.0" y="106.0" width="336.0" height="306.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="8"/>
+<text x="210.0" y="134.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="middle">完整企业本体（300+ 对象 · 多业务域）</text>
+<rect x="60.0" y="154.0" width="144.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="132.0" y="173.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">销售域</text>
+<text x="132.0" y="195.7" font-size="11" fill="#56616C" font-weight="500" text-anchor="middle">线索/商机/合同</text>
+<rect x="216.0" y="154.0" width="144.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="288.0" y="173.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">采购域</text>
+<text x="288.0" y="195.7" font-size="11" fill="#56616C" font-weight="500" text-anchor="middle">供应商/采购单</text>
+<rect x="60.0" y="224.0" width="144.0" height="56.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="132.0" y="243.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">客户/账户</text>
+<text x="132.0" y="265.7" font-size="11" fill="#56616C" font-weight="500" text-anchor="middle">Customer/Account</text>
+<rect x="216.0" y="224.0" width="144.0" height="56.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="288.0" y="243.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">财务/账单</text>
+<text x="288.0" y="265.7" font-size="11" fill="#56616C" font-weight="500" text-anchor="middle">Bill/Dispute</text>
+<rect x="60.0" y="294.0" width="144.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="132.0" y="313.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">人力域</text>
+<text x="132.0" y="335.7" font-size="11" fill="#56616C" font-weight="500" text-anchor="middle">员工/薪酬/考勤</text>
+<rect x="216.0" y="294.0" width="144.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="288.0" y="313.9" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">设备资产</text>
+<text x="288.0" y="335.7" font-size="11" fill="#56616C" font-weight="500" text-anchor="middle">台区/计量/运维</text>
+<text x="210.0" y="386.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">全量加载会导致上下文膨胀与注意力分散</text>
+<path d="M378.0 258.0 L422.0 258.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.522O)"/>
+<rect x="426.0" y="166.0" width="200.0" height="184.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="526.0" y="222.9" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Ontology Slicer</text>
+<text x="526.0" y="247.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">1. 识别核心锚点实体</text>
+<text x="526.0" y="264.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">2. 沿 Link 扩展 K 跳</text>
+<text x="526.0" y="282.4" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">3. 按用户权限过滤</text>
+<text x="526.0" y="299.9" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">4. 附带指标与动作约束</text>
+<path d="M626.0 258.0 L670.0 258.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.522O)"/>
+<rect x="674.0" y="106.0" width="344.0" height="306.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="1.8" rx="8"/>
+<text x="846.0" y="134.0" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="middle">任务专属本体切片（欠费诊断）</text>
+<rect x="698.0" y="158.0" width="134.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="765.0" y="173.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Customer</text>
+<text x="765.0" y="195.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">基础属性</text>
+<rect x="862.0" y="158.0" width="134.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="929.0" y="173.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Account</text>
+<text x="929.0" y="195.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">账户状态</text>
+<rect x="698.0" y="240.0" width="134.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="765.0" y="255.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">Bill</text>
+<text x="765.0" y="277.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">欠费与逾期</text>
+<rect x="862.0" y="240.0" width="134.0" height="48.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="929.0" y="255.5" font-size="13.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Dispute</text>
+<text x="929.0" y="277.3" font-size="11.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">账单争议</text>
+<rect x="768.0" y="320.0" width="160.0" height="48.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="848.0" y="335.5" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="middle">CollectionTask</text>
+<text x="848.0" y="357.3" font-size="11.5" fill="#56616C" font-weight="500" text-anchor="middle">受控催缴动作</text>
+<path d="M832.0 182.0 L862.0 182.0" fill="none" stroke="#172B3A" stroke-width="1.6" opacity="1" marker-end="url(#m4.522N)"/>
+<path d="M929.0 206.0 L765.0 240.0" fill="none" stroke="#172B3A" stroke-width="1.6" opacity="1" marker-end="url(#m4.522N)"/>
+<path d="M832.0 264.0 L862.0 264.0" fill="none" stroke="#D96C37" stroke-width="2.0" opacity="1" marker-end="url(#m4.522O)"/>
+<path d="M765.0 288.0 L825.0 320.0" fill="none" stroke="#172B3A" stroke-width="1.6" opacity="1" marker-end="url(#m4.522N)"/>
+<text x="846.0" y="394.0" font-size="12.5" fill="#172B3A" font-weight="650" text-anchor="middle">仅 5 个对象 · 高信噪比 · 零越权字段</text>
+<path d="M40 430 L1020 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过意图识别、关系跳数扩展与权限裁剪，从 300+ 对象的全量本体中提取轻量级任务子图。</text>
+<text x="1020" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

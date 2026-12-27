@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-label="模拟电费账单金额分布（共 10,000 条记录）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>模拟电费账单金额分布（共 10,000 条记录）</title>
+<defs><marker id="m4.216O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.216N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.216G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–16</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">模拟电费账单金额分布（共 10,000 条记录）</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分布柱状图</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M110.0 445.0 L1020.0 445.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.85"/>
+<text x="96.0" y="450.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">0</text>
+<path d="M110.0 366.2 L1020.0 366.2" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="371.2" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">850</text>
+<path d="M110.0 287.5 L1020.0 287.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="292.5" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">1,700</text>
+<path d="M110.0 208.8 L1020.0 208.8" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="213.8" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">2,550</text>
+<path d="M110.0 130.0 L1020.0 130.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35" stroke-dasharray="4 4"/>
+<text x="96.0" y="135.0" font-size="13.5" fill="#56616C" font-weight="550" text-anchor="end">3,400</text>
+<text x="96.0" y="112.0" font-size="13.5" fill="#172B3A" font-weight="650" text-anchor="end">账单条数</text>
+<rect x="134.0" y="273.6" width="82.0" height="171.4" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="175.0" y="264.6" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">1,850</text>
+<text x="175.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">0–100元</text>
+<rect x="264.0" y="143.9" width="82.0" height="301.1" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="305.0" y="134.9" font-size="14" fill="#D96C37" font-weight="700" text-anchor="middle">3,250</text>
+<text x="305.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">100–300元</text>
+<rect x="394.0" y="250.4" width="82.0" height="194.6" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="435.0" y="241.4" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">2,100</text>
+<text x="435.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">300–500元</text>
+<rect x="524.0" y="310.7" width="82.0" height="134.3" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="565.0" y="301.7" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">1,450</text>
+<text x="565.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">500–1000元</text>
+<rect x="654.0" y="359.8" width="82.0" height="85.2" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="695.0" y="350.8" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">920</text>
+<text x="695.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">1000–5000元</text>
+<rect x="784.0" y="416.3" width="82.0" height="28.7" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="825.0" y="407.3" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">310</text>
+<text x="825.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">5000–1万元</text>
+<rect x="914.0" y="433.9" width="82.0" height="11.1" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="955.0" y="424.9" font-size="14" fill="#D96C37" font-weight="700" text-anchor="middle">120</text>
+<text x="955.0" y="471.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">1万元以上</text>
+<rect x="635.0" y="134.0" width="365.0" height="118.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="817.5" y="165.6" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">右偏长尾特征（合计 10,000 条）</text>
+<text x="817.5" y="190.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">众数区间：100–300 元（占比 32.5%）</text>
+<text x="817.5" y="208.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">1 万元以上仅 120 条（1.2%）却显著拉高均值</text>
+<text x="817.5" y="226.5" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">建议：用 P50 / P90 / P99 替代单一平均值</text>
+<path d="M40 520 L1040 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">企业账单常呈显著右偏长尾分布：仅看均值会被大客户拉高，必须结合 P50 / P90 / P99 分位数分析。</text>
+<text x="1040" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

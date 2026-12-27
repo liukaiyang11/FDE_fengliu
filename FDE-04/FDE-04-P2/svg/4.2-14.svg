@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="600" viewBox="0 0 1080 600" role="img" aria-label="企业数据质量六个基础维度" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业数据质量六个基础维度</title>
+<defs><marker id="m4.214O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.214N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.214G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="600" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.2–14</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业数据质量六个基础维度</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">六维模型</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M540.0 315.0 L180.0 155.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1"/>
+<path d="M540.0 315.0 L540.0 135.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1"/>
+<path d="M540.0 315.0 L900.0 155.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1"/>
+<path d="M540.0 315.0 L900.0 475.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1"/>
+<path d="M540.0 315.0 L540.0 495.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1"/>
+<path d="M540.0 315.0 L180.0 475.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1"/>
+<circle cx="540.0" cy="315.0" r="82.0" fill="#172B3A" fill-opacity="1" stroke="#D96C37" stroke-width="3"/>
+<text x="540.0" y="307.2" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">六维数据</text>
+<text x="540.0" y="332.8" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">质量模型</text>
+<rect x="55.0" y="109.0" width="250.0" height="92.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="180.0" y="136.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">完整性 Completeness</text>
+<text x="180.0" y="161.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">必填字段/记录/关联</text>
+<text x="180.0" y="179.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">是否存在缺失</text>
+<rect x="415.0" y="89.0" width="250.0" height="92.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="116.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">准确性 Accuracy</text>
+<text x="540.0" y="141.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">数据值是否真实反映</text>
+<text x="540.0" y="159.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">客观业务事实</text>
+<rect x="775.0" y="109.0" width="250.0" height="92.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="900.0" y="136.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">一致性 Consistency</text>
+<text x="900.0" y="161.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">同一指标/实体在</text>
+<text x="900.0" y="179.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">跨系统中是否一致</text>
+<rect x="775.0" y="429.0" width="250.0" height="92.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="900.0" y="456.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">唯一性 Uniqueness</text>
+<text x="900.0" y="481.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">同一业务对象是否</text>
+<text x="900.0" y="499.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">存在重复冗余记录</text>
+<rect x="415.0" y="449.0" width="250.0" height="92.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="540.0" y="476.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">及时性 Timeliness</text>
+<text x="540.0" y="501.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">同步延迟是否满足</text>
+<text x="540.0" y="519.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">当前业务时效 SLA</text>
+<rect x="55.0" y="429.0" width="250.0" height="92.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="180.0" y="456.7" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">有效性 Validity</text>
+<text x="180.0" y="481.2" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">类型、值域、格式与</text>
+<text x="180.0" y="499.4" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">业务规则是否合法</text>
+<path d="M40 540 L1040 540" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="576" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">六维质量指标共同构成可量化的质量画像，但综合高分不能掩盖单一关键业务规则的失败。</text>
+<text x="1040" y="576" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

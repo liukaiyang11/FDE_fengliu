@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="674" viewBox="0 0 1000 674" role="img" aria-label="具有明确退出机制的 POC 验证流程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>具有明确退出机制的 POC 验证流程</title>
+<defs><marker id="a14D96C37" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#D96C37"/></marker></defs>
+<defs><marker id="a14172B3A" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#172B3A"/></marker></defs>
+<defs><marker id="a1456616C" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 7L0 14Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1000" height="674" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="40" y="32" width="7" height="31" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<text x="62" y="55.75" font-size="25" fill="#172B3A" font-weight="700" text-anchor="start">2–14</text>
+<text x="144" y="56.80" font-size="28" fill="#172B3A" font-weight="650" text-anchor="start">具有明确退出机制的 POC 验证流程</text>
+<text x="958" y="53.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="end">退出机制</text>
+<path d="M40 87 L960 87" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.45" stroke-dasharray="none"/>
+<rect x="137.0" y="112.0" width="726" height="86" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="500" y="147.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">双方先约定验证边界</text>
+<text x="500" y="180.65" font-size="19" fill="#F5F4EF" font-weight="500" text-anchor="middle">范围、数据来源、验收指标、投入上限、周期、后续商业路径</text>
+<path d="M500 201 L500 237" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a14D96C37)"/>
+<rect x="255.0" y="241.0" width="490" height="62" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="500" y="280.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">在约定范围内验证并记录证据</text>
+<path d="M500 306 L500 343" fill="none" stroke="#D96C37" stroke-width="2.7" opacity="1" stroke-dasharray="none" marker-end="url(#a14D96C37)"/>
+<path d="M500 346L694 412L500 478L306 412Z" fill="#F5F4EF" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<text x="500" y="420.05" font-size="23" fill="#172B3A" font-weight="650" text-anchor="middle">满足通过标准？</text>
+<path d="M306 412H206V503" fill="none" stroke="#56616C" stroke-width="2.5" opacity="1" stroke-dasharray="none" marker-end="url(#a1456616C)"/>
+<path d="M694 412H794V503" fill="none" stroke="#D96C37" stroke-width="2.5" opacity="1" stroke-dasharray="none" marker-end="url(#a14D96C37)"/>
+<text x="252" y="395.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">否</text>
+<text x="748" y="395.35" font-size="21" fill="#56616C" font-weight="500" text-anchor="middle">是</text>
+<rect x="43.0" y="506.0" width="326" height="80" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="2" rx="5"/>
+<text x="206" y="538.40" font-size="24" fill="#172B3A" font-weight="650" text-anchor="middle">结束本轮验证</text>
+<text x="206" y="571.65" font-size="19" fill="#56616C" font-weight="500" text-anchor="middle">记录差距，重新评估</text>
+<rect x="631.0" y="506.0" width="326" height="80" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="2" rx="5"/>
+<text x="794" y="538.40" font-size="24" fill="#F5F4EF" font-weight="650" text-anchor="middle">进入约定的商务环节</text>
+<text x="794" y="571.65" font-size="19" fill="#F5F4EF" font-weight="500" text-anchor="middle">依据报告推进立项或采购</text>
+<path d="M40 608 L960 608" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.32" stroke-dasharray="none"/>
+<text x="40" y="646.30" font-size="18" fill="#56616C" font-weight="500" text-anchor="start">示意  /  达到投入或时间上限时即复盘，追加工作需重新约定。</text>
+<text x="960" y="645.95" font-size="17" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

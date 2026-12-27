@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img" aria-label="传统知识本体 vs 企业操作型本体关注点对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>传统知识本体 vs 企业操作型本体关注点对比</title>
+<defs><marker id="m4.303O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.303N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.303G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1080" height="570" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.3–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">传统知识本体 vs 企业操作型本体关注点对比</text>
+<text x="1040" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">对比架构</text>
+<path d="M40 80 L1040 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="44.0" y="108.0" width="456.0" height="372.0" fill="#F5F4EF" fill-opacity="1" stroke="#172B3A" stroke-width="1.6" rx="8"/>
+<rect x="44.0" y="108.0" width="456.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="272.0" y="140.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">传统知识本体（Traditional Ontology）</text>
+<rect x="62.0" y="180.0" width="96.0" height="38.0" fill="#172B3A" fill-opacity="0.08" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="110.0" y="204.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">核心目标</text>
+<text x="172.0" y="204.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">形式化表达领域概念、分类与逻辑约束</text>
+<rect x="62.0" y="238.0" width="96.0" height="38.0" fill="#172B3A" fill-opacity="0.08" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="110.0" y="262.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">数据绑定</text>
+<text x="172.0" y="262.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">偏重静态知识库、三元组与开放推理</text>
+<rect x="62.0" y="296.0" width="96.0" height="38.0" fill="#172B3A" fill-opacity="0.08" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="110.0" y="320.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">核心回答</text>
+<text x="172.0" y="320.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">「企业有什么概念？它们之间是什么关系？」</text>
+<rect x="62.0" y="354.0" width="96.0" height="38.0" fill="#172B3A" fill-opacity="0.08" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="110.0" y="378.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">典型形态</text>
+<text x="172.0" y="378.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">RDF / OWL / 领域知识图谱 / 术语体系</text>
+<rect x="62.0" y="412.0" width="96.0" height="38.0" fill="#172B3A" fill-opacity="0.08" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="110.0" y="436.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">执行边界</text>
+<text x="172.0" y="436.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="start">通常不直接承担事务写入、审批与幂等</text>
+<rect x="510.0" y="232.0" width="60.0" height="120.0" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="540.0" y="272.7" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">继承</text>
+<text x="540.0" y="294.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">并</text>
+<text x="540.0" y="315.3" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">扩展</text>
+<path d="M500.0 292.0 L510.0 292.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1"/>
+<path d="M570.0 292.0 L580.0 292.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.303O)"/>
+<rect x="580.0" y="108.0" width="456.0" height="372.0" fill="#D96C37" fill-opacity="0.07" stroke="#D96C37" stroke-width="2.0" rx="8"/>
+<rect x="580.0" y="108.0" width="456.0" height="52.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="808.0" y="140.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">企业操作型本体（Operational Ontology）</text>
+<rect x="598.0" y="180.0" width="96.0" height="38.0" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="646.0" y="204.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">核心目标</text>
+<text x="708.0" y="204.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">支撑 AI 理解业务、判断状态并执行真实操作</text>
+<rect x="598.0" y="238.0" width="96.0" height="38.0" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="646.0" y="262.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">数据绑定</text>
+<text x="708.0" y="262.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">实时/准实时映射 ERP、CRM、数仓与主数据</text>
+<rect x="598.0" y="296.0" width="96.0" height="38.0" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="646.0" y="320.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">核心回答</text>
+<text x="708.0" y="320.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">「当前能否操作？谁有权批？如何可靠落库？」</text>
+<rect x="598.0" y="354.0" width="96.0" height="38.0" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="646.0" y="378.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">典型形态</text>
+<text x="708.0" y="378.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">Object + Temporal Link + Action + Policy</text>
+<rect x="598.0" y="412.0" width="96.0" height="38.0" fill="#D96C37" fill-opacity="0.16" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="646.0" y="436.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">执行边界</text>
+<text x="708.0" y="436.0" font-size="14" fill="#172B3A" font-weight="500" text-anchor="start">内建状态机、权限策略、HITL 审批与审计</text>
+<path d="M40 510 L1040 510" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="546" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">两者并非互斥：操作型本体在概念与关系语义之上，进一步打通真实数据、状态与受控执行</text>
+<text x="1040" y="546" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

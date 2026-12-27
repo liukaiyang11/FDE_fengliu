@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="480" viewBox="0 0 1060 480" role="img" aria-label="Agent 计划与实时业务状态之间的并发冲突" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Agent 计划与实时业务状态之间的并发冲突</title>
+<defs><marker id="m4.527O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m4.527N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m4.527G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="480" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4.5–27</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Agent 计划与实时业务状态之间的并发冲突</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">乐观并发控制</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<text x="44.0" y="126.0" font-size="14.5" fill="#172B3A" font-weight="700" text-anchor="start">Agent 推理与计划时间线</text>
+<path d="M44.0 178.0 L1010.0 178.0" fill="none" stroke="#172B3A" stroke-width="2.2" opacity="1" marker-end="url(#m4.527N)"/>
+<rect x="64.0" y="144.0" width="196.0" height="68.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="162.0" y="169.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">T1 读取欠费快照</text>
+<text x="162.0" y="191.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">Bill v1 · 欠费 ¥8,000</text>
+<rect x="310.0" y="144.0" width="196.0" height="68.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="408.0" y="169.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">T2 诊断与等待审批</text>
+<text x="408.0" y="191.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">拟发起催缴（基于 v1）</text>
+<rect x="710.0" y="144.0" width="260.0" height="68.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="840.0" y="169.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">T4 提交催缴（携带 v1）</text>
+<text x="840.0" y="191.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">请求写入：version = v1</text>
+<text x="44.0" y="282.0" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="start">企业核心业务系统实时状态线</text>
+<path d="M44.0 334.0 L1010.0 334.0" fill="none" stroke="#D96C37" stroke-width="2.2" opacity="1" marker-end="url(#m4.527O)"/>
+<rect x="64.0" y="300.0" width="196.0" height="68.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="162.0" y="325.3" font-size="14" fill="#172B3A" font-weight="650" text-anchor="middle">T1 账单状态</text>
+<text x="162.0" y="347.7" font-size="12" fill="#56616C" font-weight="500" text-anchor="middle">status=UNPAID · v1</text>
+<rect x="460.0" y="300.0" width="224.0" height="68.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="572.0" y="325.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">T3 客户已完成缴费！</text>
+<text x="572.0" y="347.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">status=PAID · 升至 v2</text>
+<rect x="710.0" y="300.0" width="260.0" height="68.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="840.0" y="325.3" font-size="14" fill="#F5F4EF" font-weight="650" text-anchor="middle">T4 乐观锁校验拦截</text>
+<text x="840.0" y="347.7" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">v1 ≠ v2 → 拒绝过期催缴</text>
+<path d="M840.0 212.0 L840.0 300.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m4.527O)"/>
+<rect x="756.0" y="238.0" width="168.0" height="30.0" fill="#F5F4EF" fill-opacity="1" stroke="#D96C37" stroke-width="1.4" rx="4"/>
+<text x="840.0" y="258.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">版本冲突：安全拦截</text>
+<path d="M40 420 L1020 420" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="456" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">分析耗时期间业务状态可能已变化：执行前必须基于对象版本号重新校验，拒绝过期动作。</text>
+<text x="1020" y="456" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>
