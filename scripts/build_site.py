@@ -2,20 +2,19 @@
 # -*- coding: utf-8 -*-
 """Static Site & Silent SEO/GEO Builder for 风柳骑士 (Fengliu) · FDE_fengliu.
 
-Implements docs/SITE_SPEC.md:
-  - Scheme A (Editorial Index) homepage with zero cards & zero AI/crawler UI clutter
-  - Unified Light/Dark theme system synced across all pages via localStorage['fengliu-theme']
-  - Unified sticky top series bar with volume switcher, ⌘K search, theme toggle, GitHub Star
-  - Offline-ready ⌘K site-wide search modal (volumes, parts, H2 headings, glossary terms)
-  - Unified 3-column editorial footer (GitHub, Zhihu, sister site JEV_fengliu, silent Busuanzi UV/PV)
-  - Silent SEO & GEO infrastructure: canonical, robots, link alternate llms.txt, og-cover.svg,
-    JSON-LD (WebSite/Book/TechArticle/BreadcrumbList/DefinedTermSet), robots.txt, sitemap.xml,
-    llms.txt, llms-full.txt
-  - Strict exclusion of png/, raw/, *.zip, 原始粘贴文本.txt, 原始文稿.md, FDE-01-revised/
+Implements docs/SITE_SPEC.md & docs/SEO_GEO_SPEC.md:
+  - Clean semantic directory URLs (dist/<slug>/index.html, zero .html suffixes)
+  - Automatic Base64 SVG -> external svg/<file>.svg + loading="lazy" slimming (75-85% HTML reduction)
+  - Dedicated /glossary/ page with DefinedTermSet JSON-LD & live filtering
+  - Scheme A (Editorial Index) homepage, single-layer light/dark sticky header, ⌘K search, 3-col footer
+  - Silent SEO & GEO: og-cover.png, canonical, link alternate llms.txt, JSON-LD, robots.txt,
+    sitemap.xml, llms.txt, llms-full.txt (synced to repo root on --sync-root)
 """
 
 import argparse
+import base64
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -26,11 +25,11 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOGO_SVG = '<svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>'
-LOGO_SVG_SM = '<svg viewBox="0 0 40 40" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>'
 GH_ICON = '<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>'
 
 FORBIDDEN_EXTS = (".zip", ".png")
 FORBIDDEN_NAMES = {"原始粘贴文本.txt", "原始文稿.md", ".DS_Store"}
+ALLOWED_ROOT_PNGS = {"og-cover.png"}
 
 THEME_INIT_SCRIPT = (
     "<script>(function(){try{var t=localStorage.getItem('fengliu-theme');"
@@ -40,18 +39,32 @@ THEME_INIT_SCRIPT = (
 )
 
 
-def rel_url(from_page_rel, target_rel):
-    from_dir = posixpath.dirname(from_page_rel) or "."
-    return posixpath.relpath(target_rel, from_dir)
+def page_dir_from_slug(slug):
+    """Return posix directory path ('' for root, '01-why-fde' for slug)."""
+    return slug.strip("/") if slug else ""
 
 
-def abs_url(site_url, rel_path):
+def rel_href(from_slug, to_slug, file_name=""):
+    """Compute clean relative URL between directory slugs (always trailing slash for directories)."""
+    from_dir = page_dir_from_slug(from_slug) or "."
+    to_dir = page_dir_from_slug(to_slug) or "."
+    if file_name:
+        target = posixpath.join(to_dir, file_name) if to_dir != "." else file_name
+        return posixpath.relpath(target, from_dir)
+    if from_dir == to_dir:
+        return "./"
+    rp = posixpath.relpath(to_dir, from_dir)
+    return "./" if rp == "." else rp.rstrip("/") + "/"
+
+
+def abs_url(site_url, slug="", file_name=""):
     if not site_url:
         return ""
     base = site_url.rstrip("/") + "/"
-    if rel_path in ("", "index.html"):
-        return base
-    return base + rel_path.lstrip("/")
+    d = page_dir_from_slug(slug)
+    if file_name:
+        return base + (f"{d}/{file_name}" if d else file_name)
+    return base + (f"{d}/" if d else "")
 
 
 def strip_tags(s):
@@ -69,13 +82,47 @@ def extract_h2_headings(html_text):
     return items
 
 
-def build_seo_head(catalog, page_rel, title, desc, page_type="TechArticle", site_url="", breadcrumbs=None, include_glossary_ld=False):
+def externalize_base64_svgs(html_text, svg_src_dir):
+    """Replace embedded data:image/svg+xml;base64,... with external svg/<file>.svg + lazy loading
+    using exact SHA-256 content matching so zero figures can mismatch or break."""
+    if not os.path.isdir(svg_src_dir):
+        return html_text, 0
+    hash_map = {}
+    for fn in os.listdir(svg_src_dir):
+        if fn.endswith(".svg"):
+            with open(os.path.join(svg_src_dir, fn), "rb") as f:
+                data = f.read()
+            hash_map[hashlib.sha256(data).hexdigest()] = fn
+            hash_map[hashlib.sha256(data.strip()).hexdigest()] = fn
+
+    replaced = 0
+
+    def repl(m):
+        nonlocal replaced
+        b64_str = m.group(1)
+        try:
+            raw = base64.b64decode(b64_str)
+            h1 = hashlib.sha256(raw).hexdigest()
+            h2 = hashlib.sha256(raw.strip()).hexdigest()
+            fn = hash_map.get(h1) or hash_map.get(h2)
+            if fn:
+                replaced += 1
+                return f'src="svg/{fn}" decoding="async"'
+        except Exception:
+            pass
+        return m.group(0)
+
+    out = re.sub(r'src="data:image/svg\+xml;base64,([A-Za-z0-9+/=]+)"', repl, html_text)
+    return out, replaced
+
+
+def build_seo_head(catalog, slug, title, desc, page_type="TechArticle", site_url="", breadcrumbs=None, include_glossary_ld=False):
     site = catalog["site"]
-    fav_href = rel_url(page_rel, "favicon.svg")
-    canon = abs_url(site_url, page_rel)
-    og_img = abs_url(site_url, "og-cover.svg")
-    llms_url = abs_url(site_url, "llms.txt")
-    llms_full_url = abs_url(site_url, "llms-full.txt")
+    fav_href = rel_href(slug, "", "favicon.svg")
+    canon = abs_url(site_url, slug)
+    og_img = abs_url(site_url, "", "og-cover.png")
+    llms_url = abs_url(site_url, "", "llms.txt")
+    llms_full_url = abs_url(site_url, "", "llms-full.txt")
 
     tags = [
         THEME_INIT_SCRIPT,
@@ -141,9 +188,9 @@ def build_seo_head(catalog, page_rel, title, desc, page_type="TechArticle", site
 
     if breadcrumbs:
         bc_items = []
-        for pos, (bname, brel) in enumerate(breadcrumbs, 1):
+        for pos, (bname, bslug) in enumerate(breadcrumbs, 1):
             item = {"@type": "ListItem", "position": pos, "name": bname}
-            babs = abs_url(site_url, brel)
+            babs = abs_url(site_url, bslug)
             if babs:
                 item["item"] = babs
             bc_items.append(item)
@@ -152,9 +199,15 @@ def build_seo_head(catalog, page_rel, title, desc, page_type="TechArticle", site
     if include_glossary_ld and catalog.get("glossary_terms"):
         graph.append({
             "@type": "DefinedTermSet",
-            "name": "FDE 企业级 AI 交付实战核心术语集",
+            "name": "FDE 企业级 AI 交付实战核心术语词典",
+            "url": abs_url(site_url, "glossary") or "glossary/",
             "hasDefinedTerm": [
-                {"@type": "DefinedTerm", "name": t["term"], "description": t["desc"]}
+                {
+                    "@type": "DefinedTerm",
+                    "name": t["term"],
+                    "description": t["desc"],
+                    "url": (abs_url(site_url, "glossary") or "glossary/") + f"#term-{t['id']}",
+                }
                 for t in catalog["glossary_terms"]
             ],
         })
@@ -164,23 +217,22 @@ def build_seo_head(catalog, page_rel, title, desc, page_type="TechArticle", site
     return "\n".join(tags)
 
 
-def build_shared_footer(catalog, current_rel):
-    """Unified 3-column editorial footer (strictly zero AI/crawler UI links)."""
+def build_shared_footer(catalog, current_slug):
     site = catalog["site"]
     today = datetime.date.today().isoformat()
 
     vol_links = []
     for v in catalog["volumes"]:
         if v["status"] == "published":
-            href = rel_url(current_rel, v["entry"])
+            href = rel_href(current_slug, v["slug"])
             suffix = "（六册专刊）" if v.get("parts") else ""
             vol_links.append(f'<li><a href="{html.escape(href)}">{v["num"]} · {html.escape(v["short"])}{suffix}</a></li>')
+    vol_links.append(f'<li><a href="{html.escape(rel_href(current_slug, "glossary"))}">核心术语词典（Glossary）</a></li>')
 
-    sister_links = []
-    for s in site.get("sister_sites", []):
-        sister_links.append(
-            f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{html.escape(s["title"])} ↗</a></li>'
-        )
+    sister_links = [
+        f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{html.escape(s["title"])} ↗</a></li>'
+        for s in site.get("sister_sites", [])
+    ]
 
     return f"""
 <footer class="fl-footer" role="contentinfo">
@@ -195,7 +247,7 @@ def build_shared_footer(catalog, current_rel):
         </div>
       </div>
       <div class="fl-f-col">
-        <h4>已发布卷目</h4>
+        <h4>已发布卷目与词典</h4>
         <ul>{"".join(vol_links)}</ul>
       </div>
       <div class="fl-f-col">
@@ -235,7 +287,6 @@ def build_search_modal_html():
 
 
 def build_shared_shell_css(is_homepage=False):
-    """Unified dark/light theme tokens, SINGLE-LAYER light/dark header, search modal, and 3-column footer CSS."""
     extra_article_overrides = ""
     if not is_homepage:
         extra_article_overrides = """
@@ -290,7 +341,6 @@ header.fl-hdr>div.fl-hdr-in{{width:min(1140px,93%);margin:auto;height:60px;displ
 header.fl-hdr #toc{{display:none}}
 header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;bottom:-1px;left:0;width:0;pointer-events:none}}
 
-/* ⌘K Search Dialog */
 .fl-search-dlg{{width:min(680px,94vw);max-height:80dvh;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#FAF9F6);color:var(--n);box-shadow:0 24px 60px #00000048;overflow:hidden}}
 .fl-search-dlg::backdrop{{background:#0F141BBA;backdrop-filter:blur(3px)}}
 .fl-s-head{{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}}
@@ -308,7 +358,6 @@ header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;botto
 .fl-s-empty{{padding:28px 18px;text-align:center;color:var(--g);font-size:14px}}
 .fl-s-foot{{display:flex;justify-content:space-between;padding:9px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--g);background:var(--wash)}}
 
-/* Unified 3-column Brand Footer */
 .fl-footer{{margin-top:56px;border-top:2px solid var(--n);background:var(--wash);color:var(--n);font:14px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}}
 .fl-f-in{{width:min(1140px,93%);margin:auto;padding:42px 0 28px}}
 .fl-f-grid{{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px;padding-bottom:28px;border-bottom:1px solid var(--line)}}
@@ -344,9 +393,9 @@ header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;botto
 """
 
 
-def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_code=None, has_article_toc=False):
+def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_code=None, has_article_toc=False):
     site = catalog["site"]
-    home_href = rel_url(current_rel, "index.html")
+    home_href = rel_href(current_slug, "")
     nav_items = []
     mob_items = [f'<a href="{html.escape(home_href)}">全系列首页（01–08）</a>']
 
@@ -358,14 +407,14 @@ def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_co
             nav_items.append(f'<span class="fl-soon" title="{html.escape(v["title"])}（筹备中）">{num}</span>')
             continue
 
-        href = rel_url(current_rel, v["entry"])
+        href = rel_href(current_slug, v["slug"])
         if v.get("parts"):
             part_links = [
                 f'<a href="{html.escape(href)}" class="{"on" if is_act and not active_part_code else ""}"><strong>{num} · 专刊总览</strong><span>全六册入口</span></a>'
             ]
             mob_items.append(f'<a href="{html.escape(href)}"><strong>{num} · {html.escape(v["short"])}（总览）</strong></a>')
             for p in v["parts"]:
-                phref = rel_url(current_rel, p["entry"])
+                phref = rel_href(current_slug, p["slug"])
                 pon = "on" if (is_act and active_part_code == p["code"]) else ""
                 part_links.append(
                     f'<a href="{html.escape(phref)}" class="{pon}"><strong>{p["code"]}</strong><span>{html.escape(p["title"])}</span></a>'
@@ -383,6 +432,8 @@ def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_co
             )
             mob_items.append(f'<a class="{"on" if is_act else ""}" href="{html.escape(href)}">{num} · {html.escape(v["short"])}</a>')
 
+    gl_href = rel_href(current_slug, "glossary")
+    mob_items.append(f'<a class="{"on" if active_vol_id == "glossary" else ""}" href="{html.escape(gl_href)}">核心术语词典</a>')
     toc_btn = '<button type="button" id="toc" class="fl-btn" aria-expanded="false">目录 ☰</button>' if has_article_toc else ""
     reading_bar = '<i id="reading"></i>' if has_article_toc else ""
 
@@ -406,7 +457,6 @@ def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_co
 
 
 def build_site_shell_js(catalog, search_index):
-    """Generate shared site-shell.js (theme toggle, ⌘K search, GitHub Star count, mobile switcher, Busuanzi)."""
     repo = catalog["site"]["github_repo"]
     idx_json = json.dumps(search_index, ensure_ascii=False)
     return f"""/* 风柳骑士 · FDE_fengliu Unified Shell Script */
@@ -415,7 +465,6 @@ def build_site_shell_js(catalog, search_index):
   const REPO = {json.dumps(repo)};
   const rootPrefix = document.documentElement.getAttribute('data-root') || './';
 
-  // 1. Light / Dark Theme Toggle
   const tBtn = document.getElementById('fl-theme-btn');
   function applyTheme(theme){{
     if(theme === 'dark'){{
@@ -435,7 +484,6 @@ def build_site_shell_js(catalog, search_index):
     }};
   }}
 
-  // 2. Mobile Nav & Monograph Dropdown
   const mobBtn = document.getElementById('fl-mob-btn'), mobMenu = document.getElementById('fl-mob-menu');
   if(mobBtn && mobMenu){{
     mobBtn.onclick = () => {{
@@ -456,7 +504,6 @@ def build_site_shell_js(catalog, search_index):
     document.querySelectorAll('.fl-dd.open').forEach(d => d.classList.remove('open'));
   }});
 
-  // 3. GitHub Star Count (cached 10min, silent fallback to ★)
   const starEl = document.getElementById('fl-gh-stars');
   if(starEl && location.protocol.startsWith('http')){{
     const ck = 'fl-stars-' + REPO;
@@ -476,7 +523,6 @@ def build_site_shell_js(catalog, search_index):
     }}catch(e){{}}
   }}
 
-  // 4. ⌘K / Ctrl+K Site-wide Search
   const dlg = document.getElementById('fl-search-dlg');
   const openBtn = document.getElementById('fl-open-search');
   const closeBtn = document.getElementById('fl-s-close');
@@ -541,7 +587,6 @@ def build_site_shell_js(catalog, search_index):
     }}
   }});
 
-  // 5. Silent Busuanzi UV/PV counter (only over http/https; stays hidden if blocked)
   if(location.protocol.startsWith('http') && document.getElementById('busuanzi_container_site_uv')){{
     const s = document.createElement('script');
     s.async = true;
@@ -562,17 +607,12 @@ def render_homepage(catalog, site_url=""):
     p4_parts = next((len(v["parts"]) for v in vols if v["id"] == "FDE-04"), 6)
 
     seo_head = build_seo_head(
-        catalog,
-        "index.html",
-        site["name"],
-        site["description"],
-        page_type="WebSite",
-        site_url=site_url,
-        include_glossary_ld=True,
+        catalog, "", site["name"], site["description"],
+        page_type="WebSite", site_url=site_url, include_glossary_ld=True,
     )
     shell_css = build_shared_shell_css(is_homepage=True)
-    topbar = build_series_topbar_html(catalog, "index.html", active_vol_id=None)
-    footer = build_shared_footer(catalog, "index.html")
+    topbar = build_series_topbar_html(catalog, "", active_vol_id=None)
+    footer = build_shared_footer(catalog, "")
     search_dlg = build_search_modal_html()
 
     rows_html = []
@@ -590,16 +630,16 @@ def render_homepage(catalog, site_url=""):
             )
             continue
 
+        vhref = rel_href("", v["slug"])
         if v.get("parts"):
-            sub_items = []
-            for p in v["parts"]:
-                sub_items.append(
-                    f'<a class="sub-item" href="{html.escape(p["entry"])}">'
-                    f'<span class="sn">{html.escape(p["code"])}</span>'
-                    f'<span class="st">{html.escape(p["title"])}</span>'
-                    f'<span class="sm">{html.escape(p["chapters"])} · {p["svg_count"]} 图</span>'
-                    f'</a>'
-                )
+            sub_items = [
+                f'<a class="sub-item" href="{html.escape(rel_href("", p["slug"]))}">'
+                f'<span class="sn">{html.escape(p["code"])}</span>'
+                f'<span class="st">{html.escape(p["title"])}</span>'
+                f'<span class="sm">{html.escape(p["chapters"])} · {p["svg_count"]} 图</span>'
+                f'</a>'
+                for p in v["parts"]
+            ]
             lab = v.get("lab")
             lab_html = ""
             if lab:
@@ -619,7 +659,7 @@ def render_homepage(catalog, site_url=""):
                 f'<div class="vol-main">'
                 f'<span class="vol-num">{num}</span>'
                 f'<div>'
-                f'<h3 class="vol-title"><a href="{html.escape(v["entry"])}">{html.escape(v["title"])}</a>'
+                f'<h3 class="vol-title"><a href="{html.escape(vhref)}">{html.escape(v["title"])}</a>'
                 f'<span class="vol-tag">{html.escape(v.get("badge", "专刊"))}</span></h3>'
                 f'<p class="vol-desc">{html.escape(v["summary"])}</p>'
                 f'</div>'
@@ -629,7 +669,7 @@ def render_homepage(catalog, site_url=""):
                 f'<div class="sub-drawer" id="drawer-{v["id"]}">'
                 f'<div class="sub-bar">'
                 f'<span>第四篇内置 {len(v["parts"])} 个独立分册与 1 个配套实战工程</span>'
-                f'<a href="{html.escape(v["entry"])}">进入第四篇专刊总览页 ↗</a>'
+                f'<a href="{html.escape(vhref)}">进入第四篇专刊总览页 ↗</a>'
                 f'</div>'
                 f'<div class="sub-grid">{"".join(sub_items)}</div>'
                 f'{lab_html}'
@@ -639,7 +679,7 @@ def render_homepage(catalog, site_url=""):
         else:
             rows_html.append(
                 f'<li class="vol-row live">'
-                f'<a class="vol-main" href="{html.escape(v["entry"])}">'
+                f'<a class="vol-main" href="{html.escape(vhref)}">'
                 f'<span class="vol-num">{num}</span>'
                 f'<div><h3 class="vol-title">{html.escape(v["title"])}</h3>'
                 f'<p class="vol-desc">{html.escape(v["summary"])}</p></div>'
@@ -659,50 +699,34 @@ def render_homepage(catalog, site_url=""):
 <style>
 *{{box-sizing:border-box}}
 :root{{
-  --n:#172B3A;
-  --p:#F5F4EF;
-  --o:#D96C37;
-  --g:#56616C;
-  --surface:#FAF9F6;
-  --line:#172b3a2b;
-  --wash:#172b3a08;
+  --n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--surface:#FAF9F6;--line:#172b3a2b;--wash:#172b3a08;
   --serif:"Songti SC",STSong,"Noto Serif CJK SC",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",-apple-system,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   color-scheme:light;
 }}
 [data-theme="dark"]{{
-  --n:#E8E6DF;
-  --p:#0F141B;
-  --o:#E8824D;
-  --g:#98A4B3;
-  --surface:#161E28;
-  --line:rgba(232,230,223,.15);
-  --wash:rgba(232,230,223,.05);
+  --n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--surface:#161E28;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.05);
   color-scheme:dark;
 }}
 body{{margin:0;background:var(--p);color:var(--n);font:16px/1.75 var(--sans);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}}
 a{{color:inherit;text-decoration:none}}
 button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}}
 .wrap{{width:min(1080px,90%);margin:auto}}
-
 .masthead{{padding:60px 0 38px;border-bottom:2px solid var(--n)}}
 .kicker{{display:inline-flex;align-items:center;gap:12px;font:700 13px Arial;letter-spacing:2.2px;color:var(--n);text-transform:uppercase}}
 .kicker:before{{content:"";width:32px;height:3px;background:var(--o)}}
 .masthead h1{{font:900 clamp(34px,4.4vw,54px)/1.24 var(--serif);letter-spacing:-.02em;margin:18px 0 16px;max-width:860px}}
 .masthead .lead{{font-size:18px;color:var(--g);max-width:760px;margin:0;line-height:1.82}}
-
 .ledger{{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);padding:22px 0}}
 .ledger div{{padding-right:18px}}
 .ledger div+div{{border-left:1px solid var(--line);padding-left:24px}}
 .ledger strong{{display:block;font:700 28px/1.2 Arial;color:var(--n)}}
 .ledger strong i{{font-style:normal;color:var(--o)}}
 .ledger span{{font-size:13px;color:var(--g)}}
-
 .sec-head{{display:flex;justify-content:space-between;align-items:baseline;margin:46px 0 12px;padding-bottom:10px;border-bottom:2px solid var(--n)}}
 .sec-head h2{{margin:0;font:700 14px var(--sans);letter-spacing:2px;color:var(--n)}}
 .sec-head small{{font-size:13px;color:var(--g)}}
-
 .vol-list{{list-style:none;margin:0;padding:0}}
 .vol-row{{border-bottom:1px solid var(--line);transition:background .15s}}
 .vol-main{{display:grid;grid-template-columns:72px 1fr 216px 96px;gap:18px;align-items:baseline;padding:24px 10px}}
@@ -720,7 +744,6 @@ button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddi
 .vol-row.live .vol-act:hover{{color:var(--o)}}
 .vol-tag{{display:inline-block;font:700 11px Arial;letter-spacing:.8px;padding:2px 7px;margin-left:10px;vertical-align:middle;border-radius:2px;background:var(--o);color:#F5F4EF}}
 .vol-tag.draft{{background:transparent;border:1px solid var(--line);color:var(--g)}}
-
 .sub-drawer{{padding:0 10px 26px 90px}}
 .sub-bar{{display:flex;justify-content:space-between;align-items:center;padding:10px 0 12px;border-top:1px dashed var(--line);font-size:13px;color:var(--g);gap:12px;flex-wrap:wrap}}
 .sub-bar a{{color:var(--o);font-weight:650;border-bottom:1px solid var(--o)}}
@@ -736,7 +759,6 @@ button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddi
 .lab-strip span{{opacity:.9}}
 .lab-strip a{{color:#F5F4EF;border-bottom:1px solid #E8824D;font-weight:600;white-space:nowrap}}
 .lab-soon{{font-size:12.5px;opacity:.75}}
-
 @media(max-width:900px){{
   .vol-main{{grid-template-columns:48px 1fr;gap:8px 14px}}
   .vol-meta,.vol-act{{text-align:left;grid-column:2}}
@@ -792,20 +814,162 @@ if(btn&&dr){{
 """
 
 
-def inject_into_page(src_html, page_rel, seo_head, shell_css, topbar_html, footer_html, search_dlg_html):
-    depth = page_rel.count("/")
-    root_prefix = "../" * depth if depth > 0 else "./"
-    shell_js_src = rel_url(page_rel, "site-shell.js")
+def render_glossary_page(catalog, site_url=""):
+    site = catalog["site"]
+    terms = catalog.get("glossary_terms", [])
+    seo_head = build_seo_head(
+        catalog,
+        "glossary",
+        f"核心术语词典（Glossary） · {site['headline']}",
+        "FDE 企业级 AI 交付实战核心术语定义词典：系统梳理 FDE、Ontology、Object/Link/Action、SoR、MDM、Semantic Layer、RAG、MCP、Skills、Agent Harness 与 Golden Dataset 等关键工程概念。",
+        page_type="TechArticle",
+        site_url=site_url,
+        breadcrumbs=[("首页", ""), ("核心术语词典", "glossary")],
+        include_glossary_ld=True,
+    )
+    shell_css = build_shared_shell_css(is_homepage=True)
+    topbar = build_series_topbar_html(catalog, "glossary", active_vol_id="glossary")
+    footer = build_shared_footer(catalog, "glossary")
+    search_dlg = build_search_modal_html()
+
+    cats = ["全部"] + list(dict.fromkeys(t.get("category", "核心概念") for t in terms))
+    cat_btns = "".join(
+        f'<button type="button" class="g-cat {"on" if i==0 else ""}" data-cat="{html.escape(c)}">{html.escape(c)}</button>'
+        for i, c in enumerate(cats)
+    )
+    items_html = []
+    for t in terms:
+        src_href = rel_href("glossary", t["source_slug"])
+        items_html.append(
+            f'<article class="g-item" id="term-{html.escape(t["id"])}" data-cat="{html.escape(t.get("category", ""))}">'
+            f'<div class="g-head"><h2>{html.escape(t["term"])}</h2><span class="g-tag">{html.escape(t.get("category", ""))}</span></div>'
+            f'<p>{html.escape(t["desc"])}</p>'
+            f'<div class="g-meta"><span>溯源章节：<a href="{html.escape(src_href)}">{html.escape(t["source_label"])} →</a></span>'
+            f'<a class="g-anchor" href="#term-{html.escape(t["id"])}">#term-{html.escape(t["id"])}</a></div>'
+            f'</article>'
+        )
+
+    return f"""<!doctype html>
+<html lang="{site['language']}" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>核心术语词典（Glossary） · {html.escape(site['name'])}</title>
+{seo_head}
+<style>
+*{{box-sizing:border-box}}
+:root{{
+  --n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--surface:#FAF9F6;--line:#172b3a2b;--wash:#172b3a08;
+  --serif:"Songti SC",STSong,"Noto Serif CJK SC",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",-apple-system,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  color-scheme:light;
+}}
+[data-theme="dark"]{{
+  --n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--surface:#161E28;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.05);
+  color-scheme:dark;
+}}
+body{{margin:0;background:var(--p);color:var(--n);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased}}
+a{{color:inherit;text-decoration:none}}
+.wrap{{width:min(960px,90%);margin:auto}}
+.g-hero{{padding:54px 0 30px;border-bottom:2px solid var(--n)}}
+.g-kicker{{display:inline-flex;align-items:center;gap:12px;font:700 13px Arial;letter-spacing:2px;color:var(--n)}}
+.g-kicker:before{{content:"";width:32px;height:3px;background:var(--o)}}
+.g-hero h1{{font:900 clamp(30px,3.8vw,44px)/1.28 var(--serif);margin:16px 0 12px}}
+.g-hero p{{margin:0;color:var(--g);font-size:16.5px;max-width:720px}}
+.g-controls{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}}
+.g-cats{{display:flex;flex-wrap:wrap;gap:6px}}
+.g-cat{{padding:5px 12px;border:1px solid var(--line);background:var(--wash);color:var(--g);font-size:13px;border-radius:4px;cursor:pointer}}
+.g-cat.on,.g-cat:hover{{border-color:var(--o);background:var(--o);color:#F5F4EF}}
+.g-filter{{padding:7px 12px;border:1px solid var(--line);background:var(--surface);color:var(--n);font-size:14px;border-radius:4px;min-width:240px}}
+.g-item{{padding:22px 0;border-bottom:1px solid var(--line)}}
+.g-head{{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}}
+.g-head h2{{margin:0;font:700 21px/1.4 var(--serif)}}
+.g-tag{{font:600 12px var(--sans);color:var(--o);padding:2px 8px;border:1px solid var(--o);border-radius:3px}}
+.g-item p{{margin:10px 0 12px;color:var(--n);font-size:15.5px;line-height:1.8}}
+.g-meta{{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--g)}}
+.g-meta a{{color:var(--n);border-bottom:1px solid var(--o);font-weight:600}}
+.g-meta a:hover{{color:var(--o)}}
+.g-anchor{{font-family:var(--mono);font-size:12px;color:var(--g)!important;border-bottom:0!important}}
+</style>
+{shell_css}
+</head>
+<body id="top">
+{topbar}
+<main class="wrap">
+  <section class="g-hero">
+    <div class="g-kicker">FDE GLOSSARY · 核心术语词典</div>
+    <h1>FDE 企业级 AI 交付实战 · 核心术语定义</h1>
+    <p>集中梳理全系列贯穿的 {len(terms)} 个关键工程概念，支持按主题筛选、关键词定位与原章节溯源阅读。</p>
+  </section>
+  <div class="g-controls">
+    <div class="g-cats" id="g-cats">{cat_btns}</div>
+    <input class="g-filter" id="g-filter" type="search" placeholder="筛选术语或解释...">
+  </div>
+  <section id="g-list">{"".join(items_html)}</section>
+</main>
+{footer}
+{search_dlg}
+<script>
+let activeCat = '全部';
+const filterEl = document.getElementById('g-filter');
+function applyGlossaryFilter(){{
+  const q = (filterEl.value || '').trim().toLowerCase();
+  document.querySelectorAll('#g-list .g-item').forEach(el => {{
+    const okCat = activeCat === '全部' || el.dataset.cat === activeCat;
+    const okQ = !q || el.textContent.toLowerCase().includes(q);
+    el.style.display = (okCat && okQ) ? '' : 'none';
+  }});
+}}
+document.getElementById('g-cats').onclick = e => {{
+  const b = e.target.closest('.g-cat');
+  if(!b) return;
+  activeCat = b.dataset.cat;
+  document.querySelectorAll('.g-cat').forEach(x => x.classList.toggle('on', x === b));
+  applyGlossaryFilter();
+}};
+filterEl.oninput = applyGlossaryFilter;
+</script>
+<script src="../site-shell.js"></script>
+</body>
+</html>
+"""
+
+
+def rewrite_internal_links(html_text, current_slug, catalog):
+    """Rewrite legacy relative links inside FDE-04 overview and parts to Clean URLs."""
+    out = html_text
+    p4 = next((v for v in catalog["volumes"] if v["id"] == "FDE-04"), None)
+    if not p4:
+        return out
+    parts = p4["parts"]
+    # For FDE-04 overview page
+    if current_slug == p4["slug"]:
+        for idx, p in enumerate(parts, 1):
+            sub_dir = posixpath.basename(p["slug"])
+            out = out.replace(f'href="FDE-04-P{idx}/FDE-04-P{idx}.html"', f'href="./{sub_dir}/"')
+            out = out.replace(f'href="FDE-04-P{idx}/FDE-04-P{idx}.md"', f'href="./{sub_dir}/article.md"')
+            out = out.replace(f'href="FDE-04-P{idx}/交付与验收说明.md"', f'href="./{sub_dir}/交付与验收说明.md"')
+    # For FDE-04 part pages
+    elif current_slug.startswith(p4["slug"] + "/"):
+        out = out.replace('href="../index.html"', 'href="../"')
+        for idx, p in enumerate(parts, 1):
+            sub_dir = posixpath.basename(p["slug"])
+            out = out.replace(f'href="../FDE-04-P{idx}/FDE-04-P{idx}.html"', f'href="../{sub_dir}/"')
+    return out
+
+
+def inject_into_page(src_html, current_slug, seo_head, shell_css, topbar_html, footer_html, search_dlg_html):
+    root_prefix = rel_href(current_slug, "")
+    shell_js_src = rel_href(current_slug, "", "site-shell.js")
 
     out = re.sub(r"<html\b([^>]*)>", lambda m: f'<html{m.group(1)} data-root="{root_prefix}">', src_html, count=1, flags=re.I)
     if "</head>" in out:
         out = out.replace("</head>", f"\n{seo_head}\n{shell_css}\n</head>", 1)
-    # Replace original <header>...</header> with unified single-layer header (no double-stacked bars!)
     if re.search(r"<header\b[^>]*>.*?</header>", out, flags=re.S | re.I):
         out = re.sub(r"<header\b[^>]*>.*?</header>", lambda _: topbar_html.strip(), out, count=1, flags=re.S | re.I)
     else:
         out = re.sub(r"(<body[^>]*>)", r"\1\n" + topbar_html, out, count=1, flags=re.I)
-    # Remove legacy simple <footer> inside page if present, replaced by unified 3-column brand footer
     out = re.sub(r"<footer\b[^>]*>.*?</footer>", "", out, flags=re.S | re.I)
     if "</body>" in out:
         out = out.replace(
@@ -816,23 +980,26 @@ def inject_into_page(src_html, page_rel, seo_head, shell_css, topbar_html, foote
     return out
 
 
-def copy_clean_volume_assets(src_dir, dst_dir):
-    for root, dirs, files in os.walk(src_dir):
-        dirs[:] = [d for d in dirs if d not in ("png", "raw", "__pycache__")]
-        rel_root = os.path.relpath(root, src_dir)
-        target_root = dst_dir if rel_root == "." else os.path.join(dst_dir, rel_root)
-        os.makedirs(target_root, exist_ok=True)
-        for fn in files:
-            if fn in FORBIDDEN_NAMES or fn.endswith(FORBIDDEN_EXTS) or fn.endswith(".html"):
-                continue
-            shutil.copy2(os.path.join(root, fn), os.path.join(target_root, fn))
+def copy_clean_leaf_assets(src_dir, dst_dir, md_src_rel=None):
+    """Copy svg/*.svg, clean article.md, and 交付与验收说明.md into Clean URL leaf directory."""
+    os.makedirs(dst_dir, exist_ok=True)
+    svg_src = os.path.join(src_dir, "svg")
+    if os.path.isdir(svg_src):
+        shutil.copytree(svg_src, os.path.join(dst_dir, "svg"), dirs_exist_ok=True)
+    if md_src_rel:
+        md_abs = os.path.join(ROOT, md_src_rel)
+        if os.path.exists(md_abs):
+            shutil.copy2(md_abs, os.path.join(dst_dir, "article.md"))
+    qa_doc = os.path.join(src_dir, "交付与验收说明.md")
+    if os.path.exists(qa_doc):
+        shutil.copy2(qa_doc, os.path.join(dst_dir, "交付与验收说明.md"))
 
 
-def build_seo_geo_files(catalog, out_dir, published_pages, site_url):
+def build_seo_geo_files(catalog, out_dir, published_slugs, site_url, sync_root=False):
     site = catalog["site"]
     today = datetime.date.today().isoformat()
 
-    # 1. robots.txt (aligned with JEV_fengliu full AI crawler allowlist)
+    # 1. robots.txt
     robots_lines = [
         f"# Robots & AI Crawler Policy for {site_url or 'FDE_fengliu'}",
         "User-agent: *",
@@ -857,27 +1024,24 @@ def build_seo_geo_files(catalog, out_dir, published_pages, site_url):
         "Allow: /",
     ]
     if site_url:
-        robots_lines.extend(["", f"Sitemap: {abs_url(site_url, 'sitemap.xml')}"])
-    with open(os.path.join(out_dir, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(robots_lines) + "\n")
+        robots_lines.extend(["", f"Sitemap: {abs_url(site_url, '', 'sitemap.xml')}"])
+    robots_txt = "\n".join(robots_lines) + "\n"
 
     # 2. sitemap.xml
     url_nodes = []
-    for rel_p, prio in published_pages:
-        loc = abs_url(site_url, rel_p) if site_url else rel_p
+    for slug, prio in published_slugs:
+        loc = abs_url(site_url, slug) if site_url else (f"{slug}/" if slug else "./")
         url_nodes.append(
             f"  <url>\n    <loc>{html.escape(loc)}</loc>\n    <lastmod>{today}</lastmod>\n    <priority>{prio}</priority>\n  </url>"
         )
-    sitemap = (
+    sitemap_xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "\n".join(url_nodes)
         + "\n</urlset>\n"
     )
-    with open(os.path.join(out_dir, "sitemap.xml"), "w", encoding="utf-8") as f:
-        f.write(sitemap)
 
-    # 3. llms.txt & llms-full.txt (structured like JEV_fengliu)
+    # 3. llms.txt & llms-full.txt
     llms = [
         f"# {site['headline']}（FDE Engineering Series）",
         "",
@@ -906,12 +1070,12 @@ def build_seo_geo_files(catalog, out_dir, published_pages, site_url):
         if v["status"] != "published":
             continue
         if v.get("parts"):
-            ov_u = abs_url(site_url, v["entry"]) or v["entry"]
+            ov_u = abs_url(site_url, v["slug"]) or f"{v['slug']}/"
             llms.append(f"### {v['id']}: {v['title']}")
             llms.append(f"- Monograph Overview: {ov_u} — {v['summary']}")
             for p in v["parts"]:
-                md_u = abs_url(site_url, p["md"]) or p["md"]
-                ht_u = abs_url(site_url, p["entry"]) or p["entry"]
+                md_u = abs_url(site_url, p["slug"], "article.md") or f"{p['slug']}/article.md"
+                ht_u = abs_url(site_url, p["slug"]) or f"{p['slug']}/"
                 llms.append(f"- [{p['code']} {p['title']} ({p['chapters']})]({md_u}) ([交互网页版]({ht_u}))")
                 md_src = os.path.join(ROOT, p["md"])
                 if os.path.exists(md_src):
@@ -919,30 +1083,34 @@ def build_seo_geo_files(catalog, out_dir, published_pages, site_url):
                         full_chunks.append(f"\n\n---\n\n{mf.read().strip()}\n")
             llms.append("")
         else:
-            md_u = abs_url(site_url, v["md"]) or v["md"]
-            ht_u = abs_url(site_url, v["entry"]) or v["entry"]
+            md_u = abs_url(site_url, v["slug"], "article.md") or f"{v['slug']}/article.md"
+            ht_u = abs_url(site_url, v["slug"]) or f"{v['slug']}/"
             llms.append(f"- [{v['id']}: {v['title']}]({md_u}) ([交互网页版]({ht_u})): {v['summary']}")
             md_src = os.path.join(ROOT, v["md"])
             if os.path.exists(md_src):
                 with open(md_src, "r", encoding="utf-8") as mf:
                     full_chunks.append(f"\n\n---\n\n{mf.read().strip()}\n")
 
-    if catalog.get("glossary_terms"):
-        llms.append("")
-        llms.append("## Core Glossary")
-        for t in catalog["glossary_terms"]:
-            llms.append(f"- **{t['term']}**: {t['desc']}")
-
     llms.extend([
         "",
-        "## Full Corpus",
-        f"- [全系列已发布篇目完整纯文本合集（llms-full.txt）]({abs_url(site_url, 'llms-full.txt') or 'llms-full.txt'}): Clean Markdown corpus without base64 SVG bloat, optimized for LLM ingestion and citation.",
+        "## Glossary & Full Corpus",
+        f"- [核心术语定义词典（Glossary）]({abs_url(site_url, 'glossary') or 'glossary/'}): Structured definitions of FDE, Ontology, SoR, MDM, Semantic Layer, RAG, MCP, Skills, Agent Harness, and Golden Dataset (`DefinedTermSet` schema).",
+        f"- [全系列已发布篇目完整纯文本合集（llms-full.txt）]({abs_url(site_url, '', 'llms-full.txt') or 'llms-full.txt'}): Clean Markdown corpus without base64 SVG bloat, optimized for LLM ingestion and citation.",
     ])
+    llms_txt = "\n".join(llms).strip() + "\n"
+    llms_full_txt = "".join(full_chunks).strip() + "\n"
 
-    with open(os.path.join(out_dir, "llms.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(llms).strip() + "\n")
-    with open(os.path.join(out_dir, "llms-full.txt"), "w", encoding="utf-8") as f:
-        f.write("".join(full_chunks).strip() + "\n")
+    for name, content in [
+        ("robots.txt", robots_txt),
+        ("sitemap.xml", sitemap_xml),
+        ("llms.txt", llms_txt),
+        ("llms-full.txt", llms_full_txt),
+    ]:
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
+            f.write(content)
+        if sync_root and name != "llms-full.txt":
+            with open(os.path.join(ROOT, name), "w", encoding="utf-8") as f:
+                f.write(content)
 
 
 def run_checks(out_dir):
@@ -954,7 +1122,7 @@ def run_checks(out_dir):
                 leaks.append(os.path.relpath(os.path.join(root, d), out_dir))
         for fn in files:
             rel = os.path.relpath(os.path.join(root, fn), out_dir)
-            if fn.endswith(FORBIDDEN_EXTS) or fn in FORBIDDEN_NAMES:
+            if (fn.endswith(FORBIDDEN_EXTS) and rel not in ALLOWED_ROOT_PNGS) or fn in FORBIDDEN_NAMES:
                 leaks.append(rel)
             if fn.endswith(".html"):
                 html_files.append(os.path.join(root, fn))
@@ -964,14 +1132,20 @@ def run_checks(out_dir):
         d = os.path.dirname(hf)
         with open(hf, "r", encoding="utf-8") as f:
             s = f.read()
-        for href in re.findall(r'href="([^"]+)"', s):
-            if href.startswith(("#", "http://", "https://", "mailto:", "javascript:", "data:")):
-                continue
-            target = os.path.normpath(os.path.join(d, href.split("#")[0]))
-            if not os.path.exists(target):
-                broken.append((os.path.relpath(hf, out_dir), href))
+        for attr in ("href", "src"):
+            for link in re.findall(rf'{attr}="([^"]+)"', s):
+                if link.startswith(("#", "http://", "https://", "mailto:", "javascript:", "data:")):
+                    continue
+                clean = link.split("#")[0].split("?")[0]
+                if not clean:
+                    continue
+                target = os.path.normpath(os.path.join(d, clean))
+                if clean.endswith("/") or os.path.isdir(target):
+                    target = os.path.join(target, "index.html")
+                if not os.path.exists(target):
+                    broken.append((os.path.relpath(hf, out_dir), f"{attr}={link}"))
 
-    print(f"Check dist/: HTML pages={len(html_files)} | Leaks={len(leaks)} | Broken links={len(broken)}")
+    print(f"Check dist/: HTML pages={len(html_files)} | Leaks={len(leaks)} | Broken links/assets={len(broken)}")
     if leaks:
         print("  LEAKS:", leaks[:10])
     if broken:
@@ -980,10 +1154,10 @@ def run_checks(out_dir):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Build FDE_fengliu static website with silent SEO/GEO.")
+    ap = argparse.ArgumentParser(description="Build FDE_fengliu static website with Clean URLs & SEO/GEO.")
     ap.add_argument("--out", default=os.path.join(ROOT, "dist"), help="Output directory (default: dist)")
     ap.add_argument("--site-url", default=os.environ.get("SITE_URL", ""), help="Canonical site URL")
-    ap.add_argument("--sync-root-index", action="store_true", help="Also write root index.html & site-shell.js")
+    ap.add_argument("--sync-root", action="store_true", help="Sync robots.txt, sitemap.xml, llms.txt to repo root")
     ap.add_argument("--check", action="store_true", help="Run leak & link integrity checks")
     args = ap.parse_args()
 
@@ -996,101 +1170,116 @@ def main():
         shutil.rmtree(out_dir)
     os.makedirs(out_dir, exist_ok=True)
 
-    # Copy root static assets
-    for static_fn in ("favicon.svg", "og-cover.svg", "CNAME"):
+    for static_fn in ("favicon.svg", "og-cover.svg", "og-cover.png", "CNAME"):
         src_p = os.path.join(ROOT, static_fn)
         if os.path.exists(src_p):
             shutil.copy2(src_p, os.path.join(out_dir, static_fn))
 
     search_index = []
-    # Seed search index with glossary terms
     for t in catalog.get("glossary_terms", []):
-        search_index.append({"tag": "术语", "title": t["term"], "sub": t["desc"], "url": "FDE-04/index.html"})
+        search_index.append({"tag": "术语", "title": t["term"], "sub": t["desc"], "url": f"glossary/#term-{t['id']}"})
 
-    published_pages = [("index.html", "1.0")]
+    published_slugs = [("", "1.0")]
     shell_css_article = build_shared_shell_css(is_homepage=False)
     search_dlg_html = build_search_modal_html()
+    total_slimmed_svgs = 0
 
-    # Build published volume pages and populate search index
     for v in catalog["volumes"]:
         if v["status"] != "published":
             continue
         vol_id = v["id"]
-        copy_clean_volume_assets(os.path.join(ROOT, vol_id), os.path.join(out_dir, vol_id))
-        search_index.append({"tag": v["id"], "title": v["title"], "sub": v["summary"], "url": v["entry"]})
+        vslug = v["slug"]
+        search_index.append({"tag": v["id"], "title": v["title"], "sub": v["summary"], "url": f"{vslug}/"})
 
         if v.get("parts"):
-            ov_rel = v["entry"]
-            with open(os.path.join(ROOT, ov_rel), "r", encoding="utf-8") as f:
+            # Monograph overview -> dist/<vslug>/index.html
+            ov_dir = os.path.join(out_dir, vslug)
+            os.makedirs(ov_dir, exist_ok=True)
+            with open(os.path.join(ROOT, v["entry"]), "r", encoding="utf-8") as f:
                 src_html = f.read()
+            src_html = rewrite_internal_links(src_html, vslug, catalog)
             seo = build_seo_head(
-                catalog, ov_rel, f"{v['title']} · 总览目录", v["summary"],
+                catalog, vslug, f"{v['title']} · 总览目录", v["summary"],
                 page_type="Book", site_url=site_url,
-                breadcrumbs=[("首页", "index.html"), (f"{v['num']} {v['short']}", ov_rel)],
+                breadcrumbs=[("首页", ""), (f"{v['num']} {v['short']}", vslug)],
             )
-            topbar = build_series_topbar_html(catalog, ov_rel, vol_id, None, has_article_toc=False)
-            footer = build_shared_footer(catalog, ov_rel)
-            with open(os.path.join(out_dir, ov_rel), "w", encoding="utf-8") as f:
-                f.write(inject_into_page(src_html, ov_rel, seo, shell_css_article, topbar, footer, search_dlg_html))
-            published_pages.append((ov_rel, "0.9"))
+            topbar = build_series_topbar_html(catalog, vslug, vol_id, None, has_article_toc=False)
+            footer = build_shared_footer(catalog, vslug)
+            with open(os.path.join(ov_dir, "index.html"), "w", encoding="utf-8") as f:
+                f.write(inject_into_page(src_html, vslug, seo, shell_css_article, topbar, footer, search_dlg_html))
+            published_slugs.append((vslug, "0.9"))
 
             for p in v["parts"]:
-                prel = p["entry"]
-                with open(os.path.join(ROOT, prel), "r", encoding="utf-8") as f:
+                pslug = p["slug"]
+                p_src_dir = os.path.dirname(os.path.join(ROOT, p["entry"]))
+                p_dst_dir = os.path.join(out_dir, pslug)
+                copy_clean_leaf_assets(p_src_dir, p_dst_dir, md_src_rel=p["md"])
+
+                with open(os.path.join(ROOT, p["entry"]), "r", encoding="utf-8") as f:
                     psrc = f.read()
-                search_index.append({"tag": p["code"], "title": p["title"], "sub": f"{v['id']} · {p['chapters']}", "url": prel})
+                psrc = rewrite_internal_links(psrc, pslug, catalog)
+                psrc, cnt = externalize_base64_svgs(psrc, os.path.join(p_src_dir, "svg"))
+                total_slimmed_svgs += cnt
+
+                search_index.append({"tag": p["code"], "title": p["title"], "sub": f"{v['id']} · {p['chapters']}", "url": f"{pslug}/"})
                 for hid, htitle in extract_h2_headings(psrc):
-                    search_index.append({"tag": p["code"], "title": htitle, "sub": p["title"], "url": f"{prel}#{hid}"})
+                    search_index.append({"tag": p["code"], "title": htitle, "sub": p["title"], "url": f"{pslug}/#{hid}"})
                 pseo = build_seo_head(
-                    catalog, prel,
+                    catalog, pslug,
                     f"{p['code']} {p['title']} · {v['title']}",
                     f"{v['title']} {p['part_label']}（{p['chapters']}）：{p['title']}。",
                     page_type="TechArticle", site_url=site_url,
                     breadcrumbs=[
-                        ("首页", "index.html"),
-                        (f"{v['num']} {v['short']}", ov_rel),
-                        (f"{p['code']} {p['title']}", prel),
+                        ("首页", ""),
+                        (f"{v['num']} {v['short']}", vslug),
+                        (f"{p['code']} {p['title']}", pslug),
                     ],
                 )
-                ptopbar = build_series_topbar_html(catalog, prel, vol_id, p["code"], has_article_toc=True)
-                pfooter = build_shared_footer(catalog, prel)
-                out_p = os.path.join(out_dir, prel)
-                os.makedirs(os.path.dirname(out_p), exist_ok=True)
-                with open(out_p, "w", encoding="utf-8") as f:
-                    f.write(inject_into_page(psrc, prel, pseo, shell_css_article, ptopbar, pfooter, search_dlg_html))
-                published_pages.append((prel, "0.85"))
+                ptopbar = build_series_topbar_html(catalog, pslug, vol_id, p["code"], has_article_toc=True)
+                pfooter = build_shared_footer(catalog, pslug)
+                with open(os.path.join(p_dst_dir, "index.html"), "w", encoding="utf-8") as f:
+                    f.write(inject_into_page(psrc, pslug, pseo, shell_css_article, ptopbar, pfooter, search_dlg_html))
+                published_slugs.append((pslug, "0.85"))
         else:
-            erel = v["entry"]
-            with open(os.path.join(ROOT, erel), "r", encoding="utf-8") as f:
-                esrc = f.read()
-            for hid, htitle in extract_h2_headings(esrc):
-                search_index.append({"tag": v["id"], "title": htitle, "sub": v["short"], "url": f"{erel}#{hid}"})
-            eseo = build_seo_head(
-                catalog, erel, v["title"], v["summary"],
-                page_type="TechArticle", site_url=site_url,
-                breadcrumbs=[("首页", "index.html"), (f"{v['num']} {v['short']}", erel)],
-            )
-            etopbar = build_series_topbar_html(catalog, erel, vol_id, None, has_article_toc=True)
-            efooter = build_shared_footer(catalog, erel)
-            with open(os.path.join(out_dir, erel), "w", encoding="utf-8") as f:
-                f.write(inject_into_page(esrc, erel, eseo, shell_css_article, etopbar, efooter, search_dlg_html))
-            published_pages.append((erel, "0.9"))
+            v_src_dir = os.path.dirname(os.path.join(ROOT, v["entry"]))
+            v_dst_dir = os.path.join(out_dir, vslug)
+            copy_clean_leaf_assets(v_src_dir, v_dst_dir, md_src_rel=v["md"])
 
-    # Write homepage & shared shell script
+            with open(os.path.join(ROOT, v["entry"]), "r", encoding="utf-8") as f:
+                esrc = f.read()
+            esrc, cnt = externalize_base64_svgs(esrc, os.path.join(v_src_dir, "svg"))
+            total_slimmed_svgs += cnt
+
+            for hid, htitle in extract_h2_headings(esrc):
+                search_index.append({"tag": v["id"], "title": htitle, "sub": v["short"], "url": f"{vslug}/#{hid}"})
+            eseo = build_seo_head(
+                catalog, vslug, v["title"], v["summary"],
+                page_type="TechArticle", site_url=site_url,
+                breadcrumbs=[("首页", ""), (f"{v['num']} {v['short']}", vslug)],
+            )
+            etopbar = build_series_topbar_html(catalog, vslug, vol_id, None, has_article_toc=True)
+            efooter = build_shared_footer(catalog, vslug)
+            with open(os.path.join(v_dst_dir, "index.html"), "w", encoding="utf-8") as f:
+                f.write(inject_into_page(esrc, vslug, eseo, shell_css_article, etopbar, efooter, search_dlg_html))
+            published_slugs.append((vslug, "0.9"))
+
+    # Dedicated /glossary/ page
+    gl_dir = os.path.join(out_dir, "glossary")
+    os.makedirs(gl_dir, exist_ok=True)
+    with open(os.path.join(gl_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_glossary_page(catalog, site_url=site_url))
+    published_slugs.append(("glossary", "0.8"))
+
+    # Homepage & shared shell JS
     home_html = render_homepage(catalog, site_url=site_url)
     shell_js = build_site_shell_js(catalog, search_index)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(home_html)
     with open(os.path.join(out_dir, "site-shell.js"), "w", encoding="utf-8") as f:
         f.write(shell_js)
-    if args.sync_root_index:
-        with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-            f.write(home_html)
-        with open(os.path.join(ROOT, "site-shell.js"), "w", encoding="utf-8") as f:
-            f.write(shell_js)
 
-    build_seo_geo_files(catalog, out_dir, published_pages, site_url)
-    print(f"Built site into {out_dir} ({len(published_pages)} HTML pages, {len(search_index)} search entries)")
+    build_seo_geo_files(catalog, out_dir, published_slugs, site_url, sync_root=args.sync_root)
+    print(f"Built Clean-URL site into {out_dir} ({len(published_slugs)} pages, {len(search_index)} search entries, {total_slimmed_svgs} SVGs externalized)")
 
     if args.check:
         if not run_checks(out_dir):

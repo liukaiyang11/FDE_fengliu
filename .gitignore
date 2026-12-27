@@ -4,6 +4,7 @@ dist/
 # Large binary PNGs (3000px for WeChat/PPT; website renders vector SVGs)
 **/png/
 *.png
+!og-cover.png
 
 # Distribution archives (use GitHub Releases if needed)
 *.zip
