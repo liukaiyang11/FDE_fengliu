@@ -118,38 +118,36 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 
 <style id="fl-shell-css">
 
-.fsb{position:sticky;top:0;z-index:30;background:#172B3A;color:#F5F4EF;border-bottom:1px solid #F5F4EF24;font:500 13px/1 "PingFang SC","Microsoft YaHei",sans-serif}
-[data-theme="dark"] .fsb{background:#141B24;border-bottom-color:rgba(232,230,223,.14)}
-.fsb-in{width:min(1140px,93%);margin:auto;height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.fsb-home{display:inline-flex;align-items:center;gap:8px;color:#F5F4EF;font-weight:700;text-decoration:none;white-space:nowrap;flex:none;font-size:14px}
-.fsb-home:hover{color:#E8824D}
-.fsb-badge{font:700 11px "PingFang SC",sans-serif;padding:2px 7px;border-radius:3px;background:#D96C37;color:#F5F4EF;letter-spacing:.4px}
-.fsb-nav{display:flex;align-items:center;gap:2px;min-width:0}
-.fsb-link{display:inline-flex;align-items:center;height:44px;padding:0 9px;color:#F5F4EFCC;text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}
-.fsb-link:hover,.fsb-link.on{color:#F5F4EF;border-bottom-color:#D96C37}
-.fsb-link.on{font-weight:700}
-.fsb-soon{padding:0 6px;color:#F5F4EF4D;font:600 12px Arial;cursor:default}
-.fsb-dd{position:relative}
-.fsb-menu{display:none;position:absolute;left:0;top:44px;min-width:296px;background:#172B3A;border:1px solid #F5F4EF2E;box-shadow:0 12px 30px #00000055;padding:6px 0;z-index:50}
-[data-theme="dark"] .fsb-menu{background:#161E28}
-.fsb-dd:hover .fsb-menu,.fsb-dd.open .fsb-menu{display:block}
-.fsb-menu a{display:flex;align-items:baseline;gap:10px;padding:9px 14px;color:#F5F4EFD8;text-decoration:none;font-size:13px;line-height:1.45;border-left:3px solid transparent}
-.fsb-menu a:hover,.fsb-menu a.on{background:#F5F4EF12;color:#F5F4EF;border-left-color:#D96C37}
-.fsb-menu a strong{color:#E8824D;font:700 12px ui-monospace,Menlo,monospace;white-space:nowrap}
-.fsb-actions{display:flex;align-items:center;gap:7px;flex:none}
-.fsb-btn{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 9px;border-radius:4px;border:1px solid #F5F4EF30;background:#F5F4EF10;color:#F5F4EF;font:500 12.5px "PingFang SC",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
-.fsb-btn:hover{border-color:#D96C37;background:#D96C37;color:#F5F4EF}
-.fsb-btn kbd{font:600 11px Arial;opacity:.78;padding:1px 4px;border:1px solid #F5F4EF38;border-radius:3px}
-.fsb-btn.ico{padding:0 8px;font-size:14px}
-.fsb-star-cnt{font:700 11.5px Arial;color:#E8824D}
-.fsb-btn:hover .fsb-star-cnt{color:#F5F4EF}
-.fsb-mob-btn{display:none}
-.fsb-mob-menu{display:none;background:#172B3A;border-top:1px solid #F5F4EF24;padding:8px 4%}
-[data-theme="dark"] .fsb-mob-menu{background:#141B24}
-.fsb-mob-menu.open{display:block}
-.fsb-mob-menu a{display:block;padding:9px 10px;color:#F5F4EFD8;text-decoration:none;border-bottom:1px solid #F5F4EF14;font-size:14px}
-.fsb-mob-menu a.sub{padding-left:24px;font-size:13px;color:#F5F4EFAA}
-.fsb-mob-menu a.on{color:#E8824D;font-weight:700}
+header.fl-hdr{position:sticky;top:0;z-index:30;background:var(--p);color:var(--n);border-bottom:1px solid var(--line);font:500 13.5px/1 "PingFang SC","Microsoft YaHei",sans-serif}
+header.fl-hdr>div.fl-hdr-in{width:min(1140px,93%);margin:auto;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fl-home{display:inline-flex;align-items:center;gap:9px;color:var(--n);font-weight:700;text-decoration:none;white-space:nowrap;flex:none;font-size:17px}
+.fl-home:hover{color:var(--o)}
+.fl-badge{font:700 11px "PingFang SC",sans-serif;padding:3px 7px;border-radius:3px;background:var(--wash);border:1px solid var(--line);color:var(--g);letter-spacing:.4px}
+.fl-nav{display:flex;align-items:center;gap:2px;min-width:0}
+.fl-link{display:inline-flex;align-items:center;height:60px;padding:0 10px;color:var(--g);text-decoration:none;border-bottom:2.5px solid transparent;white-space:nowrap;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}
+.fl-link:hover,.fl-link.on{color:var(--n);border-bottom-color:var(--o)}
+.fl-link.on{font-weight:700}
+.fl-soon{padding:0 6px;color:var(--g);opacity:.38;font:600 12px Arial;cursor:default}
+.fl-dd{position:relative}
+.fl-menu{display:none;position:absolute;left:0;top:60px;min-width:296px;background:var(--surface,#FAF9F6);border:1px solid var(--line);box-shadow:0 12px 30px #00000024;padding:6px 0;z-index:50;border-radius:0 0 6px 6px}
+.fl-dd:hover .fl-menu,.fl-dd.open .fl-menu{display:block}
+.fl-menu a{display:flex;align-items:baseline;gap:10px;padding:9px 14px;color:var(--n);text-decoration:none;font-size:13.5px;line-height:1.45;border-left:3px solid transparent}
+.fl-menu a:hover,.fl-menu a.on{background:var(--wash);color:var(--n);border-left-color:var(--o)}
+.fl-menu a strong{color:var(--o);font:700 12px ui-monospace,Menlo,monospace;white-space:nowrap}
+.fl-actions{display:flex;align-items:center;gap:7px;flex:none}
+.fl-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border-radius:5px;border:1px solid var(--line);background:var(--wash);color:var(--n);font:500 12.5px "PingFang SC",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.fl-btn:hover{border-color:var(--o);color:var(--o)}
+.fl-btn kbd{font:600 11px Arial;color:var(--g);padding:1px 4px;border:1px solid var(--line);border-radius:3px}
+.fl-btn.ico{padding:0 9px;font-size:14px}
+.fl-star-cnt{font:700 11.5px Arial;color:var(--o)}
+.fl-mob-btn{display:none}
+.fl-mob-menu{display:none;background:var(--surface,#FAF9F6);border-top:1px solid var(--line);padding:8px 4%}
+.fl-mob-menu.open{display:block}
+.fl-mob-menu a{display:block;padding:9px 10px;color:var(--n);text-decoration:none;border-bottom:1px solid var(--line);font-size:14px}
+.fl-mob-menu a.sub{padding-left:24px;font-size:13px;color:var(--g)}
+.fl-mob-menu a.on{color:var(--o);font-weight:700}
+header.fl-hdr #toc{display:none}
+header.fl-hdr #reading{height:2.5px;background:var(--o);position:absolute;bottom:-1px;left:0;width:0;pointer-events:none}
 
 /* ⌘K Search Dialog */
 .fl-search-dlg{width:min(680px,94vw);max-height:80dvh;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#FAF9F6);color:var(--n);box-shadow:0 24px 60px #00000048;overflow:hidden}
@@ -188,32 +186,39 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .fl-f-bot a:hover{color:var(--o)}
 
 @media(max-width:1020px){
-  .fsb-nav{display:none}
-  .fsb-mob-btn{display:inline-flex}
-  .fsb-btn .lbl,.fsb-btn kbd{display:none}
+  .fl-nav{display:none}
+  .fl-mob-btn{display:inline-flex}
+  header.fl-hdr #toc{display:inline-flex}
+  .fl-btn .lbl,.fl-btn kbd{display:none}
   .fl-f-grid{grid-template-columns:1fr;gap:24px}
 }
-@media(max-width:560px){
-  .fsb-badge{display:none}
+@media(max-width:640px){
+  header.fl-hdr>div.fl-hdr-in{height:56px;gap:6px}
+  .fl-home{font-size:15.5px;gap:6px}
+  .fl-badge,.fl-star-cnt{display:none}
+  .fl-actions{gap:5px}
+  .fl-btn{padding:0 7px;height:30px;font-size:12px}
 }
 </style>
 
 </head>
 <body id="top">
 
-<div class="fsb" role="navigation" aria-label="FDE 全系列导航">
-  <div class="fsb-in">
-    <a class="fsb-home" href="index.html"><svg viewBox="0 0 40 40" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg><span>风柳骑士</span><span class="fsb-badge">FDE 专著</span></a>
-    <div class="fsb-nav"><a class="fsb-link " href="FDE-01/FDE-01.html" title="为什么 AI 时代需要 FDE？从大模型产业链到企业交付">01 FDE 定位</a><a class="fsb-link " href="FDE-02/FDE-02.html" title="企业商业与项目立项：一个 AI 项目到底值不值得做？">02 商业立项</a><a class="fsb-link " href="FDE-03/FDE-03.html" title="业务诊断与需求分析：从客户现场到可执行方案">03 业务诊断</a><div class="fsb-dd "><button type="button" class="fsb-link fsb-dd-btn " aria-expanded="false">04 本体工程 ▾</button><div class="fsb-menu"><a href="FDE-04/index.html" class=""><strong>04 · 专刊总览</strong><span>全六册入口</span></a><a href="FDE-04/FDE-04-P1/FDE-04-P1.html" class=""><strong>04.1</strong><span>企业数字化系统与数据资产诊断</span></a><a href="FDE-04/FDE-04-P2/FDE-04-P2.html" class=""><strong>04.2</strong><span>企业数据接入与数据治理工程</span></a><a href="FDE-04/FDE-04-P3/FDE-04-P3.html" class=""><strong>04.3</strong><span>Ontology 企业业务本体建模</span></a><a href="FDE-04/FDE-04-P4/FDE-04-P4.html" class=""><strong>04.4</strong><span>RAG、知识图谱与智能问数融合</span></a><a href="FDE-04/FDE-04-P5/FDE-04-P5.html" class=""><strong>04.5</strong><span>MCP、Skills 与 Agent Harness</span></a><a href="FDE-04/FDE-04-P6/FDE-04-P6.html" class=""><strong>04.6</strong><span>FDE 现场交付 SOP 与轻量本体平台</span></a></div></div><span class="fsb-soon" title="企业级 Agent 工程与多智能体协同实战（筹备中）">05</span><span class="fsb-soon" title="生产级评测、可观测性与安全护栏体系（筹备中）">06</span><span class="fsb-soon" title="现场交付治理、客户成功与组织规模化（筹备中）">07</span><span class="fsb-soon" title="从单次项目到可复用 AI 交付方法论与商业复利（筹备中）">08</span></div>
-    <div class="fsb-actions">
-      <button type="button" class="fsb-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
-      <button type="button" class="fsb-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
-      <a class="fsb-btn" href="https://github.com/liukaiyang11/FDE_fengliu" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star"><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="lbl">Star</span><span class="fsb-star-cnt" id="fl-gh-stars">★</span></a>
-      <button type="button" class="fsb-btn fsb-mob-btn" id="fsb-mob-btn" aria-expanded="false">篇目 ▾</button>
+<header class="fl-hdr" role="banner">
+  <div class="fl-hdr-in">
+    <a class="fl-home" href="index.html"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg><span>风柳骑士</span><span class="fl-badge">FDE 专著</span></a>
+    <div class="fl-nav" role="navigation" aria-label="FDE 全系列导航"><a class="fl-link " href="FDE-01/FDE-01.html" title="为什么 AI 时代需要 FDE？从大模型产业链到企业交付">01 FDE 定位</a><a class="fl-link " href="FDE-02/FDE-02.html" title="企业商业与项目立项：一个 AI 项目到底值不值得做？">02 商业立项</a><a class="fl-link " href="FDE-03/FDE-03.html" title="业务诊断与需求分析：从客户现场到可执行方案">03 业务诊断</a><div class="fl-dd "><button type="button" class="fl-link fl-dd-btn " aria-expanded="false">04 本体工程 ▾</button><div class="fl-menu"><a href="FDE-04/index.html" class=""><strong>04 · 专刊总览</strong><span>全六册入口</span></a><a href="FDE-04/FDE-04-P1/FDE-04-P1.html" class=""><strong>04.1</strong><span>企业数字化系统与数据资产诊断</span></a><a href="FDE-04/FDE-04-P2/FDE-04-P2.html" class=""><strong>04.2</strong><span>企业数据接入与数据治理工程</span></a><a href="FDE-04/FDE-04-P3/FDE-04-P3.html" class=""><strong>04.3</strong><span>Ontology 企业业务本体建模</span></a><a href="FDE-04/FDE-04-P4/FDE-04-P4.html" class=""><strong>04.4</strong><span>RAG、知识图谱与智能问数融合</span></a><a href="FDE-04/FDE-04-P5/FDE-04-P5.html" class=""><strong>04.5</strong><span>MCP、Skills 与 Agent Harness</span></a><a href="FDE-04/FDE-04-P6/FDE-04-P6.html" class=""><strong>04.6</strong><span>FDE 现场交付 SOP 与轻量本体平台</span></a></div></div><span class="fl-soon" title="企业级 Agent 工程与多智能体协同实战（筹备中）">05</span><span class="fl-soon" title="生产级评测、可观测性与安全护栏体系（筹备中）">06</span><span class="fl-soon" title="现场交付治理、客户成功与组织规模化（筹备中）">07</span><span class="fl-soon" title="从单次项目到可复用 AI 交付方法论与商业复利（筹备中）">08</span></div>
+    <div class="fl-actions">
+      <button type="button" class="fl-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
+      <button type="button" class="fl-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
+      <a class="fl-btn" href="https://github.com/liukaiyang11/FDE_fengliu" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star"><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="lbl">Star</span><span class="fl-star-cnt" id="fl-gh-stars">★</span></a>
+      <button type="button" class="fl-btn fl-mob-btn" id="fl-mob-btn" aria-expanded="false">篇目 ▾</button>
+      
     </div>
   </div>
-  <div class="fsb-mob-menu" id="fsb-mob-menu"><a href="index.html">全系列首页（01–08）</a><a class="" href="FDE-01/FDE-01.html">01 · FDE 定位</a><a class="" href="FDE-02/FDE-02.html">02 · 商业立项</a><a class="" href="FDE-03/FDE-03.html">03 · 业务诊断</a><a href="FDE-04/index.html"><strong>04 · 本体工程（总览）</strong></a><a class="sub " href="FDE-04/FDE-04-P1/FDE-04-P1.html">04.1 企业数字化系统与数据资产诊断</a><a class="sub " href="FDE-04/FDE-04-P2/FDE-04-P2.html">04.2 企业数据接入与数据治理工程</a><a class="sub " href="FDE-04/FDE-04-P3/FDE-04-P3.html">04.3 Ontology 企业业务本体建模</a><a class="sub " href="FDE-04/FDE-04-P4/FDE-04-P4.html">04.4 RAG、知识图谱与智能问数融合</a><a class="sub " href="FDE-04/FDE-04-P5/FDE-04-P5.html">04.5 MCP、Skills 与 Agent Harness</a><a class="sub " href="FDE-04/FDE-04-P6/FDE-04-P6.html">04.6 FDE 现场交付 SOP 与轻量本体平台</a></div>
-</div>
+  <div class="fl-mob-menu" id="fl-mob-menu"><a href="index.html">全系列首页（01–08）</a><a class="" href="FDE-01/FDE-01.html">01 · FDE 定位</a><a class="" href="FDE-02/FDE-02.html">02 · 商业立项</a><a class="" href="FDE-03/FDE-03.html">03 · 业务诊断</a><a href="FDE-04/index.html"><strong>04 · 本体工程（总览）</strong></a><a class="sub " href="FDE-04/FDE-04-P1/FDE-04-P1.html">04.1 企业数字化系统与数据资产诊断</a><a class="sub " href="FDE-04/FDE-04-P2/FDE-04-P2.html">04.2 企业数据接入与数据治理工程</a><a class="sub " href="FDE-04/FDE-04-P3/FDE-04-P3.html">04.3 Ontology 企业业务本体建模</a><a class="sub " href="FDE-04/FDE-04-P4/FDE-04-P4.html">04.4 RAG、知识图谱与智能问数融合</a><a class="sub " href="FDE-04/FDE-04-P5/FDE-04-P5.html">04.5 MCP、Skills 与 Agent Harness</a><a class="sub " href="FDE-04/FDE-04-P6/FDE-04-P6.html">04.6 FDE 现场交付 SOP 与轻量本体平台</a></div>
+  
+</header>
 
 <main class="wrap">
   <section class="masthead">

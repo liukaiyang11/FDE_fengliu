@@ -25,7 +25,7 @@
   }
 
   // 2. Mobile Nav & Monograph Dropdown
-  const mobBtn = document.getElementById('fsb-mob-btn'), mobMenu = document.getElementById('fsb-mob-menu');
+  const mobBtn = document.getElementById('fl-mob-btn'), mobMenu = document.getElementById('fl-mob-menu');
   if(mobBtn && mobMenu){
     mobBtn.onclick = () => {
       const o = mobMenu.classList.toggle('open');
@@ -33,16 +33,16 @@
       mobBtn.textContent = o ? '收起 ▴' : '篇目 ▾';
     };
   }
-  document.querySelectorAll('.fsb-dd-btn').forEach(b => {
+  document.querySelectorAll('.fl-dd-btn').forEach(b => {
     b.onclick = e => {
       e.stopPropagation();
-      const dd = b.closest('.fsb-dd');
+      const dd = b.closest('.fl-dd');
       const o = dd.classList.toggle('open');
       b.setAttribute('aria-expanded', String(o));
     };
   });
   document.addEventListener('click', () => {
-    document.querySelectorAll('.fsb-dd.open').forEach(d => d.classList.remove('open'));
+    document.querySelectorAll('.fl-dd.open').forEach(d => d.classList.remove('open'));
   });
 
   // 3. GitHub Star Count (cached 10min, silent fallback to ★)

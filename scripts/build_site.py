@@ -235,11 +235,11 @@ def build_search_modal_html():
 
 
 def build_shared_shell_css(is_homepage=False):
-    """Unified dark/light theme tokens, topbar, search modal, and 3-column footer CSS."""
+    """Unified dark/light theme tokens, SINGLE-LAYER light/dark header, search modal, and 3-column footer CSS."""
     extra_article_overrides = ""
     if not is_homepage:
         extra_article_overrides = """
-:root{--surface:#FAF9F6;scroll-padding-top:128px}
+:root{--surface:#FAF9F6;scroll-padding-top:78px}
 [data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.05);--surface:#161E28;color-scheme:dark}
 [data-theme="dark"] figure img{filter:brightness(.92) contrast(1.03);border-radius:3px}
 [data-theme="dark"] .code-box{background:#141B24;border-color:rgba(232,230,223,.16);color:#E8E6DF}
@@ -251,47 +251,44 @@ def build_shared_shell_css(is_homepage=False):
 [data-theme="dark"] .tool button,[data-theme="dark"] .bar button,[data-theme="dark"] th,[data-theme="dark"] .decision{color:#0F141B}
 [data-theme="dark"] .decision b,[data-theme="dark"] .decision small,[data-theme="dark"] .decision div{color:#0F141B}
 [data-theme="dark"] .view{background:#161E28}
-body>header{top:44px!important}
-aside nav{top:132px!important;max-height:calc(100dvh - 152px)!important}
-@media(max-width:1020px){body>aside{top:113px!important}}
-@media(max-width:640px){body>aside{top:101px!important}}
-@media print{.fsb,.fl-footer,.fl-search-dlg{display:none!important}body>header{top:0!important}}
+aside nav{top:82px!important;max-height:calc(100dvh - 102px)!important}
+@media(max-width:1020px){body>aside{top:61px!important}}
+@media(max-width:640px){body>aside{top:57px!important}}
+@media print{.fl-hdr,.fl-footer,.fl-search-dlg{display:none!important}}
 """
     return f"""
 <style id="fl-shell-css">
 {extra_article_overrides}
-.fsb{{position:sticky;top:0;z-index:30;background:#172B3A;color:#F5F4EF;border-bottom:1px solid #F5F4EF24;font:500 13px/1 "PingFang SC","Microsoft YaHei",sans-serif}}
-[data-theme="dark"] .fsb{{background:#141B24;border-bottom-color:rgba(232,230,223,.14)}}
-.fsb-in{{width:min(1140px,93%);margin:auto;height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px}}
-.fsb-home{{display:inline-flex;align-items:center;gap:8px;color:#F5F4EF;font-weight:700;text-decoration:none;white-space:nowrap;flex:none;font-size:14px}}
-.fsb-home:hover{{color:#E8824D}}
-.fsb-badge{{font:700 11px "PingFang SC",sans-serif;padding:2px 7px;border-radius:3px;background:#D96C37;color:#F5F4EF;letter-spacing:.4px}}
-.fsb-nav{{display:flex;align-items:center;gap:2px;min-width:0}}
-.fsb-link{{display:inline-flex;align-items:center;height:44px;padding:0 9px;color:#F5F4EFCC;text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}}
-.fsb-link:hover,.fsb-link.on{{color:#F5F4EF;border-bottom-color:#D96C37}}
-.fsb-link.on{{font-weight:700}}
-.fsb-soon{{padding:0 6px;color:#F5F4EF4D;font:600 12px Arial;cursor:default}}
-.fsb-dd{{position:relative}}
-.fsb-menu{{display:none;position:absolute;left:0;top:44px;min-width:296px;background:#172B3A;border:1px solid #F5F4EF2E;box-shadow:0 12px 30px #00000055;padding:6px 0;z-index:50}}
-[data-theme="dark"] .fsb-menu{{background:#161E28}}
-.fsb-dd:hover .fsb-menu,.fsb-dd.open .fsb-menu{{display:block}}
-.fsb-menu a{{display:flex;align-items:baseline;gap:10px;padding:9px 14px;color:#F5F4EFD8;text-decoration:none;font-size:13px;line-height:1.45;border-left:3px solid transparent}}
-.fsb-menu a:hover,.fsb-menu a.on{{background:#F5F4EF12;color:#F5F4EF;border-left-color:#D96C37}}
-.fsb-menu a strong{{color:#E8824D;font:700 12px ui-monospace,Menlo,monospace;white-space:nowrap}}
-.fsb-actions{{display:flex;align-items:center;gap:7px;flex:none}}
-.fsb-btn{{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 9px;border-radius:4px;border:1px solid #F5F4EF30;background:#F5F4EF10;color:#F5F4EF;font:500 12.5px "PingFang SC",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}}
-.fsb-btn:hover{{border-color:#D96C37;background:#D96C37;color:#F5F4EF}}
-.fsb-btn kbd{{font:600 11px Arial;opacity:.78;padding:1px 4px;border:1px solid #F5F4EF38;border-radius:3px}}
-.fsb-btn.ico{{padding:0 8px;font-size:14px}}
-.fsb-star-cnt{{font:700 11.5px Arial;color:#E8824D}}
-.fsb-btn:hover .fsb-star-cnt{{color:#F5F4EF}}
-.fsb-mob-btn{{display:none}}
-.fsb-mob-menu{{display:none;background:#172B3A;border-top:1px solid #F5F4EF24;padding:8px 4%}}
-[data-theme="dark"] .fsb-mob-menu{{background:#141B24}}
-.fsb-mob-menu.open{{display:block}}
-.fsb-mob-menu a{{display:block;padding:9px 10px;color:#F5F4EFD8;text-decoration:none;border-bottom:1px solid #F5F4EF14;font-size:14px}}
-.fsb-mob-menu a.sub{{padding-left:24px;font-size:13px;color:#F5F4EFAA}}
-.fsb-mob-menu a.on{{color:#E8824D;font-weight:700}}
+header.fl-hdr{{position:sticky;top:0;z-index:30;background:var(--p);color:var(--n);border-bottom:1px solid var(--line);font:500 13.5px/1 "PingFang SC","Microsoft YaHei",sans-serif}}
+header.fl-hdr>div.fl-hdr-in{{width:min(1140px,93%);margin:auto;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}}
+.fl-home{{display:inline-flex;align-items:center;gap:9px;color:var(--n);font-weight:700;text-decoration:none;white-space:nowrap;flex:none;font-size:17px}}
+.fl-home:hover{{color:var(--o)}}
+.fl-badge{{font:700 11px "PingFang SC",sans-serif;padding:3px 7px;border-radius:3px;background:var(--wash);border:1px solid var(--line);color:var(--g);letter-spacing:.4px}}
+.fl-nav{{display:flex;align-items:center;gap:2px;min-width:0}}
+.fl-link{{display:inline-flex;align-items:center;height:60px;padding:0 10px;color:var(--g);text-decoration:none;border-bottom:2.5px solid transparent;white-space:nowrap;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}}
+.fl-link:hover,.fl-link.on{{color:var(--n);border-bottom-color:var(--o)}}
+.fl-link.on{{font-weight:700}}
+.fl-soon{{padding:0 6px;color:var(--g);opacity:.38;font:600 12px Arial;cursor:default}}
+.fl-dd{{position:relative}}
+.fl-menu{{display:none;position:absolute;left:0;top:60px;min-width:296px;background:var(--surface,#FAF9F6);border:1px solid var(--line);box-shadow:0 12px 30px #00000024;padding:6px 0;z-index:50;border-radius:0 0 6px 6px}}
+.fl-dd:hover .fl-menu,.fl-dd.open .fl-menu{{display:block}}
+.fl-menu a{{display:flex;align-items:baseline;gap:10px;padding:9px 14px;color:var(--n);text-decoration:none;font-size:13.5px;line-height:1.45;border-left:3px solid transparent}}
+.fl-menu a:hover,.fl-menu a.on{{background:var(--wash);color:var(--n);border-left-color:var(--o)}}
+.fl-menu a strong{{color:var(--o);font:700 12px ui-monospace,Menlo,monospace;white-space:nowrap}}
+.fl-actions{{display:flex;align-items:center;gap:7px;flex:none}}
+.fl-btn{{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border-radius:5px;border:1px solid var(--line);background:var(--wash);color:var(--n);font:500 12.5px "PingFang SC",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}}
+.fl-btn:hover{{border-color:var(--o);color:var(--o)}}
+.fl-btn kbd{{font:600 11px Arial;color:var(--g);padding:1px 4px;border:1px solid var(--line);border-radius:3px}}
+.fl-btn.ico{{padding:0 9px;font-size:14px}}
+.fl-star-cnt{{font:700 11.5px Arial;color:var(--o)}}
+.fl-mob-btn{{display:none}}
+.fl-mob-menu{{display:none;background:var(--surface,#FAF9F6);border-top:1px solid var(--line);padding:8px 4%}}
+.fl-mob-menu.open{{display:block}}
+.fl-mob-menu a{{display:block;padding:9px 10px;color:var(--n);text-decoration:none;border-bottom:1px solid var(--line);font-size:14px}}
+.fl-mob-menu a.sub{{padding-left:24px;font-size:13px;color:var(--g)}}
+.fl-mob-menu a.on{{color:var(--o);font-weight:700}}
+header.fl-hdr #toc{{display:none}}
+header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;bottom:-1px;left:0;width:0;pointer-events:none}}
 
 /* ⌘K Search Dialog */
 .fl-search-dlg{{width:min(680px,94vw);max-height:80dvh;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#FAF9F6);color:var(--n);box-shadow:0 24px 60px #00000048;overflow:hidden}}
@@ -330,19 +327,24 @@ aside nav{top:132px!important;max-height:calc(100dvh - 152px)!important}
 .fl-f-bot a:hover{{color:var(--o)}}
 
 @media(max-width:1020px){{
-  .fsb-nav{{display:none}}
-  .fsb-mob-btn{{display:inline-flex}}
-  .fsb-btn .lbl,.fsb-btn kbd{{display:none}}
+  .fl-nav{{display:none}}
+  .fl-mob-btn{{display:inline-flex}}
+  header.fl-hdr #toc{{display:inline-flex}}
+  .fl-btn .lbl,.fl-btn kbd{{display:none}}
   .fl-f-grid{{grid-template-columns:1fr;gap:24px}}
 }}
-@media(max-width:560px){{
-  .fsb-badge{{display:none}}
+@media(max-width:640px){{
+  header.fl-hdr>div.fl-hdr-in{{height:56px;gap:6px}}
+  .fl-home{{font-size:15.5px;gap:6px}}
+  .fl-badge,.fl-star-cnt{{display:none}}
+  .fl-actions{{gap:5px}}
+  .fl-btn{{padding:0 7px;height:30px;font-size:12px}}
 }}
 </style>
 """
 
 
-def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_code=None):
+def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_code=None, has_article_toc=False):
     site = catalog["site"]
     home_href = rel_url(current_rel, "index.html")
     nav_items = []
@@ -353,7 +355,7 @@ def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_co
         num = v["num"]
         is_act = (vid == active_vol_id)
         if v["status"] != "published":
-            nav_items.append(f'<span class="fsb-soon" title="{html.escape(v["title"])}（筹备中）">{num}</span>')
+            nav_items.append(f'<span class="fl-soon" title="{html.escape(v["title"])}（筹备中）">{num}</span>')
             continue
 
         href = rel_url(current_rel, v["entry"])
@@ -370,31 +372,36 @@ def build_series_topbar_html(catalog, current_rel, active_vol_id, active_part_co
                 )
                 mob_items.append(f'<a class="sub {pon}" href="{html.escape(phref)}">{p["code"]} {html.escape(p["title"])}</a>')
             nav_items.append(
-                f'<div class="fsb-dd {"on" if is_act else ""}">'
-                f'<button type="button" class="fsb-link fsb-dd-btn {"on" if is_act else ""}" aria-expanded="false">{num} {html.escape(v["short"])} ▾</button>'
-                f'<div class="fsb-menu">{"".join(part_links)}</div>'
+                f'<div class="fl-dd {"on" if is_act else ""}">'
+                f'<button type="button" class="fl-link fl-dd-btn {"on" if is_act else ""}" aria-expanded="false">{num} {html.escape(v["short"])} ▾</button>'
+                f'<div class="fl-menu">{"".join(part_links)}</div>'
                 f'</div>'
             )
         else:
             nav_items.append(
-                f'<a class="fsb-link {"on" if is_act else ""}" href="{html.escape(href)}" title="{html.escape(v["title"])}">{num} {html.escape(v["short"])}</a>'
+                f'<a class="fl-link {"on" if is_act else ""}" href="{html.escape(href)}" title="{html.escape(v["title"])}">{num} {html.escape(v["short"])}</a>'
             )
             mob_items.append(f'<a class="{"on" if is_act else ""}" href="{html.escape(href)}">{num} · {html.escape(v["short"])}</a>')
 
+    toc_btn = '<button type="button" id="toc" class="fl-btn" aria-expanded="false">目录 ☰</button>' if has_article_toc else ""
+    reading_bar = '<i id="reading"></i>' if has_article_toc else ""
+
     return f"""
-<div class="fsb" role="navigation" aria-label="FDE 全系列导航">
-  <div class="fsb-in">
-    <a class="fsb-home" href="{html.escape(home_href)}">{LOGO_SVG_SM}<span>{html.escape(site['brand'])}</span><span class="fsb-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
-    <div class="fsb-nav">{"".join(nav_items)}</div>
-    <div class="fsb-actions">
-      <button type="button" class="fsb-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
-      <button type="button" class="fsb-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
-      <a class="fsb-btn" href="{html.escape(site['github_url'])}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">{GH_ICON}<span class="lbl">Star</span><span class="fsb-star-cnt" id="fl-gh-stars">★</span></a>
-      <button type="button" class="fsb-btn fsb-mob-btn" id="fsb-mob-btn" aria-expanded="false">篇目 ▾</button>
+<header class="fl-hdr" role="banner">
+  <div class="fl-hdr-in">
+    <a class="fl-home" href="{html.escape(home_href)}">{LOGO_SVG}<span>{html.escape(site['brand'])}</span><span class="fl-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
+    <div class="fl-nav" role="navigation" aria-label="FDE 全系列导航">{"".join(nav_items)}</div>
+    <div class="fl-actions">
+      <button type="button" class="fl-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
+      <button type="button" class="fl-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
+      <a class="fl-btn" href="{html.escape(site['github_url'])}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">{GH_ICON}<span class="lbl">Star</span><span class="fl-star-cnt" id="fl-gh-stars">★</span></a>
+      <button type="button" class="fl-btn fl-mob-btn" id="fl-mob-btn" aria-expanded="false">篇目 ▾</button>
+      {toc_btn}
     </div>
   </div>
-  <div class="fsb-mob-menu" id="fsb-mob-menu">{"".join(mob_items)}</div>
-</div>
+  <div class="fl-mob-menu" id="fl-mob-menu">{"".join(mob_items)}</div>
+  {reading_bar}
+</header>
 """
 
 
@@ -429,7 +436,7 @@ def build_site_shell_js(catalog, search_index):
   }}
 
   // 2. Mobile Nav & Monograph Dropdown
-  const mobBtn = document.getElementById('fsb-mob-btn'), mobMenu = document.getElementById('fsb-mob-menu');
+  const mobBtn = document.getElementById('fl-mob-btn'), mobMenu = document.getElementById('fl-mob-menu');
   if(mobBtn && mobMenu){{
     mobBtn.onclick = () => {{
       const o = mobMenu.classList.toggle('open');
@@ -437,16 +444,16 @@ def build_site_shell_js(catalog, search_index):
       mobBtn.textContent = o ? '收起 ▴' : '篇目 ▾';
     }};
   }}
-  document.querySelectorAll('.fsb-dd-btn').forEach(b => {{
+  document.querySelectorAll('.fl-dd-btn').forEach(b => {{
     b.onclick = e => {{
       e.stopPropagation();
-      const dd = b.closest('.fsb-dd');
+      const dd = b.closest('.fl-dd');
       const o = dd.classList.toggle('open');
       b.setAttribute('aria-expanded', String(o));
     }};
   }});
   document.addEventListener('click', () => {{
-    document.querySelectorAll('.fsb-dd.open').forEach(d => d.classList.remove('open'));
+    document.querySelectorAll('.fl-dd.open').forEach(d => d.classList.remove('open'));
   }});
 
   // 3. GitHub Star Count (cached 10min, silent fallback to ★)
@@ -793,7 +800,13 @@ def inject_into_page(src_html, page_rel, seo_head, shell_css, topbar_html, foote
     out = re.sub(r"<html\b([^>]*)>", lambda m: f'<html{m.group(1)} data-root="{root_prefix}">', src_html, count=1, flags=re.I)
     if "</head>" in out:
         out = out.replace("</head>", f"\n{seo_head}\n{shell_css}\n</head>", 1)
-    out = re.sub(r"(<body[^>]*>)", r"\1\n" + topbar_html, out, count=1, flags=re.I)
+    # Replace original <header>...</header> with unified single-layer header (no double-stacked bars!)
+    if re.search(r"<header\b[^>]*>.*?</header>", out, flags=re.S | re.I):
+        out = re.sub(r"<header\b[^>]*>.*?</header>", lambda _: topbar_html.strip(), out, count=1, flags=re.S | re.I)
+    else:
+        out = re.sub(r"(<body[^>]*>)", r"\1\n" + topbar_html, out, count=1, flags=re.I)
+    # Remove legacy simple <footer> inside page if present, replaced by unified 3-column brand footer
+    out = re.sub(r"<footer\b[^>]*>.*?</footer>", "", out, flags=re.S | re.I)
     if "</body>" in out:
         out = out.replace(
             "</body>",
@@ -1015,7 +1028,7 @@ def main():
                 page_type="Book", site_url=site_url,
                 breadcrumbs=[("首页", "index.html"), (f"{v['num']} {v['short']}", ov_rel)],
             )
-            topbar = build_series_topbar_html(catalog, ov_rel, vol_id, None)
+            topbar = build_series_topbar_html(catalog, ov_rel, vol_id, None, has_article_toc=False)
             footer = build_shared_footer(catalog, ov_rel)
             with open(os.path.join(out_dir, ov_rel), "w", encoding="utf-8") as f:
                 f.write(inject_into_page(src_html, ov_rel, seo, shell_css_article, topbar, footer, search_dlg_html))
@@ -1039,7 +1052,7 @@ def main():
                         (f"{p['code']} {p['title']}", prel),
                     ],
                 )
-                ptopbar = build_series_topbar_html(catalog, prel, vol_id, p["code"])
+                ptopbar = build_series_topbar_html(catalog, prel, vol_id, p["code"], has_article_toc=True)
                 pfooter = build_shared_footer(catalog, prel)
                 out_p = os.path.join(out_dir, prel)
                 os.makedirs(os.path.dirname(out_p), exist_ok=True)
@@ -1057,7 +1070,7 @@ def main():
                 page_type="TechArticle", site_url=site_url,
                 breadcrumbs=[("首页", "index.html"), (f"{v['num']} {v['short']}", erel)],
             )
-            etopbar = build_series_topbar_html(catalog, erel, vol_id, None)
+            etopbar = build_series_topbar_html(catalog, erel, vol_id, None, has_article_toc=True)
             efooter = build_shared_footer(catalog, erel)
             with open(os.path.join(out_dir, erel), "w", encoding="utf-8") as f:
                 f.write(inject_into_page(esrc, erel, eseo, shell_css_article, etopbar, efooter, search_dlg_html))
