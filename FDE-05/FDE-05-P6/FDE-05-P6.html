@@ -303,7 +303,7 @@ footer a{float:right;font-weight:600;border:0}
 <p>一个完整的 Harness 通常可以包含以下能力：</p>
 <div class="tbl" tabindex="0"><table><thead><tr><th>能力领域</th><th>主要职责</th></tr></thead><tbody><tr><td>模型管理</td><td>模型接入、参数配置、模型切换</td></tr><tr><td>任务执行</td><td>Agent Loop、生命周期、任务调度</td></tr><tr><td>上下文管理</td><td>上下文装配、压缩、动态注入</td></tr><tr><td>工具管理</td><td>工具注册、发现、调用与校验</td></tr><tr><td>技能管理</td><td>Skills 发现、加载与执行支持</td></tr><tr><td>协议接入</td><td>MCP Client、连接与能力管理</td></tr><tr><td>记忆管理</td><td>会话状态、长期记忆、持久化</td></tr><tr><td>安全治理</td><td>权限、沙箱、人工审批</td></tr><tr><td>扩展机制</td><td>Hooks、Events、Middleware</td></tr><tr><td>运行管理</td><td>日志、链路追踪、失败恢复</td></tr></tbody></table></div>
 <p>可以用一个非严格数学意义上的表达式进行理解：</p>
-<p>\\[ \text{Agent System} \approx \text{Model}+\text{Harness}+\text{Capabilities} \\]</p>
+<math display="block"><mtext>Agent System</mtext><mo>≈</mo><mtext>Model</mtext><mo>+</mo><mtext>Harness</mtext><mo>+</mo><mtext>Capabilities</mtext></math>
 <p>其中 Capabilities（能力体系）包括工具、知识、技能和其他可调用服务，这些能力由 Harness 组织起来，支持 Agent 完成任务。</p>
 <h3 id="sec-60">16.2 Model API、Agent、Runtime、Framework 与 Harness 的区别</h3>
 <p>这几个概念非常容易混淆。</p>

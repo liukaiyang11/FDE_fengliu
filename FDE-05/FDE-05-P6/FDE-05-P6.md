@@ -58,7 +58,9 @@
 
 可以用一个非严格数学意义上的表达式进行理解：
 
-\\[ \text{Agent System} \approx \text{Model}+\text{Harness}+\text{Capabilities} \\]
+$$
+\text{Agent System} \approx \text{Model}+\text{Harness}+\text{Capabilities}
+$$
 
 其中 Capabilities（能力体系）包括工具、知识、技能和其他可调用服务，这些能力由 Harness 组织起来，支持 Agent 完成任务。
 

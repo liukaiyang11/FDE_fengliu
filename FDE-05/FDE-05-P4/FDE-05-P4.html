@@ -593,12 +593,12 @@ html[data-theme="dark"] .info-card{background:#0D1218}
 <p class="hint" style="text-align:center">图 5-4-12　带作用域和有效性约束的记忆召回流程</p>
 <h4>11.7.2 如何进行记忆相关性排序</h4>
 <p>我们可以定义一个简化的记忆评分模型：</p>
-<div class="eq">Score(m,q)= w_sS+w_rR+w_cC+w_iI</div>
+<math display="block"><mi>Score</mi><mo>(</mo><mi>m</mi><mo>,</mo><mi>q</mi><mo>)</mo><mo>=</mo><msub><mi>w</mi><mi>s</mi></msub><mi>S</mi><mo>+</mo><msub><mi>w</mi><mi>r</mi></msub><mi>R</mi><mo>+</mo><msub><mi>w</mi><mi>c</mi></msub><mi>C</mi><mo>+</mo><msub><mi>w</mi><mi>i</mi></msub><mi>I</mi></math>
 <p>其中：</p>
-<ul><li>\\(S\\)：Semantic Relevance，语义相关性。</li><li>\\(R\\)：Recency，时间新鲜度。</li><li>\\(C\\)：Confidence，可信程度。</li><li>\\(I\\)：Importance，重要程度。</li><li>\\(w\\)：各个评分维度的权重。</li></ul>
+<ul><li><math display="inline"><mi>S</mi></math>：Semantic Relevance，语义相关性。</li><li><math display="inline"><mi>R</mi></math>：Recency，时间新鲜度。</li><li><math display="inline"><mi>C</mi></math>：Confidence，可信程度。</li><li><math display="inline"><mi>I</mi></math>：Importance，重要程度。</li><li><math display="inline"><mi>w</mi></math>：各个评分维度的权重。</li></ul>
 <p>时间新鲜度还可以采用指数衰减方式计算：</p>
-<div class="eq">R(t)=2^{-\frac{\Delta t}{h}}</div>
-<p>其中 \\(h\\) 表示时间半衰期。</p>
+<math display="block"><mi>R</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><msup><mn>2</mn><mrow><mo>−</mo><mfrac><mrow><mi>Δ</mi><mi>t</mi></mrow><mi>h</mi></mfrac></mrow></msup></math>
+<p>其中 <math display="inline"><mi>h</mi></math> 表示时间半衰期。</p>
 <p>但这个公式只是设计示例，并不是所有记忆都应该随时间衰减。</p>
 <p>例如，企业已经确认的固定品牌配色，不应该因为保存了三个月，就自动降低使用优先级。</p>
 
