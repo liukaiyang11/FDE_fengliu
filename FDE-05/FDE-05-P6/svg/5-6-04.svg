@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="528" viewBox="0 0 1060 528" role="img" aria-label="统一模型适配层（Model Provider Adapter）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>统一模型适配层（Model Provider Adapter）</title>
+<rect x="0" y="0" width="1060" height="528" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–04</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">统一模型适配层（Model Provider Adapter）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">模型适配</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="251.0" y="123.9" width="558.0" height="302.2" viewBox="0 0 360 195">
+<g text-anchor="middle" font-family="sans-serif"><rect x="95" y="6" width="170" height="30" fill="#172B3A"/><text x="180" y="25" fill="#F5F4EF" font-size="12">Agent Runtime</text><path d="M180 36 V52" stroke="#56616C"/><rect x="39" y="52" width="282" height="34" fill="#D96C37"/><text x="180" y="73" fill="#F5F4EF" font-size="12">Unified Model Interface</text><path d="M180 86 V110 H42 V124 M180 110 H134 V124 M180 110 H226 V124 M180 110 H318 V124" stroke="#56616C" fill="none"/><rect x="2" y="124" width="80" height="32" fill="#F5F4EF" stroke="#172B3A"/><text x="42" y="144" fill="#172B3A" font-size="10.5">OpenAI</text><rect x="94" y="124" width="80" height="32" fill="#F5F4EF" stroke="#172B3A"/><text x="134" y="144" fill="#172B3A" font-size="10.5">Claude</text><rect x="186" y="124" width="80" height="32" fill="#F5F4EF" stroke="#172B3A"/><text x="226" y="144" fill="#172B3A" font-size="10.5">DeepSeek</text><rect x="278" y="124" width="80" height="32" fill="#F5F4EF" stroke="#172B3A"/><text x="318" y="144" fill="#172B3A" font-size="10.5">Local LLM</text><text x="180" y="181" font-size="10" fill="#56616C">业务逻辑与模型供应商解耦</text></g>
+</svg>
+<path d="M40 468 L1020 468" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="504" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">隔离不同大模型厂商的协议与参数差异，实现多模型路由、降级与成本切换。</text>
+<text x="1020" y="504" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

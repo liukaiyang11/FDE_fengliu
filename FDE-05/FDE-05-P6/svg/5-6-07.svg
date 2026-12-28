@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="589" viewBox="0 0 1060 589" role="img" aria-label="Skills 的发现、选择与按需加载" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Skills 的发现、选择与按需加载</title>
+<rect x="0" y="0" width="1060" height="589" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–07</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Skills 的发现、选择与按需加载</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技能加载</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="251.0" y="124.2" width="558.0" height="362.7" viewBox="0 0 360 234">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle"><rect x="8" y="9" width="108" height="36" fill="#F5F4EF" stroke="#56616C"/><text x="62" y="30" fill="#172B3A" font-size="10">Keyword Skill</text><rect x="126" y="9" width="108" height="36" fill="#F5F4EF" stroke="#D96C37"/><text x="180" y="30" fill="#172B3A" font-size="10">Content Skill</text><rect x="244" y="9" width="108" height="36" fill="#F5F4EF" stroke="#56616C"/><text x="298" y="30" fill="#172B3A" font-size="10">Review Skill</text><path d="M62 45 V61 H298 V45 M180 45 V76" stroke="#56616C" fill="none"/><rect x="60" y="76" width="240" height="31" fill="#172B3A"/><text x="180" y="96" fill="#F5F4EF" font-size="12">Skill Registry · 技能索引</text><path d="M180 107 V122" stroke="#56616C"/><rect x="60" y="122" width="240" height="33" fill="#D96C37"/><text x="180" y="143" fill="#F5F4EF" font-size="12">Skill Loader · 按需加载</text><path d="M180 155 V172" stroke="#56616C"/><rect x="60" y="172" width="240" height="43" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="180" y="189" fill="#172B3A" font-size="12">当前任务上下文</text><text x="180" y="204" fill="#56616C" font-size="10">执行说明 + 必要资源</text></g>
+</svg>
+<path d="M40 529 L1020 529" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="565" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过 Skill Loader 实现元数据扫描与渐进式披露，兼顾扩展性与上下文纯净度。</text>
+<text x="1020" y="565" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

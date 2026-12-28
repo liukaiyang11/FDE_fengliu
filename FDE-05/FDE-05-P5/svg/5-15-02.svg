@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="714" viewBox="0 0 1060 714" role="img" aria-label="面向大规模技能库的混合路由架构（可选工程方案）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>面向大规模技能库的混合路由架构（可选工程方案）</title>
+<rect x="0" y="0" width="1060" height="714" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–02</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">面向大规模技能库的混合路由架构（可选工程方案）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技能路由</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="56.0" y="123.8" width="948.0" height="488.4" viewBox="0 0 660 340">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="194" y="7" width="272" height="34" fill="#172B3A"/><text x="330" y="29" fill="#F5F4EF" font-size="13">用户任务</text><path d="M330 41 V57" stroke="#56616C"/><rect x="154" y="57" width="352" height="40" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="330" y="82" font-size="13" font-weight="bold">任务分析与权限过滤</text><path d="M330 97 V114 H113 V126 M330 114 V126 M330 114 H547 V126" stroke="#56616C" fill="none"/><rect x="13" y="126" width="200" height="38" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="113" y="150" font-size="12">规则匹配</text><path d="M113 164 V183 H330 V196" stroke="#56616C" fill="none"/><rect x="230" y="126" width="200" height="38" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="330" y="150" font-size="12">语义检索</text><path d="M330 164 V183 H330 V196" stroke="#56616C" fill="none"/><rect x="447" y="126" width="200" height="38" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="547" y="150" font-size="12">显式技能指定</text><path d="M547 164 V183 H330 V196" stroke="#56616C" fill="none"/><rect x="154" y="196" width="352" height="39" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="330" y="220" font-size="13">候选技能重排序与任务规划</text><path d="M330 235 V249" stroke="#56616C"/><rect x="154" y="249" width="352" height="38" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="330" y="273" font-size="13">Skill Loader 加载必要技能</text><path d="M330 287 V301" stroke="#56616C"/><rect x="154" y="301" width="352" height="32" fill="#172B3A"/><text x="330" y="321" fill="#F5F4EF" font-size="13">Agent 执行 / 组合技能</text></g>
+</svg>
+<path d="M40 654 L1020 654" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="690" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">当技能库扩展至数十上百个时，通过两阶段检索路由避免元数据撑爆上下文窗口。</text>
+<text x="1020" y="690" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

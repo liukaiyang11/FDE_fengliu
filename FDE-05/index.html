@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FDE 交付实战系列 · 第五篇总览目录 · 风柳骑士</title>
+<style>
+*{box-sizing:border-box}
+:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p)}
+body{margin:0}
+header{position:sticky;top:0;z-index:5;background:var(--p);border-bottom:1px solid var(--line)}
+header>div,.wrap{width:min(1080px,92%);margin:auto}
+header>div{height:68px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;color:var(--n);text-decoration:none}
+.logo span{letter-spacing:.9px;font:500 14px Arial;color:var(--g);padding-left:12px;border-left:1px solid var(--line)}
+.hero{padding:52px 0 32px;border-bottom:2px solid var(--n);margin-bottom:34px}
+.series{letter-spacing:2px;font-weight:650;display:flex;gap:14px;align-items:center;font-size:14.5px}
+.series:before{content:"";width:35px;height:4px;background:var(--o)}
+h1{font-size:clamp(30px,3.6vw,44px);line-height:1.34;margin:18px 0 14px;font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif;font-weight:900}
+.sub{font-size:18px;color:var(--g);margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;font-size:14px;color:var(--n);font-weight:600}
+.meta span{background:var(--wash);border:1px solid var(--line);padding:4px 12px}
+.meta span.hl{background:var(--o);color:var(--p);border-color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:28px 0 46px}
+.card{border:1px solid var(--n);border-top:5px solid var(--o);background:var(--p);padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between}
+.card.wide{grid-column:1/-1}
+.badge{display:inline-block;font:700 12.5px Arial;letter-spacing:1px;padding:3px 9px;border-radius:3px;background:var(--o);color:var(--p);margin-bottom:10px}
+.card h2{margin:0 0 8px;font-size:21px;line-height:1.45}
+.card p{margin:0 0 12px;font-size:14px;color:var(--g);line-height:1.68}
+.card ul{margin:0 0 18px;padding-left:1.25em;font-size:14.5px;color:var(--n);line-height:1.72}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.btn{display:inline-block;padding:8px 14px;font-size:14px;font-weight:600;text-decoration:none;border-radius:3px}
+.btn.primary{background:var(--n);color:var(--p)}
+.btn.primary:hover{background:var(--o)}
+.btn.ghost{border:1px solid var(--line);color:var(--n);background:var(--wash)}
+.btn.ghost:hover{border-color:var(--o);color:var(--o)}
+footer{margin:36px 0 48px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--g);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.card.wide{grid-column:auto}.logo span{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <a href="#" class="logo">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+      风柳骑士 <span>Knowledge Visualization</span>
+    </a>
+    <span style="font-size:14px;color:var(--g);font-weight:600">FDE-05 专刊总览（全七册）</span>
+  </div>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="series">FDE 交付实战系列 · 第五篇（七册合集 · 二十一章完结）</div>
+    <h1>AI 应用架构与开发：从知识检索、工具调用到智能体的工程化技术体系</h1>
+    <p class="sub">Enterprise AI Application Architecture &amp; Engineering —— 系统拆解 RAG、Function Calling、MCP、Workflow、Agent、Multi-Agent、Memory、Skills、Harness、HITL 与传统决策模型的协同选型与生产落地。</p>
+    <div class="meta">
+      <span class="hl">全七册已完结（7 / 7）</span>
+      <span>21 章 · ~25 万字</span>
+      <span>186 张四色规范 SVG &amp; 3000px PNG</span>
+      <span>23 套离线交互实验 / 计算器 / 自检</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <div>
+        <span class="badge">PART 01 · 第 1–3 章</span>
+        <h2>AI 应用开发的基础能力</h2>
+        <p>24 张规范配图 · 4 套离线交互演示（混合检索 RRF / RAG 指标 / 能力封装选型 / MCP 调试）</p>
+        <ul>
+          <li>第 1 章：RAG——检索增强生成</li>
+          <li>第 2 章：Function Calling——函数调用</li>
+          <li>第 3 章：MCP——模型上下文协议</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P1/FDE-05-P1.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P1/FDE-05-P1.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P1/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">PART 02 · 第 4–6 章</span>
+        <h2>AI 任务编排与执行架构</h2>
+        <p>24 张规范配图 · 7 套离线交互演示（并行耗时 / Checkpoint 恢复 / Agent Loop / 成本估算 / 五维能力雷达 / 运营路由）</p>
+        <ul>
+          <li>第 4 章：Workflow——确定性工作流</li>
+          <li>第 5 章：Agent——智能体</li>
+          <li>第 6 章：Workflow 与 Agent 的混合架构</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P2/FDE-05-P2.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P2/FDE-05-P2.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P2/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">PART 03 · 第 7–9 章</span>
+        <h2>Multi-Agent 多智能体架构</h2>
+        <p>26 张规范配图 · 3 套离线交互与自测（上下文隔离 Token 模拟 / 6 场景架构选型 / 6 题随堂知识自检）</p>
+        <ul>
+          <li>第 7 章：多智能体的基本原理</li>
+          <li>第 8 章：主流多智能体架构模式</li>
+          <li>第 9 章：企业多智能体系统的工程实现</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P3/FDE-05-P3.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P3/FDE-05-P3.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P3/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">PART 04 · 第 10–12 章</span>
+        <h2>Memory——智能体的上下文与记忆</h2>
+        <p>23 张规范配图 · 3 套离线交互演示（Context Window 预算模拟 / 记忆相关性排序 / 6 场景 Memory 架构选型）</p>
+        <ul>
+          <li>第 10 章：上下文工程与短期记忆</li>
+          <li>第 11 章：长期记忆的分类与设计</li>
+          <li>第 12 章：不同业务场景下的 Memory 设计</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P4/FDE-05-P4.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P4/FDE-05-P4.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P4/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">PART 05 · 第 13–15 章</span>
+        <h2>Skills——可复用能力的封装</h2>
+        <p>36 张规范配图 · 1 套离线交互演示（渐进式披露上下文 Token 节省模拟）</p>
+        <ul>
+          <li>第 13 章：Skills 的本质与能力抽象</li>
+          <li>第 14 章：如何从零开发和封装一个 Skill</li>
+          <li>第 15 章：多 Skills 协同与技能管理</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P5/FDE-05-P5.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P5/FDE-05-P5.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P5/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">PART 06 · 第 16–18 章</span>
+        <h2>Harness——智能体运行与治理框架</h2>
+        <p>25 张规范配图 · 1 套离线交互演示（HITL 异步审批中断、修改金额与恢复模拟器）</p>
+        <ul>
+          <li>第 16 章：Agent Harness 的架构与运行机制</li>
+          <li>第 17 章：如何使用、扩展与构建 Harness</li>
+          <li>第 18 章：HITL——人在回路与执行治理</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P6/FDE-05-P6.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P6/FDE-05-P6.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P6/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+
+    <article class="card wide">
+      <div>
+        <span class="badge">PART 07 · 第 19–21 章（收官册）</span>
+        <h2>决策模型与 AI 应用架构选型</h2>
+        <p>28 张规范配图 · 4 套离线交互计算器（营销线索评分模型 / 成本敏感决策阈值 / AI 应用技术选型工具 / 生产级 Agent 推理成本）</p>
+        <ul>
+          <li>第 19 章：传统决策模型与大模型的协同（规则引擎、评分、分类/回归、排序、概率校准与 GEV 极值建模）</li>
+          <li>第 20 章：面向九类真实业务场景的技术架构设计与选型地图</li>
+          <li>第 21 章：AI 应用的生产级工程化（安全控制、幂等、可观测性、多租户隔离与持续迭代闭环）</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="FDE-05-P7/FDE-05-P7.html">打开离线交互版 →</a>
+        <a class="btn ghost" href="FDE-05-P7/FDE-05-P7.md">Markdown</a>
+        <a class="btn ghost" href="FDE-05-P7/交付与验收说明.md">验收说明</a>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <span>风柳骑士 · Knowledge Visualization（知识可视化） · FDE 交付实战系列第五篇（全七册）</span>
+    <span>原始文本与源码包留档于 raw/ 目录 · 100% 离线可运行</span>
+  </footer>
+</div>
+</body>
+</html>

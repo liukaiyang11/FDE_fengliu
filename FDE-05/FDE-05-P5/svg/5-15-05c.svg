@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="多技能组合模式 3：条件路由（Routing）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多技能组合模式 3：条件路由（Routing）</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–05c</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多技能组合模式 3：条件路由（Routing）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">组合模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="80.5" y="148.5" width="899.0" height="145.0" viewBox="0 0 620 100">
+<path d="M99 9 L185 50 L99 91 L13 50 Z" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="99" y="54" text-anchor="middle" font-size="12" fill="#172B3A">任务类型</text><path d="M185 50 H260 V17 H350" fill="none" stroke="#56616C"/><rect x="350" y="3" width="264" height="28" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="482" y="21" text-anchor="middle" font-size="12" fill="#172B3A">知识科普 Skill</text><path d="M185 50 H260 V50 H350" fill="none" stroke="#56616C"/><rect x="350" y="36" width="264" height="28" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="482" y="54" text-anchor="middle" font-size="12" fill="#172B3A">产品介绍 Skill</text><path d="M185 50 H260 V83 H350" fill="none" stroke="#56616C"/><rect x="350" y="69" width="264" height="28" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="482" y="87" text-anchor="middle" font-size="12" fill="#172B3A">商业分析 Skill</text>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">根据任务分类、输入状态和风险判断，选择适当的技能执行。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

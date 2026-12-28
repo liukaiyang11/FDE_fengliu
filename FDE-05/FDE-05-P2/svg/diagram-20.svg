@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="618" viewBox="0 0 1060 618" role="img" aria-label="Workflow + Agent：由外层流程约束内部智能体" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Workflow + Agent：由外层流程约束内部智能体</title>
+<rect x="0" y="0" width="1060" height="618" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–2–20</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Workflow + Agent：由外层流程约束内部智能体</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">混合架构 A</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.2" width="928.0" height="391.5" viewBox="0 0 640 270">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A" font-size="12"><rect x="10" y="10" width="620" height="251" fill="none" stroke="#172B3A" stroke-dasharray="5 4"/><text x="23" y="29" font-size="11" text-anchor="start" fill="#56616C">Workflow · 主流程控制边界</text><rect x="24" y="98" width="110" height="42" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="79" y="123">加载业务数据</text><rect x="156" y="48" width="266" height="173" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="289" y="67" font-size="13" font-weight="bold" fill="#D96C37">Agent 子任务</text><rect x="229" y="77" width="120" height="35" fill="#D96C37"/><text x="289" y="99" fill="#F5F4EF">模型决策</text><rect x="303" y="151" width="104" height="39" fill="#F5F4EF" stroke="#56616C"/><text x="355" y="174">调用工具</text><rect x="171" y="151" width="104" height="39" fill="#F5F4EF" stroke="#56616C"/><text x="223" y="174">观察反馈</text><path d="M349 95 H355 V151 M303 170 H275 M223 151 V95 H229" stroke="#56616C" fill="none"/><text x="289" y="207" font-size="10" fill="#56616C">限定工具、步数、输出结构</text><rect x="445" y="98" width="78" height="42" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="484" y="123">业务校验</text><rect x="545" y="98" width="72" height="42" fill="#172B3A"/><text x="581" y="123" fill="#F5F4EF">输出</text><path d="M134 119 H156 M422 119 H445 M523 119 H545" stroke="#56616C" fill="none"/><text x="320" y="245" font-size="12" fill="#56616C">主流程确定，局部任务动态执行</text></g>
+</svg>
+<path d="M40 558 L1020 558" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="594" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">外层确定性流程守住合规与边界，仅在需要探索分析的局部节点嵌入 Agent。</text>
+<text x="1020" y="594" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

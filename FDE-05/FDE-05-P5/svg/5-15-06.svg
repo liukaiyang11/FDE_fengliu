@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="622" viewBox="0 0 1060 622" role="img" aria-label="技能能力与权限风险分级" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>技能能力与权限风险分级</title>
+<rect x="0" y="0" width="1060" height="622" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–06</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">技能能力与权限风险分级</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">风险分级</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.1" width="928.0" height="395.8" viewBox="0 0 640 273">
+<g font-family="sans-serif" fill="#172B3A"><rect x="6" y="8" width="61" height="49" fill="#172B3A"/><text x="36" y="38" font-size="14" fill="#F5F4EF" text-anchor="middle">L0</text><rect x="79" y="8" width="165" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="27" font-size="13" font-weight="bold">文本生成与分析</text><text x="90" y="44" font-size="11">不直接访问外部业务系统</text><rect x="6" y="69" width="61" height="49" fill="#172B3A"/><text x="36" y="99" font-size="14" fill="#F5F4EF" text-anchor="middle">L1</text><rect x="79" y="69" width="260" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="88" font-size="13" font-weight="bold">只读访问</text><text x="90" y="105" font-size="11">限定数据范围</text><rect x="6" y="130" width="61" height="49" fill="#172B3A"/><text x="36" y="160" font-size="14" fill="#F5F4EF" text-anchor="middle">L2</text><rect x="79" y="130" width="350" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="149" font-size="13" font-weight="bold">文件与业务写入</text><text x="90" y="166" font-size="11">授权、隔离和审计</text><rect x="6" y="191" width="61" height="49" fill="#D96C37"/><text x="36" y="221" font-size="14" fill="#F5F4EF" text-anchor="middle">L3</text><rect x="79" y="191" width="450" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="90" y="210" font-size="13" font-weight="bold">高影响操作</text><text x="90" y="227" font-size="11">严格审批或禁止执行</text><path d="M600 18 V239 l-5 -7 m5 7 l5 -7" fill="none" stroke="#D96C37" stroke-width="1.5"/><text x="577" y="135" transform="rotate(90 577 135)" text-anchor="middle" font-size="11" fill="#56616C">风险及控制要求增加</text><text x="320" y="263" text-anchor="middle" font-size="11" fill="#56616C">真实权限仍由执行环境和业务服务实施。</text></g>
+</svg>
+<path d="M40 562 L1020 562" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="598" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">按技能对外部世界产生的副作用分级授权，高风险写入必须挂载人工确认门禁。</text>
+<text x="1020" y="598" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

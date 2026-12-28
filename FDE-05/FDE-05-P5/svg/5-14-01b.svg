@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-label="技能的业务粒度边界划分" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>技能的业务粒度边界划分</title>
+<defs><marker id="m51401bO" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m51401bN" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m51401bG" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–14–01b</text>
+<text x="182" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">技能的业务粒度边界划分</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">粒度选择</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="340.0" y="110.0" width="380.0" height="64.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="133.1" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">geo-orchestrator</text>
+<text x="530.0" y="159.6" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">组合编排技能（顶层业务流）</text>
+<rect x="65.0" y="224.0" width="290.0" height="74.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="210.0" y="251.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">keyword-strategy</text>
+<text x="210.0" y="276.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">关键词策略 Skill</text>
+<rect x="65.0" y="344.0" width="290.0" height="66.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="210.0" y="368.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">关键词查询及分析工具</text>
+<text x="210.0" y="391.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">底层确定性工具集</text>
+<path d="M 530 174 L 530 198 L 210 198 L 210 220" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m51401bN)"/>
+<path d="M210.0 298.0 L210.0 340.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m51401bO)"/>
+<rect x="385.0" y="224.0" width="290.0" height="74.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="530.0" y="251.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">content-production</text>
+<text x="530.0" y="276.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">内容生产 Skill</text>
+<rect x="385.0" y="344.0" width="290.0" height="66.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="368.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">知识检索与内容校验工具</text>
+<text x="530.0" y="391.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">底层确定性工具集</text>
+<path d="M 530 174 L 530 198 L 530 198 L 530 220" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m51401bN)"/>
+<path d="M530.0 298.0 L530.0 340.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m51401bO)"/>
+<rect x="705.0" y="224.0" width="290.0" height="74.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="850.0" y="251.8" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">distribution-review</text>
+<text x="850.0" y="276.3" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">分发评审 Skill</text>
+<rect x="705.0" y="344.0" width="290.0" height="66.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="850.0" y="368.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">平台发布与效果查询工具</text>
+<text x="850.0" y="391.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">底层确定性工具集</text>
+<path d="M 530 174 L 530 198 L 850 198 L 850 220" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m51401bN)"/>
+<path d="M850.0 298.0 L850.0 340.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m51401bO)"/>
+<path d="M40 440 L1020 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">技能粒度应贴近具有独立业务意义的任务，而非机械对应单一函数或整套系统。</text>
+<text x="1020" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

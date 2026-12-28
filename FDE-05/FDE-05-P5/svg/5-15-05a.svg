@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="多技能组合模式 1：顺序串联（Sequential）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多技能组合模式 1：顺序串联（Sequential）</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–05a</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多技能组合模式 1：顺序串联（Sequential）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">组合模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="80.5" y="173.9" width="899.0" height="94.2" viewBox="0 0 620 65">
+<rect x="5" y="8" width="196" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="103" y="35" font-size="13" text-anchor="middle" fill="#172B3A">关键词策略</text><path d="M201 30 h11 l-4 -4 m4 4 l-4 4" stroke="#56616C" fill="none"/><rect x="212" y="8" width="196" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="310" y="35" font-size="13" text-anchor="middle" fill="#172B3A">内容生产</text><path d="M408 30 h11 l-4 -4 m4 4 l-4 4" stroke="#56616C" fill="none"/><rect x="419" y="8" width="196" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="517" y="35" font-size="13" text-anchor="middle" fill="#172B3A">分发评审</text>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">前一技能的输出成为下一技能的输入，适合内容流水线与稳定业务流程。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

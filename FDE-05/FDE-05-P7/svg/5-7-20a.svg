@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" role="img" aria-label="同步请求模式（低延迟实时查询）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>同步请求模式（低延迟实时查询）</title>
+<rect x="0" y="0" width="1060" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–7–20a</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">同步请求模式（低延迟实时查询）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">执行模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="406.2" y="124.0" width="247.5" height="264.0" viewBox="0 0 150 160">
+<rect width="150" height="160" fill="#F5F4EF"/><rect x="12" y="9" width="126" height="32" fill="#172B3A"/><text x="75" y="29" font-size="11" fill="#F5F4EF" text-anchor="middle">用户请求</text><path d="M75 41 v21 m-4 -5 l4 5 4 -5" stroke="#56616C" fill="none"/><rect x="12" y="62" width="126" height="32" fill="#D96C37"/><text x="75" y="82" font-size="11" fill="#F5F4EF" text-anchor="middle">执行任务</text><path d="M75 94 v21 m-4 -5 l4 5 4 -5" stroke="#56616C" fill="none"/><rect x="12" y="115" width="126" height="32" fill="#172B3A"/><text x="75" y="135" font-size="11" fill="#F5F4EF" text-anchor="middle">返回结果</text>
+</svg>
+<path d="M40 430 L1020 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">用户直接等待任务完成并返回结果，适合秒级响应的查询与轻量问答。</text>
+<text x="1020" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

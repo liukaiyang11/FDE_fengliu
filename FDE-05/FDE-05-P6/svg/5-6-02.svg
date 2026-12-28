@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="706" viewBox="0 0 1060 706" role="img" aria-label="Agent Runtime 与 Harness 的典型职责边界" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Agent Runtime 与 Harness 的典型职责边界</title>
+<rect x="0" y="0" width="1060" height="706" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–02</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Agent Runtime 与 Harness 的典型职责边界</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">职责边界</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="251.0" y="123.8" width="558.0" height="480.5" viewBox="0 0 360 310">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle"><rect x="9" y="8" width="342" height="290" fill="none" stroke="#172B3A" stroke-width="1.5"/><text x="180" y="29" font-size="13" font-weight="bold" fill="#172B3A">Agent Application</text><rect x="21" y="43" width="318" height="220" fill="#F5F4EF" stroke="#56616C"/><text x="180" y="64" font-size="13" font-weight="bold" fill="#172B3A">Agent Harness</text><rect x="32" y="80" width="296" height="49" fill="#D96C37"/><text x="180" y="99" font-size="12" fill="#F5F4EF" font-weight="bold">Agent Runtime</text><text x="180" y="115" font-size="10" fill="#F5F4EF">Loop · State · Lifecycle</text><rect x="32" y="142" width="141" height="45" fill="#F5F4EF" stroke="#56616C"/><rect x="187" y="142" width="141" height="45" fill="#F5F4EF" stroke="#56616C"/><text x="102.5" y="161" font-size="11" fill="#172B3A">Context / Memory</text><text x="102.5" y="175" font-size="9" fill="#56616C">信息与状态</text><text x="257.5" y="161" font-size="11" fill="#172B3A">Tools / Skills</text><text x="257.5" y="175" font-size="9" fill="#56616C">业务能力</text><rect x="32" y="200" width="296" height="26" fill="#F5F4EF" stroke="#56616C"/><text x="180" y="217" font-size="11" fill="#172B3A">Permission · Sandbox · HITL</text><rect x="32" y="236" width="296" height="18" fill="#172B3A"/><text x="180" y="249" font-size="9" fill="#F5F4EF">Provider Adapter / Model API</text><text x="180" y="284" font-size="10" fill="#56616C">CLI / Web / IDE / Business UI</text></g>
+</svg>
+<path d="M40 646 L1020 646" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="682" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Runtime 聚焦单次执行循环，Harness 统筹多能力装配、安全沙箱、观测与治理。</text>
+<text x="1020" y="682" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

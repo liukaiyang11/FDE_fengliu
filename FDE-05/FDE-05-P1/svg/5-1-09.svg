@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="574" viewBox="0 0 1060 574" role="img" aria-label="RAG 与企业业务语义、实时数据查询的关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>RAG 与企业业务语义、实时数据查询的关系</title>
+<rect x="0" y="0" width="1060" height="574" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–1–09</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">RAG 与企业业务语义、实时数据查询的关系</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">数据分工</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.0" width="928.0" height="348.0" viewBox="0 0 640 240">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#172B3A"><rect x="220" y="10" width="200" height="34" fill="#172B3A"/><text x="320" y="32" font-size="14" fill="#F5F4EF">企业 AI 应用</text><path d="M320 44 V65 H110 V79 M320 65 V79 M320 65 H530 V79" fill="none" stroke="#56616C"/><rect x="9" y="79" width="202" height="58" fill="#F5F4EF" stroke="#56616C"/><text x="110" y="102" font-size="14" font-weight="bold">RAG</text><text x="110" y="121" font-size="11">检索文档知识</text><path d="M110 137 V158" stroke="#56616C"/><rect x="9" y="158" width="202" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="110" y="188" font-size="13">知识库</text><rect x="219" y="79" width="202" height="58" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="320" y="102" font-size="14" font-weight="bold">语义查询</text><text x="320" y="121" font-size="11">理解业务对象及关系</text><path d="M320 137 V158" stroke="#56616C"/><rect x="219" y="158" width="202" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="188" font-size="13">Ontology</text><rect x="429" y="79" width="202" height="58" fill="#F5F4EF" stroke="#56616C"/><text x="530" y="102" font-size="14" font-weight="bold">SQL / API</text><text x="530" y="121" font-size="11">获取实时业务事实</text><path d="M530 137 V158" stroke="#56616C"/><rect x="429" y="158" width="202" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="530" y="188" font-size="13">企业业务系统</text><text x="320" y="230" font-size="11" fill="#56616C">根据业务问题选择不同的知识获取和数据查询方式</text></g>
+</svg>
+<path d="M40 514 L1020 514" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="550" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">企业知识、业务事实与业务语义应分而治之，而非全部塞进向量数据库。</text>
+<text x="1020" y="550" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

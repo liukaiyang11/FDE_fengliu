@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="637" viewBox="0 0 1060 637" role="img" aria-label="LangGraph 人工审批工作流" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>LangGraph 人工审批工作流</title>
+<rect x="0" y="0" width="1060" height="637" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–22</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">LangGraph 人工审批工作流</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">代码架构</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="251.0" y="124.1" width="558.0" height="410.8" viewBox="0 0 360 265">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle"><rect x="86" y="8" width="188" height="29" fill="#172B3A"/><text x="180" y="27" font-size="11" fill="#F5F4EF">START</text><path d="M180 37 V51" stroke="#56616C"/><rect x="86" y="51" width="188" height="36" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="180" y="73" font-size="11" fill="#172B3A">检查订单与业务规则</text><path d="M180 87 V101" stroke="#56616C"/><rect x="86" y="101" width="188" height="35" fill="#D96C37"/><text x="180" y="123" font-size="12" fill="#F5F4EF">人工审批 · Interrupt</text><path d="M180 136 V150 H92 V169 M180 150 H268 V169" stroke="#56616C" fill="none"/><text x="111" y="163" fill="#D96C37" font-size="10">批准</text><text x="248" y="163" fill="#56616C" font-size="10">拒绝</text><rect x="7" y="169" width="170" height="41" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A"/><text x="92" y="185" font-size="11" fill="#172B3A">执行授权订单操作</text><text x="92" y="199" font-size="9" fill="#56616C">重新校验及幂等更新</text><rect x="183" y="169" width="170" height="41" fill="#F5F4EF" stroke="#56616C"/><text x="268" y="194" font-size="11" fill="#172B3A">记录拒绝并结束</text><path d="M92 210 V224 H268 V210 M180 224 V235" stroke="#56616C" fill="none"/><rect x="125" y="235" width="110" height="23" fill="#172B3A"/><text x="180" y="250" font-size="10" fill="#F5F4EF">END</text></g>
+</svg>
+<path d="M40 577 L1020 577" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="613" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">借助 LangGraph interrupt() 与 Checkpointer 实现声明式断点挂起与审批回填。</text>
+<text x="1020" y="613" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

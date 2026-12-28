@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="574" viewBox="0 0 1060 574" role="img" aria-label="通过确定性业务节点与 LLM 节点共同完成企业任务" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>通过确定性业务节点与 LLM 节点共同完成企业任务</title>
+<rect x="0" y="0" width="1060" height="574" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–2–07</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">通过确定性业务节点与 LLM 节点共同完成企业任务</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">节点分工</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.0" width="928.0" height="348.0" viewBox="0 0 640 240">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="224" y="5" width="192" height="34" fill="#172B3A"/><text x="320" y="27" font-size="13" fill="#F5F4EF">用户自然语言需求</text><path d="M320 39 V55" stroke="#56616C"/><rect x="224" y="55" width="192" height="40" fill="#D96C37"/><text x="320" y="72" font-size="13" fill="#F5F4EF">LLM 意图识别</text><text x="320" y="86" font-size="10" fill="#F5F4EF">理解与结构化抽取</text><path d="M320 95 V112" stroke="#56616C"/><rect x="10" y="112" width="190" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="105" y="130" font-size="13">数据库查询</text><text x="105" y="146" font-size="10" fill="#56616C">确定性节点</text><path d="M200 134 h25" stroke="#56616C"/><rect x="225" y="112" width="190" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="130" font-size="13">业务规则校验</text><text x="320" y="146" font-size="10" fill="#56616C">确定性节点</text><path d="M415 134 h25" stroke="#56616C"/><rect x="440" y="112" width="190" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="535" y="130" font-size="13">指标计算</text><text x="535" y="146" font-size="10" fill="#56616C">确定性节点</text><path d="M320 112 V103 H105 V112 M535 157 V172 H320 V186" stroke="#56616C" fill="none"/><rect x="224" y="186" width="192" height="42" fill="#D96C37"/><text x="320" y="204" font-size="13" fill="#F5F4EF">LLM 结果解释</text><text x="320" y="218" font-size="10" fill="#F5F4EF">生成自然语言报告</text></g>
+</svg>
+<path d="M40 514 L1020 514" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="550" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">确定性计算交由程序与 SQL，语义理解与摘要生成交由 LLM。</text>
+<text x="1020" y="550" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="628" viewBox="0 0 1060 628" role="img" aria-label="渐进式披露的三级加载机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>渐进式披露的三级加载机制</title>
+<rect x="0" y="0" width="1060" height="628" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–13–07</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">渐进式披露的三级加载机制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">上下文优化</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.2" width="928.0" height="401.6" viewBox="0 0 640 277">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="29" y="6" width="582" height="66" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="32" font-size="15" font-weight="bold">第一阶段：Metadata</text><text x="320" y="53" font-size="12">发现可用技能，判断任务相关性</text><path d="M320 72 v23 l-4 -6 m4 6 l4 -6" fill="none" stroke="#56616C" stroke-width="1.5"/><rect x="89" y="95" width="462" height="66" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="320" y="121" font-size="15" font-weight="bold">第二阶段：SKILL.md</text><text x="320" y="142" font-size="12">读取已选技能的完整执行指导</text><path d="M320 161 v23 l-4 -6 m4 6 l4 -6" fill="none" stroke="#56616C" stroke-width="1.5"/><rect x="159" y="184" width="322" height="66" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="210" font-size="15" font-weight="bold">第三阶段：Resources</text><text x="320" y="231" font-size="12">按需读取参考资料或执行脚本</text></g>
+</svg>
+<path d="M40 568 L1020 568" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="604" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">渐进式披露让 Agent 可挂载数十上百个技能，而无需把全部说明塞进首屏上下文。</text>
+<text x="1020" y="604" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="586" viewBox="0 0 1060 586" role="img" aria-label="通过 MCP Adapter 接入企业既有业务系统" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>通过 MCP Adapter 接入企业既有业务系统</title>
+<rect x="0" y="0" width="1060" height="586" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–1–19</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">通过 MCP Adapter 接入企业既有业务系统</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">适配架构</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="58.8" y="124.2" width="942.5" height="359.6" viewBox="0 0 650 248">
+<g font-family="Noto Sans CJK SC, sans-serif" font-size="12" text-anchor="middle" fill="#172B3A"><rect x="10" y="83" width="129" height="65" fill="#172B3A"/><text x="74" y="109" fill="#F5F4EF" font-weight="bold">AI 应用</text><text x="74" y="129" fill="#F5F4EF" font-size="11">MCP Client</text><rect x="183" y="14" width="277" height="202" fill="none" stroke="#D96C37" stroke-width="1.6"/><text x="321" y="34" font-weight="bold" font-size="14">CRM MCP Server</text><rect x="197" y="45" width="249" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="321" y="65">工具定义 / 参数 Schema</text><rect x="197" y="84" width="249" height="32" fill="#D96C37" fill-opacity="0.14" stroke="#56616C"/><text x="321" y="104">业务语义与权限校验</text><rect x="197" y="123" width="249" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="321" y="143">API 适配与结果转换</text><rect x="197" y="162" width="249" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="321" y="182">异常处理 / 审计记录</text><path d="M139 116 H183" stroke="#D96C37" stroke-width="1.8"/><path d="M460 116 H501" stroke="#56616C" stroke-width="1.5"/><rect x="501" y="83" width="140" height="65" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="571" y="109" font-weight="bold">企业 CRM</text><text x="571" y="129" font-size="11">REST API</text><text x="161" y="100" font-size="9" fill="#D96C37">MCP</text><text x="480" y="100" font-size="9" fill="#56616C">HTTP</text><text x="325" y="239" font-size="11" fill="#56616C">MCP 负责接入适配，企业系统继续承担核心业务逻辑</text></g>
+</svg>
+<path d="M40 526 L1020 526" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="562" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">企业项目中的 MCP Server 通常扮演薄适配层，负责协议转换、参数收敛与权限映射。</text>
+<text x="1020" y="562" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

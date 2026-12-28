@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="597" viewBox="0 0 1060 597" role="img" aria-label="Agent：目标驱动的闭环任务执行模式" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Agent：目标驱动的闭环任务执行模式</title>
+<rect x="0" y="0" width="1060" height="597" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–2–11b</text>
+<text x="172" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Agent：目标驱动的闭环任务执行模式</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">对比示意</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="365.0" y="123.9" width="330.0" height="371.2" viewBox="0 0 200 225">
+<rect width="200" height="225" fill="#F5F4EF"/><rect x="23" y="5" width="134" height="33" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="26" font-size="12" text-anchor="middle" fill="#172B3A">用户目标</text><path d="M90 38 v11" stroke="#56616C"/><rect x="23" y="49" width="134" height="33" fill="#D96C37" stroke="#56616C"/><text x="90" y="70" font-size="12" text-anchor="middle" fill="#F5F4EF">模型决策</text><path d="M90 82 v11" stroke="#56616C"/><rect x="23" y="93" width="134" height="33" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="114" font-size="12" text-anchor="middle" fill="#172B3A">工具执行</text><path d="M90 126 v11" stroke="#56616C"/><rect x="23" y="137" width="134" height="33" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="158" font-size="12" text-anchor="middle" fill="#172B3A">结果反馈</text><path d="M90 170 v11" stroke="#56616C"/><rect x="23" y="181" width="134" height="33" fill="#172B3A" stroke="#56616C"/><text x="90" y="202" font-size="12" text-anchor="middle" fill="#F5F4EF">任务完成</text><path d="M157 153 H186 V65 H157 l5 -4 m-5 4 l5 4" fill="none" stroke="#D96C37" stroke-width="1.5"/>
+</svg>
+<path d="M40 537 L1020 537" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="573" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Agent 通过模型决策、工具执行与结果反馈形成闭环，以完成任务为目标。</text>
+<text x="1020" y="573" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

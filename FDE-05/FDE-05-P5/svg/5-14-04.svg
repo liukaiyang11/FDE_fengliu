@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="596" viewBox="0 0 1060 596" role="img" aria-label="技能执行状态与异常恢复模型（自定义工程设计）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>技能执行状态与异常恢复模型（自定义工程设计）</title>
+<rect x="0" y="0" width="1060" height="596" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–14–04</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">技能执行状态与异常恢复模型（自定义工程设计）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">状态恢复</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="58.8" y="124.1" width="942.5" height="369.8" viewBox="0 0 650 255">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A" font-size="11.5"><rect x="7" y="12" width="105" height="40" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="59" y="36">Pending</text><path d="M112 32 H135" stroke="#56616C"/><rect x="135" y="12" width="115" height="40" fill="#172B3A"/><text x="192" y="36" fill="#F5F4EF">Running</text><path d="M250 32 H272" stroke="#56616C"/><path d="M335 3 L398 32 L335 61 L272 32 Z" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="335" y="36">执行结果</text><path d="M398 32 H499" stroke="#56616C"/><text x="450" y="23">校验通过</text><rect x="499" y="12" width="145" height="40" fill="#172B3A"/><text x="571" y="36" fill="#F5F4EF">Completed</text><path d="M335 61 V83 H108 V106 M335 83 V106 M335 83 H548 V106" stroke="#56616C" fill="none"/><rect x="24" y="106" width="168" height="53" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="108" y="126" font-weight="bold" font-size="12">Blocked</text><text x="108" y="145" font-size="10.5">缺少输入或依赖</text><rect x="251" y="106" width="168" height="53" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="335" y="126" font-weight="bold" font-size="12">Needs Review</text><text x="335" y="145" font-size="10.5">需人工确认或修正</text><rect x="464" y="106" width="168" height="53" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="548" y="126" font-weight="bold" font-size="12">Failed</text><text x="548" y="145" font-size="10.5">不可恢复的失败</text><path d="M108 159 V198 H192 V52 M335 159 V198 H192" fill="none" stroke="#D96C37" stroke-dasharray="4 4"/><text x="206" y="217" fill="#D96C37">补充依赖 / 确认或修正后恢复</text><text x="548" y="184" fill="#56616C">记录证据并终止</text></g>
+</svg>
+<path d="M40 536 L1020 536" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="572" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">显式定义校验失败、工具超时与输出不合规时的降级或人工接管路径。</text>
+<text x="1020" y="572" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

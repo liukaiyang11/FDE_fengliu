@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="632" viewBox="0 0 1060 632" role="img" aria-label="知识可视化技能的任务执行架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>知识可视化技能的任务执行架构</title>
+<rect x="0" y="0" width="1060" height="632" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–14–07</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">知识可视化技能的任务执行架构</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">实战示例</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.0" width="928.0" height="406.0" viewBox="0 0 640 280">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="172" y="5" width="296" height="32" fill="#172B3A"/><text x="320" y="25" font-size="13" fill="#F5F4EF">输入文章 / 知识内容</text><path d="M320 37 V52" stroke="#56616C"/><rect x="172" y="52" width="296" height="36" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="320" y="74" font-size="13">LLM：理解内容并选择图形类型</text><path d="M320 88 V103 H105 V114 M320 103 V114 M320 103 H535 V114" stroke="#56616C" fill="none"/><rect x="8" y="114" width="194" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="105" y="136" font-size="12">视觉规范</text><path d="M105 148 V163 H320 V176" stroke="#56616C" fill="none"/><rect x="223" y="114" width="194" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="136" font-size="12">图形结构</text><path d="M320 148 V163 H320 V176" stroke="#56616C" fill="none"/><rect x="438" y="114" width="194" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="535" y="136" font-size="12">数据与术语</text><path d="M535 148 V163 H320 V176" stroke="#56616C" fill="none"/><rect x="172" y="176" width="296" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="197" font-size="12">SVG / HTML 渲染与布局验证</text><path d="M320 208 V231" stroke="#56616C"/><rect x="172" y="231" width="296" height="32" fill="#172B3A"/><text x="320" y="251" font-size="12" fill="#F5F4EF">输出图形、文档与质检结果</text><path d="M468 192 H606 V70 H468" stroke="#D96C37" fill="none" stroke-dasharray="4 3"/><text x="539" y="183" font-size="10" fill="#D96C37">失败后修正</text></g>
+</svg>
+<path d="M40 572 L1020 572" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="608" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">风柳骑士知识可视化引擎本身即是一个标准脚本增强型 Skill 的生产落地样板。</text>
+<text x="1020" y="608" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

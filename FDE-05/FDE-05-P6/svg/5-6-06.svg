@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="654" viewBox="0 0 1060 654" role="img" aria-label="Harness 中的动态上下文装配机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Harness 中的动态上下文装配机制</title>
+<rect x="0" y="0" width="1060" height="654" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–06</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Harness 中的动态上下文装配机制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">上下文装配</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="251.0" y="124.1" width="558.0" height="427.8" viewBox="0 0 360 276">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle"><rect x="8" y="8" width="112" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="64" y="28" font-size="11" fill="#172B3A">系统指令</text><rect x="124" y="8" width="112" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="180" y="28" font-size="11" fill="#172B3A">任务状态</text><rect x="240" y="8" width="112" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="296" y="28" font-size="11" fill="#172B3A">历史消息</text><rect x="8" y="48" width="112" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="64" y="68" font-size="11" fill="#172B3A">相关 Skills</text><rect x="124" y="48" width="112" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="180" y="68" font-size="11" fill="#172B3A">长期记忆</text><rect x="240" y="48" width="112" height="32" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="296" y="68" font-size="11" fill="#172B3A">工具与 RAG</text><path d="M64 80 V96 H296 V80 M180 80 V109" stroke="#56616C" fill="none"/><rect x="24" y="109" width="312" height="75" fill="#D96C37"/><text x="180" y="129" font-size="13" font-weight="bold" fill="#F5F4EF">Context Manager</text><text x="180" y="148" font-size="11" fill="#F5F4EF">筛选 · 排序 · 裁剪 · 摘要</text><text x="180" y="165" font-size="11" fill="#F5F4EF">权限过滤 · Token 预算 · 上下文装配</text><path d="M180 184 V200" stroke="#56616C"/><rect x="52" y="200" width="256" height="32" fill="#172B3A"/><text x="180" y="220" fill="#F5F4EF" font-size="12">当前轮次的有效上下文</text><path d="M180 232 V245" stroke="#56616C"/><text x="180" y="264" font-size="12" font-weight="bold" fill="#172B3A">LLM</text></g>
+</svg>
+<path d="M40 594 L1020 594" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="630" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">按任务阶段动态组合系统约束、Preset、Skill 指令、记忆与实时工具结果。</text>
+<text x="1020" y="630" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

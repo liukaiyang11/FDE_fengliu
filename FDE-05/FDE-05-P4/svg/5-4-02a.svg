@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="564" viewBox="0 0 1060 564" role="img" aria-label="无状态模型调用与具备记忆管理的应用对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>无状态模型调用与具备记忆管理的应用对比</title>
+<rect x="0" y="0" width="1060" height="564" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–4–02a</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">无状态模型调用与具备记忆管理的应用对比</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">对比示意</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="299.0" y="123.9" width="462.0" height="338.2" viewBox="0 0 280 205">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A" font-size="11"><rect x="10" y="10" width="260" height="35" fill="#F5F4EF" stroke="#56616C"/><text x="140" y="32">请求 1：我是销售人员</text><path d="M140 45 V59" stroke="#56616C"/><rect x="75" y="59" width="130" height="30" fill="#172B3A"/><text x="140" y="78" fill="#F5F4EF">LLM</text><path d="M10 104 H270" stroke="#56616C" stroke-opacity="0.45" stroke-dasharray="5 4"/><rect x="10" y="119" width="260" height="35" fill="#F5F4EF" stroke="#56616C"/><text x="140" y="141">请求 2：我的工作是什么？</text><path d="M140 154 V167" stroke="#56616C"/><rect x="47" y="167" width="186" height="30" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="140" y="186">缺少历史信息，无法判断</text></g>
+</svg>
+<path d="M40 504 L1020 504" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="540" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">大模型推理本身无状态，跨请求连续性来自应用层显式管理的记忆与状态。</text>
+<text x="1020" y="540" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

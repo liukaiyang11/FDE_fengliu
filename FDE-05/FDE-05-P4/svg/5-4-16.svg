@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="594" viewBox="0 0 1060 594" role="img" aria-label="LangGraph Checkpointer 与 Store 的双重持久化机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>LangGraph Checkpointer 与 Store 的双重持久化机制</title>
+<rect x="0" y="0" width="1060" height="594" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–4–16</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">LangGraph Checkpointer 与 Store 的双重持久化机制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双层存储</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="56.0" y="124.0" width="948.0" height="368.0" viewBox="0 0 680 264">
+<g font-family="sans-serif" fill="#172B3A" font-size="12" text-anchor="middle"><rect x="229" y="10" width="222" height="35" fill="#172B3A"/><text x="340" y="32" fill="#F5F4EF" font-size="14">LangGraph Agent</text><path d="M340 45 V65 H168 V79 M340 65 H512 V79" stroke="#56616C" fill="none"/><rect x="10" y="79" width="316" height="40" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="168" y="103" font-weight="bold">Checkpointer</text><rect x="354" y="79" width="316" height="40" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="512" y="103" font-weight="bold">Store</text><rect x="10" y="130" width="316" height="26" fill="#F5F4EF" stroke="#56616C"/><rect x="354" y="130" width="316" height="26" fill="#F5F4EF" stroke="#56616C"/><text x="168" y="147">Thread A · State</text><text x="512" y="147">User Preferences</text><rect x="10" y="162" width="316" height="26" fill="#F5F4EF" stroke="#56616C"/><rect x="354" y="162" width="316" height="26" fill="#F5F4EF" stroke="#56616C"/><text x="168" y="179">Thread B · State</text><text x="512" y="179">Project Memory</text><rect x="10" y="194" width="316" height="26" fill="#F5F4EF" stroke="#56616C"/><rect x="354" y="194" width="316" height="26" fill="#F5F4EF" stroke="#56616C"/><text x="168" y="211">Thread C · State</text><text x="512" y="211">Historical Experiences</text><text x="168" y="250" fill="#56616C" font-size="11">线程级状态持久化与恢复</text><text x="512" y="250" fill="#56616C" font-size="11">自定义作用域的跨线程记忆</text></g>
+</svg>
+<path d="M40 534 L1020 534" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="570" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Checkpointer 负责线程内短期断点恢复，Store 负责跨线程长期记忆命名空间检索。</text>
+<text x="1020" y="570" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="573" viewBox="0 0 1060 573" role="img" aria-label="复杂组合技能的依赖与版本管理示意" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>复杂组合技能的依赖与版本管理示意</title>
+<rect x="0" y="0" width="1060" height="573" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–04</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">复杂组合技能的依赖与版本管理示意</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">版本治理</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="58.8" y="124.2" width="942.5" height="346.6" viewBox="0 0 650 239">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="180" y="7" width="290" height="42" fill="#172B3A"/><text x="325" y="25" font-size="14" fill="#F5F4EF">geo-orchestrator</text><text x="325" y="41" font-size="10" fill="#F5F4EF">v1.2.0</text><path d="M325 49 V68 H107 V85 M325 68 V85 M325 68 H543 V85" stroke="#56616C" fill="none"/><rect x="5" y="85" width="204" height="52" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="107" y="105" font-size="12" font-weight="bold">keyword-strategy</text><text x="107" y="124" font-size="11">v2.0.0</text><rect x="223" y="85" width="204" height="52" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="325" y="105" font-size="12" font-weight="bold">content-production</text><text x="325" y="124" font-size="11">v1.4.0</text><rect x="441" y="85" width="204" height="52" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="543" y="105" font-size="12" font-weight="bold">distribution-review</text><text x="543" y="124" font-size="11">v1.3.0</text><path d="M325 137 V160" stroke="#56616C"/><rect x="195" y="160" width="260" height="43" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="325" y="178" font-size="12" font-weight="bold">knowledge-visualization</text><text x="325" y="194" font-size="11">v1.1.0</text><text x="325" y="229" font-size="11" fill="#56616C">记录任务实际使用的技能版本与依赖版本</text></g>
+</svg>
+<path d="M40 513 L1020 513" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="549" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">显式声明子技能与 MCP 版本范围，避免上游微小改动引发下游生产流水线崩溃。</text>
+<text x="1020" y="549" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

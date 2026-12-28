@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="知识可视化标准图型示例：层级关系图" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>知识可视化标准图型示例：层级关系图</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–14–06d</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">知识可视化标准图型示例：层级关系图</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">图型规范</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="340.2" y="126.1" width="379.5" height="189.8" viewBox="0 0 230 115">
+<rect x="75" y="4" width="80" height="30" fill="#D96C37"/><path d="M115 34 V54 H41 V72 M115 54 V72 M115 54 H189 V72" fill="none" stroke="#56616C"/><rect x="8" y="72" width="66" height="29" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><rect x="82" y="72" width="66" height="29" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><rect x="156" y="72" width="66" height="29" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">用于表达组织结构、组合技能与子技能的树状隶属关系。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

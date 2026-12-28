@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="487" viewBox="0 0 1060 487" role="img" aria-label="技能输入、执行与输出契约" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>技能输入、执行与输出契约</title>
+<rect x="0" y="0" width="1060" height="487" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–14–02</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">技能输入、执行与输出契约</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">契约设计</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="58.8" y="124.0" width="942.5" height="261.0" viewBox="0 0 650 180">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="5" y="15" width="198" height="113" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="104" y="42" font-weight="bold" font-size="14">输入数据</text><text x="104" y="75" font-size="12">关键词与受众</text><text x="104" y="98" font-size="12">品牌与证据</text><path d="M203 71 h23 l-5 -4 m5 4 l-5 4" stroke="#56616C" fill="none"/><rect x="226" y="15" width="198" height="113" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="325" y="42" font-weight="bold" font-size="12">Content Production</text><text x="325" y="75" font-size="12">执行任务</text><text x="325" y="98" font-size="12">校验结果</text><path d="M424 71 h23 l-5 -4 m5 4 l-5 4" stroke="#56616C" fill="none"/><rect x="447" y="15" width="198" height="113" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="546" y="42" font-weight="bold" font-size="14">输出数据</text><text x="546" y="75" font-size="12">文章与素材</text><text x="546" y="98" font-size="12">质量报告与状态</text><rect x="5" y="145" width="640" height="28" fill="#172B3A"/><text x="325" y="163" fill="#F5F4EF" font-size="12">统一的数据契约与运行状态使多技能之间可以稳定传递任务</text></g>
+</svg>
+<path d="M40 427 L1020 427" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="463" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">清晰的输入输出契约是 Skill 能够被不同模型稳定复现的核心保障。</text>
+<text x="1020" y="463" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

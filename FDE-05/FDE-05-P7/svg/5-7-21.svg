@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="646" viewBox="0 0 1060 646" role="img" aria-label="工具调用的多层安全控制链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>工具调用的多层安全控制链路</title>
+<rect x="0" y="0" width="1060" height="646" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–7–21</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">工具调用的多层安全控制链路</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">安全链路</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="124.0" y="123.8" width="812.0" height="420.5" viewBox="0 0 560 290">
+<g font-family="sans-serif" text-anchor="middle"><rect x="12" y="8" width="352" height="33" fill="#172B3A" stroke="#172B3A"/><text x="188" y="29" font-size="12" fill="#F5F4EF">Agent 提出工具调用</text><path d="M188 41 v13" stroke="#56616C"/><rect x="12" y="54" width="352" height="33" fill="#F5F4EF" stroke="#172B3A"/><text x="188" y="75" font-size="12" fill="#172B3A">01 · 工具白名单检查</text><path d="M188 87 v13" stroke="#56616C"/><path d="M364 70 H405 V145 H422" stroke="#D96C37" stroke-dasharray="3 3" fill="none"/><rect x="12" y="100" width="352" height="33" fill="#F5F4EF" stroke="#172B3A"/><text x="188" y="121" font-size="12" fill="#172B3A">02 · Schema 与参数校验</text><path d="M188 133 v13" stroke="#56616C"/><path d="M364 116 H405 V145 H422" stroke="#D96C37" stroke-dasharray="3 3" fill="none"/><rect x="12" y="146" width="352" height="33" fill="#F5F4EF" stroke="#172B3A"/><text x="188" y="167" font-size="12" fill="#172B3A">03 · 用户身份、数据与业务权限</text><path d="M188 179 v13" stroke="#56616C"/><path d="M364 162 H405 V145 H422" stroke="#D96C37" stroke-dasharray="3 3" fill="none"/><rect x="12" y="192" width="352" height="33" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="188" y="213" font-size="12" fill="#172B3A">04 · 风险分级 / HITL</text><path d="M364 208 H405 V145 H422" stroke="#D96C37" stroke-dasharray="3 3" fill="none"/><rect x="422" y="125" width="130" height="40" fill="#D96C37"/><text x="487" y="142" font-size="11" fill="#F5F4EF">拒绝或暂停</text><text x="487" y="156" font-size="9" fill="#F5F4EF">记录并说明原因</text><path d="M188 225 V241" stroke="#56616C"/><rect x="12" y="241" width="352" height="39" fill="#172B3A"/><text x="188" y="265" font-size="12" fill="#F5F4EF">授权 Tool 执行 + 审计记录</text></g>
+</svg>
+<path d="M40 586 L1020 586" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="622" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">认证、授权、参数校验、行级数据权限、风控审批与审计日志层层设防。</text>
+<text x="1020" y="622" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

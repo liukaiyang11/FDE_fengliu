@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="多技能组合模式 4：生成—评审闭环（Review）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多技能组合模式 4：生成—评审闭环（Review）</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–05d</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多技能组合模式 4：生成—评审闭环（Review）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">组合模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="80.5" y="141.2" width="899.0" height="159.5" viewBox="0 0 620 110">
+<rect x="8" y="10" width="170" height="37" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="93" y="33" text-anchor="middle" font-size="12" fill="#172B3A">生成 Skill</text><rect x="225" y="10" width="170" height="37" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="310" y="33" text-anchor="middle" font-size="12" fill="#172B3A">评审 Skill</text><rect x="442" y="10" width="170" height="37" fill="#172B3A"/><text x="527" y="33" text-anchor="middle" font-size="12" fill="#F5F4EF">通过后输出</text><path d="M178 28 H225 M395 28 H442 M310 47 V78 H93 V47" stroke="#56616C" fill="none"/><text x="201" y="96" text-anchor="middle" font-size="11" fill="#D96C37">未通过则修改，设置重试上限</text>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">分离内容生成与质量评审，适用于代码、文章与复杂报告打磨。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

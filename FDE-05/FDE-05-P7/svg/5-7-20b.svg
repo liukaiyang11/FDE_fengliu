@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" role="img" aria-label="异步任务模式（长程任务与后台执行）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>异步任务模式（长程任务与后台执行）</title>
+<rect x="0" y="0" width="1060" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–7–20b</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">异步任务模式（长程任务与后台执行）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">执行模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="406.2" y="124.0" width="247.5" height="264.0" viewBox="0 0 150 160">
+<rect width="150" height="160" fill="#F5F4EF"/><rect x="10" y="9" width="130" height="28" fill="#172B3A"/><text x="75" y="27" font-size="11" fill="#F5F4EF" text-anchor="middle">提交任务</text><path d="M75 37 V49 H38 M75 49 H112 V63 M38 49 V63" stroke="#56616C" fill="none"/><rect x="5" y="63" width="66" height="31" fill="#F5F4EF" stroke="#172B3A"/><text x="38" y="82" font-size="9" text-anchor="middle" fill="#172B3A">返回任务 ID</text><rect x="79" y="63" width="66" height="31" fill="#D96C37"/><text x="112" y="82" font-size="10" text-anchor="middle" fill="#F5F4EF">任务队列</text><path d="M112 94 V109 H75 V118" stroke="#56616C" fill="none"/><rect x="10" y="118" width="130" height="31" fill="#172B3A"/><text x="75" y="137" font-size="11" fill="#F5F4EF" text-anchor="middle">Worker 执行任务</text>
+</svg>
+<path d="M40 430 L1020 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">先返回任务 ID，后台经队列与 Checkpoint 持续执行，支持进度订阅与审批恢复。</text>
+<text x="1020" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

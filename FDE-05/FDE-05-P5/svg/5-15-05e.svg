@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="多技能组合模式 5：动态调度（Dynamic）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多技能组合模式 5：动态调度（Dynamic）</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–05e</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多技能组合模式 5：动态调度（Dynamic）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">组合模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="80.5" y="139.8" width="899.0" height="162.4" viewBox="0 0 620 112">
+<rect x="195" y="3" width="230" height="34" fill="#172B3A"/><text x="310" y="24" text-anchor="middle" font-size="12" fill="#F5F4EF">Orchestrator Skill</text><path d="M310 37 V53 H77 V72 M232 53 V72 M387 53 V72 M310 53 H542 V72" stroke="#56616C" fill="none" stroke-dasharray="4 3"/><rect x="5" y="72" width="145" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="77.5" y="93" font-size="12" text-anchor="middle" fill="#172B3A">Skill A</text><rect x="160" y="72" width="145" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="232.5" y="93" font-size="12" text-anchor="middle" fill="#172B3A">Skill B</text><rect x="315" y="72" width="145" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="387.5" y="93" font-size="12" text-anchor="middle" fill="#172B3A">Skill C</text><rect x="470" y="72" width="145" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="542.5" y="93" font-size="12" text-anchor="middle" fill="#172B3A">Skill D</text>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">根据任务及当前状态动态组织技能，在开放式复杂任务中具有较高灵活性。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

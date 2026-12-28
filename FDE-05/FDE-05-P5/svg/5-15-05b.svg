@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="多技能组合模式 2：并行协作（Parallel）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多技能组合模式 2：并行协作（Parallel）</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–05b</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多技能组合模式 2：并行协作（Parallel）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">组合模式</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="80.5" y="139.8" width="899.0" height="162.4" viewBox="0 0 620 112">
+<rect x="4" y="40" width="125" height="32" fill="#172B3A"/><text x="66" y="60" text-anchor="middle" fill="#F5F4EF" font-size="12">任务分发</text><rect x="230" y="4" width="160" height="31" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="310" y="24" text-anchor="middle" fill="#172B3A" font-size="12">客户分析</text><path d="M129 56 H177 V19 H230 M390 19 H442 V56 H490" stroke="#56616C" fill="none"/><rect x="230" y="41" width="160" height="31" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="310" y="61" text-anchor="middle" fill="#172B3A" font-size="12">市场分析</text><path d="M129 56 H177 V56 H230 M390 56 H442 V56 H490" stroke="#56616C" fill="none"/><rect x="230" y="78" width="160" height="31" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="310" y="98" text-anchor="middle" fill="#172B3A" font-size="12">财务分析</text><path d="M129 56 H177 V93 H230 M390 93 H442 V56 H490" stroke="#56616C" fill="none"/><rect x="490" y="40" width="125" height="32" fill="#D96C37"/><text x="552" y="60" fill="#F5F4EF" font-size="12" text-anchor="middle">聚合结果</text>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">并行执行彼此独立的能力，再对生成结果进行统一汇总。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

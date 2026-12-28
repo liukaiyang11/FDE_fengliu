@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="614" viewBox="0 0 1060 614" role="img" aria-label="沙箱与外部业务系统的安全边界" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>沙箱与外部业务系统的安全边界</title>
+<rect x="0" y="0" width="1060" height="614" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–09</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">沙箱与外部业务系统的安全边界</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">安全沙箱</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="251.0" y="124.2" width="558.0" height="387.5" viewBox="0 0 360 250">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle"><rect x="8" y="8" width="344" height="234" fill="none" stroke="#172B3A"/><text x="180" y="28" fill="#172B3A" font-weight="bold" font-size="12">Harness 安全运行边界</text><rect x="20" y="41" width="320" height="27" fill="#172B3A"/><text x="180" y="59" fill="#F5F4EF" font-size="11">Agent Runtime</text><path d="M180 68 V82" stroke="#56616C"/><rect x="35" y="82" width="290" height="103" stroke="#D96C37" stroke-dasharray="5 3" fill="#F5F4EF" stroke-width="1.6"/><text x="180" y="101" fill="#D96C37" font-size="12" font-weight="bold">Sandbox</text><rect x="46" y="111" width="130" height="26" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="111" y="128" fill="#172B3A" font-size="11">文件访问</text><rect x="182" y="111" width="130" height="26" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="247" y="128" fill="#172B3A" font-size="11">网络访问</text><rect x="46" y="143" width="130" height="26" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="111" y="160" fill="#172B3A" font-size="11">代码执行</text><rect x="182" y="143" width="130" height="26" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="247" y="160" fill="#172B3A" font-size="11">资源限制</text><path d="M180 185 V200" stroke="#56616C"/><rect x="20" y="200" width="320" height="29" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="180" y="218" fill="#172B3A" font-size="11">外部系统访问仍须进行身份和权限验证</text></g>
+</svg>
+<path d="M40 554 L1020 554" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="590" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">代码与文件执行隔离在受限沙箱内，任何跨界业务写入必须经过可信网关鉴权。</text>
+<text x="1020" y="590" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

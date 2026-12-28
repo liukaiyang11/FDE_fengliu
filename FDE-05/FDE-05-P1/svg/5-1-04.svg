@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="632" viewBox="0 0 1060 632" role="img" aria-label="Embedding 语义向量空间示意" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Embedding 语义向量空间示意</title>
+<rect x="0" y="0" width="1060" height="632" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–1–04</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Embedding 语义向量空间示意</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">向量空间</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="95.0" y="124.0" width="870.0" height="406.0" viewBox="0 0 600 280">
+<g font-family="Noto Sans CJK SC, sans-serif" font-size="12"><path d="M45 15 V242 H575" stroke="#56616C" stroke-width="1.4" fill="none"/><ellipse cx="165" cy="85" rx="98" ry="62" fill="#D96C37" fill-opacity=".09" stroke="#D96C37" stroke-dasharray="5 4"/><ellipse cx="436" cy="95" rx="108" ry="65" fill="#172B3A" fill-opacity=".06" stroke="#172B3A" stroke-dasharray="5 4"/><ellipse cx="316" cy="196" rx="123" ry="37" fill="#56616C" fill-opacity=".06" stroke="#56616C" stroke-dasharray="5 4"/><circle cx="115" cy="58" r="4.5" fill="#D96C37"/><text x="124" y="62" fill="#172B3A">如何退费？</text><circle cx="155" cy="95" r="4.5" fill="#D96C37"/><text x="164" y="99" fill="#172B3A">课程退款规则</text><circle cx="102" cy="122" r="4.5" fill="#D96C37"/><text x="111" y="126" fill="#172B3A">取消报名</text><circle cx="370" cy="65" r="4.5" fill="#172B3A"/><text x="379" y="69" fill="#172B3A">课程价格</text><circle cx="425" cy="98" r="4.5" fill="#172B3A"/><text x="434" y="102" fill="#172B3A">优惠政策</text><circle cx="380" cy="126" r="4.5" fill="#172B3A"/><text x="389" y="130" fill="#172B3A">分期付款</text><circle cx="236" cy="184" r="4.5" fill="#56616C"/><text x="245" y="188" fill="#172B3A">上课时间</text><circle cx="305" cy="211" r="4.5" fill="#56616C"/><text x="314" y="215" fill="#172B3A">课程安排</text><circle cx="354" cy="181" r="4.5" fill="#56616C"/><text x="363" y="185" fill="#172B3A">教师排课</text><text x="310" y="262" text-anchor="middle" fill="#56616C" font-size="11">高维语义空间的二维概念投影</text></g>
+</svg>
+<path d="M40 572 L1020 572" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="608" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">字面表达不同但语义相近的退费问题在向量空间中聚集，夹角越小余弦相似度越高。</text>
+<text x="1020" y="608" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

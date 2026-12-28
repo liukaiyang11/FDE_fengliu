@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="589" viewBox="0 0 1060 589" role="img" aria-label="传统固定 RAG：预定义单向检索流程" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>传统固定 RAG：预定义单向检索流程</title>
+<rect x="0" y="0" width="1060" height="589" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–1–08a</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">传统固定 RAG：预定义单向检索流程</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">对比示意</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="381.5" y="124.0" width="297.0" height="363.0" viewBox="0 0 180 220">
+<rect x="17" y="7" width="146" height="35" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="29" font-size="12" text-anchor="middle" fill="#172B3A">用户问题</text><path d="M90 42 v18 m-4 -4 l4 4 l4 -4" stroke="#56616C" fill="none"/><rect x="17" y="60" width="146" height="35" fill="#D96C37" stroke="#56616C"/><text x="90" y="82" font-size="12" text-anchor="middle" fill="#F5F4EF">执行检索</text><path d="M90 95 v18 m-4 -4 l4 4 l4 -4" stroke="#56616C" fill="none"/><rect x="17" y="113" width="146" height="35" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="135" font-size="12" text-anchor="middle" fill="#172B3A">组织证据</text><path d="M90 148 v18 m-4 -4 l4 4 l4 -4" stroke="#56616C" fill="none"/><rect x="17" y="166" width="146" height="35" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="90" y="188" font-size="12" text-anchor="middle" fill="#172B3A">生成答案</text>
+</svg>
+<path d="M40 529 L1020 529" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="565" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">固定检索流程，成本与延迟相对可控，适合简单明确的文档问答。</text>
+<text x="1020" y="565" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

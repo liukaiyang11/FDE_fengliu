@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="580" viewBox="0 0 1060 580" role="img" aria-label="stdio 与 Streamable HTTP 的部署形态对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>stdio 与 Streamable HTTP 的部署形态对比</title>
+<rect x="0" y="0" width="1060" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–1–18</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">stdio 与 Streamable HTTP 的部署形态对比</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">传输形态</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.1" width="928.0" height="353.8" viewBox="0 0 640 244">
+<g font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#172B3A"><text x="150" y="20" font-size="14" font-weight="bold">本地 stdio</text><text x="490" y="20" font-size="14" font-weight="bold">Streamable HTTP</text><rect x="10" y="32" width="290" height="198" fill="#F5F4EF" stroke="#56616C" stroke-dasharray="4 3"/><text x="155" y="49" font-size="10" fill="#56616C">本地计算机</text><rect x="45" y="66" width="220" height="40" fill="#172B3A"/><text x="155" y="91" font-size="12" fill="#F5F4EF">Host / Client 进程</text><path d="M131 106 V168 M177 168 V106" fill="none" stroke="#D96C37" stroke-width="1.5"/><text x="104" y="139" font-size="10">stdin</text><text x="205" y="139" font-size="10">stdout</text><rect x="45" y="168" width="220" height="40" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="155" y="193" font-size="12">MCP Server 子进程</text><rect x="362" y="44" width="262" height="44" fill="#172B3A"/><text x="493" y="71" font-size="12" fill="#F5F4EF">远程 AI 应用 / Client</text><path d="M493 88 V159" stroke="#D96C37" stroke-width="1.5" fill="none"/><rect x="407" y="111" width="172" height="25" fill="#D96C37" fill-opacity="0.14"/><text x="493" y="128" font-size="11">HTTPS / MCP Endpoint</text><rect x="342" y="159" width="282" height="71" fill="#F5F4EF" stroke="#56616C"/><text x="483" y="179" font-size="10" fill="#56616C">服务端环境</text><rect x="362" y="187" width="242" height="35" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="483" y="209" font-size="12">MCP Server</text></g>
+</svg>
+<path d="M40 520 L1020 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">stdio 适合本地进程集成（日志走 stderr）；Streamable HTTP 适合企业远程共享服务。</text>
+<text x="1020" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

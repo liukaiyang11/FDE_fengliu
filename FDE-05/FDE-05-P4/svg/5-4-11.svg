@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="556" viewBox="0 0 1060 556" role="img" aria-label="长期记忆的版本更新与冲突治理" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>长期记忆的版本更新与冲突治理</title>
+<rect x="0" y="0" width="1060" height="556" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–4–11</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">长期记忆的版本更新与冲突治理</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">冲突治理</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="56.0" y="123.8" width="948.0" height="330.4" viewBox="0 0 660 230">
+<g font-family="sans-serif" fill="#172B3A" font-size="12" text-anchor="middle"><rect x="10" y="20" width="270" height="70" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="145" y="40" font-size="13" font-weight="bold">Memory v1 · 旧版本</text><text x="145" y="59">蓝色 + 灰色</text><text x="145" y="77" fill="#56616C" font-size="10">status: superseded</text><rect x="380" y="20" width="270" height="70" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="515" y="40" font-size="13" font-weight="bold">Memory v2 · 新版本</text><text x="515" y="59">暖纸白 + 深墨蓝 + 焦橙 + 石墨灰</text><text x="515" y="77" font-size="10">status: confirmed</text><path d="M280 55 H380" stroke="#D96C37" stroke-width="1.7"/><path d="M374 51 l6 4 -6 4" stroke="#D96C37" fill="none"/><text x="330" y="46" font-size="10">版本替代</text><path d="M145 90 V125 H330 M515 90 V125 H330 V139" stroke="#56616C" fill="none"/><rect x="201" y="139" width="258" height="34" fill="#F5F4EF" stroke="#56616C"/><text x="330" y="160">按有效性与确认状态过滤</text><path d="M330 173 V187" stroke="#D96C37"/><rect x="201" y="187" width="258" height="34" fill="#172B3A"/><text x="330" y="208" fill="#F5F4EF">默认只召回当前有效版本 v2</text></g>
+</svg>
+<path d="M40 496 L1020 496" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="532" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过版本号、生效区间与冲突裁决保留可追溯演进，而非粗暴覆盖历史真相。</text>
+<text x="1020" y="532" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

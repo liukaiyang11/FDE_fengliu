@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="616" viewBox="0 0 1060 616" role="img" aria-label="RAG 与长期记忆在同一 Agent 架构中的分工" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>RAG 与长期记忆在同一 Agent 架构中的分工</title>
+<rect x="0" y="0" width="1060" height="616" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–4–15</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">RAG 与长期记忆在同一 Agent 架构中的分工</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">能力分工</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="56.0" y="123.8" width="948.0" height="390.4" viewBox="0 0 680 280">
+<g font-family="sans-serif" fill="#172B3A" text-anchor="middle" font-size="12"><rect x="8" y="10" width="320" height="150" fill="#F5F4EF" stroke="#56616C"/><rect x="352" y="10" width="320" height="150" fill="#F5F4EF" stroke="#D96C37"/><rect x="8" y="10" width="320" height="34" fill="#172B3A"/><rect x="352" y="10" width="320" height="34" fill="#D96C37"/><text x="168" y="31" fill="#F5F4EF" font-size="14">RAG · 外部知识获取</text><text x="512" y="31" fill="#F5F4EF" font-size="14">Memory · 历史信息复用</text><rect x="20" y="54" width="296" height="25" fill="#172B3A" fill-opacity="0.06"/><rect x="364" y="54" width="296" height="25" fill="#D96C37" fill-opacity="0.14"/><text x="168" y="71">企业政策与制度</text><text x="512" y="71">用户偏好与历史沟通</text><rect x="20" y="84" width="296" height="25" fill="#172B3A" fill-opacity="0.06"/><rect x="364" y="84" width="296" height="25" fill="#D96C37" fill-opacity="0.14"/><text x="168" y="101">产品知识与业务文档</text><text x="512" y="101">历史任务与执行反馈</text><rect x="20" y="114" width="296" height="25" fill="#172B3A" fill-opacity="0.06"/><rect x="364" y="114" width="296" height="25" fill="#D96C37" fill-opacity="0.14"/><text x="168" y="131">知识索引与证据检索</text><text x="512" y="131">记忆抽取与生命周期管理</text><path d="M168 160 V180 H340 M512 160 V180 H340 V194" stroke="#56616C" fill="none"/><rect x="169" y="194" width="342" height="34" fill="#F5F4EF" stroke="#D96C37"/><text x="340" y="215">Context Manager · 动态上下文装配</text><path d="M340 228 V240" stroke="#56616C"/><rect x="240" y="240" width="200" height="31" fill="#172B3A"/><text x="340" y="260" fill="#F5F4EF">LLM / Agent</text></g>
+</svg>
+<path d="M40 556 L1020 556" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="592" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">RAG 检索企业公共制度与知识文档，长期记忆管理个体/任务专属的动态状态与经验。</text>
+<text x="1020" y="592" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

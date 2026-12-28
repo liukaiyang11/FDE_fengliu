@@ -141,6 +141,46 @@
       "desc": "由经过业务专家确认的真实业务问题、标准事实、预期动作与评估规则构成的回归评测集，是企业 AI 系统从 POC 迈向生产上线的核心门禁。",
       "source_label": "04.6 · FDE 交付 SOP 与本体平台",
       "source_slug": "04-ontology-engineering/part-6-delivery-sop-platform"
+    },
+    {
+      "id": "function-calling",
+      "term": "Function Calling（函数调用）",
+      "category": "AI 应用工程",
+      "desc": "大语言模型将自然语言需求转为结构化工具调用请求的机制；模型负责选择工具与生成参数，真正执行校验、鉴权与业务操作的是可信外部运行层。",
+      "source_label": "05.1 · AI 应用开发的基础能力",
+      "source_slug": "05-ai-application-architecture/part-1-foundations"
+    },
+    {
+      "id": "workflow-agent-hybrid",
+      "term": "Workflow 与 Agent 混合架构",
+      "category": "任务编排",
+      "desc": "以外层确定性 Workflow 守住业务规则、合规顺序与审批门禁，仅在需要开放式调查或动态决策的局部节点嵌入受控 Agent 的企业级架构范式。",
+      "source_label": "05.2 · AI 任务编排与执行架构",
+      "source_slug": "05-ai-application-architecture/part-2-orchestration"
+    },
+    {
+      "id": "multi-agent",
+      "term": "Multi-Agent（多智能体协同）",
+      "category": "任务编排",
+      "desc": "按专业职责、上下文边界与权限域拆分多个智能体，通过 Supervisor、Sequential、Parallel、Handoff、Hierarchical 或 Review 拓扑协作完成复杂企业任务。",
+      "source_label": "05.3 · Multi-Agent 多智能体架构",
+      "source_slug": "05-ai-application-architecture/part-3-multi-agent"
+    },
+    {
+      "id": "context-engineering-memory",
+      "term": "Context Engineering 与 Memory",
+      "category": "上下文与记忆",
+      "desc": "围绕有限上下文窗口动态装配指令、状态、RAG 证据与长期记忆（语义/情景/程序性记忆），通过 Checkpointer 与多级作用域隔离保障跨请求连续性。",
+      "source_label": "05.4 · Memory 上下文与记忆",
+      "source_slug": "05-ai-application-architecture/part-4-memory"
+    },
+    {
+      "id": "decision-harness",
+      "term": "混合智能与 Decision Harness",
+      "category": "架构选型",
+      "desc": "将大语言模型与规则引擎、评分排序、概率校准及极值决策模型协同编排，统一纳入可审计、可幂等、带 HITL 审批的生产级治理框架。",
+      "source_label": "05.7 · 决策模型与架构选型",
+      "source_slug": "05-ai-application-architecture/part-7-decision-architecture"
     }
   ],
   "volumes": [
@@ -271,12 +311,89 @@
     {
       "id": "FDE-05",
       "num": "05",
-      "short": "Agent 工程",
-      "slug": "05-enterprise-agent-engineering",
-      "title": "企业级 Agent 工程与多智能体协同实战",
-      "summary": "规划篇目：复杂任务编排、长程状态管理、人机协同审批流与异构系统集成。",
-      "type": "essay",
-      "status": "upcoming"
+      "short": "AI 应用架构",
+      "slug": "05-ai-application-architecture",
+      "title": "AI 应用架构与开发：从知识检索、工具调用到智能体的工程化技术体系",
+      "summary": "系统拆解 RAG、Function Calling、MCP、Workflow、Agent、Multi-Agent、Memory、Skills、Harness、HITL 与传统决策模型的协同选型与生产级工程化。",
+      "type": "monograph",
+      "badge": "七册专刊",
+      "status": "published",
+      "entry": "FDE-05/index.html",
+      "svg_count": 186,
+      "tool_count": 23,
+      "chapter_count": 21,
+      "parts": [
+        {
+          "code": "05.1",
+          "part_label": "PART 01",
+          "slug": "05-ai-application-architecture/part-1-foundations",
+          "title": "AI 应用开发的基础能力（RAG / Function Calling / MCP）",
+          "chapters": "第 1–3 章",
+          "svg_count": 24,
+          "entry": "FDE-05/FDE-05-P1/FDE-05-P1.html",
+          "md": "FDE-05/FDE-05-P1/FDE-05-P1.md"
+        },
+        {
+          "code": "05.2",
+          "part_label": "PART 02",
+          "slug": "05-ai-application-architecture/part-2-orchestration",
+          "title": "AI 任务编排与执行架构（Workflow / Agent / 混合架构）",
+          "chapters": "第 4–6 章",
+          "svg_count": 24,
+          "entry": "FDE-05/FDE-05-P2/FDE-05-P2.html",
+          "md": "FDE-05/FDE-05-P2/FDE-05-P2.md"
+        },
+        {
+          "code": "05.3",
+          "part_label": "PART 03",
+          "slug": "05-ai-application-architecture/part-3-multi-agent",
+          "title": "Multi-Agent 多智能体架构",
+          "chapters": "第 7–9 章",
+          "svg_count": 26,
+          "entry": "FDE-05/FDE-05-P3/FDE-05-P3.html",
+          "md": "FDE-05/FDE-05-P3/FDE-05-P3.md"
+        },
+        {
+          "code": "05.4",
+          "part_label": "PART 04",
+          "slug": "05-ai-application-architecture/part-4-memory",
+          "title": "Memory——智能体的上下文与记忆",
+          "chapters": "第 10–12 章",
+          "svg_count": 23,
+          "entry": "FDE-05/FDE-05-P4/FDE-05-P4.html",
+          "md": "FDE-05/FDE-05-P4/FDE-05-P4.md"
+        },
+        {
+          "code": "05.5",
+          "part_label": "PART 05",
+          "slug": "05-ai-application-architecture/part-5-skills",
+          "title": "Skills——可复用能力的封装",
+          "chapters": "第 13–15 章",
+          "svg_count": 36,
+          "entry": "FDE-05/FDE-05-P5/FDE-05-P5.html",
+          "md": "FDE-05/FDE-05-P5/FDE-05-P5.md"
+        },
+        {
+          "code": "05.6",
+          "part_label": "PART 06",
+          "slug": "05-ai-application-architecture/part-6-harness-hitl",
+          "title": "Harness——智能体运行与治理框架（含 HITL）",
+          "chapters": "第 16–18 章",
+          "svg_count": 25,
+          "entry": "FDE-05/FDE-05-P6/FDE-05-P6.html",
+          "md": "FDE-05/FDE-05-P6/FDE-05-P6.md"
+        },
+        {
+          "code": "05.7",
+          "part_label": "PART 07",
+          "slug": "05-ai-application-architecture/part-7-decision-architecture",
+          "title": "决策模型与 AI 应用架构选型",
+          "chapters": "第 19–21 章",
+          "svg_count": 28,
+          "entry": "FDE-05/FDE-05-P7/FDE-05-P7.html",
+          "md": "FDE-05/FDE-05-P7/FDE-05-P7.md"
+        }
+      ]
     },
     {
       "id": "FDE-06",

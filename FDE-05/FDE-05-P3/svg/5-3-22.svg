@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="513" viewBox="0 0 1060 513" role="img" aria-label="多智能体重复调度与循环控制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多智能体重复调度与循环控制</title>
+<rect x="0" y="0" width="1060" height="513" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–3–22</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多智能体重复调度与循环控制</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">防失控护栏</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.0" width="928.0" height="287.1" viewBox="0 0 640 198">
+<g font-family="sans-serif" fill="#172B3A" text-anchor="middle"><rect x="221" y="8" width="198" height="31" fill="#D96C37"/><text x="320" y="28" font-size="12" fill="#F5F4EF">Supervisor</text><rect x="43" y="76" width="176" height="40" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="131" y="100" font-size="12">销售 Agent</text><rect x="421" y="76" width="176" height="40" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="509" y="100" font-size="12">财务 Agent</text><path d="M242 39 L131 76 M398 39 L509 76 M219 96 H421 M509 116 V132 H131 V116" stroke="#D96C37" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/><rect x="246" y="71" width="148" height="50" fill="#F5F4EF" stroke="#D96C37"/><text x="320" y="91" font-size="10" fill="#D96C37">重复调度</text><text x="320" y="108" font-size="11" font-weight="bold">未产生有效进展</text><path d="M320 121 V153" stroke="#56616C"/><rect x="168" y="153" width="304" height="35" fill="#172B3A"/><text x="320" y="175" font-size="12" fill="#F5F4EF">触发预算限制 · 结束或转人工</text></g>
+</svg>
+<path d="M40 453 L1020 453" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="489" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">必须在模型外部强制限制最大跳转次数、预算上限与死循环检测。</text>
+<text x="1020" y="489" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

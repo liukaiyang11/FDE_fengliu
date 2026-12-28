@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="567" viewBox="0 0 1060 567" role="img" aria-label="Fan-out / Fan-in 并行任务结构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Fan-out / Fan-in 并行任务结构</title>
+<rect x="0" y="0" width="1060" height="567" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–3–12</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Fan-out / Fan-in 并行任务结构</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Parallel</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.1" width="928.0" height="340.8" viewBox="0 0 640 235">
+<g font-family="sans-serif" fill="#172B3A" text-anchor="middle"><rect x="217" y="9" width="206" height="34" fill="#D96C37"/><text x="320" y="30" font-size="13" fill="#F5F4EF">企业客户综合分析</text><path d="M320 43 V59 H82 V79 M320 59 H241 V79 M320 59 H399 V79 M320 59 H558 V79" stroke="#56616C" fill="none"/><rect x="8" y="79" width="148" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="82" y="106" font-size="12">订单分析</text><path d="M82 124 V151" stroke="#56616C"/><rect x="167" y="79" width="148" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="241" y="106" font-size="12">回款分析</text><path d="M241 124 V151" stroke="#56616C"/><rect x="325" y="79" width="148" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="399" y="106" font-size="12">沟通分析</text><path d="M399 124 V151" stroke="#56616C"/><rect x="484" y="79" width="148" height="45" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="558" y="106" font-size="12">信用分析</text><path d="M558 124 V151" stroke="#56616C"/><path d="M82 151 H558 M320 151 V172" stroke="#56616C" fill="none"/><rect x="212" y="172" width="216" height="36" fill="#172B3A"/><text x="320" y="195" fill="#F5F4EF" font-size="12">结构化结果聚合</text><text x="320" y="228" font-size="11" fill="#56616C">等待必要分支完成，处理超时或部分失败</text></g>
+</svg>
+<path d="M40 507 L1020 507" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="543" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">主节点扇出多个独立专业子任务，待全部汇聚后由汇总节点统一综合决策。</text>
+<text x="1020" y="543" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

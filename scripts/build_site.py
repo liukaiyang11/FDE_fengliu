@@ -798,15 +798,18 @@ button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddi
 {footer}
 {search_dlg}
 <script>
-const btn=document.getElementById('toggle-FDE-04'), dr=document.getElementById('drawer-FDE-04');
-if(btn&&dr){{
+document.querySelectorAll('[id^="toggle-"]').forEach(btn=>{{
+  const vid=btn.id.replace('toggle-','');
+  const dr=document.getElementById('drawer-'+vid);
+  if(!dr) return;
+  const cnt=dr.querySelectorAll('.part-item').length||dr.querySelectorAll('a').length;
   btn.onclick=()=>{{
     const open=dr.style.display!=='none';
     dr.style.display=open?'none':'block';
-    btn.textContent=open?'展开 6 册 ↓':'收起分册 ↑';
+    btn.textContent=open?'展开分册 ↓':'收起分册 ↑';
     btn.setAttribute('aria-expanded',String(!open));
   }};
-}}
+}});
 </script>
 <script src="site-shell.js"></script>
 </body>
@@ -937,25 +940,26 @@ filterEl.oninput = applyGlossaryFilter;
 
 
 def rewrite_internal_links(html_text, current_slug, catalog):
-    """Rewrite legacy relative links inside FDE-04 overview and parts to Clean URLs."""
+    """Rewrite legacy relative links inside all monograph overviews and parts to Clean URLs."""
     out = html_text
-    p4 = next((v for v in catalog["volumes"] if v["id"] == "FDE-04"), None)
-    if not p4:
-        return out
-    parts = p4["parts"]
-    # For FDE-04 overview page
-    if current_slug == p4["slug"]:
-        for idx, p in enumerate(parts, 1):
-            sub_dir = posixpath.basename(p["slug"])
-            out = out.replace(f'href="FDE-04-P{idx}/FDE-04-P{idx}.html"', f'href="./{sub_dir}/"')
-            out = out.replace(f'href="FDE-04-P{idx}/FDE-04-P{idx}.md"', f'href="./{sub_dir}/article.md"')
-            out = out.replace(f'href="FDE-04-P{idx}/交付与验收说明.md"', f'href="./{sub_dir}/交付与验收说明.md"')
-    # For FDE-04 part pages
-    elif current_slug.startswith(p4["slug"] + "/"):
-        out = out.replace('href="../index.html"', 'href="../"')
-        for idx, p in enumerate(parts, 1):
-            sub_dir = posixpath.basename(p["slug"])
-            out = out.replace(f'href="../FDE-04-P{idx}/FDE-04-P{idx}.html"', f'href="../{sub_dir}/"')
+    for vol in catalog["volumes"]:
+        if vol.get("type") != "monograph" or not vol.get("parts"):
+            continue
+        vid = vol["id"]
+        parts = vol["parts"]
+        # For monograph overview page
+        if current_slug == vol["slug"]:
+            for idx, p in enumerate(parts, 1):
+                sub_dir = posixpath.basename(p["slug"])
+                out = out.replace(f'href="{vid}-P{idx}/{vid}-P{idx}.html"', f'href="./{sub_dir}/"')
+                out = out.replace(f'href="{vid}-P{idx}/{vid}-P{idx}.md"', f'href="./{sub_dir}/article.md"')
+                out = out.replace(f'href="{vid}-P{idx}/交付与验收说明.md"', f'href="./{sub_dir}/交付与验收说明.md"')
+        # For monograph part pages
+        elif current_slug.startswith(vol["slug"] + "/"):
+            out = out.replace('href="../index.html"', 'href="../"')
+            for idx, p in enumerate(parts, 1):
+                sub_dir = posixpath.basename(p["slug"])
+                out = out.replace(f'href="../{vid}-P{idx}/{vid}-P{idx}.html"', f'href="../{sub_dir}/"')
     return out
 
 

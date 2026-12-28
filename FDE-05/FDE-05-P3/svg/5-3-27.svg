@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="676" viewBox="0 0 1060 676" role="img" aria-label="Workflow、Skills 与 Multi-Agent 的职责抽象" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Workflow、Skills 与 Multi-Agent 的职责抽象</title>
+<rect x="0" y="0" width="1060" height="676" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–3–27</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">Workflow、Skills 与 Multi-Agent 的职责抽象</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">阶段总结</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.2" width="928.0" height="449.5" viewBox="0 0 640 310">
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#172B3A" text-anchor="middle"><path d="M320 7 L452 103 H188 Z" fill="#D96C37"/><text x="320" y="61" fill="#F5F4EF" font-size="14" font-weight="bold">Multi-Agent</text><text x="320" y="80" fill="#F5F4EF" font-size="10">复杂任务的能力协作</text><path d="M188 109 H452 L521 203 H119 Z" fill="#172B3A"/><text x="320" y="149" fill="#F5F4EF" font-size="16" font-weight="bold">Agent</text><text x="320" y="169" fill="#172B3A" fill-opacity="0.06" font-size="12">动态任务判断与执行</text><path d="M119 209 H521 L590 303 H50 Z" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="320" y="251" font-size="16" font-weight="bold">Workflow</text><text x="320" y="273" font-size="12">确定性业务流程与执行约束</text><text x="8" y="100" font-size="11" text-anchor="start" fill="#56616C">能力组织</text><text x="8" y="190" font-size="11" text-anchor="start" fill="#56616C">动态执行</text><text x="8" y="295" font-size="11" text-anchor="start" fill="#56616C">流程控制</text></g>
+</svg>
+<path d="M40 616 L1020 616" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="652" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Workflow 定主干秩序，Skills 沉淀专业方法，Multi-Agent 承担复杂分工协作。</text>
+<text x="1020" y="652" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

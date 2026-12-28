@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="618" viewBox="0 0 1060 618" role="img" aria-label="通过幂等键避免工具重试产生重复业务操作" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>通过幂等键避免工具重试产生重复业务操作</title>
+<rect x="0" y="0" width="1060" height="618" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–7–22</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">通过幂等键避免工具重试产生重复业务操作</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">幂等防护</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="95.0" y="124.2" width="870.0" height="391.5" viewBox="0 0 600 270">
+<g font-family="sans-serif" text-anchor="middle"><rect x="55" y="8" width="170" height="31" fill="#172B3A"/><text x="140" y="28" font-size="12" fill="#F5F4EF">Agent / Workflow</text><rect x="375" y="8" width="170" height="31" fill="#172B3A"/><text x="460" y="28" font-size="12" fill="#F5F4EF">CRM 服务</text><path d="M140 39 V242 M460 39 V242" stroke="#56616C" stroke-opacity="0.45" stroke-dasharray="4 4"/><path d="M145 71 H455 l-7 -4 m7 4 l-7 4" stroke="#172B3A" stroke-width="1.5" fill="none"/><text x="300" y="63" font-size="11" fill="#172B3A">创建任务 · Idempotency Key = K1</text><rect x="403" y="80" width="114" height="28" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="460" y="98" font-size="11" fill="#172B3A">创建成功</text><path d="M455 123 H310" stroke="#D96C37" stroke-dasharray="4 4"/><path d="M304 117 l12 12 M316 117 l-12 12" stroke="#D96C37" stroke-width="2"/><text x="300" y="144" font-size="11" fill="#D96C37">响应丢失</text><path d="M145 163 H455 l-7 -4 m7 4 l-7 4" stroke="#172B3A" fill="none"/><text x="300" y="157" font-size="11" fill="#172B3A">重试 · 使用相同 K1</text><rect x="390" y="172" width="140" height="28" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="460" y="190" font-size="10" fill="#172B3A">识别为已完成操作</text><path d="M455 215 H145 l7 -4 m-7 4 l7 4" stroke="#172B3A" fill="none"/><text x="300" y="207" font-size="11" fill="#172B3A">返回原有操作结果</text><text x="300" y="261" font-size="12" font-weight="bold" fill="#172B3A">最终只创建一条业务记录</text></g>
+</svg>
+<path d="M40 558 L1020 558" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="594" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">网络超时重试时，凭唯一业务幂等键返回既有结果，杜绝重复扣款或重复下单。</text>
+<text x="1020" y="594" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

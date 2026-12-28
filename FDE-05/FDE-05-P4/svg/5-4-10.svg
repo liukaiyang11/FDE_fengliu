@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="614" viewBox="0 0 1060 614" role="img" aria-label="自动记忆写入与人工确认策略" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>自动记忆写入与人工确认策略</title>
+<rect x="0" y="0" width="1060" height="614" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–4–10</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">自动记忆写入与人工确认策略</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">写入治理</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="56.0" y="124.1" width="948.0" height="387.8" viewBox="0 0 660 270">
+<g font-family="sans-serif" fill="#172B3A" text-anchor="middle" font-size="12"><rect x="221" y="9" width="218" height="34" fill="#172B3A"/><text x="330" y="30" fill="#F5F4EF">新的记忆候选</text><path d="M330 43 V61" stroke="#56616C"/><path d="M330 61 L432 96 L330 131 L228 96 Z" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="330" y="100">允许且值得长期保存？</text><path d="M432 96 H478" stroke="#56616C"/><text x="451" y="89" font-size="10">否</text><rect x="478" y="78" width="172" height="36" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="564" y="100">不写入长期记忆</text><path d="M330 131 V147 H157 V162 M330 147 H503 V162" stroke="#56616C" fill="none"/><rect x="23" y="162" width="268" height="34" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="157" y="183">显式事实 / 低风险确认信息</text><rect x="369" y="162" width="268" height="34" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37"/><text x="503" y="183">推断信息 / 高影响业务经验</text><path d="M157 196 V211 M503 196 V211" stroke="#56616C"/><rect x="23" y="211" width="268" height="37" fill="#172B3A"/><text x="157" y="234" fill="#F5F4EF">Confirmed · 确认写入</text><rect x="369" y="211" width="268" height="37" fill="#F5F4EF" stroke="#D96C37"/><text x="503" y="234">Candidate · 等待验证或审批</text></g>
+</svg>
+<path d="M40 554 L1020 554" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="590" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">低风险观察可自动归档，影响业务判断的关键事实与偏好必须经过审核确认。</text>
+<text x="1020" y="590" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

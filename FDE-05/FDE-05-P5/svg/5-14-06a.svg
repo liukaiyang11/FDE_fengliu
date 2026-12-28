@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-label="知识可视化标准图型示例：流程图" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>知识可视化标准图型示例：流程图</title>
+<rect x="0" y="0" width="1060" height="420" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–14–06a</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">知识可视化标准图型示例：流程图</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">图型规范</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="340.2" y="126.1" width="379.5" height="189.8" viewBox="0 0 230 115">
+<rect x="5" y="43" width="66" height="31" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="38" y="63" font-size="11" fill="#172B3A" text-anchor="middle">输入</text><path d="M71 58 h10" stroke="#56616C"/><rect x="81" y="43" width="66" height="31" fill="#D96C37" stroke="#56616C"/><text x="114" y="63" font-size="11" fill="#F5F4EF" text-anchor="middle">处理</text><path d="M147 58 h10" stroke="#56616C"/><rect x="157" y="43" width="66" height="31" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="190" y="63" font-size="11" fill="#172B3A" text-anchor="middle">输出</text>
+</svg>
+<path d="M40 360 L1020 360" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="396" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">用于表达线性步骤、条件分支与闭环迭代逻辑。</text>
+<text x="1020" y="396" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

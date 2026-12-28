@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="618" viewBox="0 0 1060 618" role="img" aria-label="多智能体执行链路 Trace 示例（模拟数据）" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多智能体执行链路 Trace 示例（模拟数据）</title>
+<rect x="0" y="0" width="1060" height="618" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–3–24</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">多智能体执行链路 Trace 示例（模拟数据）</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">可观测性</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.2" width="928.0" height="391.5" viewBox="0 0 640 270">
+<g font-family="sans-serif" fill="#172B3A"><text x="10" y="23" font-size="13" font-weight="bold">Trace ID: order-review-demo-001</text><path d="M224 39 V231 M304 39 V231 M384 39 V231 M464 39 V231 M544 39 V231 M624 39 V231" stroke="#56616C" stroke-opacity="0.45" stroke-dasharray="3 3"/><text x="10" y="65" font-size="12">订单读取</text><rect x="224" y="47" width="80" height="25" fill="#172B3A"/><text x="264" y="63" font-size="10" fill="#F5F4EF" text-anchor="middle">1s</text><text x="10" y="99" font-size="12">销售 Agent</text><rect x="304" y="81" width="160" height="25" fill="#56616C"/><text x="384" y="97" font-size="10" fill="#F5F4EF" text-anchor="middle">2s</text><text x="10" y="133" font-size="12">财务 Agent</text><rect x="304" y="115" width="240" height="25" fill="#172B3A"/><text x="424" y="131" font-size="10" fill="#F5F4EF" text-anchor="middle">3s</text><text x="10" y="167" font-size="12">风控 Agent</text><rect x="544" y="149" width="72" height="25" fill="#D96C37"/><text x="580" y="165" font-size="10" fill="#F5F4EF" text-anchor="middle">0.9s</text><text x="10" y="201" font-size="12">规则聚合</text><rect x="616" y="183" width="8" height="25" fill="#56616C"/><path d="M224 228 H624" stroke="#56616C"/><text x="224" y="245" text-anchor="middle" font-size="10">0s</text><text x="304" y="245" text-anchor="middle" font-size="10">1s</text><text x="384" y="245" text-anchor="middle" font-size="10">2s</text><text x="464" y="245" text-anchor="middle" font-size="10">3s</text><text x="544" y="245" text-anchor="middle" font-size="10">4s</text><text x="624" y="245" text-anchor="middle" font-size="10">5s</text><text x="10" y="260" font-size="10" fill="#56616C">假设执行轨迹，不含人工审批等待时间</text></g>
+</svg>
+<path d="M40 558 L1020 558" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="594" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">记录每个 Agent 的输入、工具耗时、Token 与决策路径，是排查线上问题的唯一抓手。</text>
+<text x="1020" y="594" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

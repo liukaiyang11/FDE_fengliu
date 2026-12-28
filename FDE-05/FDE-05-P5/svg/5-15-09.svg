@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="714" viewBox="0 0 1060 714" role="img" aria-label="GEO 内容运营的结构化技能数据流与反馈循环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>GEO 内容运营的结构化技能数据流与反馈循环</title>
+<rect x="0" y="0" width="1060" height="714" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–09</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">GEO 内容运营的结构化技能数据流与反馈循环</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">数据闭环</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="56.0" y="123.8" width="948.0" height="488.4" viewBox="0 0 660 340">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="95" y="7" width="470" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="330" y="27" font-size="14" font-weight="bold">Keyword Strategy</text><text x="330" y="44" font-size="11">关键词与搜索意图分析</text><path d="M330 56 V68" stroke="#56616C"/><rect x="95" y="68" width="470" height="26" fill="#172B3A"/><text x="330" y="85" font-size="11" fill="#F5F4EF">KeywordBrief · 关键词策略包</text><path d="M330 94 V114" stroke="#56616C"/><rect x="95" y="114" width="470" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="330" y="134" font-size="14" font-weight="bold">Content Production</text><text x="330" y="151" font-size="11">内容生产与质量校验</text><path d="M330 163 V68" stroke="#56616C"/><rect x="95" y="175" width="470" height="26" fill="#172B3A"/><text x="330" y="192" font-size="11" fill="#F5F4EF">ContentPackage · 内容资产包</text><path d="M330 201 V221" stroke="#56616C"/><rect x="95" y="221" width="470" height="49" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="330" y="241" font-size="14" font-weight="bold">Distribution Review</text><text x="330" y="258" font-size="11">平台分发与结果分析</text><path d="M330 270 V68" stroke="#56616C"/><rect x="95" y="282" width="470" height="26" fill="#172B3A"/><text x="330" y="299" font-size="11" fill="#F5F4EF">EvaluationReport · 效果评估报告</text><path d="M565 295 H630 V31 H565" stroke="#D96C37" stroke-dasharray="4 3" stroke-width="1.5" fill="none"/><text x="616" y="167" transform="rotate(-90 616 167)" font-size="11" fill="#D96C37">效果数据反馈下一轮关键词策略</text></g>
+</svg>
+<path d="M40 654 L1020 654" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="690" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">技能间通过结构化 JSON/Markdown 产物交接，并用线上转化数据反向校准规则。</text>
+<text x="1020" y="690" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

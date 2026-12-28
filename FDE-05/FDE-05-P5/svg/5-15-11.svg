@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="538" viewBox="0 0 1060 538" role="img" aria-label="传统软件工程与 AI 技能工程的能力封装对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>传统软件工程与 AI 技能工程的能力封装对比</title>
+<rect x="0" y="0" width="1060" height="538" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–15–11</text>
+<text x="176" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">传统软件工程与 AI 技能工程的能力封装对比</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">范式对比</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.1" width="928.0" height="311.8" viewBox="0 0 640 215">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><text x="320" y="20" font-size="15" font-weight="bold">软件能力封装方式的扩展</text><rect x="9" y="40" width="300" height="126" fill="#172B3A" fill-opacity="0.06" stroke="#56616C"/><text x="159" y="63" font-size="14" font-weight="bold">传统软件工程</text><rect x="28" y="77" width="262" height="21" fill="#F5F4EF" stroke="#56616C"/><text x="159" y="92" font-size="11">Function / Class</text><rect x="28" y="103" width="262" height="21" fill="#F5F4EF" stroke="#56616C"/><text x="159" y="118" font-size="11">Library / Component</text><rect x="28" y="129" width="262" height="21" fill="#F5F4EF" stroke="#56616C"/><text x="159" y="144" font-size="11">API / Service</text><rect x="331" y="40" width="300" height="126" fill="#172B3A" fill-opacity="0.06" stroke="#D96C37"/><text x="481" y="63" font-size="14" font-weight="bold">AI 技能工程</text><rect x="350" y="77" width="262" height="21" fill="#F5F4EF" stroke="#D96C37"/><text x="481" y="92" font-size="11">自然语言与专业经验</text><rect x="350" y="103" width="262" height="21" fill="#F5F4EF" stroke="#D96C37"/><text x="481" y="118" font-size="11">确定性程序及外部工具</text><rect x="350" y="129" width="262" height="21" fill="#F5F4EF" stroke="#D96C37"/><text x="481" y="144" font-size="11">模型推理与评估体系</text><text x="320" y="192" font-size="12" fill="#56616C">二者并非替代关系，而是共同构成更加完整的软件能力体系。</text></g>
+</svg>
+<path d="M40 478 L1020 478" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="514" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">从 Prompt Engineering 走向 Skill Engineering，本质是将 AI 开发纳入工程化治理体系。</text>
+<text x="1020" y="514" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

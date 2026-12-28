@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-label="从预测到决策，再到业务执行的闭环" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从预测到决策，再到业务执行的闭环</title>
+<rect x="0" y="0" width="1060" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–7–02</text>
+<text x="154" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">从预测到决策，再到业务执行的闭环</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">决策闭环</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="66.0" y="124.2" width="928.0" height="333.5" viewBox="0 0 640 230">
+<g font-family="sans-serif" text-anchor="middle" fill="#172B3A"><rect x="10" y="71" width="140" height="68" fill="#F5F4EF" stroke="#172B3A"/><text x="80" y="96" font-size="14" font-weight="bold" fill="#172B3A">数据输入</text><text x="80" y="119" font-size="11" fill="#56616C">客户历史与行为</text><path d="M150 105 h20 m-5 -4 l5 4 -5 4" stroke="#56616C" fill="none"/><rect x="170" y="71" width="140" height="68" fill="#F5F4EF" stroke="#172B3A"/><text x="240" y="96" font-size="14" font-weight="bold" fill="#172B3A">预测模型</text><text x="240" y="119" font-size="11" fill="#56616C">转化概率 70%</text><path d="M310 105 h20 m-5 -4 l5 4 -5 4" stroke="#56616C" fill="none"/><rect x="330" y="71" width="140" height="68" fill="#D96C37" stroke="#D96C37"/><text x="400" y="96" font-size="14" font-weight="bold" fill="#F5F4EF">决策策略</text><text x="400" y="119" font-size="11" fill="#F5F4EF">收益、成本、约束</text><path d="M470 105 h20 m-5 -4 l5 4 -5 4" stroke="#56616C" fill="none"/><rect x="490" y="71" width="140" height="68" fill="#172B3A" stroke="#172B3A"/><text x="560" y="96" font-size="14" font-weight="bold" fill="#F5F4EF">执行系统</text><text x="560" y="119" font-size="11" fill="#F5F4EF">创建跟进任务</text><rect x="330" y="8" width="140" height="35" fill="#F5F4EF" stroke="#D96C37"/><text x="400" y="30" font-size="12">企业规则与风险限制</text><path d="M400 43 V71" stroke="#D96C37"/><path d="M560 139 V184 H80 V139" stroke="#56616C" stroke-dasharray="5 4" fill="none"/><rect x="227" y="171" width="186" height="27" fill="#F5F4EF"/><text x="320" y="189" font-size="12" fill="#56616C">真实业务结果与反馈</text></g>
+</svg>
+<path d="M40 500 L1020 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">预测输出概率与分数，决策结合成本与约束选择动作，执行层受控落地并回流反馈。</text>
+<text x="1020" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>
