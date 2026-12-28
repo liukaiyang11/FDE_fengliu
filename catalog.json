@@ -181,6 +181,22 @@
       "desc": "将大语言模型与规则引擎、评分排序、概率校准及极值决策模型协同编排，统一纳入可审计、可幂等、带 HITL 审批的生产级治理框架。",
       "source_label": "05.7 · 决策模型与架构选型",
       "source_slug": "05-ai-application-architecture/part-7-decision-architecture"
+    },
+    {
+      "id": "raci-matrix",
+      "term": "RACI 责任矩阵与决策路径",
+      "category": "项目管理与验收",
+      "desc": "明确项目每项关键事项的执行人（R）、最终拍板人（A）、征询人（C）与知会人（I），确保业务、技术与商务三条决策路径在启动会即完成核实。",
+      "source_label": "07 · 项目管理与验收",
+      "source_slug": "07-delivery-governance-scale"
+    },
+    {
+      "id": "uat-blocking-criteria",
+      "term": "四层验收指标与阻断项（Blocking Criteria）",
+      "category": "项目管理与验收",
+      "desc": "将 AI 交付验收拆分为模型指标、系统可靠性、业务合规阻断项与用户实测（UAT）；高风险阻断项独立一票否决，统计均值不能覆盖单条违规缺陷。",
+      "source_label": "07 · 项目管理与验收",
+      "source_slug": "07-delivery-governance-scale"
     }
   ],
   "volumes": [
@@ -408,12 +424,17 @@
     {
       "id": "FDE-07",
       "num": "07",
-      "short": "交付治理",
+      "short": "项目管理与验收",
       "slug": "07-delivery-governance-scale",
-      "title": "现场交付治理、客户成功与组织规模化",
-      "summary": "规划篇目：从 POC 到生产上线、业务采纳度量、交付资产复用与跨客户复制。",
+      "title": "项目管理与验收：从第一场启动会，到最后一笔尾款",
+      "summary": "以八周成人教育 AI 试点为主线，贯通角色与 RACI、八周里程碑、需求变更、负责人交接、四层验收指标、UAT 争议处理、回款交接与复盘，配套 14 张离线交互交付表。",
       "type": "essay",
-      "status": "upcoming"
+      "status": "published",
+      "entry": "FDE-07/FDE-07.html",
+      "md": "FDE-07/FDE-07.md",
+      "tools_entry": "FDE-07/FDE-07-Tools.html",
+      "svg_count": 11,
+      "tool_count": 14
     },
     {
       "id": "FDE-08",

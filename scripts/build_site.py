@@ -988,6 +988,8 @@ def copy_clean_leaf_assets(src_dir, dst_dir, md_src_rel=None):
     """Copy svg/*.svg, clean article.md, and 交付与验收说明.md into Clean URL leaf directory."""
     os.makedirs(dst_dir, exist_ok=True)
     svg_src = os.path.join(src_dir, "svg")
+    if not os.path.isdir(svg_src):
+        svg_src = os.path.join(src_dir, "figures")
     if os.path.isdir(svg_src):
         shutil.copytree(svg_src, os.path.join(dst_dir, "svg"), dirs_exist_ok=True)
     if md_src_rel:
@@ -1251,7 +1253,11 @@ def main():
 
             with open(os.path.join(ROOT, v["entry"]), "r", encoding="utf-8") as f:
                 esrc = f.read()
-            esrc, cnt = externalize_base64_svgs(esrc, os.path.join(v_src_dir, "svg"))
+            if v.get("tools_entry"):
+                tools_bn = os.path.basename(v["tools_entry"])
+                esrc = esrc.replace(f'href="{tools_bn}"', 'href="./tools.html"')
+            svg_sub = "svg" if os.path.exists(os.path.join(v_src_dir, "svg")) else "figures"
+            esrc, cnt = externalize_base64_svgs(esrc, os.path.join(v_src_dir, svg_sub))
             total_slimmed_svgs += cnt
 
             for hid, htitle in extract_h2_headings(esrc):
@@ -1266,6 +1272,23 @@ def main():
             with open(os.path.join(v_dst_dir, "index.html"), "w", encoding="utf-8") as f:
                 f.write(inject_into_page(esrc, vslug, eseo, shell_css_article, etopbar, efooter, search_dlg_html))
             published_slugs.append((vslug, "0.9"))
+
+            if v.get("tools_entry"):
+                t_src_path = os.path.join(ROOT, v["tools_entry"])
+                if os.path.exists(t_src_path):
+                    with open(t_src_path, "r", encoding="utf-8") as tf:
+                        tsrc = tf.read()
+                    entry_bn = os.path.basename(v["entry"])
+                    tsrc = tsrc.replace(f'href="{entry_bn}"', 'href="./"')
+                    tseo = build_seo_head(
+                        catalog, vslug, f"{v['short']} · 在线交付工具包",
+                        f"{v['title']}配套离线交互交付工具包。",
+                        page_type="WebPage", site_url=site_url,
+                        breadcrumbs=[("首页", ""), (f"{v['num']} {v['short']}", vslug)],
+                    )
+                    with open(os.path.join(v_dst_dir, "tools.html"), "w", encoding="utf-8") as tf:
+                        tf.write(inject_into_page(tsrc, vslug, tseo, shell_css_article, etopbar, efooter, search_dlg_html))
+                    search_index.append({"tag": f"{v['id']} 工具", "title": f"{v['short']} · 在线交付工具包", "sub": v["title"], "url": f"{vslug}/tools.html"})
 
     # Dedicated /glossary/ page
     gl_dir = os.path.join(out_dir, "glossary")

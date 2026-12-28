@@ -40,6 +40,7 @@
 - [05.6 Harness——智能体运行与治理框架（含 HITL） (第 16–18 章)](https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-6-harness-hitl/article.md) ([交互网页版](https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-6-harness-hitl/))
 - [05.7 决策模型与 AI 应用架构选型 (第 19–21 章)](https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-7-decision-architecture/article.md) ([交互网页版](https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-7-decision-architecture/))
 
+- [FDE-07: 项目管理与验收：从第一场启动会，到最后一笔尾款](https://liukaiyang11.github.io/FDE_fengliu/07-delivery-governance-scale/article.md) ([交互网页版](https://liukaiyang11.github.io/FDE_fengliu/07-delivery-governance-scale/)): 以八周成人教育 AI 试点为主线，贯通角色与 RACI、八周里程碑、需求变更、负责人交接、四层验收指标、UAT 争议处理、回款交接与复盘，配套 14 张离线交互交付表。
 
 ## Glossary & Full Corpus
 - [核心术语定义词典（Glossary）](https://liukaiyang11.github.io/FDE_fengliu/glossary/): Structured definitions of FDE, Ontology, SoR, MDM, Semantic Layer, RAG, MCP, Skills, Agent Harness, and Golden Dataset (`DefinedTermSet` schema).
