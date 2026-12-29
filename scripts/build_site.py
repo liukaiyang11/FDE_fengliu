@@ -310,8 +310,18 @@ body.fl-has-toc main{max-width:960px;margin:0 auto}
 body.fl-has-toc main>p,body.fl-has-toc main>ul,body.fl-has-toc main>ol,body.fl-has-toc main>blockquote,
 body.fl-has-toc article>p,body.fl-has-toc article>ul,body.fl-has-toc article>ol,body.fl-has-toc article>blockquote{max-width:820px}
 @media(min-width:1280px){
-  body.fl-has-toc.fl-toc-pinned .layout,
-  body.fl-has-toc.fl-toc-pinned .fl-footer{padding-left:316px;transition:padding-left .18s ease-out}
+  body.fl-has-toc.fl-toc-pinned .layout{
+    max-width:min(940px,calc(100vw - 376px))!important;
+    margin-left:max(348px,calc(316px + (100vw - 316px - 940px) / 2))!important;
+    margin-right:auto!important;
+    padding-left:0!important;
+    transition:margin-left .18s ease-out;
+  }
+  body.fl-has-toc.fl-toc-pinned .fl-footer{
+    margin-left:316px;
+    width:auto;
+    transition:margin-left .18s ease-out;
+  }
 }
 @media print{.fl-hdr,.fl-footer,.fl-search-dlg,#fl-toc-drawer,#fl-toc-backdrop,#fl-toc-tab,.fl-sec-act,#fl-toast{display:none!important}}
 """
