@@ -347,28 +347,59 @@ body.fl-has-toc article>p,body.fl-has-toc article>ul,body.fl-has-toc article>ol,
 }
 @media(min-width:1440px){
   body.fl-has-toc{
+    overflow-x:clip;
     background-image:
-      radial-gradient(520px circle at var(--mx) var(--my), rgba(217,108,55,.055), transparent 65%),
-      radial-gradient(rgba(23,43,58,.11) 1px, transparent 1px);
+      radial-gradient(540px circle at var(--mx) var(--my), rgba(217,108,55,.065), transparent 65%),
+      radial-gradient(rgba(23,43,58,.115) 1px, transparent 1px);
     background-size:100% 100%, 24px 24px;
     background-attachment:fixed;
   }
   html[data-theme="dark"] body.fl-has-toc{
     background-image:
-      radial-gradient(520px circle at var(--mx) var(--my), rgba(232,130,77,.075), transparent 65%),
-      radial-gradient(rgba(232,230,223,.09) 1px, transparent 1px);
+      radial-gradient(540px circle at var(--mx) var(--my), rgba(232,130,77,.085), transparent 65%),
+      radial-gradient(rgba(232,230,223,.095) 1px, transparent 1px);
+  }
+  body.fl-has-toc:before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    pointer-events:none;
+    background:
+      radial-gradient(460px circle at 14% 34%, rgba(217,108,55,.085), transparent 68%),
+      radial-gradient(520px circle at 88% 28%, rgba(217,108,55,.075), transparent 68%),
+      radial-gradient(560px circle at 86% 74%, rgba(23,43,58,.07), transparent 68%);
+    animation:flBreath 18s ease-in-out infinite alternate;
+  }
+  html[data-theme="dark"] body.fl-has-toc:before{
+    background:
+      radial-gradient(460px circle at 14% 34%, rgba(232,130,77,.10), transparent 68%),
+      radial-gradient(520px circle at 88% 28%, rgba(232,130,77,.09), transparent 68%),
+      radial-gradient(560px circle at 86% 74%, rgba(152,164,179,.08), transparent 68%);
   }
   body.fl-has-toc .layout{
-    background:var(--p);
+    position:relative;
+    background:transparent;
     padding:0 44px 48px!important;
-    box-shadow:0 0 0 1px var(--line);
-    border-radius:0 0 8px 8px;
+    box-shadow:none;
   }
+  body.fl-has-toc .layout:before{
+    content:"";
+    position:absolute;
+    top:0;bottom:0;left:-120px;right:-120px;
+    z-index:-1;
+    pointer-events:none;
+    background:linear-gradient(90deg, transparent 0px, var(--p) 128px, var(--p) calc(100% - 128px), transparent 100%);
+  }
+}
+@keyframes flBreath{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.85}
+  100%{transform:translate3d(0,-18px,0) scale(1.04);opacity:1}
 }
 /* Scroll Reveal Motion */
 .fl-rev{opacity:0;transform:translateY(14px);transition:opacity .38s cubic-bezier(.16,1,.3,1),transform .38s cubic-bezier(.16,1,.3,1)}
 .fl-rev.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.fl-rev{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.fl-rev{opacity:1;transform:none;transition:none}body.fl-has-toc:before{animation:none}}
 @media print{.fl-hdr,.fl-footer,.fl-search-dlg,#fl-toc-drawer,#fl-toc-backdrop,#fl-toc-tab,.fl-sec-act,#fl-toast,.fl-dock{display:none!important}}
 """
     return f"""
