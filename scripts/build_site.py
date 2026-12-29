@@ -310,7 +310,8 @@ body.fl-has-toc main{max-width:960px;margin:0 auto}
 body.fl-has-toc main>p,body.fl-has-toc main>ul,body.fl-has-toc main>ol,body.fl-has-toc main>blockquote,
 body.fl-has-toc article>p,body.fl-has-toc article>ul,body.fl-has-toc article>ol,body.fl-has-toc article>blockquote{max-width:820px}
 @media(min-width:1280px){
-  body.fl-has-toc.fl-toc-pinned{padding-left:316px;transition:padding-left .18s ease-out}
+  body.fl-has-toc.fl-toc-pinned .layout,
+  body.fl-has-toc.fl-toc-pinned .fl-footer{padding-left:316px;transition:padding-left .18s ease-out}
 }
 @media print{.fl-hdr,.fl-footer,.fl-search-dlg,#fl-toc-drawer,#fl-toc-backdrop,#fl-toc-tab,.fl-sec-act,#fl-toast{display:none!important}}
 """
@@ -399,11 +400,12 @@ body.fl-toc-pinned #fl-toc-drawer{{box-shadow:none;border-right:1px solid var(--
 .fl-td-tools .fl-td-ai{{border-color:var(--o);color:var(--o)}}
 @media(max-width:1279px){{.fl-td-pin{{display:none!important}}}}
 
-/* Ask AI Dropdown Panel */
-.fl-ai-dd{{position:relative}}
-.fl-ai-btn{{border-color:var(--o)!important;background:rgba(217,108,55,.11)!important;color:var(--o)!important;font-weight:700!important}}
-.fl-ai-btn:hover,.fl-ai-dd.open .fl-ai-btn{{background:var(--o)!important;color:#fff!important}}
-.fl-ai-menu{{display:none;position:absolute;right:0;top:40px;width:min(348px,92vw);background:var(--surface,#FAF9F6);color:var(--n);border:1px solid var(--line);border-top:3px solid var(--o);border-radius:6px;box-shadow:0 16px 40px rgba(0,0,0,.22);z-index:60;overflow:hidden;text-align:left}}
+/* Floating bottom-right Ask AI FAB & upward dropdown */
+.fl-ai-dd{{position:fixed;right:24px;bottom:24px;z-index:55}}
+.fl-ai-btn{{height:40px!important;padding:0 16px!important;border-radius:999px!important;border:1.5px solid var(--o)!important;background:var(--n)!important;color:var(--p)!important;font:700 13.5px "PingFang SC",sans-serif!important;box-shadow:0 8px 24px rgba(23,43,58,.24);transition:transform .15s ease,background .15s ease}}
+.fl-ai-btn:hover,.fl-ai-dd.open .fl-ai-btn{{background:var(--o)!important;color:#fff!important;transform:translateY(-1px)}}
+[data-theme="dark"] .fl-ai-btn{{background:var(--o)!important;color:#0F141B!important;box-shadow:0 8px 24px rgba(0,0,0,.45)}}
+.fl-ai-menu{{display:none;position:absolute;right:0;bottom:50px;width:min(348px,92vw);background:var(--surface,#FAF9F6);color:var(--n);border:1px solid var(--line);border-top:3px solid var(--o);border-radius:8px;box-shadow:0 16px 44px rgba(0,0,0,.24);z-index:60;overflow:hidden;text-align:left}}
 .fl-ai-dd.open .fl-ai-menu{{display:block}}
 .fl-ai-hd{{background:var(--n);color:var(--p);padding:10px 14px;font:700 13px "PingFang SC",sans-serif;display:flex;justify-content:space-between;align-items:center}}
 [data-theme="dark"] .fl-ai-hd{{background:#1B2533;color:#F2F0E9}}
@@ -473,29 +475,33 @@ h2:hover .fl-sec-act,h2:focus-within .fl-sec-act{{opacity:1}}
 .fl-f-bot a{{color:var(--n);font-weight:600;text-decoration:none;border:0}}
 .fl-f-bot a:hover{{color:var(--o)}}
 
-@media(max-width:1560px){{
-  header.fl-hdr>div.fl-hdr-in{{gap:6px}}
-  .fl-badge,.fl-toc-btn kbd{{display:none}}
-  .fl-link{{padding:0 5px;font-size:12.5px}}
+@media(max-width:1360px){{
+  header.fl-hdr>div.fl-hdr-in{{gap:8px}}
+  .fl-badge{{display:none}}
+  .fl-link{{padding:0 6px;font-size:12.5px}}
   .fl-btn .lbl{{display:none}}
-  .fl-btn{{padding:0 7px}}
-  .fl-ai-btn .lbl{{display:inline}}
+  .fl-ai-btn .lbl{{display:inline!important}}
+  .fl-btn{{padding:0 8px}}
 }}
-@media(max-width:1120px){{
+@media(max-width:1080px){{
   .fl-nav{{display:none}}
   .fl-mob-btn{{display:inline-flex}}
   .fl-btn .lbl,.fl-btn kbd{{display:none}}
-  .fl-ai-btn .lbl{{display:inline}}
+  .fl-ai-btn .lbl{{display:inline!important}}
   .fl-f-grid{{grid-template-columns:1fr;gap:24px}}
 }}
 @media(max-width:640px){{
   header.fl-hdr>div.fl-hdr-in{{height:56px;gap:4px;width:96%}}
   .fl-home{{font-size:15px;gap:6px}}
-  .fl-badge,.fl-star-cnt,a.fl-btn[href*="github.com"],.fl-ai-btn .lbl{{display:none}}
+  .fl-badge,.fl-star-cnt,a.fl-btn[href*="github.com"]{{display:none}}
   .fl-actions{{gap:4px}}
   .fl-btn{{padding:0 7px;height:30px;font-size:12px}}
+  .fl-toc-mob{{display:inline-flex!important}}
   #fl-toc-tab{{display:none}}
+  .fl-ai-dd{{right:14px;bottom:16px}}
+  .fl-ai-btn{{height:36px!important;padding:0 12px!important;font-size:12.5px!important}}
 }}
+.fl-toc-mob{{display:none}}
 </style>
 """
 
@@ -541,7 +547,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
 
     gl_href = rel_href(current_slug, "glossary")
     mob_items.append(f'<a class="{"on" if active_vol_id == "glossary" else ""}" href="{html.escape(gl_href)}">核心术语词典</a>')
-    toc_left_btn = '<button type="button" id="fl-toc-open" class="fl-toc-btn" aria-expanded="false" title="展开/收起三级章节目录（快捷键 [ ）">☰ 目录<kbd>[</kbd></button>' if has_article_toc else ""
+    toc_mob_btn = '<button type="button" id="fl-toc-open" class="fl-btn fl-toc-mob" aria-expanded="false" title="章节目录">☰ 目录</button>' if has_article_toc else ""
     reading_bar = '<i id="reading"></i>' if has_article_toc else ""
 
     llms_href = ("" if home_href == "./" else home_href) + "llms.txt"
@@ -549,7 +555,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
     if has_article_toc:
         ai_menu_html = f"""
       <div class="fl-ai-dd" id="fl-ai-dd">
-        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="用 ChatGPT / Claude / Codex 学习本篇">✦ <span class="lbl">用 AI 学</span> ▾</button>
+        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="用 ChatGPT / Claude / Codex 学习本篇">✦ <span class="lbl">用 AI 学</span> ▴</button>
         <div class="fl-ai-menu" id="fl-ai-menu" role="menu">
           <div class="fl-ai-hd"><span>✦ 用 AI 学习本篇</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
           <div class="fl-ai-sec">
@@ -585,7 +591,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
     else:
         ai_menu_html = f"""
       <div class="fl-ai-dd" id="fl-ai-dd">
-        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="将全套 FDE 专著导入 AI 学习">✦ <span class="lbl">用 AI 学</span> ▾</button>
+        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="将全套 FDE 专著导入 AI 学习">✦ <span class="lbl">用 AI 学</span> ▴</button>
         <div class="fl-ai-menu" id="fl-ai-menu" role="menu">
           <div class="fl-ai-hd"><span>✦ AI 时代学 FDE（全八卷）</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
           <div class="fl-ai-sec">
@@ -606,22 +612,20 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
     return f"""
 <header class="fl-hdr" role="banner">
   <div class="fl-hdr-in">
-    <div class="fl-left-grp">
-      {toc_left_btn}
-      <a class="fl-home" href="{html.escape(home_href)}">{LOGO_SVG}<span>{html.escape(site['brand'])}</span><span class="fl-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
-    </div>
+    <a class="fl-home" href="{html.escape(home_href)}">{LOGO_SVG}<span>{html.escape(site['brand'])}</span><span class="fl-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
     <div class="fl-nav" role="navigation" aria-label="FDE 全系列导航">{"".join(nav_items)}</div>
     <div class="fl-actions">
-      {ai_menu_html}
       <button type="button" class="fl-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
       <button type="button" class="fl-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
       <a class="fl-btn" href="{html.escape(site['github_url'])}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">{GH_ICON}<span class="lbl">Star</span><span class="fl-star-cnt" id="fl-gh-stars">★</span></a>
       <button type="button" class="fl-btn fl-mob-btn" id="fl-mob-btn" aria-expanded="false">篇目 ▾</button>
+      {toc_mob_btn}
     </div>
   </div>
   <div class="fl-mob-menu" id="fl-mob-menu">{"".join(mob_items)}</div>
   {reading_bar}
 </header>
+{ai_menu_html}
 """
 
 
@@ -1014,8 +1018,13 @@ def build_site_shell_js(catalog, search_index):
       try{{ localStorage.setItem('fl_toc_pin', on ? '1' : '0'); }}catch(e){{}}
     }}
 
-    // Restore pinned preference on wide screens
-    try{{ if(localStorage.getItem('fl_toc_pin') === '1' && window.innerWidth >= 1280) setPin(true); }}catch(e){{}}
+    // Default to pinned on wide screens (>= 1280px) unless user explicitly closed it
+    try{{
+      const savedPin = localStorage.getItem('fl_toc_pin');
+      if(savedPin !== '0' && window.innerWidth >= 1280) setPin(true);
+    }}catch(e){{
+      if(window.innerWidth >= 1280) setPin(true);
+    }}
 
     tocOpenBtn.onclick = () => {{
       if(document.body.classList.contains('fl-toc-pinned')){{ setPin(false); setOpen(false); }}
