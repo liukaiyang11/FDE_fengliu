@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="520" viewBox="0 0 1060 520" role="img" aria-label="三层 AI 应用工程认知模型" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>三层 AI 应用工程认知模型</title>
+<defs><marker id="m5627O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m5627N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m5627G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–6–27</text>
+<text x="162" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">三层 AI 应用工程认知模型</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分层架构</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="48.0" y="118.0" width="964.0" height="96.0" fill="#D96C37" fill-opacity="0.06" stroke="#D96C37" stroke-width="1.6" stroke-opacity="0.75" rx="8"/>
+<rect x="48.0" y="118.0" width="10.0" height="96.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="76.0" y="154.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">第三层 · 运行与治理</text>
+<text x="76.0" y="184.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">任务组织、状态管理、安全控制、人工协同</text>
+<rect x="394.0" y="144.0" width="112.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="450.0" y="172.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Harness</text>
+<rect x="516.0" y="144.0" width="112.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="572.0" y="172.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Workflow</text>
+<rect x="638.0" y="144.0" width="112.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="694.0" y="172.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Agent</text>
+<rect x="760.0" y="144.0" width="112.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="816.0" y="172.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Multi-Agent</text>
+<rect x="882.0" y="144.0" width="112.0" height="44.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="938.0" y="172.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">HITL</text>
+<rect x="48.0" y="236.0" width="964.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.6" stroke-opacity="0.75" rx="8"/>
+<rect x="48.0" y="236.0" width="10.0" height="96.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="76.0" y="272.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">第二层 · 业务能力</text>
+<text x="76.0" y="302.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">获取知识、执行方法、调用外部系统</text>
+<rect x="394.0" y="262.0" width="112.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="450.0" y="290.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">RAG</text>
+<rect x="516.0" y="262.0" width="112.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="572.0" y="290.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Tools</text>
+<rect x="638.0" y="262.0" width="112.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="694.0" y="290.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">MCP</text>
+<rect x="760.0" y="262.0" width="112.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="816.0" y="290.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Skills</text>
+<rect x="882.0" y="262.0" width="112.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="938.0" y="290.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Memory</text>
+<rect x="48.0" y="354.0" width="964.0" height="96.0" fill="#56616C" fill-opacity="0.06" stroke="#56616C" stroke-width="1.6" stroke-opacity="0.75" rx="8"/>
+<rect x="48.0" y="354.0" width="10.0" height="96.0" fill="#56616C" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="76.0" y="390.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">第一层 · 模型智能</text>
+<text x="76.0" y="420.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="start">理解、生成、推理、预测</text>
+<rect x="530.0" y="380.0" width="148.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="604.0" y="408.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">LLM</text>
+<rect x="688.0" y="380.0" width="148.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="762.0" y="408.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">Embedding</text>
+<rect x="846.0" y="380.0" width="148.0" height="44.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="6"/>
+<text x="920.0" y="408.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">决策模型</text>
+<path d="M530.0 352.0 L530.0 334.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m5627navy)"/>
+<path d="M530.0 234.0 L530.0 216.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m5627orange)"/>
+<path d="M40 460 L1020 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">模型提供智能，中间层沉淀业务能力，顶层运行与治理决定系统能否稳定、可控地进入生产。</text>
+<text x="1020" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

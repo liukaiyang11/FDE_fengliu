@@ -383,7 +383,7 @@
       "badge": "七册专刊",
       "status": "published",
       "entry": "FDE-05/index.html",
-      "svg_count": 186,
+      "svg_count": 194,
       "tool_count": 23,
       "chapter_count": 21,
       "parts": [
@@ -413,7 +413,7 @@
           "slug": "05-ai-application-architecture/part-3-multi-agent",
           "title": "Multi-Agent 多智能体架构",
           "chapters": "第 7–9 章",
-          "svg_count": 26,
+          "svg_count": 28,
           "entry": "FDE-05/FDE-05-P3/FDE-05-P3.html",
           "md": "FDE-05/FDE-05-P3/FDE-05-P3.md"
         },
@@ -423,7 +423,7 @@
           "slug": "05-ai-application-architecture/part-4-memory",
           "title": "Memory——智能体的上下文与记忆",
           "chapters": "第 10–12 章",
-          "svg_count": 23,
+          "svg_count": 26,
           "entry": "FDE-05/FDE-05-P4/FDE-05-P4.html",
           "md": "FDE-05/FDE-05-P4/FDE-05-P4.md"
         },
@@ -443,7 +443,7 @@
           "slug": "05-ai-application-architecture/part-6-harness-hitl",
           "title": "Harness——智能体运行与治理框架（含 HITL）",
           "chapters": "第 16–18 章",
-          "svg_count": 25,
+          "svg_count": 27,
           "entry": "FDE-05/FDE-05-P6/FDE-05-P6.html",
           "md": "FDE-05/FDE-05-P6/FDE-05-P6.md"
         },
@@ -453,7 +453,7 @@
           "slug": "05-ai-application-architecture/part-7-decision-architecture",
           "title": "决策模型与 AI 应用架构选型",
           "chapters": "第 19–21 章",
-          "svg_count": 28,
+          "svg_count": 29,
           "entry": "FDE-05/FDE-05-P7/FDE-05-P7.html",
           "md": "FDE-05/FDE-05-P7/FDE-05-P7.md"
         }

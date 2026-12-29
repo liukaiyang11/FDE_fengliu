@@ -254,7 +254,7 @@
   if(tocOpenBtn && articleRoot){
     document.body.classList.add('fl-has-toc');
     const rawHeads = [...articleRoot.querySelectorAll('h2, h3, h4')].filter(h =>
-      !h.closest('.hero, .tool, .lab, .calc, #sim, #timeout, #lab, #gpu-calc, #eval-lab, #calculator, .fl-footer, aside')
+      !h.closest('.hero, .tool, .lab, .calc, .next-card, .next-part, .callout, .decision, .card, .note, .after, blockquote, #sim, #timeout, #lab, #gpu-calc, #eval-lab, #calculator, .fl-footer, aside')
     );
 
     // Ensure unique IDs & build 3-level tree: ch(h2) -> sec(h3) -> sub(h4)
