@@ -229,14 +229,20 @@ def build_seo_head(catalog, slug, title, desc, page_type="TechArticle", site_url
 def build_shared_footer(catalog, current_slug):
     site = catalog["site"]
     today = datetime.date.today().isoformat()
+    home_href = rel_href(current_slug, "")
+    llms_href = ("" if home_href == "./" else home_href) + "llms.txt"
 
-    vol_links = []
+    col_a, col_b = [], []
     for v in catalog["volumes"]:
-        if v["status"] == "published":
-            href = rel_href(current_slug, v["slug"])
-            suffix = "（六册专刊）" if v.get("parts") else ""
-            vol_links.append(f'<li><a href="{html.escape(href)}">{v["num"]} · {html.escape(v["short"])}{suffix}</a></li>')
-    vol_links.append(f'<li><a href="{html.escape(rel_href(current_slug, "glossary"))}">核心术语词典（Glossary）</a></li>')
+        if v["status"] != "published":
+            continue
+        href = rel_href(current_slug, v["slug"])
+        badge = f"（{v['badge']}）" if v.get("badge") else ""
+        item = f'<li><a href="{html.escape(href)}"><span class="fl-f-num">{v["num"]}</span><span>{html.escape(v["short"])}{badge}</span></a></li>'
+        if int(v["num"]) <= 4:
+            col_a.append(item)
+        else:
+            col_b.append(item)
 
     sister_links = [
         f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{html.escape(s["title"])} ↗</a></li>'
@@ -247,24 +253,29 @@ def build_shared_footer(catalog, current_slug):
 <footer class="fl-footer" role="contentinfo">
   <div class="fl-f-in">
     <div class="fl-f-grid">
-      <div>
+      <div class="fl-f-brand-col">
         <div class="fl-f-brand">{LOGO_SVG}<span>{html.escape(site['brand'])} · Knowledge Visualization</span></div>
-        <p class="fl-f-desc"><strong>{html.escape(site['headline'])}</strong> 是一个完全开放的交互式知识可视化工程专著，欢迎自由阅读、离线收藏与开源共建。</p>
+        <p class="fl-f-desc"><strong>{html.escape(site['headline'])}</strong> 是一部开放式交互知识可视化工程专著，支持离线阅读、矢量缩放与 AI 伴学。</p>
         <div class="fl-f-social">
-          <a href="{html.escape(site['github_url'])}" target="_blank" rel="noopener">{GH_ICON}<span>GitHub 开源仓库</span></a>
-          <a href="{html.escape(site['zhihu_url'])}" target="_blank" rel="noopener">知乎主页（风柳骑士）↗</a>
+          <a href="{html.escape(site['github_url'])}" target="_blank" rel="noopener">{GH_ICON}<span>GitHub 仓库</span></a>
+          <a href="{html.escape(site['zhihu_url'])}" target="_blank" rel="noopener">知乎主页 ↗</a>
         </div>
       </div>
       <div class="fl-f-col">
-        <h4>已发布卷目与词典</h4>
-        <ul>{"".join(vol_links)}</ul>
+        <h4>基础与本体（01–04）</h4>
+        <ul>{"".join(col_a)}</ul>
       </div>
       <div class="fl-f-col">
-        <h4>开源共建与兄弟专著</h4>
+        <h4>架构与交付（05–08）</h4>
+        <ul>{"".join(col_b)}</ul>
+      </div>
+      <div class="fl-f-col">
+        <h4>工具与共建</h4>
         <ul>
-          <li><a href="{html.escape(site['github_url'])}" target="_blank" rel="noopener">在 GitHub 关注本项目</a></li>
-          <li><a href="{html.escape(site['github_url'])}/issues" target="_blank" rel="noopener">提交勘误与建议（Issues）↗</a></li>
+          <li><a href="{html.escape(rel_href(current_slug, "glossary"))}">核心术语词典（Glossary）</a></li>
+          <li><a href="{html.escape(llms_href)}" target="_blank" rel="noopener">AI 伴学索引（llms.txt）↗</a></li>
           {"".join(sister_links)}
+          <li><a href="{html.escape(site['github_url'])}/issues" target="_blank" rel="noopener">提交勘误与建议 ↗</a></li>
         </ul>
       </div>
     </div>
@@ -312,27 +323,53 @@ def build_shared_shell_css(is_homepage=False):
 [data-theme="dark"] .decision b,[data-theme="dark"] .decision small,[data-theme="dark"] .decision div{color:#0F141B}
 [data-theme="dark"] .view{background:#161E28}
 .wrap,.layout{width:min(1440px,94vw)!important;margin-left:auto!important;margin-right:auto!important}
-/* Upgraded 3-level slide-out TOC drawer replaces legacy static sidebar */
-body.fl-has-toc .layout{display:block!important;max-width:960px!important}
+/* Upgraded 3-level slide-out TOC drawer + 3-mode fluid width + ultra-wide precision grid */
+:root{--fl-col-w:940px;--fl-prose-w:820px;--mx:50vw;--my:40vh}
+html[data-width="wide"]{--fl-col-w:1180px;--fl-prose-w:1020px}
+html[data-width="full"]{--fl-col-w:1420px;--fl-prose-w:1240px}
+body.fl-has-toc .layout{display:block!important;max-width:var(--fl-col-w)!important;transition:max-width .24s cubic-bezier(.16,1,.3,1),margin-left .2s ease-out}
 body.fl-has-toc .layout>aside{display:none!important}
-body.fl-has-toc main{max-width:960px;margin:0 auto}
+body.fl-has-toc main{max-width:var(--fl-col-w);margin:0 auto;transition:max-width .24s cubic-bezier(.16,1,.3,1)}
 body.fl-has-toc main>p,body.fl-has-toc main>ul,body.fl-has-toc main>ol,body.fl-has-toc main>blockquote,
-body.fl-has-toc article>p,body.fl-has-toc article>ul,body.fl-has-toc article>ol,body.fl-has-toc article>blockquote{max-width:820px}
+body.fl-has-toc article>p,body.fl-has-toc article>ul,body.fl-has-toc article>ol,body.fl-has-toc article>blockquote{max-width:var(--fl-prose-w);transition:max-width .24s ease}
 @media(min-width:1280px){
   body.fl-has-toc.fl-toc-pinned .layout{
-    max-width:min(940px,calc(100vw - 376px))!important;
-    margin-left:max(348px,calc(316px + (100vw - 316px - 940px) / 2))!important;
+    max-width:min(var(--fl-col-w),calc(100vw - 376px))!important;
+    margin-left:max(348px,calc(316px + (100vw - 316px - min(var(--fl-col-w),calc(100vw - 376px))) / 2))!important;
     margin-right:auto!important;
     padding-left:0!important;
-    transition:margin-left .18s ease-out;
   }
   body.fl-has-toc.fl-toc-pinned .fl-footer{
-    margin-left:316px;
-    width:auto;
+    margin-left:316px!important;
+    width:auto!important;
     transition:margin-left .18s ease-out;
   }
 }
-@media print{.fl-hdr,.fl-footer,.fl-search-dlg,#fl-toc-drawer,#fl-toc-backdrop,#fl-toc-tab,.fl-sec-act,#fl-toast{display:none!important}}
+@media(min-width:1440px){
+  body.fl-has-toc{
+    background-image:
+      radial-gradient(520px circle at var(--mx) var(--my), rgba(217,108,55,.055), transparent 65%),
+      radial-gradient(rgba(23,43,58,.11) 1px, transparent 1px);
+    background-size:100% 100%, 24px 24px;
+    background-attachment:fixed;
+  }
+  html[data-theme="dark"] body.fl-has-toc{
+    background-image:
+      radial-gradient(520px circle at var(--mx) var(--my), rgba(232,130,77,.075), transparent 65%),
+      radial-gradient(rgba(232,230,223,.09) 1px, transparent 1px);
+  }
+  body.fl-has-toc .layout{
+    background:var(--p);
+    padding:0 44px 48px!important;
+    box-shadow:0 0 0 1px var(--line);
+    border-radius:0 0 8px 8px;
+  }
+}
+/* Scroll Reveal Motion */
+.fl-rev{opacity:0;transform:translateY(14px);transition:opacity .38s cubic-bezier(.16,1,.3,1),transform .38s cubic-bezier(.16,1,.3,1)}
+.fl-rev.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.fl-rev{opacity:1;transform:none;transition:none}}
+@media print{.fl-hdr,.fl-footer,.fl-search-dlg,#fl-toc-drawer,#fl-toc-backdrop,#fl-toc-tab,.fl-sec-act,#fl-toast,.fl-dock{display:none!important}}
 """
     return f"""
 <style id="fl-shell-css">
@@ -366,7 +403,7 @@ header.fl-hdr>div.fl-hdr-in{{width:min(1440px,95%);margin:auto;height:60px;displ
 .fl-mob-menu a.sub{{padding-left:24px;font-size:13px;color:var(--g)}}
 .fl-mob-menu a.on{{color:var(--o);font-weight:700}}
 header.fl-hdr #toc{{display:none}}
-header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;bottom:-1px;left:0;width:0;pointer-events:none}}
+header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;bottom:-1px;left:0;width:0;pointer-events:none;box-shadow:0 0 8px rgba(217,108,55,.55)}}
 .fl-left-grp{{display:inline-flex;align-items:center;gap:10px;flex:none}}
 .fl-toc-btn{{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border-radius:4px;border:1px solid var(--o);background:rgba(217,108,55,.11);color:var(--o);font:700 12.5px "PingFang SC",sans-serif;cursor:pointer;white-space:nowrap}}
 .fl-toc-btn:hover,.fl-toc-btn[aria-expanded="true"]{{background:var(--o);color:#fff}}
@@ -419,10 +456,18 @@ body.fl-toc-pinned #fl-toc-drawer{{box-shadow:none;border-right:1px solid var(--
 .fl-td-tools .fl-td-ai{{border-color:var(--o);color:var(--o)}}
 @media(max-width:1279px){{.fl-td-pin{{display:none!important}}}}
 
-/* Floating bottom-right Ask AI FAB & upward dropdown */
-.fl-ai-dd{{position:fixed;right:24px;bottom:24px;z-index:55}}
+/* Floating bottom-right dock: Width Switcher + Ask AI FAB */
+.fl-dock{{position:fixed;right:24px;bottom:24px;z-index:55;display:inline-flex;align-items:center;gap:8px}}
+.fl-width-sw{{display:none;align-items:center;gap:2px;height:38px;padding:3px;border-radius:999px;border:1px solid var(--line);background:var(--surface,#FAF9F6);box-shadow:0 6px 20px rgba(23,43,58,.12);opacity:.78;transition:opacity .15s ease}}
+.fl-width-sw:hover{{opacity:1}}
+@media(min-width:1280px){{body.fl-has-toc .fl-width-sw{{display:inline-flex}}}}
+.fl-width-sw button{{height:30px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:var(--g);font:600 11.5px "PingFang SC",sans-serif;cursor:pointer;transition:background .15s ease,color .15s ease}}
+.fl-width-sw button:hover{{color:var(--n)}}
+.fl-width-sw button.on{{background:var(--o);color:#fff}}
+.fl-ai-dd{{position:relative}}
 .fl-ai-btn{{height:40px!important;padding:0 16px!important;border-radius:999px!important;border:1.5px solid var(--o)!important;background:var(--n)!important;color:var(--p)!important;font:700 13.5px "PingFang SC",sans-serif!important;box-shadow:0 8px 24px rgba(23,43,58,.24);transition:transform .15s ease,background .15s ease}}
 .fl-ai-btn:hover,.fl-ai-dd.open .fl-ai-btn{{background:var(--o)!important;color:#fff!important;transform:translateY(-1px)}}
+.fl-ai-btn:active{{transform:scale(.97)}}
 [data-theme="dark"] .fl-ai-btn{{background:var(--o)!important;color:#0F141B!important;box-shadow:0 8px 24px rgba(0,0,0,.45)}}
 .fl-ai-menu{{display:none;position:absolute;right:0;bottom:50px;width:min(348px,92vw);background:var(--surface,#FAF9F6);color:var(--n);border:1px solid var(--line);border-top:3px solid var(--o);border-radius:8px;box-shadow:0 16px 44px rgba(0,0,0,.24);z-index:60;overflow:hidden;text-align:left}}
 .fl-ai-dd.open .fl-ai-menu{{display:block}}
@@ -478,20 +523,22 @@ h2:hover .fl-sec-act,h2:focus-within .fl-sec-act{{opacity:1}}
 .fl-s-empty{{padding:28px 18px;text-align:center;color:var(--g);font-size:14px}}
 .fl-s-foot{{display:flex;justify-content:space-between;padding:9px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--g);background:var(--wash)}}
 
-.fl-footer{{margin-top:56px;border-top:2px solid var(--n);background:var(--wash);color:var(--n);font:14px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}}
-.fl-f-in{{width:min(1440px,94%);margin:auto;padding:42px 0 28px}}
-.fl-f-grid{{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px;padding-bottom:28px;border-bottom:1px solid var(--line)}}
-.fl-f-brand{{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin-bottom:12px}}
-.fl-f-desc{{margin:0 0 16px;color:var(--g);font-size:14px;line-height:1.75;max-width:420px}}
-.fl-f-social{{display:flex;flex-wrap:wrap;gap:10px}}
-.fl-f-social a{{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);background:var(--p);color:var(--n);font-size:13px;font-weight:600;border-radius:4px;text-decoration:none}}
+footer.fl-footer{{display:block!important;margin:64px 0 0!important;padding:0!important;border-top:2px solid var(--n)!important;background:var(--wash)!important;color:var(--n)!important;font:14px/1.7 "PingFang SC","Microsoft YaHei",sans-serif!important;text-align:left!important}}
+.fl-f-in{{width:min(1360px,93%);margin:0 auto;padding:44px 0 28px}}
+.fl-f-grid{{display:grid!important;grid-template-columns:1.35fr 1fr 1fr 0.95fr!important;gap:36px!important;padding-bottom:30px;border-bottom:1px solid var(--line);align-items:start}}
+.fl-f-brand{{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16.5px;margin-bottom:12px;color:var(--n)}}
+.fl-f-desc{{margin:0 0 18px!important;color:var(--g)!important;font-size:13.5px!important;line-height:1.75!important;max-width:340px!important}}
+.fl-f-social{{display:flex;flex-wrap:wrap;gap:8px}}
+.fl-f-social a{{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);background:var(--p);color:var(--n);font-size:12.5px;font-weight:600;border-radius:4px;text-decoration:none}}
 .fl-f-social a:hover{{border-color:var(--o);color:var(--o)}}
-.fl-f-col h4{{margin:0 0 12px;font-size:13.5px;letter-spacing:1.2px;color:var(--n);font-weight:700}}
-.fl-f-col ul{{list-style:none;margin:0;padding:0}}
-.fl-f-col li{{margin:6px 0}}
-.fl-f-col a{{color:var(--g);text-decoration:none;border:0}}
-.fl-f-col a:hover{{color:var(--o)}}
-.fl-f-bot{{padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--g)}}
+.fl-f-col{{min-width:0;text-align:left!important}}
+.fl-f-col h4{{margin:0 0 14px!important;padding:0!important;border:0!important;font-size:13px!important;letter-spacing:.8px;color:var(--n)!important;font-weight:700!important}}
+.fl-f-col ul{{display:block!important;list-style:none!important;margin:0!important;padding:0!important}}
+.fl-f-col li{{display:block!important;margin:0 0 9px!important;padding:0!important;line-height:1.5!important;text-align:left!important}}
+.fl-f-col a{{display:inline-flex!important;align-items:baseline;gap:8px;color:var(--g)!important;text-decoration:none!important;border:0!important;font-size:13.5px!important}}
+.fl-f-col a:hover{{color:var(--o)!important}}
+.fl-f-num{{font:700 11.5px ui-monospace,Menlo,monospace;color:var(--o);flex:none}}
+.fl-f-bot{{padding-top:18px;display:flex!important;justify-content:space-between!important;align-items:center;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--g)}}
 .fl-f-bot a{{color:var(--n);font-weight:600;text-decoration:none;border:0}}
 .fl-f-bot a:hover{{color:var(--o)}}
 
@@ -508,7 +555,7 @@ h2:hover .fl-sec-act,h2:focus-within .fl-sec-act{{opacity:1}}
   .fl-mob-btn{{display:inline-flex}}
   .fl-btn .lbl,.fl-btn kbd{{display:none}}
   .fl-ai-btn .lbl{{display:inline!important}}
-  .fl-f-grid{{grid-template-columns:1fr;gap:24px}}
+  .fl-f-grid{{grid-template-columns:1fr 1fr!important;gap:24px!important}}
 }}
 @media(max-width:640px){{
   header.fl-hdr>div.fl-hdr-in{{height:56px;gap:4px;width:96%}}
@@ -518,8 +565,9 @@ h2:hover .fl-sec-act,h2:focus-within .fl-sec-act{{opacity:1}}
   .fl-btn{{padding:0 7px;height:30px;font-size:12px}}
   .fl-toc-mob{{display:inline-flex!important}}
   #fl-toc-tab{{display:none}}
-  .fl-ai-dd{{right:14px;bottom:16px}}
+  .fl-dock{{right:14px;bottom:16px}}
   .fl-ai-btn{{height:36px!important;padding:0 12px!important;font-size:12.5px!important}}
+  .fl-f-grid{{grid-template-columns:1fr!important;gap:20px!important}}
 }}
 .fl-toc-mob{{display:none}}
 </style>
@@ -627,6 +675,14 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
         </div>
       </div>"""
 
+    width_sw_html = (
+        '<div class="fl-width-sw" id="fl-width-sw" role="group" aria-label="正文版宽切换（快捷键 W）" title="切换正文阅读宽度（快捷键 W）">'
+        '<button type="button" data-w="std" class="on">标准</button>'
+        '<button type="button" data-w="wide">宽幅</button>'
+        '<button type="button" data-w="full">全宽</button>'
+        '</div>'
+    ) if has_article_toc else ""
+
     return f"""
 <header class="fl-hdr" role="banner">
   <div class="fl-hdr-in">
@@ -643,7 +699,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
   <div class="fl-mob-menu" id="fl-mob-menu">{"".join(mob_items)}</div>
   {reading_bar}
 </header>
-{ai_menu_html}
+<div class="fl-dock">{width_sw_html}{ai_menu_html}</div>
 """
 
 
@@ -1139,18 +1195,277 @@ def build_site_shell_js(catalog, search_index):
       allNodes.forEach(n => io.observe(n.el));
     }}
 
-    // Keyboard shortcuts: '[' toggles drawer, 'Esc' closes drawer
+    // Keyboard shortcuts: '[' toggles drawer, 'Esc' closes drawer, 'w' cycles reading width
+    const widthSw = document.getElementById('fl-width-sw');
+    const W_ORDER = ['std', 'wide', 'full'];
+    const W_LABEL = {{ std: '标准（940px）', wide: '宽幅（1180px）', full: '全宽（1420px）' }};
+    function applyWidth(mode, notify){{
+      if(!W_ORDER.includes(mode)) mode = 'std';
+      if(mode === 'std') document.documentElement.removeAttribute('data-width');
+      else document.documentElement.setAttribute('data-width', mode);
+      if(widthSw) widthSw.querySelectorAll('button[data-w]').forEach(b => b.classList.toggle('on', b.getAttribute('data-w') === mode));
+      try{{ localStorage.setItem('fl_width_mode', mode); }}catch(e){{}}
+      if(notify) showToast('版宽已切换：' + W_LABEL[mode]);
+    }}
+    try{{ applyWidth(localStorage.getItem('fl_width_mode') || 'std', false); }}catch(e){{}}
+    if(widthSw){{
+      widthSw.addEventListener('click', e => {{
+        const b = e.target.closest('button[data-w]');
+        if(b) applyWidth(b.getAttribute('data-w'), true);
+      }});
+    }}
+
+    // Subtle pointer ambient glow on wide screens (>= 1440px)
+    if(window.matchMedia && window.matchMedia('(min-width: 1440px)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){{
+      let raf = 0, px = 0, py = 0;
+      document.addEventListener('mousemove', e => {{
+        px = e.clientX; py = e.clientY;
+        if(!raf){{
+          raf = requestAnimationFrame(() => {{
+            document.documentElement.style.setProperty('--mx', px + 'px');
+            document.documentElement.style.setProperty('--my', py + 'px');
+            raf = 0;
+          }});
+        }}
+      }}, {{ passive: true }});
+    }}
+
+    // Scroll Reveal motion for figures, quotes, code boxes, and interactive labs
+    if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){{
+      const revEls = [...articleRoot.querySelectorAll('figure, blockquote, .code-box, .tool, section.lab, section.calc, #timeout, #sim, #lab, #gpu-calc, #eval-lab, #calculator')];
+      const vh = window.innerHeight || 900;
+      const revIO = new IntersectionObserver(entries => {{
+        entries.forEach(en => {{
+          if(en.isIntersecting){{ en.target.classList.add('in'); revIO.unobserve(en.target); }}
+        }});
+      }}, {{ rootMargin: '0px 0px -40px 0px', threshold: 0.04 }});
+      revEls.forEach(el => {{
+        const r = el.getBoundingClientRect();
+        if(r.top < vh * 0.92){{ el.classList.add('in'); }}
+        else {{ el.classList.add('fl-rev'); revIO.observe(el); }}
+      }});
+    }}
+
     document.addEventListener('keydown', e => {{
       if(e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
       if(e.key === '[' && !e.metaKey && !e.ctrlKey && !e.altKey){{
         e.preventDefault();
         tocOpenBtn.click();
+      }}else if((e.key === 'w' || e.key === 'W') && !e.metaKey && !e.ctrlKey && !e.altKey && widthSw){{
+        e.preventDefault();
+        const cur = document.documentElement.getAttribute('data-width') || 'std';
+        const next = W_ORDER[(W_ORDER.indexOf(cur) + 1) % W_ORDER.length];
+        applyWidth(next, true);
       }}else if(e.key === 'Escape' && document.body.classList.contains('fl-toc-open')){{
         setOpen(false);
       }}
     }});
   }}
 }})();
+"""
+
+
+def extract_md_chapters(md_rel):
+    """Extract top-level chapter headings (第 X 章...) from a part's Markdown file."""
+    p = os.path.join(ROOT, md_rel)
+    if not os.path.exists(p):
+        return []
+    txt = open(p, "r", encoding="utf-8", errors="ignore").read()
+    chs = []
+    for m in re.finditer(r'^#{1,2}\s+(第\s*\d+\s*章[^\n]*)', txt, re.M):
+        clean = re.sub(r'\s+', ' ', m.group(1)).strip()
+        if clean not in chs:
+            chs.append(clean)
+    return chs[:5]
+
+
+def render_monograph_page(catalog, vol, site_url=""):
+    """Render unified Flagship Monograph Overview page for FDE-04 / FDE-05 / FDE-06."""
+    site = catalog["site"]
+    vslug = vol["slug"]
+    parts = vol["parts"]
+    num = vol["num"]
+    first_href = rel_href(vslug, parts[0]["slug"])
+
+    seo_head = build_seo_head(
+        catalog, vslug, f"{vol['title']} · 核心深度专刊", vol["summary"],
+        page_type="Book", site_url=site_url,
+        breadcrumbs=[("首页", ""), (f"{num} {vol['short']}", vslug)],
+    )
+    shell_css = build_shared_shell_css(is_homepage=False)
+    topbar = build_series_topbar_html(catalog, vslug, vol["id"], None, has_article_toc=False)
+    footer = build_shared_footer(catalog, vslug)
+    search_dlg = build_search_modal_html()
+
+    # Stepper nodes + Part cards
+    stepper_nodes = []
+    cards_html = []
+    for idx, p in enumerate(parts):
+        phref = rel_href(vslug, p["slug"])
+        chs = extract_md_chapters(p["md"])
+        ch_lis = "".join(f"<li>{html.escape(c)}</li>" for c in chs) if chs else f"<li>{html.escape(p['chapters'])} · 核心体系与工程实战</li>"
+        short_label = re.split(r'[—（(：:·]', p["title"])[0].strip()
+        if len(short_label) > 8:
+            short_label = short_label[:7] + "…"
+        stepper_nodes.append(
+            f'<a class="mg-step" href="#part-{idx+1}" data-part="{idx+1}">'
+            f'<span class="mg-dot"></span>'
+            f'<span class="mg-st-code">P{idx+1}</span>'
+            f'<span class="mg-st-lbl">{html.escape(short_label)}</span>'
+            f'</a>'
+        )
+        cards_html.append(
+            f'<a class="mg-card" id="part-{idx+1}" data-part="{idx+1}" href="{html.escape(phref)}" style="--d:{idx*45}ms">'
+            f'<div class="mg-c-top">'
+            f'<span class="mg-c-badge">{html.escape(p["part_label"])} · {html.escape(p["chapters"])}</span>'
+            f'<span class="mg-c-code">{html.escape(p["code"])}</span>'
+            f'</div>'
+            f'<h2>{html.escape(p["title"])}</h2>'
+            f'<ul class="mg-c-list">{ch_lis}</ul>'
+            f'<div class="mg-c-foot">'
+            f'<span>{p.get("svg_count", 0)} 张四色规范 SVG</span>'
+            f'<span class="mg-c-go">进入阅读 <i>→</i></span>'
+            f'</div>'
+            f'</a>'
+        )
+
+    part_cnt = len(parts)
+    ch_cnt = vol.get("chapter_count", 0)
+    svg_cnt = vol.get("svg_count", 0)
+    tool_cnt = vol.get("tool_count", 0)
+
+    return f"""<!doctype html>
+<html lang="zh-CN" data-root="{html.escape(rel_href(vslug, ''))}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{seo_head}
+{THEME_INIT_SCRIPT}
+<style>
+*{{box-sizing:border-box}}
+:root{{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a24;--wash:#172b3a08;--surface:#FAF9F6}}
+[data-theme="dark"]{{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.05);--surface:#141B24;color-scheme:dark}}
+html{{scroll-behavior:smooth}}
+body{{margin:0;background:var(--p);color:var(--n);font:16px/1.75 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}}
+.mg-hero-wrap{{border-bottom:1px solid var(--line);background-image:radial-gradient(rgba(23,43,58,.10) 1px,transparent 1px);background-size:24px 24px}}
+[data-theme="dark"] .mg-hero-wrap{{background-image:radial-gradient(rgba(232,230,223,.09) 1px,transparent 1px)}}
+.mg-in{{width:min(1320px,93%);margin:0 auto}}
+.mg-hero{{padding:54px 0 42px}}
+.mg-kicker-row{{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:18px}}
+.mg-pill{{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:4px;background:var(--o);color:#fff;font:700 12px/1.4 ui-monospace,Menlo,"PingFang SC",monospace;letter-spacing:.9px}}
+[data-theme="dark"] .mg-pill{{color:#0F141B}}
+.mg-note{{font-size:13.5px;color:var(--g);font-weight:500}}
+.mg-hero h1{{margin:0 0 16px;font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif;font-size:clamp(30px,3.4vw,44px);line-height:1.28;letter-spacing:-.02em;font-weight:900;max-width:980px}}
+.mg-sum{{margin:0 0 28px;font-size:16.5px;color:var(--g);line-height:1.8;max-width:860px}}
+.mg-bar{{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}}
+.mg-kpis{{display:grid;grid-template-columns:repeat(4,minmax(126px,1fr));gap:12px}}
+.mg-kpi{{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 16px;font-variant-numeric:tabular-nums}}
+.mg-kpi strong{{display:block;font-size:22px;line-height:1.2;color:var(--n);font-weight:800}}
+.mg-kpi.hl strong{{color:var(--o)}}
+.mg-kpi span{{font-size:12px;color:var(--g)}}
+.mg-cta{{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:6px;background:var(--n);color:var(--p);font:700 14.5px "PingFang SC",sans-serif;text-decoration:none;transition:background .15s ease,transform .15s ease}}
+.mg-cta:hover{{background:var(--o);color:#fff;transform:translateY(-1px)}}
+.mg-cta:active{{transform:scale(.98)}}
+[data-theme="dark"] .mg-cta{{background:var(--o);color:#0F141B}}
+[data-theme="dark"] .mg-cta:hover{{opacity:.9}}
+
+/* Interactive Reading Path Stepper */
+.mg-path-sec{{padding:28px 0 12px}}
+.mg-sec-lbl{{font:700 12px "PingFang SC",sans-serif;letter-spacing:1.2px;color:var(--g);text-transform:uppercase;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center}}
+.mg-stepper{{position:relative;display:grid;grid-template-columns:repeat({part_cnt},1fr);gap:8px;padding:10px 0 6px}}
+.mg-stepper:before{{content:"";position:absolute;left:4%;right:4%;top:17px;height:2px;background:var(--line);z-index:0}}
+.mg-step{{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;gap:5px;padding:0 4px}}
+.mg-dot{{width:14px;height:14px;border-radius:50%;background:var(--p);border:2.5px solid var(--n);transition:transform .16s ease,background .16s ease,border-color .16s ease}}
+.mg-step:hover .mg-dot,.mg-step.on .mg-dot{{background:var(--o);border-color:var(--o);transform:scale(1.25)}}
+.mg-st-code{{font:700 11.5px ui-monospace,Menlo,monospace;color:var(--o)}}
+.mg-st-lbl{{font-size:12.5px;color:var(--g);font-weight:500;line-height:1.35}}
+.mg-step:hover .mg-st-lbl,.mg-step.on .mg-st-lbl{{color:var(--n);font-weight:700}}
+
+/* Refined Part Cards Grid */
+.mg-grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 0 36px}}
+.mg-card{{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px 22px 18px;text-decoration:none;color:var(--n);overflow:hidden;opacity:0;transform:translateY(14px);animation:mgIn .42s cubic-bezier(.16,1,.3,1) var(--d,0ms) forwards;transition:transform .2s cubic-bezier(.16,1,.3,1),border-color .2s ease,box-shadow .2s ease}}
+.mg-card:before{{content:"";position:absolute;top:0;left:0;right:0;height:3.5px;background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .24s cubic-bezier(.16,1,.3,1)}}
+.mg-card:hover,.mg-card.lit{{transform:translateY(-4px);border-color:var(--o);box-shadow:0 14px 32px rgba(23,43,58,.10)}}
+[data-theme="dark"] .mg-card:hover,[data-theme="dark"] .mg-card.lit{{box-shadow:0 14px 32px rgba(0,0,0,.38)}}
+.mg-card:hover:before,.mg-card.lit:before{{transform:scaleX(1)}}
+.mg-c-top{{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}}
+.mg-c-badge{{font:700 11.5px ui-monospace,Menlo,"PingFang SC",monospace;padding:3px 9px;border-radius:4px;background:var(--wash);color:var(--n);border:1px solid var(--line)}}
+.mg-card:hover .mg-c-badge,.mg-card.lit .mg-c-badge{{background:rgba(217,108,55,.12);color:var(--o);border-color:rgba(217,108,55,.35)}}
+.mg-c-code{{font:700 12.5px ui-monospace,Menlo,monospace;color:var(--o)}}
+.mg-card h2{{margin:0 0 12px;font-size:18.5px;line-height:1.42;font-weight:800;color:var(--n)}}
+.mg-c-list{{margin:0 0 18px;padding-left:1.15em;font-size:13.5px;color:var(--g);line-height:1.7;flex:1}}
+.mg-c-list li{{margin:3px 0}}
+.mg-c-foot{{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--g)}}
+.mg-c-go{{font-weight:700;color:var(--n);display:inline-flex;align-items:center;gap:4px}}
+.mg-c-go i{{font-style:normal;transition:transform .16s ease}}
+.mg-card:hover .mg-c-go,.mg-card.lit .mg-c-go{{color:var(--o)}}
+.mg-card:hover .mg-c-go i,.mg-card.lit .mg-c-go i{{transform:translateX(4px)}}
+
+@keyframes mgIn{{to{{opacity:1;transform:none}}}}
+@media(prefers-reduced-motion:reduce){{.mg-card{{opacity:1;transform:none;animation:none}}}}
+@media(max-width:1080px){{.mg-grid{{grid-template-columns:repeat(2,1fr)}}.mg-stepper{{grid-template-columns:repeat(3,1fr);gap:14px}}.mg-stepper:before{{display:none}}}}
+@media(max-width:680px){{.mg-grid{{grid-template-columns:1fr}}.mg-kpis{{grid-template-columns:repeat(2,1fr)}}.mg-hero{{padding:34px 0 28px}}}}
+</style>
+{shell_css}
+</head>
+<body id="top">
+{topbar}
+<section class="mg-hero-wrap">
+  <div class="mg-in mg-hero">
+    <div class="mg-kicker-row">
+      <span class="mg-pill">核心深度专刊 · MONOGRAPH {num}</span>
+      <span class="mg-note">全系列三大独立拆册核心卷之一 · 共 {part_cnt} 册 {ch_cnt} 章，建议按序精读</span>
+    </div>
+    <h1>{html.escape(vol['title'])}</h1>
+    <p class="mg-sum">{html.escape(vol['summary'])}</p>
+    <div class="mg-bar">
+      <div class="mg-kpis">
+        <div class="mg-kpi hl"><strong data-count="{part_cnt}">{part_cnt:02d} 册</strong><span>独立分册完结</span></div>
+        <div class="mg-kpi"><strong data-count="{ch_cnt}">{ch_cnt} 章</strong><span>系统工程脉络</span></div>
+        <div class="mg-kpi"><strong data-count="{svg_cnt}">{svg_cnt} 张</strong><span>四色矢量架构图</span></div>
+        <div class="mg-kpi"><strong data-count="{tool_cnt}">{tool_cnt} 套</strong><span>离线交互实验/工具</span></div>
+      </div>
+      <a class="mg-cta" href="{html.escape(first_href)}">从第一册开始读 →</a>
+    </div>
+  </div>
+</section>
+
+<main class="mg-in">
+  <section class="mg-path-sec" aria-label="本专刊学习路线图">
+    <div class="mg-sec-lbl"><span>本专刊学习路线图 · READING PATH</span><span>悬停节点联动定位下方分册</span></div>
+    <div class="mg-stepper">{"".join(stepper_nodes)}</div>
+  </section>
+
+  <section class="mg-grid" aria-label="分册列表">
+    {"".join(cards_html)}
+  </section>
+</main>
+
+{footer}
+{search_dlg}
+<script src="{html.escape(rel_href(vslug, ''))}site-shell.js" defer></script>
+<script>
+(function(){{
+  const steps = document.querySelectorAll('.mg-step');
+  const cards = document.querySelectorAll('.mg-card');
+  steps.forEach(st => {{
+    const id = st.getAttribute('data-part');
+    const card = document.querySelector('.mg-card[data-part="' + id + '"]');
+    st.addEventListener('mouseenter', () => {{
+      steps.forEach(s => s.classList.remove('on'));
+      cards.forEach(c => c.classList.remove('lit'));
+      st.classList.add('on');
+      if(card) card.classList.add('lit');
+    }});
+    st.addEventListener('mouseleave', () => {{
+      st.classList.remove('on');
+      if(card) card.classList.remove('lit');
+    }});
+  }});
+}})();
+</script>
+</body>
+</html>
 """
 
 
@@ -1758,21 +2073,11 @@ def main():
         search_index.append({"tag": v["id"], "title": v["title"], "sub": v["summary"], "url": f"{vslug}/"})
 
         if v.get("parts"):
-            # Monograph overview -> dist/<vslug>/index.html
+            # Monograph overview -> dist/<vslug>/index.html (unified flagship template)
             ov_dir = os.path.join(out_dir, vslug)
             os.makedirs(ov_dir, exist_ok=True)
-            with open(os.path.join(ROOT, v["entry"]), "r", encoding="utf-8") as f:
-                src_html = f.read()
-            src_html = rewrite_internal_links(src_html, vslug, catalog)
-            seo = build_seo_head(
-                catalog, vslug, f"{v['title']} · 总览目录", v["summary"],
-                page_type="Book", site_url=site_url,
-                breadcrumbs=[("首页", ""), (f"{v['num']} {v['short']}", vslug)],
-            )
-            topbar = build_series_topbar_html(catalog, vslug, vol_id, None, has_article_toc=False)
-            footer = build_shared_footer(catalog, vslug)
             with open(os.path.join(ov_dir, "index.html"), "w", encoding="utf-8") as f:
-                f.write(inject_into_page(src_html, vslug, seo, shell_css_article, topbar, footer, search_dlg_html))
+                f.write(render_monograph_page(catalog, v, site_url=site_url))
             published_slugs.append((vslug, "0.9"))
 
             for p in v["parts"]:
