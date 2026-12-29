@@ -268,11 +268,11 @@ body::before{{
 [data-theme="dark"] .m-sp-btn{{color:#0F141B}}
 .m-sp-btn:hover{{transform:translateX(2px);opacity:.92}}
 
-.m-body{{padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between}}
+.m-body{{min-width:0;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between}}
 .m-b-hd{{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:12.5px;color:var(--g);gap:10px;flex-wrap:wrap}}
 .m-b-hd strong{{color:var(--n)}}
-.m-parts{{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}}
-.m-part{{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:7px;background:var(--p);border:1px solid var(--line);text-decoration:none;color:var(--n);transition:transform .16s ease,border-color .16s ease,background .16s ease}}
+.m-parts{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.m-part{{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:7px;background:var(--p);border:1px solid var(--line);text-decoration:none;color:var(--n);transition:transform .16s ease,border-color .16s ease,background .16s ease}}
 .m-part:hover{{border-color:var(--o);background:var(--surface);transform:translateX(3px)}}
 .m-part-l{{display:flex;align-items:baseline;gap:8px;min-width:0}}
 .m-part-c{{font:700 12px ui-monospace,Menlo,monospace;color:var(--o);flex:none}}
