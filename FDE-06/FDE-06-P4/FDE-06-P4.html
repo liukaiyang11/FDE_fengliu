@@ -1393,7 +1393,7 @@ footer a{float:right;font-weight:600;border:0}
 <h2 id="本部分实战做一次可靠性演练">本部分实战：做一次可靠性演练</h2><section id="sim" class="lab">
   <div class="kicker">现场演练 / 交互式概念示意</div>
   <h3>一笔订单的五种命运</h3>
-  <p>选择故障场景，点击「下一步」观察任务、动作账本和业务记录的变化。所有数据均为模拟；不调用真实 ERP 或模型。</p>
+  <p>选择故障场景，点击「下一步」观察任务、动作账本和业务记录的变化。演示环境仅做离线状态推演，不触发外部 ERP 调用。</p>
   <div class="controls"><label>演练场景 <select id="scenario"><option value="normal">A · 正常订单</option><option value="lost">B · 已写入但响应丢失</option><option value="unknown">C · 写入结果无法核实</option><option value="reject">D · 审批拒绝与库存补偿</option><option value="overload">E · 依赖过载与熔断</option></select></label><button id="next" type="button">下一步</button><button id="reset" type="button" class="secondary">重置</button></div>
   <div class="simgrid"><div><small>任务状态</small><strong id="phase">QUEUED</strong></div><div><small>动作账本</small><strong id="ledger">无动作</strong></div><div><small>有效订单记录数</small><strong id="orders">0</strong></div><div><small>库存预留</small><strong id="stock">0</strong></div></div>
   <div class="simtrack" id="track"></div><div id="reason" aria-live="polite" class="reason">等待执行。</div><ol id="events" class="events"></ol>

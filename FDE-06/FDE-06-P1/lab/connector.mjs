@@ -1,4 +1,4 @@
-// 教学用内存模型。所有上下文和业务记录均为虚构数据。
+// 演示用内存连接器，上下文与单据均为示例数据。
 export const request = {quote_id:'Q-217', revision:3, operation_id:'op-017'};
 export const context = {tenant:'A', entity:'E', actor:'Lin', allowed:true};
 export const quote = {id:'Q-217', revision:3, approved:3, customer:'C-047',

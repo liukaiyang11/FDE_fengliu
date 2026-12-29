@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Static Site & Silent SEO/GEO Builder for 风柳骑士 (Fengliu) · FDE_fengliu.
+"""Static Site & SEO/GEO Builder for 风柳骑士 (Fengliu) · FDE_fengliu.
 
-Implements docs/SITE_SPEC.md & docs/SEO_GEO_SPEC.md:
+Features:
   - Clean semantic directory URLs (dist/<slug>/index.html, zero .html suffixes)
   - Automatic Base64 SVG -> external svg/<file>.svg + loading="lazy" slimming (75-85% HTML reduction)
   - Dedicated /glossary/ page with DefinedTermSet JSON-LD & live filtering
@@ -26,6 +26,15 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOGO_SVG = '<svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>'
 GH_ICON = '<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>'
+ICO_SEARCH = '<svg class="fl-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+ICO_MOON = '<svg class="fl-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
+ICO_SUN = '<svg class="fl-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+ICO_SPARK = '<svg class="fl-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>'
+ICO_COPY = '<svg class="fl-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>'
+ICO_LINK = '<svg class="fl-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'
+ICO_TERM = '<svg class="fl-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>'
+ICO_BOOK = '<svg class="fl-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>'
+ICO_PIN = '<svg class="fl-ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="17" x2="12" y2="22"/><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"/></svg>'
 
 FORBIDDEN_EXTS = (".zip", ".png")
 FORBIDDEN_NAMES = {"原始粘贴文本.txt", "原始文稿.md", ".DS_Store"}
@@ -253,7 +262,7 @@ def build_shared_footer(catalog, current_slug):
       <div class="fl-f-col">
         <h4>开源共建与兄弟专著</h4>
         <ul>
-          <li><a href="{html.escape(site['github_url'])}" target="_blank" rel="noopener">给本项目点个 Star ★</a></li>
+          <li><a href="{html.escape(site['github_url'])}" target="_blank" rel="noopener">在 GitHub 关注本项目</a></li>
           <li><a href="{html.escape(site['github_url'])}/issues" target="_blank" rel="noopener">提交勘误与建议（Issues）↗</a></li>
           {"".join(sister_links)}
         </ul>
@@ -272,7 +281,7 @@ def build_search_modal_html():
     return """
 <dialog class="fl-search-dlg" id="fl-search-dlg" aria-label="全站检索">
   <div class="fl-s-head">
-    <span class="fl-s-ico" aria-hidden="true">🔍</span>
+    <span class="fl-s-ico" aria-hidden="true">''' + ICO_SEARCH + '''</span>
     <input id="fl-s-input" type="search" placeholder="搜索 FDE 01–04 篇目、分册、章节标题或核心术语（如 Ontology / MCP / ROI）..." autocomplete="off">
     <kbd>ESC</kbd>
     <button type="button" id="fl-s-close" aria-label="关闭检索">×</button>
@@ -425,7 +434,8 @@ body.fl-toc-pinned #fl-toc-drawer{{box-shadow:none;border-right:1px solid var(--
 .fl-ai-item{{width:100%;display:block;text-align:left;padding:8px 10px;margin-bottom:5px;border:1px solid var(--line);border-radius:4px;background:var(--p);color:var(--n);cursor:pointer;text-decoration:none;font-family:"PingFang SC",sans-serif}}
 .fl-ai-item:last-child{{margin-bottom:0}}
 .fl-ai-item:hover{{border-color:var(--o);background:var(--wash)}}
-.fl-ai-item b{{display:block;font-size:12.5px;color:var(--n)}}
+.fl-ico{{display:inline-block;vertical-align:-2px;flex:none}}
+.fl-ai-item b{{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--n)}}
 .fl-ai-item small{{display:block;font-size:11px;color:var(--g);margin-top:2px}}
 .fl-ai-2col{{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}}
 .fl-ai-launch{{display:block;text-align:center;padding:7px 8px;border-radius:4px;font:600 12px "PingFang SC",sans-serif;text-decoration:none;color:#fff!important;background:var(--n)}}
@@ -565,13 +575,13 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
     if has_article_toc:
         ai_menu_html = f"""
       <div class="fl-ai-dd" id="fl-ai-dd">
-        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="用 ChatGPT / Claude / Codex 学习本篇">✦ <span class="lbl">用 AI 学</span> ▴</button>
+        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="用 ChatGPT / Claude / Codex 学习本篇">{ICO_SPARK}<span class="lbl">用 AI 学</span> ▴</button>
         <div class="fl-ai-menu" id="fl-ai-menu" role="menu">
-          <div class="fl-ai-hd"><span>✦ 用 AI 学习本篇</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
+          <div class="fl-ai-hd"><span style="display:inline-flex;align-items:center;gap:6px">{ICO_SPARK}用 AI 学习本篇</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
           <div class="fl-ai-sec">
             <span class="fl-ai-lbl">01 · 喂给任意 AI（纯文本省 90% Token）</span>
-            <button type="button" class="fl-ai-item" data-ai-act="copy-md"><b>📋 复制本篇干净 Markdown 全文</b><small>直接粘贴给 ChatGPT / Claude / DeepSeek</small></button>
-            <button type="button" class="fl-ai-item" data-ai-act="copy-md-url"><b>🔗 复制本篇 .md 直链（article.md）</b><small>供联网 AI / Codex / Cursor 直接抓取</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-md"><b>{ICO_COPY}复制本篇干净 Markdown 全文</b><small>直接粘贴给 ChatGPT / Claude / DeepSeek</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-md-url"><b>{ICO_LINK}复制本篇 .md 直链（article.md）</b><small>供联网 AI / Codex / Cursor 直接抓取</small></button>
           </div>
           <div class="fl-ai-sec">
             <span class="fl-ai-lbl">02 · 一键带「FDE 导师提示词」启动学习</span>
@@ -579,7 +589,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
               <a class="fl-ai-launch" href="#" data-ai-act="open-chatgpt" target="_blank" rel="noopener">ChatGPT 中学 ↗</a>
               <a class="fl-ai-launch claude" href="#" data-ai-act="open-claude" target="_blank" rel="noopener">Claude 中学 ↗</a>
             </div>
-            <button type="button" class="fl-ai-item" data-ai-act="copy-codex"><b>⚡ 复制 Codex / Claude Code 学习指令</b><small>带本篇 .md 直链与仓库实战代码路径</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-codex"><b>{ICO_TERM}复制 Codex / Claude Code 学习指令</b><small>带本篇 .md 直链与仓库实战代码路径</small></button>
           </div>
           <div class="fl-ai-sec">
             <span class="fl-ai-lbl">03 · 伴学提示词模式（复制即用）</span>
@@ -601,14 +611,14 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
     else:
         ai_menu_html = f"""
       <div class="fl-ai-dd" id="fl-ai-dd">
-        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="将全套 FDE 专著导入 AI 学习">✦ <span class="lbl">用 AI 学</span> ▴</button>
+        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="将全套 FDE 专著导入 AI 学习">{ICO_SPARK}<span class="lbl">用 AI 学</span> ▴</button>
         <div class="fl-ai-menu" id="fl-ai-menu" role="menu">
-          <div class="fl-ai-hd"><span>✦ AI 时代学 FDE（全八卷）</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
+          <div class="fl-ai-hd"><span style="display:inline-flex;align-items:center;gap:6px">{ICO_SPARK}AI 时代学 FDE（全八卷）</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
           <div class="fl-ai-sec">
             <span class="fl-ai-lbl">整本喂给 NotebookLM / ChatGPT / Codex</span>
-            <button type="button" class="fl-ai-item" data-ai-act="copy-llms-url"><b>🔗 复制全站 llms.txt 索引直链</b><small>包含八卷 24 篇精确 Markdown 地址</small></button>
-            <button type="button" class="fl-ai-item" data-ai-act="copy-llms-full-url"><b>📚 复制全站 llms-full.txt 合集直链</b><small>适合 NotebookLM / Gemini 长上下文一次性导入</small></button>
-            <button type="button" class="fl-ai-item" data-ai-act="copy-codex-site"><b>⚡ 复制 Codex / Claude Code 全库伴学指令</b><small>让 AI 结合源码与实战模板带你逐卷演练</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-llms-url"><b>{ICO_LINK}复制全站 llms.txt 索引直链</b><small>包含八卷 24 篇精确 Markdown 地址</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-llms-full-url"><b>{ICO_BOOK}复制全站 llms-full.txt 合集直链</b><small>适合 NotebookLM / Gemini 长上下文一次性导入</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-codex-site"><b>{ICO_TERM}复制 Codex / Claude Code 全库伴学指令</b><small>让 AI 结合源码与实战模板带你逐卷演练</small></button>
           </div>
           <div class="fl-ai-sec">
             <div class="fl-ai-links">
@@ -625,9 +635,9 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
     <a class="fl-home" href="{html.escape(home_href)}">{LOGO_SVG}<span>{html.escape(site['brand'])}</span><span class="fl-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
     <div class="fl-nav" role="navigation" aria-label="FDE 全系列导航">{"".join(nav_items)}</div>
     <div class="fl-actions">
-      <button type="button" class="fl-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
-      <button type="button" class="fl-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
-      <a class="fl-btn" href="{html.escape(site['github_url'])}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">{GH_ICON}<span class="lbl">Star</span><span class="fl-star-cnt" id="fl-gh-stars">★</span></a>
+      <button type="button" class="fl-btn" id="fl-open-search" aria-label="全站检索">{ICO_SEARCH}<span class="lbl">检索</span><kbd>⌘K</kbd></button>
+      <button type="button" class="fl-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">{ICO_MOON}</button>
+      <a class="fl-btn" href="{html.escape(site['github_url'])}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">{GH_ICON}<span class="lbl">Star</span><span class="fl-star-cnt" id="fl-gh-stars"></span></a>
       <button type="button" class="fl-btn fl-mob-btn" id="fl-mob-btn" aria-expanded="false">篇目 ▾</button>
       {toc_mob_btn}
     </div>
@@ -648,14 +658,19 @@ def build_site_shell_js(catalog, search_index):
   const REPO = {json.dumps(repo)};
   const rootPrefix = document.documentElement.getAttribute('data-root') || './';
 
+  const ICO_SUN = {json.dumps(ICO_SUN)};
+  const ICO_MOON = {json.dumps(ICO_MOON)};
+  const ICO_PIN = {json.dumps(ICO_PIN)};
+  const ICO_COPY = {json.dumps(ICO_COPY)};
+  const ICO_SPARK = {json.dumps(ICO_SPARK)};
   const tBtn = document.getElementById('fl-theme-btn');
   function applyTheme(theme){{
     if(theme === 'dark'){{
       document.documentElement.setAttribute('data-theme','dark');
-      if(tBtn){{ tBtn.textContent='☀️'; tBtn.title='切换亮色暖纸模式'; tBtn.setAttribute('aria-pressed','true'); }}
+      if(tBtn){{ tBtn.innerHTML=ICO_SUN; tBtn.title='切换亮色暖纸模式'; tBtn.setAttribute('aria-pressed','true'); }}
     }} else {{
       document.documentElement.removeAttribute('data-theme');
-      if(tBtn){{ tBtn.textContent='🌙'; tBtn.title='切换暗色护眼模式'; tBtn.setAttribute('aria-pressed','false'); }}
+      if(tBtn){{ tBtn.innerHTML=ICO_MOON; tBtn.title='切换暗色护眼模式'; tBtn.setAttribute('aria-pressed','false'); }}
     }}
   }}
   applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
@@ -938,7 +953,7 @@ def build_site_shell_js(catalog, search_index):
       const nextH2 = tree[idx + 1] ? tree[idx + 1].el : null;
       const bar = document.createElement('span');
       bar.className = 'fl-sec-act';
-      bar.innerHTML = '<button type="button" data-sa="copy">📋 本节</button><button type="button" data-sa="ask">✦ 问 AI</button>';
+      bar.innerHTML = `<button type="button" data-sa="copy">${{ICO_COPY}} 本节</button><button type="button" data-sa="ask">${{ICO_SPARK}} 问 AI</button>`;
       bar.addEventListener('click', e => {{
         const b = e.target.closest('button[data-sa]');
         if(!b) return;
@@ -997,11 +1012,11 @@ def build_site_shell_js(catalog, search_index):
 
     const statsText = `共 ${{c2}} 章` + (c3 ? ` · ${{c3}} 节` : '') + (c4 ? ` · ${{c4}} 小节` : '');
     drawer.innerHTML =
-      `<div class="fl-td-head"><strong>章节大纲 · 三级目录</strong><div class="fl-td-acts"><button type="button" class="fl-td-pin" id="fl-td-pin" title="大屏固定侧栏">📌 固定</button><button type="button" id="fl-td-close">收起 ✕</button></div></div>` +
+      `<div class="fl-td-head"><strong>章节大纲 · 三级目录</strong><div class="fl-td-acts"><button type="button" class="fl-td-pin" id="fl-td-pin" title="大屏固定侧栏">${{ICO_PIN}} 固定</button><button type="button" id="fl-td-close">收起 ✕</button></div></div>` +
       `<div class="fl-td-search"><input type="search" id="fl-td-filter" placeholder="筛选章节关键词…" aria-label="筛选章节"></div>` +
       `<div class="fl-td-meta"><span>${{statsText}}</span><button type="button" id="fl-td-expall">全部展开</button></div>` +
       `<div class="fl-td-tree" id="fl-td-tree">${{renderTreeHtml()}}</div>` +
-      `<div class="fl-td-foot"><div class="fl-td-foot-title">本章实战与伴学</div><div class="fl-td-tools">${{quickLinks.join('')}}<button type="button" class="fl-td-ai" id="fl-td-copymd">📋 复制本章 MD</button></div></div>`;
+      `<div class="fl-td-foot"><div class="fl-td-foot-title">本章实战与伴学</div><div class="fl-td-tools">${{quickLinks.join('')}}<button type="button" class="fl-td-ai" id="fl-td-copymd">${{ICO_COPY}} 复制本章 MD</button></div></div>`;
 
     document.body.appendChild(backdrop);
     document.body.appendChild(tabBtn);
@@ -1023,7 +1038,7 @@ def build_site_shell_js(catalog, search_index):
       const on = pin && canPin;
       document.body.classList.toggle('fl-toc-pinned', on);
       if(on) document.body.classList.remove('fl-toc-open');
-      if(pinBtn){{ pinBtn.classList.toggle('on', on); pinBtn.textContent = on ? '📌 已固定' : '📌 固定'; }}
+      if(pinBtn){{ pinBtn.classList.toggle('on', on); pinBtn.innerHTML = ICO_PIN + (on ? ' 已固定' : ' 固定'); }}
       tocOpenBtn.setAttribute('aria-expanded', String(on || document.body.classList.contains('fl-toc-open')));
       try{{ localStorage.setItem('fl_toc_pin', on ? '1' : '0'); }}catch(e){{}}
     }}

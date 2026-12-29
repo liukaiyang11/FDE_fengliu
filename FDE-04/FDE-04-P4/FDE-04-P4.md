@@ -2655,16 +2655,16 @@ FDE 不是简单地把大模型部署到客户现场，而是帮助客户将原�
 
 | 研究方向        | 参考项目或文档                                                                                              |
 | ----------- | ---------------------------------------------------------------------------------------------------- |
-| 企业本体建模      | [Palantir Ontology](https://www.palantir.com/docs/foundry/ontology/overview/?utm_source=chatgpt.com) |
-| 图增强检索       | [Microsoft GraphRAG](https://github.com/microsoft/graphrag?utm_source=chatgpt.com)                   |
-| 图数据库与图查询    | [Neo4j](https://neo4j.com/docs/?utm_source=chatgpt.com)                                              |
-| RAG 与知识工程   | [LlamaIndex](https://github.com/run-llama/llama_index?utm_source=chatgpt.com)                        |
-| 指标语义层       | [MetricFlow](https://github.com/dbt-labs/metricflow?utm_source=chatgpt.com)                          |
-| 统一分析语义服务    | [Cube](https://github.com/cube-js/cube?utm_source=chatgpt.com)                                       |
-| 数据治理与元数据    | [OpenMetadata](https://github.com/open-metadata/OpenMetadata?utm_source=chatgpt.com)                 |
-| 数据血缘        | [OpenLineage](https://github.com/OpenLineage/OpenLineage?utm_source=chatgpt.com)                     |
-| Agent 工作流编排 | [LangGraph](https://github.com/langchain-ai/langgraph?utm_source=chatgpt.com)                        |
-| 企业工具接入协议    | [MCP](https://modelcontextprotocol.io/?utm_source=chatgpt.com)                                       |
+| 企业本体建模      | [Palantir Ontology](https://www.palantir.com/docs/foundry/ontology/overview/) |
+| 图增强检索       | [Microsoft GraphRAG](https://github.com/microsoft/graphrag)                   |
+| 图数据库与图查询    | [Neo4j](https://neo4j.com/docs/)                                              |
+| RAG 与知识工程   | [LlamaIndex](https://github.com/run-llama/llama_index)                        |
+| 指标语义层       | [MetricFlow](https://github.com/dbt-labs/metricflow)                          |
+| 统一分析语义服务    | [Cube](https://github.com/cube-js/cube)                                       |
+| 数据治理与元数据    | [OpenMetadata](https://github.com/open-metadata/OpenMetadata)                 |
+| 数据血缘        | [OpenLineage](https://github.com/OpenLineage/OpenLineage)                     |
+| Agent 工作流编排 | [LangGraph](https://github.com/langchain-ai/langgraph)                        |
+| 企业工具接入协议    | [MCP](https://modelcontextprotocol.io/)                                       |
 
 
 这些项目可以作为后续工程实践的研究入口。本部分未对其最新版本、许可证变更或具体功能更新进行实时核验。

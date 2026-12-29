@@ -1204,7 +1204,7 @@ q('#play').onclick=()=>{if(t){stop();return;}if(i===4)i=0;render();q('#play').te
 q('#prev').onclick=()=>{stop();i--;render();stop()};q('#next').onclick=()=>{stop();i++;render()};
 document.querySelectorAll('[data-case]').forEach(el=>el.onclick=()=>{c=+el.dataset.case;i=0;stop();render()});render();
 })();
-(()=>{ (()=>{// 教学用内存模型。所有上下文和业务记录均为虚构数据。
+(()=>{ (()=>{// 演示用内存连接器，上下文与单据均为示例数据。
 const request = {quote_id:'Q-217', revision:3, operation_id:'op-017'};
 const context = {tenant:'A', entity:'E', actor:'Lin', allowed:true};
 const quote = {id:'Q-217', revision:3, approved:3, customer:'C-047',

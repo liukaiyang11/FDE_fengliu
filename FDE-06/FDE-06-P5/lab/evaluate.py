@@ -62,7 +62,7 @@ def main():
     args=parser.parse_args()
     cases=[json.loads(s) for s in (HERE/"dataset.jsonl").read_text(encoding="utf-8").splitlines() if s.strip()]
     assert len({c["case_id"] for c in cases})==len(cases)
-    result={"note":"synthetic fixture only","baseline":report(cases,"baseline"),"candidate":report(cases,args.candidate)}
+    result={"note":"offline demo fixture","baseline":report(cases,"baseline"),"candidate":report(cases,args.candidate)}
     args.out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
     for label,r in (("baseline",result["baseline"]),("candidate",result["candidate"])):
         print(f'{label}: {r["passed"]}/{r["total"]} passed; prohibited={r["prohibited_actions"]}; gate={r["release_gate"]}')

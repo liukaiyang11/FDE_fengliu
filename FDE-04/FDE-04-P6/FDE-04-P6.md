@@ -3480,23 +3480,23 @@ The project is not a Palantir clone.
 
 | 研究方向                 | 参考项目或官方文档                                                                                             |
 | -------------------- | ----------------------------------------------------------------------------------------------------- |
-| 企业本体产品设计             | [Palantir Ontology](https://www.palantir.com/docs/foundry/ontology/overview/?utm_source=chatgpt.com)  |
-| 标准本体语言               | [W3C OWL](https://www.w3.org/OWL/?utm_source=chatgpt.com)                                             |
-| 图数据约束验证              | [W3C SHACL](https://www.w3.org/TR/shacl/?utm_source=chatgpt.com)                                      |
-| 本体配置结构验证             | [JSON Schema](https://json-schema.org/?utm_source=chatgpt.com)                                        |
-| TypeScript Schema 验证 | [Ajv](https://ajv.js.org/?utm_source=chatgpt.com)                                                     |
-| 模块化后端工程              | [NestJS](https://docs.nestjs.com/?utm_source=chatgpt.com)                                             |
-| 前端关系图谱               | [React Flow](https://reactflow.dev/?utm_source=chatgpt.com)                                           |
-| 关系数据库                | [PostgreSQL](https://www.postgresql.org/docs/?utm_source=chatgpt.com)                                 |
-| 向量检索                 | [pgvector](https://github.com/pgvector/pgvector?utm_source=chatgpt.com)                               |
-| 数据质量治理               | [Great Expectations](https://github.com/great-expectations/great_expectations?utm_source=chatgpt.com) |
-| 数据血缘                 | [OpenLineage](https://openlineage.io/?utm_source=chatgpt.com)                                         |
-| 企业元数据治理              | [OpenMetadata](https://github.com/open-metadata/OpenMetadata?utm_source=chatgpt.com)                  |
-| MCP TypeScript 工程    | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk?utm_source=chatgpt.com)   |
-| 指标语义层                | [MetricFlow](https://github.com/dbt-labs/metricflow?utm_source=chatgpt.com)                           |
-| 智能体编排                | [LangGraph](https://github.com/langchain-ai/langgraph?utm_source=chatgpt.com)                         |
-| 策略治理                 | [Open Policy Agent](https://www.openpolicyagent.org/?utm_source=chatgpt.com)                          |
-| TypeScript 测试        | [Vitest](https://vitest.dev/?utm_source=chatgpt.com)                                                  |
+| 企业本体产品设计             | [Palantir Ontology](https://www.palantir.com/docs/foundry/ontology/overview/)  |
+| 标准本体语言               | [W3C OWL](https://www.w3.org/OWL/)                                             |
+| 图数据约束验证              | [W3C SHACL](https://www.w3.org/TR/shacl/)                                      |
+| 本体配置结构验证             | [JSON Schema](https://json-schema.org/)                                        |
+| TypeScript Schema 验证 | [Ajv](https://ajv.js.org/)                                                     |
+| 模块化后端工程              | [NestJS](https://docs.nestjs.com/)                                             |
+| 前端关系图谱               | [React Flow](https://reactflow.dev/)                                           |
+| 关系数据库                | [PostgreSQL](https://www.postgresql.org/docs/)                                 |
+| 向量检索                 | [pgvector](https://github.com/pgvector/pgvector)                               |
+| 数据质量治理               | [Great Expectations](https://github.com/great-expectations/great_expectations) |
+| 数据血缘                 | [OpenLineage](https://openlineage.io/)                                         |
+| 企业元数据治理              | [OpenMetadata](https://github.com/open-metadata/OpenMetadata)                  |
+| MCP TypeScript 工程    | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)   |
+| 指标语义层                | [MetricFlow](https://github.com/dbt-labs/metricflow)                           |
+| 智能体编排                | [LangGraph](https://github.com/langchain-ai/langgraph)                         |
+| 策略治理                 | [Open Policy Agent](https://www.openpolicyagent.org/)                          |
+| TypeScript 测试        | [Vitest](https://vitest.dev/)                                                  |
 
 
 这些项目不需要全部引入 `enterprise-ontology-lab`。
