@@ -66,7 +66,7 @@ def build_shared_footer(catalog, current_slug):
     </div>
     <div class="fl-f-bot">
       <span>© 2026 {html.escape(site['author'])} · Knowledge Visualization</span>
-      <span><span id="busuanzi_container_site_uv" style="display:none">访客 <b id="busuanzi_value_site_uv">-</b> · 阅读 <b id="busuanzi_value_site_pv">-</b> · </span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
+      <span><span id="busuanzi_container_site_uv" style="display:none">全站访客 <b id="busuanzi_value_site_uv">-</b> · 累计阅读 <b id="busuanzi_value_site_pv">-</b> · </span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
     </div>
   </div>
 </footer>
