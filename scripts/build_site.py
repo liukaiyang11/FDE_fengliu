@@ -303,7 +303,13 @@ def build_shared_shell_css(is_homepage=False):
 [data-theme="dark"] .decision b,[data-theme="dark"] .decision small,[data-theme="dark"] .decision div{color:#0F141B}
 [data-theme="dark"] .view{background:#161E28}
 aside nav{top:82px!important;max-height:calc(100dvh - 102px)!important}
-@media(max-width:1020px){body>aside{top:61px!important}}
+.wrap,.layout{width:min(1440px,94vw)!important;margin-left:auto!important;margin-right:auto!important}
+@media(min-width:1081px){
+  .layout{grid-template-columns:clamp(220px,17vw,270px) minmax(0,1fr)!important;gap:clamp(32px,4vw,68px)!important;justify-content:stretch!important}
+  main{max-width:960px}
+  main>p,main>ul,main>ol,main>blockquote,article>p,article>ul,article>ol,article>blockquote{max-width:800px}
+}
+@media(max-width:1080px){body>aside{top:61px!important}}
 @media(max-width:640px){body>aside{top:57px!important}}
 @media print{.fl-hdr,.fl-footer,.fl-search-dlg{display:none!important}}
 """
@@ -311,12 +317,12 @@ aside nav{top:82px!important;max-height:calc(100dvh - 102px)!important}
 <style id="fl-shell-css">
 {extra_article_overrides}
 header.fl-hdr{{position:sticky;top:0;z-index:30;background:var(--p);color:var(--n);border-bottom:1px solid var(--line);font:500 13.5px/1 "PingFang SC","Microsoft YaHei",sans-serif}}
-header.fl-hdr>div.fl-hdr-in{{width:min(1140px,93%);margin:auto;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}}
+header.fl-hdr>div.fl-hdr-in{{width:min(1440px,95%);margin:auto;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}}
 .fl-home{{display:inline-flex;align-items:center;gap:9px;color:var(--n);font-weight:700;text-decoration:none;white-space:nowrap;flex:none;font-size:17px}}
 .fl-home:hover{{color:var(--o)}}
 .fl-badge{{font:700 11px "PingFang SC",sans-serif;padding:3px 7px;border-radius:3px;background:var(--wash);border:1px solid var(--line);color:var(--g);letter-spacing:.4px}}
-.fl-nav{{display:flex;align-items:center;gap:2px;min-width:0}}
-.fl-link{{display:inline-flex;align-items:center;height:60px;padding:0 10px;color:var(--g);text-decoration:none;border-bottom:2.5px solid transparent;white-space:nowrap;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}}
+.fl-nav{{display:flex;align-items:center;gap:2px;min-width:0;flex:0 1 auto}}
+.fl-link{{display:inline-flex;align-items:center;height:60px;padding:0 9px;color:var(--g);text-decoration:none;border-bottom:2.5px solid transparent;white-space:nowrap;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}}
 .fl-link:hover,.fl-link.on{{color:var(--n);border-bottom-color:var(--o)}}
 .fl-link.on{{font-weight:700}}
 .fl-soon{{padding:0 6px;color:var(--g);opacity:.38;font:600 12px Arial;cursor:default}}
@@ -359,7 +365,7 @@ header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;botto
 .fl-s-foot{{display:flex;justify-content:space-between;padding:9px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--g);background:var(--wash)}}
 
 .fl-footer{{margin-top:56px;border-top:2px solid var(--n);background:var(--wash);color:var(--n);font:14px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}}
-.fl-f-in{{width:min(1140px,93%);margin:auto;padding:42px 0 28px}}
+.fl-f-in{{width:min(1440px,94%);margin:auto;padding:42px 0 28px}}
 .fl-f-grid{{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px;padding-bottom:28px;border-bottom:1px solid var(--line)}}
 .fl-f-brand{{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin-bottom:12px}}
 .fl-f-desc{{margin:0 0 16px;color:var(--g);font-size:14px;line-height:1.75;max-width:420px}}
@@ -375,7 +381,14 @@ header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;botto
 .fl-f-bot a{{color:var(--n);font-weight:600;text-decoration:none;border:0}}
 .fl-f-bot a:hover{{color:var(--o)}}
 
-@media(max-width:1020px){{
+@media(max-width:1360px){{
+  header.fl-hdr>div.fl-hdr-in{{gap:8px}}
+  .fl-badge{{display:none}}
+  .fl-link{{padding:0 6px;font-size:12.5px}}
+  .fl-btn .lbl{{display:none}}
+  .fl-btn{{padding:0 8px}}
+}}
+@media(max-width:1080px){{
   .fl-nav{{display:none}}
   .fl-mob-btn{{display:inline-flex}}
   header.fl-hdr #toc{{display:inline-flex}}
@@ -383,10 +396,10 @@ header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;botto
   .fl-f-grid{{grid-template-columns:1fr;gap:24px}}
 }}
 @media(max-width:640px){{
-  header.fl-hdr>div.fl-hdr-in{{height:56px;gap:6px}}
-  .fl-home{{font-size:15.5px;gap:6px}}
-  .fl-badge,.fl-star-cnt{{display:none}}
-  .fl-actions{{gap:5px}}
+  header.fl-hdr>div.fl-hdr-in{{height:56px;gap:4px;width:96%}}
+  .fl-home{{font-size:15px;gap:6px}}
+  .fl-badge,.fl-star-cnt,a.fl-btn[href*="github.com"]{{display:none}}
+  .fl-actions{{gap:4px}}
   .fl-btn{{padding:0 7px;height:30px;font-size:12px}}
 }}
 </style>
@@ -712,7 +725,7 @@ def render_homepage(catalog, site_url=""):
 body{{margin:0;background:var(--p);color:var(--n);font:16px/1.75 var(--sans);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}}
 a{{color:inherit;text-decoration:none}}
 button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}}
-.wrap{{width:min(1080px,90%);margin:auto}}
+.wrap{{width:min(1320px,93%);margin:auto}}
 .masthead{{padding:60px 0 38px;border-bottom:2px solid var(--n)}}
 .kicker{{display:inline-flex;align-items:center;gap:12px;font:700 13px Arial;letter-spacing:2.2px;color:var(--n);text-transform:uppercase}}
 .kicker:before{{content:"";width:32px;height:3px;background:var(--o)}}
@@ -780,7 +793,7 @@ button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddi
   </section>
 
   <section class="ledger" aria-label="系列阅读概览">
-    <div><strong>0{pub_count}<i>/0{total_count}</i></strong><span>已发布篇目（第四篇含 {p4_parts} 分册）</span></div>
+    <div><strong>0{pub_count}<i>/0{total_count}</i></strong><span>已发布篇目（含 3 部多册专刊，共 24 篇）</span></div>
     <div><strong>{total_svgs}<i>+</i></strong><span>四色规范知识可视化矢量图</span></div>
     <div><strong>{total_tools}</strong><span>可运行交互实验与实战评估台</span></div>
     <div><strong>100<i>%</i></strong><span>支持离线阅读与矢量高清缩放</span></div>
@@ -874,7 +887,7 @@ def render_glossary_page(catalog, site_url=""):
 }}
 body{{margin:0;background:var(--p);color:var(--n);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased}}
 a{{color:inherit;text-decoration:none}}
-.wrap{{width:min(960px,90%);margin:auto}}
+.wrap{{width:min(1180px,93%);margin:auto}}
 .g-hero{{padding:54px 0 30px;border-bottom:2px solid var(--n)}}
 .g-kicker{{display:inline-flex;align-items:center;gap:12px;font:700 13px Arial;letter-spacing:2px;color:var(--n)}}
 .g-kicker:before{{content:"";width:32px;height:3px;background:var(--o)}}
