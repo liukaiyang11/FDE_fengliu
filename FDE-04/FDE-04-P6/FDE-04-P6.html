@@ -15,7 +15,7 @@ button,input,textarea{font:inherit;color:inherit}
 button{background:none;border:0;padding:0}
 header{position:sticky;top:0;z-index:5;background:var(--p);border-bottom:1px solid var(--line)}
 header>div,.layout{width:min(1140px,93%);margin:auto}
-header>div,.logo,.bar,.progress,figcaption{display:flex;align-items:center;justify-content:space-between}
+header>div,.logo,.bar,.progress,figcaption{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}figcaption>span{grid-column:2;text-align:center}figcaption>.zoom{grid-column:3;justify-self:end}
 header>div{height:68px}
 .logo{font-weight:700;font-size:21px;gap:10px}
 .logo span{letter-spacing:.9px;font:500 14px Arial;color:var(--g);padding-left:12px;border-left:1px solid var(--line)}
