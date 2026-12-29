@@ -542,9 +542,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
 
         href = rel_href(current_slug, v["slug"])
         if v.get("parts"):
-            part_links = [
-                f'<a href="{html.escape(href)}" class="{"on" if is_act and not active_part_code else ""}"><strong>{num} · 专刊总览</strong><span>全六册入口</span></a>'
-            ]
+            part_links = []
             mob_items.append(f'<a href="{html.escape(href)}"><strong>{num} · {html.escape(v["short"])}（总览）</strong></a>')
             for p in v["parts"]:
                 phref = rel_href(current_slug, p["slug"])
@@ -555,7 +553,7 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
                 mob_items.append(f'<a class="sub {pon}" href="{html.escape(phref)}">{p["code"]} {html.escape(p["title"])}</a>')
             nav_items.append(
                 f'<div class="fl-dd {"on" if is_act else ""}">'
-                f'<button type="button" class="fl-link fl-dd-btn {"on" if is_act else ""}" aria-expanded="false">{num} {html.escape(v["short"])} ▾</button>'
+                f'<a class="fl-link fl-dd-btn {"on" if is_act else ""}" href="{html.escape(href)}" title="{html.escape(v["title"])}">{num} {html.escape(v["short"])} ▾</a>'
                 f'<div class="fl-menu">{"".join(part_links)}</div>'
                 f'</div>'
             )
@@ -690,14 +688,7 @@ def build_site_shell_js(catalog, search_index):
       mobBtn.textContent = o ? '收起 ▴' : '篇目 ▾';
     }};
   }}
-  document.querySelectorAll('.fl-dd-btn').forEach(b => {{
-    b.onclick = e => {{
-      e.stopPropagation();
-      const dd = b.closest('.fl-dd');
-      const o = dd.classList.toggle('open');
-      b.setAttribute('aria-expanded', String(o));
-    }};
-  }});
+  /* Desktop dropdowns open on CSS :hover and click directly to the monograph overview */
   document.addEventListener('click', () => {{
     document.querySelectorAll('.fl-dd.open').forEach(d => d.classList.remove('open'));
   }});
