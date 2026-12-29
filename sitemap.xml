@@ -2,107 +2,112 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/01-why-fde/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/02-ai-project-business/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/03-business-diagnosis/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/part-1-data-discovery/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/part-2-data-governance/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/part-3-ontology-modeling/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/part-4-rag-semantic-layer/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/part-5-mcp-skills-harness/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/04-ontology-engineering/part-6-delivery-sop-platform/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-1-foundations/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-2-orchestration/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-3-multi-agent/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-4-memory/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-5-skills/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-6-harness-hitl/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-7-decision-architecture/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/07-delivery-governance-scale/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://liukaiyang11.github.io/FDE_fengliu/08-fde-assets-compounding/</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://liukaiyang11.github.io/FDE_fengliu/glossary/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

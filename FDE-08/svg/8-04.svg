@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="598" viewBox="0 0 1060 598" role="img" aria-label="工作台的起点，是同一件事有同一个编号" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>工作台的起点，是同一件事有同一个编号</title>
+<defs>
+<marker id="f8_4_arr172B3A" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#172B3A"/></marker>
+<marker id="f8_4_arr56616C" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#56616C"/></marker>
+<marker id="f8_4_arrD96C37" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#D96C37"/></marker>
+</defs>
+<rect x="0" y="0" width="1060" height="598" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">8–04</text>
+<text x="142" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">工作台的起点，是同一件事有同一个编号</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工作台</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="40.0" y="114.0" width="980.0" height="390.2" viewBox="0 167 1080 430">
+
+
+
+
+
+
+
+
+
+
+
+<rect x="38" y="202" width="292" height="94" fill="#172B3A" fill-opacity="0.055" stroke="none" stroke-width="2"/>
+<rect x="38" y="202" width="5" height="94" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="184.0" y="244.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">访谈纪要</text>
+<text x="184.0" y="279.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">分校使用离线名单</text>
+<path d="M330 249H369V371H399" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#f8_4_arr56616C)"/>
+<rect x="38" y="324" width="292" height="94" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="2"/>
+<rect x="38" y="324" width="5" height="94" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="184.0" y="366.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">范围与报价</text>
+<text x="184.0" y="401.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">签约范围写了两校</text>
+<path d="M330 371H369V371H399" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#f8_4_arr56616C)"/>
+<rect x="38" y="446" width="292" height="94" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="2"/>
+<rect x="38" y="446" width="5" height="94" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="184.0" y="488.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">项目计划</text>
+<text x="184.0" y="523.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">任务清单列出三校</text>
+<path d="M330 493H369V371H399" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#f8_4_arr56616C)"/>
+<rect x="750" y="202" width="292" height="94" fill="#172B3A" fill-opacity="0.055" stroke="none" stroke-width="2"/>
+<rect x="750" y="202" width="5" height="94" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="896.0" y="244.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">开发记录</text>
+<text x="896.0" y="279.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">执行前复查状态</text>
+<path d="M680 371H711V249H746" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#f8_4_arr56616C)"/>
+<rect x="750" y="324" width="292" height="94" fill="#172B3A" fill-opacity="0.055" stroke="none" stroke-width="2"/>
+<rect x="750" y="324" width="5" height="94" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="896.0" y="366.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">验收记录</text>
+<text x="896.0" y="401.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">已取得两校证据</text>
+<path d="M680 371H711V371H746" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#f8_4_arr56616C)"/>
+<rect x="750" y="446" width="292" height="94" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="2"/>
+<rect x="750" y="446" width="5" height="94" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="896.0" y="488.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">周报草稿</text>
+<text x="896.0" y="523.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">第三校范围待核实</text>
+<path d="M680 371H711V493H746" fill="none" stroke="#56616C" stroke-width="2" opacity="1" marker-end="url(#f8_4_arr56616C)"/>
+<rect x="402" y="277" width="276" height="188" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="540" y="333" fill="#F5F4EF" font-size="38" font-weight="700" text-anchor="middle">R-17</text>
+<text x="540" y="379" fill="#F5F4EF" font-size="25" font-weight="700" text-anchor="middle">离线名单撤回</text>
+<text x="540" y="425" fill="#F5F4EF" font-size="19" font-weight="400" text-anchor="middle">负责人 · 版本 · 证据</text>
+<text x="40" y="575" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">人工决策    /    第三校是遗漏项还是新增范围？确认以后再改计划和验收表。</text>
+</svg>
+<path d="M40 540 L1020 540" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="576" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">周报、合同和验收记录可以引用同一项需求。出现矛盾时保留分歧，请负责人确认。</text>
+<text x="1020" y="576" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

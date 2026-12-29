@@ -197,6 +197,22 @@
       "desc": "将 AI 交付验收拆分为模型指标、系统可靠性、业务合规阻断项与用户实测（UAT）；高风险阻断项独立一票否决，统计均值不能覆盖单条违规缺陷。",
       "source_label": "07 · 项目管理与验收",
       "source_slug": "07-delivery-governance-scale"
+    },
+    {
+      "id": "delivery-asset-flywheel",
+      "term": "FDE 交付资产飞轮",
+      "category": "产品化与商业复制",
+      "desc": "将单次项目现场的访谈问题、业务口径、回归样本、连接器与交付模板沉淀为商业、方法、技术与行业四类资产，持续压降后续订单人天并抬升项目毛利率。",
+      "source_label": "08 · 产品化与商业复制",
+      "source_slug": "08-fde-assets-compounding"
+    },
+    {
+      "id": "opc-fde",
+      "term": "OPC + FDE（一人 AI 交付公司）",
+      "category": "产品化与商业复制",
+      "desc": "借助标准工作台、可复用 Skills、自动化回归集与分层收费结构，让极小团队乃至一人公司也能稳定承接并规模复制企业级 AI 交付业务的经营范式。",
+      "source_label": "08 · 产品化与商业复制",
+      "source_slug": "08-fde-assets-compounding"
     }
   ],
   "volumes": [
@@ -439,12 +455,16 @@
     {
       "id": "FDE-08",
       "num": "08",
-      "short": "商业复利",
+      "short": "产品化与复制",
       "slug": "08-fde-assets-compounding",
-      "title": "从单次项目到可复用 AI 交付方法论与商业复利",
-      "summary": "规划篇目：FDE 能力沉淀、行业 Skills 资产库与轻量化 AI 交付团队演进。",
+      "title": "产品化与商业复制：从交付一个 AI 项目，到经营一家 AI 公司",
+      "summary": "拆解外包人天陷阱、四类可复用交付资产沉淀、工作台产品化演进、项目毛利与收费结构设计，以及 OPC + FDE 一人 AI 交付公司的商业复利飞轮。",
       "type": "essay",
-      "status": "upcoming"
+      "status": "published",
+      "entry": "FDE-08/FDE-08.html",
+      "md": "FDE-08/FDE-08.md",
+      "svg_count": 9,
+      "tool_count": 1
     }
   ]
 }

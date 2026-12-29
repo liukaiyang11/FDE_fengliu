@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="552" viewBox="0 0 1060 552" role="img" aria-label="取消一通回访，要追到最后一个执行入口" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>取消一通回访，要追到最后一个执行入口</title>
+<defs>
+<marker id="f8_1_arr172B3A" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#172B3A"/></marker>
+<marker id="f8_1_arr56616C" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#56616C"/></marker>
+<marker id="f8_1_arrD96C37" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#D96C37"/></marker>
+</defs>
+<rect x="0" y="0" width="1060" height="552" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">8–01</text>
+<text x="142" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">取消一通回访，要追到最后一个执行入口</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">任务边界</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="40.0" y="114.0" width="980.0" height="343.9" viewBox="0 167 1080 379">
+
+
+
+
+
+
+
+
+
+
+
+<text x="145" y="212" fill="#56616C" font-size="21" font-weight="600" text-anchor="middle">16:00 之前</text>
+<text x="447" y="212" fill="#56616C" font-size="21" font-weight="600" text-anchor="middle">16:00 导出</text>
+<text x="842" y="212" fill="#56616C" font-size="21" font-weight="600" text-anchor="middle">16:05 撤回联系意愿</text>
+<rect x="38" y="303" width="214" height="106" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<rect x="38" y="303" width="5" height="106" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="145.0" y="351.0" fill="#F5F4EF" font-size="24" font-weight="700" text-anchor="middle">待拨任务</text>
+<text x="145.0" y="386.0" fill="#F5F4EF" font-size="19" font-weight="400" text-anchor="middle">次日回访</text>
+<path d="M252 356H295V292H334" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_1_arr172B3A)"/>
+<path d="M295 356V434H334" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#f8_1_arrD96C37)"/>
+<rect x="338" y="239" width="218" height="106" fill="#172B3A" fill-opacity="0.055" stroke="none" stroke-width="2"/>
+<rect x="338" y="239" width="5" height="106" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="447.0" y="287.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">系统待办</text>
+<text x="447.0" y="322.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">可更新状态</text>
+<path d="M556 292L636 292" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#f8_1_arr172B3A)"/>
+<rect x="641" y="239" width="401" height="106" fill="#172B3A" fill-opacity="0.055" stroke="none" stroke-width="2"/>
+<rect x="641" y="239" width="5" height="106" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="841.5" y="287.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">撤销旧任务</text>
+<text x="841.5" y="322.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">执行前再次读取最新状态</text>
+<rect x="338" y="381" width="218" height="106" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="2"/>
+<rect x="338" y="381" width="5" height="106" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="447.0" y="429.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">校区表格</text>
+<text x="447.0" y="464.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">保留导出时的快照</text>
+<path d="M556 434L636 434" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#f8_1_arrD96C37)"/>
+<rect x="641" y="381" width="401" height="106" fill="#D96C37" fill-opacity="0.1" stroke="none" stroke-width="2"/>
+<rect x="641" y="381" width="5" height="106" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="841.5" y="429.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">逐校核查存量</text>
+<text x="841.5" y="464.0" fill="#56616C" font-size="19" font-weight="400" text-anchor="middle">表格只分工，执行回受控入口</text>
+<circle cx="295" cy="356" r="6" fill="#D96C37"/>
+<text x="40" y="523" fill="#172B3A" font-size="22" font-weight="600" text-anchor="start">共同底线    /    读不到最新状态，先暂停，并把原因交给指定人员核查。</text>
+</svg>
+<path d="M40 494 L1020 494" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="530" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">同一条回访任务，在名单导出后出现了两份记录。</text>
+<text x="1020" y="530" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

@@ -6,7 +6,7 @@
 - Repository: https://github.com/liukaiyang11/FDE_fengliu
 - Author / Brand: 风柳骑士 (Fengliu) · Knowledge Visualization (https://www.zhihu.com/people/pi-pi-kai-9-84)
 - Access: Open-access technical monograph & interactive visualizations
-- Updated: 2026-12-28
+- Updated: 2026-12-29
 
 ## Core Topics
 - Forward Deployed Engineer (FDE) role, AI value chain, enterprise procurement, ROI & business diagnosis
@@ -41,6 +41,7 @@
 - [05.7 决策模型与 AI 应用架构选型 (第 19–21 章)](https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-7-decision-architecture/article.md) ([交互网页版](https://liukaiyang11.github.io/FDE_fengliu/05-ai-application-architecture/part-7-decision-architecture/))
 
 - [FDE-07: 项目管理与验收：从第一场启动会，到最后一笔尾款](https://liukaiyang11.github.io/FDE_fengliu/07-delivery-governance-scale/article.md) ([交互网页版](https://liukaiyang11.github.io/FDE_fengliu/07-delivery-governance-scale/)): 以八周成人教育 AI 试点为主线，贯通角色与 RACI、八周里程碑、需求变更、负责人交接、四层验收指标、UAT 争议处理、回款交接与复盘，配套 14 张离线交互交付表。
+- [FDE-08: 产品化与商业复制：从交付一个 AI 项目，到经营一家 AI 公司](https://liukaiyang11.github.io/FDE_fengliu/08-fde-assets-compounding/article.md) ([交互网页版](https://liukaiyang11.github.io/FDE_fengliu/08-fde-assets-compounding/)): 拆解外包人天陷阱、四类可复用交付资产沉淀、工作台产品化演进、项目毛利与收费结构设计，以及 OPC + FDE 一人 AI 交付公司的商业复利飞轮。
 
 ## Glossary & Full Corpus
 - [核心术语定义词典（Glossary）](https://liukaiyang11.github.io/FDE_fengliu/glossary/): Structured definitions of FDE, Ontology, SoR, MDM, Semantic Layer, RAG, MCP, Skills, Agent Harness, and Golden Dataset (`DefinedTermSet` schema).

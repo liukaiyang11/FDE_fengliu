@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="899" viewBox="0 0 1060 899" role="img" aria-label="FDE 企业级 AI 项目全生命周期地图" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>FDE 企业级 AI 项目全生命周期地图</title>
+<defs>
+<marker id="f8_7_arr172B3A" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#172B3A"/></marker>
+<marker id="f8_7_arr56616C" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#56616C"/></marker>
+<marker id="f8_7_arrD96C37" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#D96C37"/></marker>
+</defs>
+<rect x="0" y="0" width="1060" height="899" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">8–07</text>
+<text x="142" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">FDE 企业级 AI 项目全生命周期地图</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">全生命周期</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="40.0" y="114.0" width="980.0" height="691.4" viewBox="0 167 1080 762">
+
+
+
+
+
+
+
+
+
+
+
+<text x="259" y="218" fill="#56616C" font-size="23" font-weight="500" text-anchor="middle">进场、立项与理解业务</text>
+<text x="821" y="218" fill="#56616C" font-size="23" font-weight="500" text-anchor="middle">构建、运行与经营</text>
+<rect x="40" y="250" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="40" y="250" width="6" height="119" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="60" y="290" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">01</text>
+<text x="116" y="290" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">产业认知</text>
+<text x="116" y="324" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">谁的问题值得解决？</text>
+<text x="116" y="353" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   场景假设</text>
+<path d="M259 369L259 402" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_7_arr172B3A)"/>
+<rect x="40" y="405" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="40" y="405" width="6" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="60" y="445" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">02</text>
+<text x="116" y="445" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">商业立项</text>
+<text x="116" y="479" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">谁愿意为它付费？</text>
+<text x="116" y="508" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   立项依据与预算</text>
+<path d="M259 524L259 557" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_7_arr172B3A)"/>
+<rect x="40" y="560" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="40" y="560" width="6" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="60" y="600" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">03</text>
+<text x="116" y="600" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">业务诊断</text>
+<text x="116" y="634" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">现场到底怎么做？</text>
+<text x="116" y="663" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   范围与验收口径</text>
+<path d="M259 679L259 712" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_7_arr172B3A)"/>
+<rect x="40" y="715" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="40" y="715" width="6" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="60" y="755" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">04</text>
+<text x="116" y="755" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">数据与本体</text>
+<text x="116" y="789" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">系统里的词指什么？</text>
+<text x="116" y="818" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   对象、关系与动作</text>
+<path d="M478 775L598 775" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#f8_7_arrD96C37)"/>
+<rect x="602" y="715" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="602" y="715" width="6" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="622" y="755" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">05</text>
+<text x="678" y="755" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">应用开发</text>
+<text x="678" y="789" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">人和 AI 各做哪一步？</text>
+<text x="678" y="818" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   可运行的流程</text>
+<path d="M821 715L821 682" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_7_arr172B3A)"/>
+<rect x="602" y="560" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="602" y="560" width="6" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="622" y="600" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">06</text>
+<text x="678" y="600" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">生产治理</text>
+<text x="678" y="634" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">失败后怎样恢复？</text>
+<text x="678" y="663" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   评测与恢复预案</text>
+<path d="M821 560L821 527" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_7_arr172B3A)"/>
+<rect x="602" y="405" width="438" height="119" fill="#172B3A" fill-opacity="0.06" stroke="none" stroke-width="2"/>
+<rect x="602" y="405" width="6" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="622" y="445" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">07</text>
+<text x="678" y="445" fill="#172B3A" font-size="26" font-weight="700" text-anchor="start">项目验收</text>
+<text x="678" y="479" fill="#172B3A" font-size="21" font-weight="400" text-anchor="start">谁确认交付与回款？</text>
+<text x="678" y="508" fill="#56616C" font-size="18" font-weight="400" text-anchor="start">留下   /   签收与交接记录</text>
+<path d="M821 405L821 372" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#f8_7_arr172B3A)"/>
+<rect x="602" y="250" width="438" height="119" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<rect x="602" y="250" width="6" height="119" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="622" y="290" fill="#F5F4EF" font-size="24" font-weight="700" text-anchor="start">08</text>
+<text x="678" y="290" fill="#F5F4EF" font-size="26" font-weight="700" text-anchor="start">产品化与复制</text>
+<text x="678" y="324" fill="#F5F4EF" font-size="21" font-weight="400" text-anchor="start">下一单少走哪段弯路？</text>
+<text x="678" y="353" fill="#F5F4EF" font-size="18" font-weight="400" text-anchor="start">留下   /   复用清单与边界</text>
+<path d="M602 309L483 309" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#f8_7_arrD96C37)"/>
+<text x="540" y="287" fill="#172B3A" font-size="18" font-weight="600" text-anchor="middle">下一单</text>
+<text x="40" y="902" fill="#172B3A" font-size="22" font-weight="600" text-anchor="start">复盘时逆向再读一次    /    眼前的交付问题，最早能在哪一步被发现？</text>
+</svg>
+<path d="M40 841 L1020 841" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="877" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">从一次判断到下一次判断，沿箭头读。每一步都留下一份供后来者检查的依据。</text>
+<text x="1020" y="877" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

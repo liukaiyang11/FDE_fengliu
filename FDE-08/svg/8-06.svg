@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="604" viewBox="0 0 1060 604" role="img" aria-label="客户的下一笔钱，对应哪一段工作？" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>客户的下一笔钱，对应哪一段工作？</title>
+<defs>
+<marker id="f8_6_arr172B3A" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#172B3A"/></marker>
+<marker id="f8_6_arr56616C" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#56616C"/></marker>
+<marker id="f8_6_arrD96C37" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#D96C37"/></marker>
+</defs>
+<rect x="0" y="0" width="1060" height="604" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">8–06</text>
+<text x="142" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">客户的下一笔钱，对应哪一段工作？</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">收费设计</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="40.0" y="114.0" width="980.0" height="395.6" viewBox="0 167 1080 436">
+
+
+
+
+
+
+
+
+
+
+
+<text x="290" y="217" fill="#172B3A" font-size="21" font-weight="600" text-anchor="middle">诊断</text>
+<text x="448" y="217" fill="#172B3A" font-size="21" font-weight="600" text-anchor="middle">实施</text>
+<text x="643" y="217" fill="#172B3A" font-size="21" font-weight="600" text-anchor="middle">运行前 3 个月</text>
+<text x="910" y="217" fill="#172B3A" font-size="21" font-weight="600" text-anchor="middle">其后 9 个月</text>
+<path d="M210 239L210 545" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5" stroke-dasharray="5 5"/>
+<path d="M370 239L370 545" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5" stroke-dasharray="5 5"/>
+<path d="M526 239L526 545" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5" stroke-dasharray="5 5"/>
+<path d="M762 239L762 545" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5" stroke-dasharray="5 5"/>
+<path d="M1040 239L1040 545" fill="none" stroke="#56616C" stroke-width="1" opacity="0.5" stroke-dasharray="5 5"/>
+<text x="40" y="279" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">前期诊断</text>
+<rect x="210" y="246" width="160" height="46" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="290.0" y="278" fill="#F5F4EF" font-size="21" font-weight="700" text-anchor="middle">1 万</text>
+<text x="40" y="340" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">项目实施</text>
+<rect x="370" y="307" width="156" height="46" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="448.0" y="339" fill="#F5F4EF" font-size="21" font-weight="700" text-anchor="middle">6 万</text>
+<text x="40" y="401" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">软件订阅</text>
+<rect x="526" y="368" width="514" height="46" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="783.0" y="400" fill="#172B3A" font-size="21" font-weight="700" text-anchor="middle">0.6 万 / 月 × 12 个月</text>
+<text x="40" y="462" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">运营陪跑</text>
+<rect x="526" y="429" width="236" height="46" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="644.0" y="461" fill="#F5F4EF" font-size="21" font-weight="700" text-anchor="middle">0.4 万 / 月 × 3</text>
+<text x="40" y="523" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">按量结算</text>
+<rect x="526" y="490" width="514" height="46" fill="#56616C" fill-opacity="0.12" stroke="none" stroke-width="2"/>
+<text x="783.0" y="522" fill="#172B3A" font-size="21" font-weight="700" text-anchor="middle">核对用量后另计</text>
+<text x="40" y="581" fill="#172B3A" font-size="21" font-weight="600" text-anchor="start">次年只续软件    /    同价续满 12 个月为 7.2 万元，需另行确认续约。</text>
+</svg>
+<path d="M40 546 L1020 546" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="582" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">试算首年 15.4 万元，不含浮动用量。横轴按阶段排布，各阶段宽度不代表实际时长。</text>
+<text x="1020" y="582" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

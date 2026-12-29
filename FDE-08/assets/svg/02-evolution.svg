@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="690" viewBox="0 0 1080 690" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif"><title>产品从哪一步开始长出来？</title><desc>每升一级，先找一条支持继续投入的证据。台阶代表验证顺序，间距不代表时间。</desc><defs>
+<marker id="arr172B3A" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#172B3A"/></marker>
+<marker id="arr56616C" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#56616C"/></marker>
+<marker id="arrD96C37" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#D96C37"/></marker>
+</defs>
+<rect x="0" y="0" width="1080" height="690" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2"/>
+<rect x="38" y="31" width="50" height="6" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="101" y="41" fill="#172B3A" font-size="18" font-weight="700" text-anchor="start">FDE   /   08     +     02</text>
+<text x="1042" y="41" fill="#56616C" font-size="18" font-weight="400" text-anchor="end">概念示意</text>
+<text x="38" y="99" fill="#172B3A" font-size="35" font-weight="700" text-anchor="start">产品从哪一步开始长出来？</text>
+<text x="39" y="142" fill="#56616C" font-size="21" font-weight="400" text-anchor="start">每升一级，先找一条支持继续投入的证据。台阶代表验证顺序，间距不代表时间。</text>
+<path d="M38 167L1042 167" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<path d="M38 634L1042 634" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<text x="38" y="669" fill="#56616C" font-size="17" font-weight="500" text-anchor="start">风柳骑士    /    AI 交付实战</text>
+<text x="1042" y="669" fill="#56616C" font-size="17" font-weight="400" text-anchor="end">产品化与商业复制     ·     图 8.2</text>
+<rect x="41" y="470" width="196" height="97" fill="#172B3A" fill-opacity="0.045" stroke="none" stroke-width="2"/>
+<rect x="41" y="470" width="196" height="5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="51" y="454" fill="#172B3A" font-size="23" font-weight="700" text-anchor="start">01</text>
+<text x="139" y="513" fill="#172B3A" font-size="25" font-weight="700" text-anchor="middle">一条线索</text>
+<text x="139" y="548" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">顾问能走完流程</text>
+<rect x="241" y="409" width="196" height="158" fill="#172B3A" fill-opacity="0.08" stroke="none" stroke-width="2"/>
+<rect x="241" y="409" width="196" height="5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="251" y="393" fill="#172B3A" font-size="23" font-weight="700" text-anchor="start">02</text>
+<text x="339" y="452" fill="#172B3A" font-size="25" font-weight="700" text-anchor="middle">一项服务</text>
+<text x="339" y="487" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">双方能复述范围</text>
+<rect x="441" y="348" width="196" height="219" fill="#172B3A" fill-opacity="0.115" stroke="none" stroke-width="2"/>
+<rect x="441" y="348" width="196" height="5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="451" y="332" fill="#172B3A" font-size="23" font-weight="700" text-anchor="start">03</text>
+<text x="539" y="391" fill="#172B3A" font-size="25" font-weight="700" text-anchor="middle">可配规则</text>
+<text x="539" y="426" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">主管能独立修改</text>
+<rect x="641" y="287" width="196" height="280" fill="#172B3A" fill-opacity="0.15000000000000002" stroke="none" stroke-width="2"/>
+<rect x="641" y="287" width="196" height="5" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="651" y="271" fill="#172B3A" font-size="23" font-weight="700" text-anchor="start">04</text>
+<text x="739" y="330" fill="#172B3A" font-size="25" font-weight="700" text-anchor="middle">共用接口</text>
+<text x="739" y="365" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">换系统仍能验证</text>
+<rect x="841" y="226" width="196" height="341" fill="#D96C37" fill-opacity="0.14" stroke="none" stroke-width="2"/>
+<rect x="841" y="226" width="196" height="5" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="851" y="210" fill="#172B3A" font-size="23" font-weight="700" text-anchor="start">05</text>
+<text x="939" y="269" fill="#172B3A" font-size="25" font-weight="700" text-anchor="middle">行业产品</text>
+<text x="939" y="304" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">新人能独立启用</text>
+<path d="M41 567L1037 567" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<text x="41" y="610" fill="#56616C" font-size="21" font-weight="500" text-anchor="start">暂停信号    /    每换一家客户，仍需原作者大改代码、解释规则、手工收尾。</text></svg>

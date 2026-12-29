@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="904" viewBox="0 0 1080 904" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif"><title>FDE 交付资产沉淀与商业复制飞轮</title><desc>顺时针读。每转一圈，都要有一次来自新现场的验证，才知道这项资产值不值得继续维护。</desc><defs>
+<marker id="arr172B3A" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#172B3A"/></marker>
+<marker id="arr56616C" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#56616C"/></marker>
+<marker id="arrD96C37" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 6L0 12Z" fill="#D96C37"/></marker>
+</defs>
+<rect x="0" y="0" width="1080" height="904" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="2"/>
+<rect x="38" y="31" width="50" height="6" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="2"/>
+<text x="101" y="41" fill="#172B3A" font-size="18" font-weight="700" text-anchor="start">FDE   /   08     +     08</text>
+<text x="1042" y="41" fill="#56616C" font-size="18" font-weight="400" text-anchor="end">概念示意</text>
+<text x="38" y="99" fill="#172B3A" font-size="35" font-weight="700" text-anchor="start">FDE 交付资产沉淀与商业复制飞轮</text>
+<text x="39" y="142" fill="#56616C" font-size="21" font-weight="400" text-anchor="start">顺时针读。每转一圈，都要有一次来自新现场的验证，才知道这项资产值不值得继续维护。</text>
+<path d="M38 167L1042 167" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<path d="M38 848L1042 848" fill="none" stroke="#56616C" stroke-width="1" opacity="0.45"/>
+<text x="38" y="883" fill="#56616C" font-size="17" font-weight="500" text-anchor="start">风柳骑士    /    AI 交付实战</text>
+<text x="1042" y="883" fill="#56616C" font-size="17" font-weight="400" text-anchor="end">产品化与商业复制     ·     图 8.8</text>
+<path d="M567.7862102963736 279.6994774257786A228 228 0 0 1 717.1892792121894 362.5149508406371" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#arr172B3A)"/>
+<circle cx="540.0" cy="278.0" r="22" fill="#172B3A"/>
+<text x="540.0" y="285.0" fill="#F5F4EF" font-size="18" font-weight="700" text-anchor="middle">01</text>
+<text x="540.0" y="213.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">现场问题</text>
+<text x="540.0" y="243.0" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">旧任务仍能执行</text>
+<path d="M749.8751065871564 416.9133027044456A228 228 0 0 1 752.856337241362 587.7078924963284" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#arr172B3A)"/>
+<circle cx="737.453792062852" cy="392.0" r="22" fill="#172B3A"/>
+<text x="737.453792062852" y="399.0" fill="#F5F4EF" font-size="18" font-weight="700" text-anchor="middle">02</text>
+<text x="778.453792062852" y="387.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">还原原因</text>
+<text x="778.453792062852" y="421.0" fill="#56616C" font-size="20" font-weight="400" text-anchor="start">找到离线副本</text>
+<path d="M722.0888962907827 643.213825278667A228 228 0 0 1 575.6670580291726 731.1929416556914" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#arr172B3A)"/>
+<circle cx="737.453792062852" cy="620.0" r="22" fill="#172B3A"/>
+<text x="737.453792062852" y="627.0" fill="#F5F4EF" font-size="18" font-weight="700" text-anchor="middle">03</text>
+<text x="778.453792062852" y="615.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="start">抽取共性</text>
+<text x="778.453792062852" y="649.0" fill="#56616C" font-size="20" font-weight="400" text-anchor="start">状态变化要追到末端</text>
+<path d="M512.2137897036264 732.3005225742214A228 228 0 0 1 362.8107207878106 649.4850491593629" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#arr172B3A)"/>
+<circle cx="540.0" cy="734.0" r="22" fill="#172B3A"/>
+<text x="540.0" y="741.0" fill="#F5F4EF" font-size="18" font-weight="700" text-anchor="middle">04</text>
+<text x="540.0" y="794.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="middle">形成资产</text>
+<text x="540.0" y="824.0" fill="#56616C" font-size="20" font-weight="400" text-anchor="middle">访谈问题与模拟用例</text>
+<path d="M330.12489341284356 595.0866972955544A228 228 0 0 1 327.143662758638 424.2921075036715" fill="none" stroke="#172B3A" stroke-width="3" opacity="1" marker-end="url(#arr172B3A)"/>
+<circle cx="342.546207937148" cy="620.0" r="22" fill="#172B3A"/>
+<text x="342.546207937148" y="627.0" fill="#F5F4EF" font-size="18" font-weight="700" text-anchor="middle">05</text>
+<text x="301.546207937148" y="615.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="end">下一单试用</text>
+<text x="301.546207937148" y="649.0" fill="#56616C" font-size="20" font-weight="400" text-anchor="end">换一套系统再做</text>
+<path d="M357.91110370921723 368.78617472133294A228 228 0 0 1 504.33294197082733 280.80705834430864" fill="none" stroke="#D96C37" stroke-width="3" opacity="1" marker-end="url(#arrD96C37)"/>
+<circle cx="342.546207937148" cy="392.0" r="22" fill="#D96C37"/>
+<text x="342.546207937148" y="399.0" fill="#172B3A" font-size="18" font-weight="700" text-anchor="middle">06</text>
+<text x="301.546207937148" y="387.0" fill="#172B3A" font-size="24" font-weight="700" text-anchor="end">核对代价</text>
+<text x="301.546207937148" y="421.0" fill="#56616C" font-size="20" font-weight="400" text-anchor="end">节省工时减去维护</text>
+<circle cx="540" cy="506" r="145" fill="#172B3A"/>
+<text x="540" y="470" fill="#F5F4EF" font-size="29" font-weight="700" text-anchor="middle">谁真的用过？</text>
+<path d="M483 495L597 495" fill="none" stroke="#D96C37" stroke-width="4" opacity="1"/>
+<text x="540" y="538" fill="#F5F4EF" font-size="23" font-weight="400" text-anchor="middle">保留、改写</text>
+<text x="540" y="573" fill="#F5F4EF" font-size="23" font-weight="400" text-anchor="middle">或停用</text></svg>
