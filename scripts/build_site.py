@@ -1320,6 +1320,7 @@ button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddi
 }}
 </style>
 {shell_css}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body id="top">
 {topbar}
@@ -1447,6 +1448,7 @@ a{{color:inherit;text-decoration:none}}
 .g-anchor{{font-family:var(--mono);font-size:12px;color:var(--g)!important;border-bottom:0!important}}
 </style>
 {shell_css}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body id="top">
 {topbar}
@@ -1520,7 +1522,8 @@ def inject_into_page(src_html, current_slug, seo_head, shell_css, topbar_html, f
 
     out = re.sub(r"<html\b([^>]*)>", lambda m: f'<html{m.group(1)} data-root="{root_prefix}">', src_html, count=1, flags=re.I)
     if "</head>" in out:
-        out = out.replace("</head>", f"\n{seo_head}\n{shell_css}\n</head>", 1)
+        umami_tag = '<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>'
+        out = out.replace("</head>", f"\n{seo_head}\n{shell_css}\n{umami_tag}\n</head>", 1)
     if re.search(r"<header\b[^>]*>.*?</header>", out, flags=re.S | re.I):
         out = re.sub(r"<header\b[^>]*>.*?</header>", lambda _: topbar_html.strip(), out, count=1, flags=re.S | re.I)
     else:
