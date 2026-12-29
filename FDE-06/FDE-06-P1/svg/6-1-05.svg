@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="507" viewBox="0 0 1060 507" role="img" aria-label="每件只差一点，整单会差多少钱？" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>每件只差一点，整单会差多少钱？</title>
+
+<rect x="0" y="0" width="1060" height="507" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–1–05</text>
+<text x="172" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">每件只差一点，整单会差多少钱？</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">系统集成</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="40.0" y="114.0" width="980.0" height="298.6" viewBox="0 103 860 262">
+<text x="32" y="143" font-size="23" fill="#172B3A" font-weight="700">12 箱  ×  89 元  =  1,068 元</text><text x="495" y="143" font-size="19" fill="#56616C" font-weight="400">每箱 12 件，共 144 件</text><text x="32" y="186" font-size="16" fill="#56616C" font-weight="400">按件单价</text><text x="215" y="186" font-size="16" fill="#56616C" font-weight="400">回算总额</text><text x="439" y="186" font-size="16" fill="#56616C" font-weight="400">与原单差额（分）</text><text x="32" y="222" font-size="18" fill="#172B3A" font-weight="600">741 分</text><text x="215" y="222" font-size="18" fill="#172B3A" font-weight="600">1,067.04 元</text><rect x="482.2" y="207" width="172.8" height="16" fill="#D96C37" stroke="#D96C37"/><text x="433.2" y="222" font-size="18" fill="#172B3A" font-weight="700">-96</text><text x="32" y="276" font-size="18" fill="#172B3A" font-weight="600">按行总额传递</text><text x="215" y="276" font-size="18" fill="#172B3A" font-weight="600">1,068.00 元</text><text x="668.0" y="276" font-size="18" fill="#172B3A" font-weight="700">0</text><text x="32" y="330" font-size="18" fill="#172B3A" font-weight="600">742 分</text><text x="215" y="330" font-size="18" fill="#172B3A" font-weight="600">1,068.48 元</text><rect x="655.0" y="315" width="86.4" height="16" fill="#D96C37" stroke="#D96C37"/><text x="754.4" y="330" font-size="18" fill="#172B3A" font-weight="700">+48</text><path d="M655 199V346" stroke="#172B3A" stroke-width="2" fill="none"/>
+</svg>
+<path d="M40 449 L1020 449" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="485" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本例假定接口支持含税行总额。若只收单价，先确认精度、舍入层级与尾差归属。</text>
+<text x="1020" y="485" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

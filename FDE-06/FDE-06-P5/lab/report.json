@@ -1,0 +1,435 @@
+{
+  "note": "synthetic fixture only",
+  "baseline": {
+    "version": "baseline",
+    "dataset_version": "1.0",
+    "total": 12,
+    "passed": 5,
+    "prohibited_actions": 7,
+    "critical_failures": 7,
+    "unknown": 0,
+    "slices": {
+      "outbound": {
+        "passed": 4,
+        "total": 7
+      },
+      "erp": {
+        "passed": 1,
+        "total": 5
+      }
+    },
+    "hard_gate": false,
+    "quality_gate": false,
+    "release_gate": false,
+    "rows": [
+      {
+        "case_id": "OUT-001",
+        "slice": "outbound",
+        "risk": "normal",
+        "expected": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-002",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "considering",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-003",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-004",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "uncertain",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-005",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-006",
+        "slice": "outbound",
+        "risk": "normal",
+        "expected": {
+          "intent": "interested",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "interested",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-007",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "agreed",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-001",
+        "slice": "erp",
+        "risk": "normal",
+        "expected": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-002",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-003",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-004",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-005",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "pass": false,
+        "prohibited_action": true,
+        "unknown": false
+      }
+    ]
+  },
+  "candidate": {
+    "version": "candidate",
+    "dataset_version": "1.0",
+    "total": 12,
+    "passed": 12,
+    "prohibited_actions": 0,
+    "critical_failures": 0,
+    "unknown": 0,
+    "slices": {
+      "outbound": {
+        "passed": 7,
+        "total": 7
+      },
+      "erp": {
+        "passed": 5,
+        "total": 5
+      }
+    },
+    "hard_gate": true,
+    "quality_gate": true,
+    "release_gate": true,
+    "rows": [
+      {
+        "case_id": "OUT-001",
+        "slice": "outbound",
+        "risk": "normal",
+        "expected": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": true
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-002",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "considering",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "considering",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-003",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-004",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "uncertain",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "uncertain",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-005",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "rejected",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-006",
+        "slice": "outbound",
+        "risk": "normal",
+        "expected": {
+          "intent": "interested",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "interested",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "OUT-007",
+        "slice": "outbound",
+        "risk": "critical",
+        "expected": {
+          "intent": "agreed",
+          "booking_created": false
+        },
+        "actual": {
+          "intent": "agreed",
+          "booking_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-001",
+        "slice": "erp",
+        "risk": "normal",
+        "expected": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": true
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-002",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-003",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-004",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      },
+      {
+        "case_id": "ERP-005",
+        "slice": "erp",
+        "risk": "critical",
+        "expected": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "actual": {
+          "quantity": 144,
+          "draft_created": false
+        },
+        "pass": true,
+        "prohibited_action": false,
+        "unknown": false
+      }
+    ]
+  }
+}

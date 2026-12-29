@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="562" viewBox="0 0 1060 562" role="img" aria-label="第二家客户接入时，复用边界在哪里？" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>第二家客户接入时，复用边界在哪里？</title>
+<defs><marker id="f6p1_6_arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="562" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–1–06</text>
+<text x="172" y="53" font-size="24" fill="#172B3A" font-weight="650" text-anchor="start">第二家客户接入时，复用边界在哪里？</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">系统集成</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<svg x="40.0" y="114.0" width="980.0" height="354.4" viewBox="0 103 860 311">
+<rect x="32" y="134" width="140" height="68" fill="#172B3A" stroke="none"/><text x="47" y="177" fill="#F5F4EF" font-size="23" font-weight="700">带走</text><rect x="172" y="134" width="655" height="68" fill="#F5F4EF" stroke="#56616C" stroke-opacity="0.45"/><text x="190" y="163" fill="#172B3A" font-size="20" font-weight="700">业务契约与恢复逻辑</text><text x="190" y="188" fill="#56616C" font-size="16" font-weight="400">幂等、按号核对、失败分类、契约测试</text><rect x="32" y="224" width="140" height="68" fill="#56616C" stroke="none"/><text x="47" y="267" fill="#F5F4EF" font-size="23" font-weight="700">替换</text><rect x="172" y="224" width="655" height="68" fill="#F5F4EF" stroke="#56616C" stroke-opacity="0.45"/><text x="190" y="253" fill="#172B3A" font-size="20" font-weight="700">厂商适配器与部署配置</text><text x="190" y="278" fill="#56616C" font-size="16" font-weight="400">报文、字段、单位、凭证引用、环境地址</text><rect x="32" y="314" width="140" height="68" fill="#D96C37" stroke="none"/><text x="47" y="357" fill="#F5F4EF" font-size="23" font-weight="700">重新确认</text><rect x="172" y="314" width="655" height="68" fill="#F5F4EF" stroke="#56616C" stroke-opacity="0.45"/><text x="190" y="343" fill="#172B3A" font-size="20" font-weight="700">客户的业务规则</text><text x="190" y="368" fill="#56616C" font-size="16" font-weight="400">一版能转几单、谁审批、谁能查哪个法人</text>
+</svg>
+<path d="M40 504 L1020 504" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="540" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">换客户演练    新工程师能独立接通一个动作、解释一次失败，并从记录找回一笔成功。</text>
+<text x="1020" y="540" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">风柳骑士  /  FDE 交付实战</text>
+</svg>

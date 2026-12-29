@@ -183,6 +183,38 @@
       "source_slug": "05-ai-application-architecture/part-7-decision-architecture"
     },
     {
+      "id": "enterprise-connector",
+      "term": "企业级连接器与幂等对账",
+      "category": "生产级工程",
+      "desc": "将异构 ERP/WMS/OA 协议封装为稳定业务契约，通过统一业务操作号、写后回查与版本核对，杜绝网络超时重试造成的重复建单与脏写。",
+      "source_label": "06.1 · 企业遗留系统集成",
+      "source_slug": "06-production-eval-guardrails/part-1-system-integration"
+    },
+    {
+      "id": "pep-pdp-authz",
+      "term": "PEP / PDP 独立授权与四层收窄",
+      "category": "生产级工程",
+      "desc": "模型只提出业务动作建议，由受控写入口（PEP）向策略决策点（PDP）实时校验角色、租户对象、版本时效与动作范围，杜绝提示注入越权。",
+      "source_label": "06.2 · 身份安全与权限治理",
+      "source_slug": "06-production-eval-guardrails/part-2-identity-security"
+    },
+    {
+      "id": "kv-cache-budget",
+      "term": "KV Cache 显存预算与统一模型网关",
+      "category": "生产级工程",
+      "desc": "在单卡/集群显存中扣除模型权重、运行时开销与安全余量后精确核算可驻留序列上界，并通过统一模型网关实现配额、路由、降级与审计。",
+      "source_label": "06.3 · 大模型推理与基础设施",
+      "source_slug": "06-production-eval-guardrails/part-3-inference-infra"
+    },
+    {
+      "id": "saga-action-ledger",
+      "term": "动作账本与 Saga 业务补偿",
+      "category": "生产级工程",
+      "desc": "将长任务拆分为可暂停、可恢复的受控状态机，通过持久化动作账本对账 UNKNOWN 写入状态，并在下游失败时按业务语义执行补偿回滚。",
+      "source_label": "06.4 · Agent 运行机制与可靠性",
+      "source_slug": "06-production-eval-guardrails/part-4-runtime-reliability"
+    },
+    {
       "id": "raci-matrix",
       "term": "RACI 责任矩阵与决策路径",
       "category": "项目管理与验收",
@@ -430,12 +462,79 @@
     {
       "id": "FDE-06",
       "num": "06",
-      "short": "评测护栏",
+      "short": "生产级治理",
       "slug": "06-production-eval-guardrails",
-      "title": "生产级评测、可观测性与安全护栏体系",
-      "summary": "规划篇目：Golden Dataset 评测、全链路 Trace 追踪、权限隔离与合规审计。",
-      "type": "essay",
-      "status": "upcoming"
+      "title": "生产级工程与治理：系统集成、安全权限、推理基础设施与高可用评测",
+      "summary": "贯通企业遗留系统连接器、身份与权限护栏、大模型推理与统一网关、Agent 运行可靠性与 Saga 补偿、可观测与自动化评测，以及并发性能与成本治理。",
+      "type": "monograph",
+      "badge": "六册专刊",
+      "status": "published",
+      "entry": "FDE-06/index.html",
+      "svg_count": 55,
+      "tool_count": 7,
+      "chapter_count": 20,
+      "parts": [
+        {
+          "code": "06.1",
+          "part_label": "PART 01",
+          "slug": "06-production-eval-guardrails/part-1-system-integration",
+          "title": "企业遗留系统与业务系统集成",
+          "chapters": "第 1–3 章",
+          "svg_count": 6,
+          "entry": "FDE-06/FDE-06-P1/FDE-06-P1.html",
+          "md": "FDE-06/FDE-06-P1/FDE-06-P1.md"
+        },
+        {
+          "code": "06.2",
+          "part_label": "PART 02",
+          "slug": "06-production-eval-guardrails/part-2-identity-security",
+          "title": "企业身份、安全与权限治理",
+          "chapters": "第 4–6 章",
+          "svg_count": 9,
+          "entry": "FDE-06/FDE-06-P2/FDE-06-P2.html",
+          "md": "FDE-06/FDE-06-P2/FDE-06-P2.md"
+        },
+        {
+          "code": "06.3",
+          "part_label": "PART 03",
+          "slug": "06-production-eval-guardrails/part-3-inference-infra",
+          "title": "大模型推理与企业 AI 基础设施",
+          "chapters": "第 7–11 章",
+          "svg_count": 14,
+          "entry": "FDE-06/FDE-06-P3/FDE-06-P3.html",
+          "md": "FDE-06/FDE-06-P3/FDE-06-P3.md"
+        },
+        {
+          "code": "06.4",
+          "part_label": "PART 04",
+          "slug": "06-production-eval-guardrails/part-4-runtime-reliability",
+          "title": "Agent 运行机制与系统可靠性",
+          "chapters": "第 12–14 章",
+          "svg_count": 10,
+          "entry": "FDE-06/FDE-06-P4/FDE-06-P4.html",
+          "md": "FDE-06/FDE-06-P4/FDE-06-P4.md"
+        },
+        {
+          "code": "06.5",
+          "part_label": "PART 05",
+          "slug": "06-production-eval-guardrails/part-5-observability-eval",
+          "title": "Agent 可观测性与自动化评测",
+          "chapters": "第 15–17 章",
+          "svg_count": 9,
+          "entry": "FDE-06/FDE-06-P5/FDE-06-P5.html",
+          "md": "FDE-06/FDE-06-P5/FDE-06-P5.md"
+        },
+        {
+          "code": "06.6",
+          "part_label": "PART 06",
+          "slug": "06-production-eval-guardrails/part-6-performance-cost",
+          "title": "并发、性能与成本治理",
+          "chapters": "第 18–20 章",
+          "svg_count": 7,
+          "entry": "FDE-06/FDE-06-P6/FDE-06-P6.html",
+          "md": "FDE-06/FDE-06-P6/FDE-06-P6.md"
+        }
+      ]
     },
     {
       "id": "FDE-07",

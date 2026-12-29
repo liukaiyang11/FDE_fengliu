@@ -1,0 +1,2 @@
+实验ID,模型版本,镜像digest,GPU类型与数量,量化方式,TP,最大上下文,输入Token分布,输出Token分布,请求速率,采样时长,请求总数,成功数,失败率,TTFT_P50_ms,TTFT_P95_ms,TTFT_P99_ms,TPOT_P95_ms,E2E_P95_ms,输出Token每秒,KV占用,显存峰值GiB,队列峰值,缓存状态,原始结果路径,是否满足SLO
+test-001,,,,,,,,,,,,,,,,,,,,,,,,,

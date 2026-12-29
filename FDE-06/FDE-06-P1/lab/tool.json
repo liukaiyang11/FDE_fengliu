@@ -1,0 +1,14 @@
+{
+  "name": "create_draft_from_quote",
+  "description": "从已确认的有效报价生成草稿。待核对时查询原操作，禁止换号重建。",
+  "inputSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["quote_id", "revision", "operation_id"],
+    "properties": {
+      "quote_id": {"type": "string", "pattern": "^Q-[0-9]{3}$"},
+      "revision": {"type": "integer", "minimum": 1},
+      "operation_id": {"type": "string", "pattern": "^op-[0-9]{3}$"}
+    }
+  }
+}

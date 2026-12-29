@@ -1,0 +1,1471 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FDE 06.6 · 并发、性能与成本治理｜风柳骑士 · 风柳骑士</title>
+<style>
+*{box-sizing:border-box}
+:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;color-scheme:light;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
+html[data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.048);--o-wash:rgba(232,130,77,.15);color-scheme:dark}
+html[data-theme="dark"] body,html[data-theme="dark"] header,html[data-theme="dark"] aside{background:var(--p);color:var(--n)}
+html[data-theme="dark"] th{background:#1B2533;color:#F2F0E9;border-bottom:2px solid var(--o)}
+html[data-theme="dark"] tr:nth-child(even){background:rgba(232,230,223,.035)}
+html[data-theme="dark"] p code,html[data-theme="dark"] li code,html[data-theme="dark"] td code{background:rgba(232,230,223,.09);color:#F3C6A5}
+html[data-theme="dark"] .code-dark,html[data-theme="dark"] .code-box{background:#090D12;color:#E2E8F0;border:1px solid var(--line)}
+html[data-theme="dark"] .code-dark .code-head,html[data-theme="dark"] .code-box .code-head{background:#121923;border-bottom:1px solid var(--line);color:#98A4B3}
+html[data-theme="dark"] .code-box .code-lang{color:#0F141B}
+html[data-theme="dark"] .code-box .code-title{color:#E8E6DF}
+html[data-theme="dark"] .code-dark .copy-btn,html[data-theme="dark"] .code-box .code-copy{background:rgba(232,230,223,.09);color:#E8E6DF;border-color:rgba(232,230,223,.18)}
+html[data-theme="dark"] .code-dark .copy-btn:hover,html[data-theme="dark"] .code-box .code-copy:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .code-dark pre{color:#E2E8F0}
+html[data-theme="dark"] .code-box .code-ln{color:rgba(232,230,223,.38)}
+html[data-theme="dark"] .code-box .tk-ty{color:#F2F0E9;text-decoration-color:rgba(232,130,77,.55)}
+html[data-theme="dark"] .code-box .tk-str{color:rgba(232,230,223,.82)}
+html[data-theme="dark"] .code-box .tk-cmt{color:rgba(152,164,179,.75)}
+html[data-theme="dark"] .prompt-head{background:#1B2533;color:#F2F0E9;border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .prompt-head span{color:#0F141B}
+html[data-theme="dark"] .decision{background:#16202C;color:#E8E6DF;border:1px solid var(--line);border-left:6px solid var(--o)}
+html[data-theme="dark"] .tool,html[data-theme="dark"] .lab,html[data-theme="dark"] .quiz{background:#141B24;border-color:var(--line)}
+html[data-theme="dark"] .trio div,html[data-theme="dark"] .metrics div{background:#141B24}
+html[data-theme="dark"] .tool input[type=number],html[data-theme="dark"] .lab input[type=number],html[data-theme="dark"] .tool select,html[data-theme="dark"] .lab select,html[data-theme="dark"] textarea{background:#0D1218;border-color:rgba(232,230,223,.2);color:var(--n)}
+html[data-theme="dark"] .tool button,html[data-theme="dark"] .lab button,html[data-theme="dark"] .quiz button,html[data-theme="dark"] .bar button{background:#223042;color:#F2F0E9;border:1px solid rgba(232,230,223,.18)}
+html[data-theme="dark"] .tool button:hover,html[data-theme="dark"] .lab button:hover,html[data-theme="dark"] .quiz button:hover,html[data-theme="dark"] .bar button:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .quiz-row details p{background:#0D1218;color:var(--n)}
+html[data-theme="dark"] .quick a{background:#161E28;color:var(--n);border:1px solid var(--line)}
+html[data-theme="dark"] .quick a:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .view{background:#141B24;border-color:rgba(232,230,223,.18);border-radius:4px;overflow:hidden}
+html[data-theme="dark"] figure .view img,html[data-theme="dark"] .canvas img{filter:invert(.91) hue-rotate(180deg) saturate(1.12) contrast(.97)}
+html[data-theme="dark"] dialog{background:#141B24;color:var(--n);border:1px solid rgba(232,230,223,.2)}
+html[data-theme="dark"] dialog::backdrop{background:rgba(4,7,11,.82);backdrop-filter:blur(4px)}
+body,header,aside,.tool,.lab,.quiz,.decision,.ch-tabs-wrap,.ch-tab,.pager-btn,.search-trigger,.theme-toggle{transition:background-color .22s ease,color .22s ease,border-color .22s ease}
+body{margin:0}
+a,button,summary{cursor:pointer;color:inherit;text-decoration:none}
+a.ext,main a{color:var(--n);border-bottom:1px solid var(--o);padding-bottom:1px}
+a.ext:hover,main a:hover{color:var(--o)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0}
+header{position:sticky;top:0;z-index:5;background:var(--p);border-bottom:1px solid var(--line)}
+header>div,.layout{width:min(1180px,93%);margin:auto}
+header>div,.logo,.bar,.progress{display:flex;align-items:center;justify-content:space-between}
+header>div{height:68px}
+.logo{font-weight:700;font-size:21px;gap:10px}
+.logo span{letter-spacing:.9px;font:500 14px Arial;color:var(--g);padding-left:12px;border-left:1px solid var(--line)}
+.jump,#toc{font-size:15px;font-weight:600}
+#toc{display:none}
+header i{height:3px;background:var(--o);position:absolute;bottom:-2px;left:0;width:0}
+.layout{display:grid;grid-template-columns:248px minmax(0,840px);gap:5.5%;justify-content:start}
+aside{min-width:0}
+nav{position:sticky;top:88px;max-height:calc(100dvh - 108px);overflow:auto;font-size:14px;padding:0 14px 16px 0;scrollbar-width:thin}
+nav a{display:block;padding:4px 0;color:var(--g);line-height:1.65}
+nav a span{display:inline-block;width:30px;font:12.5px Arial}
+nav a.active,nav a:hover,.jump:hover{color:var(--n);font-weight:700}
+nav a.active span,nav a:hover span{color:var(--o);font-weight:700}
+/* Two-level collapsible TOC for handbook mode */
+nav a.sub{font-size:13px;padding:3px 0 3px 16px;border-left:1.5px solid var(--line);margin-left:6px;display:none}
+nav a.sub.expanded{display:block}
+nav a.sub.active{border-left-color:var(--o);color:var(--n);font-weight:650}
+.navtitle{margin:16px 0 8px;letter-spacing:2px;font-size:13.5px;font-weight:650;border-bottom:1px solid var(--line);padding:0 0 6px}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.quick a{background:var(--wash);text-align:center;color:var(--n);font-weight:500;padding:6px 4px;border-radius:3px}
+.quick a:hover{background:var(--n);color:var(--p)}
+main{min-width:0;font-size:18px;line-height:1.96;overflow-wrap:anywhere}
+p{margin:1.05em 0}
+ul,ol{margin:.85em 0 1.2em;padding-left:1.45em}
+li{margin:.36em 0}
+strong,h1,h2,h3,h4,h5{font-weight:650}
+.hero{padding:52px 0 26px;border-bottom:2px solid var(--n);margin-bottom:32px}
+.series{letter-spacing:2.2px;font-weight:650;display:flex;gap:14px;align-items:center;font-size:15px}
+.series:before{content:"";width:35px;height:4px;background:var(--o)}
+h1{font-size:clamp(31px,3.5vw,48px);line-height:1.35;letter-spacing:-.03em;margin:22px 0 18px;font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif;font-weight:900;text-wrap:balance}
+.sub{font-size:19px;color:var(--g)}
+.term,.hint,figcaption,.after,footer{color:var(--g);font-size:15px;line-height:1.76}
+.term{font-size:14px;margin:18px 0}
+.term b{margin-right:13px;color:var(--n);border-left:3px solid var(--o);padding-left:9px}
+.hero .term{margin-bottom:0}
+/* Series chapter progress bar (handbook mode) */
+.chapter-bar{margin:24px 0 34px;padding:16px 20px;border:1px solid var(--line);background:var(--wash)}
+.chapter-bar .kicker{font-size:13px;letter-spacing:.08em;color:var(--g);font-weight:600;margin-bottom:12px}
+.chapter-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:8px}
+.chapter-step{text-align:center;border-top:4px solid var(--line);padding:8px 4px 2px;font-size:13.5px;color:var(--g);line-height:1.45}
+.chapter-step span{display:block;font:700 12px Arial}
+.chapter-step.current{border-top-color:var(--o);color:var(--n);font-weight:700}
+.chapter-step.current span{color:var(--o)}
+h2{margin:82px 0 28px;padding-top:28px;border-top:2px solid var(--n);font-size:29px;line-height:1.46;position:relative;text-wrap:pretty}
+h2:before{content:"";position:absolute;left:0;top:-2px;width:60px;height:5px;background:var(--o)}
+h3{font-size:22px;margin:40px 0 16px;line-height:1.58}
+h4{font-size:20px;margin:26px 0 12px;line-height:1.5;color:var(--n)}
+h5{font-size:17px;margin:20px 0 8px;color:var(--n)}
+blockquote{margin:30px 0;border-left:4px solid var(--o);padding:4px 22px;font-size:20px;line-height:1.8}
+blockquote p{margin:0}
+figure{margin:30px 0 38px;break-inside:avoid}
+.view{cursor:zoom-in;width:100%;display:block;border:1px solid var(--line);background:var(--p)}
+.view:hover{border-color:var(--o)}
+img{width:100%;display:block}
+figcaption{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding-top:10px;font-size:14px}
+figcaption>span{grid-column:2;text-align:center}
+.zoom{grid-column:3;justify-self:end;white-space:nowrap;min-height:38px;color:var(--n);font-weight:600}
+a.cite-tag{display:inline-flex;align-items:center;gap:5px;font:600 12.5px Arial,"PingFang SC",sans-serif;color:var(--g);background:var(--wash);border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:4px;padding:3px 10px;margin:2px 0 14px;text-decoration:none}
+a.cite-tag:hover{color:var(--o);border-color:var(--o);background:var(--o-wash)}
+html[data-theme="dark"] a.cite-tag{background:rgba(232,230,223,.06);border-color:rgba(232,230,223,.18);color:#B8C2CC}
+html[data-theme="dark"] a.cite-tag:hover{color:var(--o);border-color:var(--o)}
+.tbl{overflow:auto;margin:24px 0 30px;scrollbar-width:thin}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.68}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:12px 11px;word-break:normal;overflow-wrap:break-word}
+th{background:var(--n);color:var(--p);font-weight:550;white-space:nowrap}
+td:first-child{font-weight:600;min-width:108px}
+tr:nth-child(even){background:var(--wash)}
+/* Inline Code, Prompt Box, Scheme A (.code-box), and Legacy Dark Code (.code-dark) */
+p code,li code,td code{background:var(--wash);padding:2px 6px;border-radius:3px;font:14.5px ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--n)}
+.prompt-box{border:1px solid var(--line);margin:24px 0 30px;background:var(--wash)}
+.prompt-head{display:flex;align-items:center;gap:12px;background:var(--n);color:var(--p);padding:10px 18px;font-size:15px}
+.prompt-head span{background:var(--o);padding:2px 8px;font-size:12.5px;font-weight:700;border-radius:3px}
+.prompt-box pre{margin:0;padding:18px 20px;overflow:auto;font:14px/1.72 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;color:var(--n)}
+.code-box{border:1px solid var(--n);border-radius:6px;overflow:hidden;margin:24px 0 30px;background:var(--n);color:var(--p)}
+.code-box .code-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 14px;background:var(--n);border-bottom:1px solid #F5F4EF26;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.code-meta{display:flex;align-items:center;gap:10px;min-width:0}
+.code-lang{background:var(--o);color:var(--p);padding:2px 8px;font:700 11.5px Arial;letter-spacing:1px;border-radius:3px;flex:none}
+.code-title{font-size:13.5px;font-weight:600;color:var(--p);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.code-copy{font:600 12.5px "PingFang SC","Microsoft YaHei",sans-serif;padding:4px 10px;border-radius:3px;background:#F5F4EF14;color:var(--p);border:1px solid #F5F4EF33;flex:none}
+.code-copy:hover{background:var(--o);border-color:var(--o)}
+.code-body{padding:12px 0;overflow:auto;font:13.5px/1.68 ui-monospace,"SF Mono",Menlo,Consolas,monospace;scrollbar-width:thin}
+.code-line{display:grid;grid-template-columns:42px minmax(0,1fr);padding:0 16px 0 0}
+.code-ln{text-align:right;padding-right:14px;user-select:none;font-size:12px;color:#F5F4EF66}
+.code-lc{white-space:pre}
+.code-box .tk-kw{color:var(--o);font-weight:700}
+.code-box .tk-ty{color:var(--p);font-weight:700;text-decoration:underline;text-decoration-color:#D96C3788;text-underline-offset:3px}
+.code-box .tk-str{color:#F5F4EFCC}
+.code-box .tk-cmt{color:#F5F4EF80;font-style:italic}
+.code-dark{position:relative;margin:24px 0 30px;background:var(--n);color:var(--p);border-radius:4px;overflow:hidden}
+.code-dark .code-head{display:flex;align-items:center;justify-content:space-between;padding:7px 14px;border-bottom:1px solid #f5f4ef24;font:12px Arial;letter-spacing:1px;color:#f5f4efbb}
+.code-dark .copy-btn{background:#f5f4ef1a;color:var(--p);padding:3px 10px;border-radius:3px;font-size:12.5px}
+.code-dark .copy-btn:hover{background:var(--o)}
+.code-dark pre{margin:0;padding:16px 18px;overflow:auto;font:13.5px/1.68 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre;color:var(--p)}
+/* Math & MathML */
+.eq{display:flex;align-items:center;justify-content:center;gap:.55em;font-size:20px;line-height:1.5;background:var(--wash);padding:18px 12px;margin:18px 0;border-left:3px solid var(--n)}
+.fraction{display:inline-grid;text-align:center}
+.fraction span:first-child{border-bottom:1.5px solid var(--n)}
+.fraction span{padding:2px 8px}
+math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Apple Symbols",math,serif}
+math annotation{display:none!important}
+.math.display{display:block;max-width:100%;overflow-x:auto;margin:20px 0;padding:14px 10px;background:var(--wash);border-left:3px solid var(--n);font-size:1.12em;text-align:center}
+math[display="block"]{display:block math;max-width:100%;overflow-x:auto;margin:20px 0;padding:14px 10px;background:var(--wash);border-left:3px solid var(--n);font-size:1.15em;text-align:center}
+math[display="inline"]{display:inline math;font-size:1.04em}
+/* Interactive Tools, Labs, and Quizzes */
+.trio,.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0;gap:1px;background:var(--line);border:1px solid var(--line)}
+.trio div,.metrics div{background:var(--p);padding:18px 16px;font-size:15px}
+.trio b,.metrics b,.decision b{display:block;font-size:clamp(19px,2.1vw,26px);line-height:1.4;font-family:Arial,"PingFang SC",sans-serif;margin:5px 0}
+.trio small,.metrics small{font-size:13.5px;color:var(--g);display:block}
+.tool,.lab,.quiz{border:1px solid var(--line);border-top:5px solid var(--n);padding:28px 30px;font-size:16px;line-height:1.65;margin:30px 0 42px;background:var(--wash)}
+.lab{border-top-color:var(--o)}
+.tool h4,.lab h4,.quiz h4{margin-top:0;font-size:22px}
+.twos{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin-bottom:18px}
+.tool label,.lab label{display:block;min-width:0}
+.tool input[type=number],.lab input[type=number],.tool select,.lab select,textarea{width:100%;padding:8px 10px;background:var(--p);border:1px solid var(--line);margin-top:5px;font-weight:600;font-size:16px}
+.tool .slide,.lab .slide,.tool .sc{display:grid;align-items:center;grid-template-columns:1fr auto;gap:5px 14px;margin:10px 0}
+input[type=range]{width:100%;grid-column:1/-1;margin:0;accent-color:var(--o);height:28px;cursor:pointer}
+output{font-weight:650}
+.tool .sc{grid-template-columns:1.6fr 92px 2fr 52px;border-bottom:1px solid var(--line);margin:0;padding:10px 0}
+.sc small{color:var(--g);font-size:13.5px}
+.sc input[type=range]{grid-column:auto}
+.sc output{text-align:right}
+.tick{display:flex;align-items:flex-start;gap:11px;padding:8px 0;min-height:42px;cursor:pointer}
+.tick input{flex:none;margin:4px 0 0;width:19px;height:19px;accent-color:var(--n)}
+.tick:has(:checked){font-weight:600}
+.quiz-row{border-bottom:1px solid var(--line);padding:12px 0}
+.quiz-row:last-child{border-bottom:0}
+.quiz-row label{display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.68;cursor:pointer}
+.quiz-row input{margin-top:5px;width:18px;height:18px;accent-color:var(--o);flex:none}
+.quiz-row details{margin:8px 0 0 28px}
+.quiz-row summary{font-size:14px;color:var(--o);font-weight:600}
+.quiz-row details p{background:var(--p);border-left:3px solid var(--o);padding:10px 14px;margin:8px 0 0;font-size:14.5px;color:var(--n)}
+.decision{background:var(--n);color:var(--p);padding:18px 20px;margin:16px 0;border-left:6px solid var(--o)}
+.tool button,.lab button,.quiz button,.bar button{background:var(--n);color:var(--p);padding:9px 17px;min-height:42px;font-size:15px;margin-top:8px;border-radius:3px}
+.tool button:hover,.lab button:hover,.quiz button:hover,.bar button:hover{background:var(--o)}
+.progress{gap:16px;margin-bottom:12px}
+progress{flex:1;min-width:0;height:13px;accent-color:var(--o)}
+dialog{color:var(--n);background:var(--p);width:min(1400px,96vw);max-width:98vw;max-height:96dvh;padding:0;border:0}
+dialog::backdrop{background:#172b3aca}
+body:has(dialog[open]){overflow:hidden}
+.bar{gap:7px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.bar button{margin:0;padding:7px 12px}
+.bar button:last-child{margin-left:auto}
+.canvas{overflow:auto;max-height:calc(96dvh - 62px)}
+.canvas img{max-height:calc(96dvh - 66px);object-fit:contain}
+.canvas.full img{max-height:none;width:max(100%,1060px)}
+.after,footer{margin:48px 0;padding-top:18px;border-top:1px solid var(--line)}
+footer{font-size:14px}
+footer a{float:right;font-weight:600;border:0}
+@media(max-width:1020px){
+  .layout{display:block;max-width:820px;width:90%}
+  header>div{width:90%;max-width:820px}
+  #toc{display:block;min-height:44px}
+  .jump{display:none}
+  aside{display:none;position:fixed;inset:69px 0 0;z-index:4;background:var(--p);overflow:auto}
+  aside.on{display:block}
+  nav{margin:0 auto;width:90%;max-width:820px;position:static;max-height:none;display:flex;flex-direction:column;padding:10px 0 30px;font-size:16px}
+  nav a{padding:7px 0;min-height:42px}
+  .quick{order:-1;grid-template-columns:1fr 1fr}
+  .navtitle:last-of-type{display:none}
+  nav .navtitle:nth-last-child(2){order:-2}
+  h1{font-size:5.2vw}
+  .hero{padding-top:34px}
+}
+@media(max-width:640px){
+  .logo span{display:none}
+  header>div{height:56px}
+  .logo{font-size:18px}
+  .logo svg{width:28px}
+  aside{top:57px}
+  main{font-size:17px;line-height:1.9}
+  h1{font-size:6.2vw;line-height:1.45;margin:14px 0;font-weight:800}
+  .hero{padding:28px 0 20px;margin-bottom:24px}
+  .series{font-size:13px;letter-spacing:1px}
+  .sub{font-size:16px}
+  h2{font-size:23px;margin:54px 0 20px;padding-top:20px}
+  h3,h4{font-size:19.5px;margin-top:28px}
+  .tbl:before{content:"左右滑动查看表格";font-size:13px;color:var(--g)}
+  table{min-width:540px;font-size:14.5px}
+  .tool,.lab,.quiz{padding:18px 14px;font-size:15px}
+  .tool .sc{grid-template-columns:1fr auto auto}
+  .tool .sc input{grid-row:2;grid-column:1/-1}
+  .twos,.trio,.metrics{grid-template-columns:1fr;gap:10px}
+  figcaption{grid-template-columns:1fr;justify-items:center;gap:4px}
+  figcaption>span,.zoom{grid-column:1;justify-self:center}
+  .eq{font-size:16px}
+}
+@media print{
+  header,aside,.zoom,button:not(.view),.tbl:before,.copy-btn,.code-copy{display:none!important}
+  .layout{display:block;width:100%}
+  main{font-size:11pt}
+  .tool,.lab,.quiz,.code-box{break-inside:avoid}
+  h2,h3,h4{break-after:avoid}
+  *{print-color-adjust:exact}
+  table{min-width:0;font-size:10pt}
+  figure img{max-height:85vh;object-fit:contain}
+  .quiz-row details:not([open]) p{display:block}
+}
+
+  /* FDE-06 Interactive Labs & Calculators (Light & Dark Theme) */
+  #timeout, #sim, #lab, #gpu-calc, #eval-lab, #calculator, section.lab, section.calc {
+    margin: 34px 0;
+    padding: 24px 26px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--orange);
+    border-radius: 6px;
+  }
+  #timeout h2, #timeout h3, #timeout h4,
+  #sim h2, #sim h3, #sim h4,
+  #lab header, #gpu-calc h3, #eval-lab h3, #calculator h2 {
+    margin: 0 0 12px;
+    padding: 0;
+    border: 0;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  #sim .kicker, #gpu-calc .kicker {
+    font-size: 12px;
+    letter-spacing: .08em;
+    color: var(--orange);
+    font-weight: 700;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  #timeout .tabs, #timeout .controls, #sim .controls, #lab form, #eval-lab .controls,
+  #gpu-calc .form, #calculator .params {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    margin: 14px 0;
+    align-items: center;
+  }
+  #gpu-calc .form, #calculator .params, #lab form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    align-items: stretch;
+  }
+  #sim label, #lab label, #eval-lab label, #gpu-calc label, #calculator label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 10px 12px;
+  }
+  #sim select, #lab select, #lab input, #eval-lab select, #gpu-calc input, #calculator input {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--card);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  #timeout button, #sim button, #lab button, #gpu-calc button, #eval-lab button, #calculator button {
+    padding: 7px 14px;
+    border: 1px solid var(--navy);
+    border-radius: 4px;
+    background: var(--navy);
+    color: var(--paper);
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .15s ease, background .15s ease;
+  }
+  #timeout button:hover, #sim button:hover, #gpu-calc button:hover { opacity: .88; }
+  #timeout button[aria-selected="true"], #timeout button.active {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff;
+  }
+  #sim button.secondary {
+    background: transparent;
+    color: var(--navy);
+  }
+  #stage {
+    margin: 14px 0;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 10px;
+    overflow: hidden;
+  }
+  #stage svg { width: 100%; height: auto; display: block; }
+  #sim output, #verdict, #reason, #decision, #gpu-status {
+    display: block;
+    margin: 14px 0 8px;
+    padding: 12px 16px;
+    background: var(--paper);
+    border-left: 3px solid var(--orange);
+    border-radius: 0 4px 4px 0;
+    font-family: var(--mono);
+    font-size: 13.5px;
+    white-space: pre-wrap;
+    color: var(--ink);
+  }
+  #sim .simgrid, #eval-lab .metrics, #calculator .outputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+  #sim .simgrid > div, #eval-lab .metrics > div, #calculator .outputs .metric {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+    color: var(--gray);
+  }
+  #sim .simgrid b, #sim .simgrid strong, #eval-lab .metrics b, #calculator .outputs .metric b {
+    display: block;
+    margin-top: 4px;
+    font-size: 1.15rem;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+  }
+  #sim .simtrack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+  }
+  #sim .simtrack span {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12.5px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--gray);
+  }
+  #sim .simtrack span.on, #sim .simtrack span.active {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff;
+    font-weight: 600;
+  }
+  #eval-lab .results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+  #eval-lab .results > div {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 12px 14px;
+  }
+  #eval-lab .results pre {
+    margin: 8px 0 0;
+    padding: 10px;
+    background: #172B3A;
+    color: #F5F4EF;
+    border-radius: 4px;
+    font-size: 12.5px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  #gpu-bar {
+    display: flex;
+    height: 30px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--line);
+    margin: 12px 0 8px;
+  }
+  #gpu-bar span { height: 100%; display: block; min-width: 0; transition: width .2s ease; }
+  #gpu-out strong { color: var(--orange); font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+  #lab ol, #lab ul { margin: 10px 0 0; padding-left: 20px; font-size: 14px; }
+  [data-theme="dark"] #timeout button,
+  [data-theme="dark"] #sim button,
+  [data-theme="dark"] #gpu-calc button {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #14191F;
+  }
+  [data-theme="dark"] #sim button.secondary {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--line);
+  }
+  [data-theme="dark"] #stage { background: #F5F4EF; }
+
+</style>
+</head>
+<body id="top">
+<header>
+  <div>
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+      风柳骑士 <span>Knowledge Visualization</span>
+    </a>
+    <button id="toc" aria-expanded="false">目录与工具　☰</button>
+    <a class="jump" href="#calculator">成本测算 ↘　↘</a>
+  </div>
+  <i id="reading"></i>
+</header>
+<div class="layout">
+  <aside>
+    <nav>
+      <div class="navtitle">章节目录</div>
+      <a href="#导言从一次调用成功到一项业务可持续运行" data-sec="导言从一次调用成功到一项业务可持续运行"><span class="n">01</span><span>导言：从一次调用成功到一项业务可持续运行</span></a>
+      <a href="#第-18-章-ai-系统的性能指标与容量规划" data-sec="第-18-章-ai-系统的性能指标与容量规划"><span class="n">02</span><span>第 18 章 AI 系统的性能指标与容量规划</span></a>
+      <a href="#第-19-章-ai-应用性能优化" data-sec="第-19-章-ai-应用性能优化"><span class="n">03</span><span>第 19 章 AI 应用性能优化</span></a>
+      <a href="#第-20-章-token-成本与企业-ai-成本治理" data-sec="第-20-章-token-成本与企业-ai-成本治理"><span class="n">04</span><span>第 20 章 Token 成本与企业 AI 成…</span></a>
+      <a href="#本部分现场工作台" data-sec="本部分现场工作台"><span class="n">05</span><span>本部分现场工作台</span></a>
+      <div class="navtitle">实战工具</div>
+      <div class="quick"><a href="#calculator"><span class="n">★</span><span>成本测算 ↘</span></a></div>
+    </nav>
+  </aside>
+  <main>
+    <article>
+      <header class="hero">
+  <div class="eyebrow">风柳骑士 · FDE 交付实战 · 第六篇 PART 06（第 18–20 章）</div>
+  <h1>并发、性能与成本治理</h1>
+  <p class="subtitle">从一次调用成功到一项业务可持续运行：端到端时延拆解、容量规划、并行与多层缓存优化，以及 Token 成本与单位业务盈亏治理。</p>
+  <div class="meta-bar">
+    <span><strong>第六篇 · 分册 06/06</strong></span>
+    <span><strong>第 18–20 章</strong></span>
+    <span><strong>7</strong> 张矢量信息图</span>
+    <span><strong>100%</strong> 离线可读</span>
+  </div>
+</header>
+<blockquote>
+<p>生产环境里，每一次模型调用都占用时间、消耗资源、产生费用。FDE
+要能够解释：系统在多少人同时使用的时候仍然可用，性能瓶颈在哪里，以及每完成一项业务任务究竟花多少钱。</p>
+</blockquote>
+<h2 id="导言从一次调用成功到一项业务可持续运行">导言：从一次调用成功到一项业务可持续运行</h2>
+<p>前五个部分依次讨论了企业系统集成、安全、模型基础设施、可靠执行与可观测性。现在假设销售人员已能通过
+Agent（智能体）提交报价，系统并行查询客户信用和库存，获得批准后生成 ERP
+订单草稿。但月底全公司同时使用时，客服群里出现三类抱怨：首字迟迟不来，订单创建后页面仍转圈，模型账单突然增长。</p>
+<p>这三件事可能来自同一个原因，也可能毫不相干。模型网关队列过长会拖慢首字，ERP
+写入等待会拖慢最终业务结果，长上下文和隐蔽重试会增加费用。第五部分留下的
+Trace（链路追踪）与评测集，在这里成为性能优化的基准和回归护栏。</p>
+<p>本部分的三章分别回答三个问题。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>章节</th>
+<th>核心问题</th>
+<th>FDE 参与程度</th>
+<th>掌握深度</th>
+<th>核心交付物</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>18</td>
+<td>系统能承受多少业务量？</td>
+<td>主导业务指标、协同压测</td>
+<td>能设计、计算、验收</td>
+<td>容量规划表、压测报告</td>
+</tr>
+<tr class="even">
+<td>19</td>
+<td>怎样在质量约束下提升速度？</td>
+<td>主导调用链、协同工程团队</td>
+<td>能定位瓶颈、设计优化方案</td>
+<td>延迟分解、优化实验记录</td>
+</tr>
+<tr class="odd">
+<td>20</td>
+<td>系统投入能否持续产生业务收益？</td>
+<td>主导成本口径与价值核算</td>
+<td>能建模、报价、监控</td>
+<td>单位业务成本表、预算与 ROI 模型</td>
+</tr>
+</tbody>
+</table></div>
+<p>所有案例中的数量、价格、容量均为教学假设。上线时替换为客户实测、厂商合同与财务确认数据。</p>
+<h2 id="第-18-章-ai-系统的性能指标与容量规划">第 18 章　AI
+系统的性能指标与容量规划</h2>
+<h3 id="一个请求究竟有多慢">18.1 一个请求究竟有多慢</h3>
+<p>设想销售在对话框点击「生成订单草稿」。从点击到界面出现第一段文字之间，可能发生身份校验、租户配额检查、知识检索、模型网关入队、推理预填充（Prefill）等动作。模型开始输出文字之后，还可能发起库存和信用查询，进入审批，再调用
+ERP 写接口。</p>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQwNiIgdmlld0JveD0iMCAwIDEwNjAgNDA2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4gOasoeS4muWKoeivt+axgueahOerr+WIsOerr+aXtuW7tiIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5LiA5qyh5Lia5Yqh6K+35rGC55qE56uv5Yiw56uv5pe25bu2PC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl8xX2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQwNiIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzAxPC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuS4gOasoeS4muWKoeivt+axgueahOerr+WIsOerr+aXtuW7tjwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIxOTguMCIgdmlld0JveD0iMCAxMjMgMTAwMCAyMDIiPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PHJlY3QgeD0iNzUiIHk9IjE3NCIgd2lkdGg9IjE0LjY1NTE3MjQxMzc5MzEwNSIgaGVpZ2h0PSI1MyIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIwLjA2IiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMSIvPjxyZWN0IHg9Ijg5LjY1NTE3MjQxMzc5MzExIiB5PSIxNzQiIHdpZHRoPSIyMDUuMTcyNDEzNzkzMTAzNDYiIGhlaWdodD0iNTMiIGZpbGw9IiNEOTZDMzciIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMTkyLjI0MTM3OTMxMDM0NDgzIiB5PSIxOTYiIGZpbGw9IiNGNUY0RUYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPummluasoeaooeWeizwvdGV4dD48dGV4dCB4PSIxOTIuMjQxMzc5MzEwMzQ0ODMiIHk9IjIxNyIgZmlsbD0iI0Y1RjRFRiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Mi44czwvdGV4dD48cmVjdCB4PSIyOTQuODI3NTg2MjA2ODk2NTciIHk9IjE3NCIgd2lkdGg9IjEwOS45MTM3OTMxMDM0NDgyOCIgaGVpZ2h0PSI1MyIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIwLjA2IiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjM0OS43ODQ0ODI3NTg2MjA3IiB5PSIxOTYiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuW5tuihjOivu+WPljwvdGV4dD48dGV4dCB4PSIzNDkuNzg0NDgyNzU4NjIwNyIgeT0iMjE3IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLjVzPC90ZXh0PjxyZWN0IHg9IjQwNC43NDEzNzkzMTAzNDQ5IiB5PSIxNzQiIHdpZHRoPSIyMTkuODI3NTg2MjA2ODk2NTciIGhlaWdodD0iNTMiIGZpbGw9IiNEOTZDMzciIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTE0LjY1NTE3MjQxMzc5MzEiIHk9IjE5NiIgZmlsbD0iI0Y1RjRFRiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+56ys5LqM5qyh5qih5Z6LPC90ZXh0Pjx0ZXh0IHg9IjUxNC42NTUxNzI0MTM3OTMxIiB5PSIyMTciIGZpbGw9IiNGNUY0RUYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjMuMHM8L3RleHQ+PHJlY3QgeD0iNjI0LjU2ODk2NTUxNzI0MTQiIHk9IjE3NCIgd2lkdGg9IjE0Ni41NTE3MjQxMzc5MzEwNSIgaGVpZ2h0PSI1MyIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIwLjA2IiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjY5Ny44NDQ4Mjc1ODYyMDciIHk9IjE5NiIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RVJQIOWGmeWFpTwvdGV4dD48dGV4dCB4PSI2OTcuODQ0ODI3NTg2MjA3IiB5PSIyMTciIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIuMHM8L3RleHQ+PHJlY3QgeD0iNzcxLjEyMDY4OTY1NTE3MjQiIHk9IjE3NCIgd2lkdGg9IjE1My44NzkzMTAzNDQ4Mjc2MiIgaGVpZ2h0PSI1MyIgZmlsbD0iI0Q5NkMzNyIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI4NDguMDYwMzQ0ODI3NTg2MyIgeT0iMTk2IiBmaWxsPSIjRjVGNEVGIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7mnIDnu4jlm57lpI08L3RleHQ+PHRleHQgeD0iODQ4LjA2MDM0NDgyNzU4NjMiIHk9IjIxNyIgZmlsbD0iI0Y1RjRFRiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Mi4xczwvdGV4dD48bGluZSB4MT0iNzUiIHkxPSIxNTUiIHgyPSI5MjUiIHkyPSIxNTUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNzUiIHk9IjE0NiIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7nlKjmiLfngrnlh7s8L3RleHQ+PHRleHQgeD0iOTI1IiB5PSIxNDYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPuS4muWKoeWujOaIkDwvdGV4dD48bGluZSB4MT0iNzUiIHkxPSIyNTUiIHgyPSI5MjUiIHkyPSIyNTUiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNzUiIHk9IjI4MSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4wczwvdGV4dD48dGV4dCB4PSI5MjUiIHk9IjI4MSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9ImVuZCI+MTEuNnPvvIjmnLrlmajlhbPplK7ot6/lvoTvvIk8L3RleHQ+PHRleHQgeD0iNzUiIHk9IjMxMyIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7mnYPpmZDmo4Dmn6UgMC4yc++8m+aooeWei+auteWPr+WGjeaLhuaOkumYn+OAgVByZWZpbGzjgIFEZWNvZGXjgII8L3RleHQ+PC9nPgo8L3N2Zz4KPHBhdGggZD0iTTQwIDM0OCBMMTAyMCAzNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjMwIi8+Cjx0ZXh0IHg9IjQwIiB5PSIzODQiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7orqHml7bovrnnlYzlhrPlrprmtYvph4/lj6PlvoTjgILpppblrZfliLDovr7kuI7kuJrliqHlrozmiJDlj6/og73nm7jpmpTmlbDnp5LjgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMjAiIHk9IjM4NCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEZERSDkuqTku5jlrp7miJg8L3RleHQ+Cjwvc3ZnPgo=" alt="图 6–6–01　一次业务请求的端到端时延" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–01　一次业务请求的端到端时延</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<p>业务延迟需要从用户真正关心的事件来定义。对问答，重要的是首字和完成时间。对后台批处理，重要的是任务截止时间和处理积压。对订单，重要的是草稿状态可以被核验的时间。对
+HITL（人在回路），还应把人类审批等待与机器处理分开报告。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>指标</th>
+<th>定义与测量边界</th>
+<th>常见误读</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>QPS（请求/秒）</td>
+<td>在指定入口每秒收到或完成的请求数，区分到达与成功吞吐</td>
+<td>将用户请求与模型请求混用</td>
+</tr>
+<tr class="even">
+<td>TPS（事务/秒）</td>
+<td>每秒完成的业务事务数，需声明事务定义</td>
+<td>将 Token/s 也简称 TPS 导致混淆</td>
+</tr>
+<tr class="odd">
+<td>并发数</td>
+<td>某一时刻在途任务数，包括明确约定的等待阶段</td>
+<td>等同于账号数量或日活</td>
+</tr>
+<tr class="even">
+<td>TTFT（首 Token 时间）</td>
+<td>从选定请求起点到收到首个有效输出 Token 的时间</td>
+<td>当成纯 GPU 计算时间，或把占位消息算成首字</td>
+</tr>
+<tr class="odd">
+<td>TPOT（每输出 Token 时间）</td>
+<td>常用定义为 (最后 Token 时刻 − 首 Token 时刻)/(输出 Token
+数−1)，只有输出数大于 1 时有意义</td>
+<td>用 1/平均 TPS 代表每个用户的速度</td>
+</tr>
+<tr class="even">
+<td>ITL（Token 间延迟）</td>
+<td>相邻输出 Token 的间隔，可统计分布</td>
+<td>忽略流式传输时多个 Token 可能同批到达</td>
+</tr>
+<tr class="odd">
+<td>Tokens/s</td>
+<td>每秒处理的 Token 数，分别记录单路生成速度、全实例输入及输出吞吐</td>
+<td>把聚合吞吐当单路速度</td>
+</tr>
+<tr class="even">
+<td>E2E（端到端）</td>
+<td>用户请求开始至定义的业务完成事件</td>
+<td>忽略外部系统及异步任务</td>
+</tr>
+<tr class="odd">
+<td>P50/P95/P99</td>
+<td>选定样本分布的百分位数，P95 表示约 95% 样本不超过该值</td>
+<td>只统计成功请求，漏掉超时</td>
+</tr>
+<tr class="even">
+<td>Goodput（有效吞吐）</td>
+<td>单位时间内满足质量、延迟与正确性约束的成功任务数</td>
+<td>仅优化请求数，结果错误也计入</td>
+</tr>
+</tbody>
+</table></div>
+<p>TTFT 和 ITL/TPOT
+的具体采样口径在不同工具中可能存在差异，必须明确客户端、网关、推理服务各自的计时边界。参考
+NVIDIA 的 <a href="https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html">LLM
+性能指标说明</a>。</p>
+<h3 id="如何从业务量转换为模型负载">18.2 如何从业务量转换为模型负载</h3>
+<p>一个用户操作可能触发多个模型调用。容量规划不能简单地让「100
+个销售」对应「100 个模型并发」。</p>
+<p>把业务执行链拆解成如下数值。</p>
+<ul>
+<li>N：峰值窗口内活跃用户数。</li>
+<li>f：每人每分钟发起的业务任务数。</li>
+<li>A：平均每任务模型调用次数，包含实际重试和分支。</li>
+<li>I、O：单次调用输入、输出 Token 的均值（混合场景应逐类统计）。</li>
+<li>W：该边界内平均停留时间，秒。</li>
+</ul>
+<p>假设 120 位销售在 10 分钟冲刺窗口内每人平均每分钟发起 0.5
+次请求。</p>
+<ul>
+<li>业务请求到达率 λ = 120 × 0.5 ÷ 60 = 1 次/秒。</li>
+<li>每任务平均 3 次模型调用，模型平均到达率为 3 次/秒。</li>
+<li>平均每次输入 2,400 Token、输出 400 Token，则输入负载为 7,200
+Token/s，输出负载为 1,200 Token/s。</li>
+<li>若任务平均停留 12 秒，长期稳定状态下，业务在途并发约为 12。</li>
+</ul>
+<p>最后一步来自 Little 定律 L =
+λW，适用于边界一致、长期平均且系统稳定的情况。峰值瞬时拥塞、高重试放大和积压扩张时，要用实际流量曲线与队列数据验证。业务并发、模型并发、数据库连接数和并行
+Agent 数必须分别测量。</p>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQ1MCIgdmlld0JveD0iMCAwIDEwNjAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4muWKoeWzsOWAvOWmguS9lei9rOWMluS4uuaooeWei+i1hOa6kOmcgOaxgiIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5Lia5Yqh5bOw5YC85aaC5L2V6L2s5YyW5Li65qih5Z6L6LWE5rqQ6ZyA5rGCPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl8yX2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzAyPC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuS4muWKoeWzsOWAvOWmguS9lei9rOWMluS4uuaooeWei+i1hOa6kOmcgOaxgjwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIyNDIuMSIgdmlld0JveD0iMCAxMjMgMTAwMCAyNDciPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PHJlY3QgeD0iNDAiIHk9IjE2NSIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utb3BhY2l0eT0iMC40NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTIiIHk9IjE5MyIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4xMjAg5L2N5rS76LeD6ZSA5ZSuPC90ZXh0Pjx0ZXh0IHg9IjUyIiB5PSIyMTciIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MC41IOS7u+WKoS/kurov5YiG6ZKfPC90ZXh0PjxyZWN0IHg9IjI4MCIgeT0iMTY1IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIyOTIiIHk9IjE5MyIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4xIOS4muWKoeivt+axgi9zPC90ZXh0Pjx0ZXh0IHg9IjI5MiIgeT0iMjE3IiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuW5s+WdhyAxMiDnp5LlgZznlZk8L3RleHQ+PHJlY3QgeD0iNTIwIiB5PSIxNjUiIHdpZHRoPSIyMDAiIGhlaWdodD0iODAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNiIgc3Ryb2tlPSIjRDk2QzM3IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI1MzIiIHk9IjE5MyIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4zIOaooeWei+iwg+eUqC9zPC90ZXh0Pjx0ZXh0IHg9IjUzMiIgeT0iMjE3IiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuavj+S7u+WKoSAzIOasoeiwg+eUqDwvdGV4dD48cmVjdCB4PSI3NjAiIHk9IjE2NSIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utb3BhY2l0eT0iMC40NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNzcyIiB5PSIxOTMiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+OCw0MDAgVG9rZW4vczwvdGV4dD48dGV4dCB4PSI3NzIiIHk9IjIxNyIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7ovpPlhaUgNywyMDAgKyDovpPlh7ogMSwyMDA8L3RleHQ+PGxpbmUgeDE9IjI0MCIgeTE9IjIwNSIgeDI9IjI3NSIgeTI9IjIwNSIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjZjZwNl8yX2Fycm93KSIvPjxsaW5lIHgxPSI0ODAiIHkxPSIyMDUiIHgyPSI1MTUiIHkyPSIyMDUiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2Y2cDZfMl9hcnJvdykiLz48bGluZSB4MT0iNzIwIiB5MT0iMjA1IiB4Mj0iNzU1IiB5Mj0iMjA1IiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNmNnA2XzJfYXJyb3cpIi8+PGxpbmUgeDE9IjM4MCIgeTE9IjI0NSIgeDI9IjM4MCIgeTI9IjI3NCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjZjZwNl8yX2Fycm93KSIvPjxyZWN0IHg9IjI4MCIgeT0iMjc3IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjcwIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIyOTIiIHk9IjMwNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7nuqYgMTIg5Liq5Zyo6YCU5Lu75YqhPC90ZXh0Pjx0ZXh0IHg9IjI5MiIgeT0iMzI5IiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkwgPSDOu1c8L3RleHQ+PHRleHQgeD0iNTMwIiB5PSIzMDIiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+6L6T5YWl5LiO6L6T5Ye65ZCe5ZCQ5YiG5Yir6aqM566XPC90ZXh0Pjx0ZXh0IHg9IjUzMCIgeT0iMzMwIiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuecn+WunuWuuemHj+eUsSBTTE8g5Y6L5rWL6YeN5paw56Gu6K6kPC90ZXh0PjwvZz4KPC9zdmc+CjxwYXRoIGQ9Ik00MCAzOTIgTDEwMjAgMzkyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zMCIvPgo8dGV4dCB4PSI0MCIgeT0iNDI4IiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5bCG5rS76LeD55So5oi344CB5Lia5Yqh6K+35rGC44CB6LCD55So5pS+5aSn5ZKMIFRva2VuIOmAn+eOh+WIhuWIq+iuoemHj+OAgjwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNDI4IiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJlbmQiPumjjuafs+mqkeWjqyAgLyAgRkRFIOS6pOS7mOWunuaImDwvdGV4dD4KPC9zdmc+Cg==" alt="图 6–6–02　业务峰值如何转化为模型资源需求" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–02　业务峰值如何转化为模型资源需求</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<p>若有多个场景，按租户与任务类型分层加总。例如同时存在员工问答、合同审阅和销售草稿，合同审阅输入
+Token 很长，不能用所有请求的总体平均值掩盖资源竞争。对 P95
+上下文长度、大输出、缓存未命中和高工具扇出的情况做压力组合。对于请求量估计，留出实际业务增长余量，最终以压测得到的有效吞吐作为容量依据。</p>
+<h3 id="gpu-与模型服务究竟需要什么资源">18.3 GPU
+与模型服务究竟需要什么资源</h3>
+<p>自建推理服务需要把模型选择转成部署约束。GPU（图形处理器）显存主要承载模型权重、KV
+Cache（键值缓存）、计算临时张量以及运行时开销。粗略估算权重大小为参数量
+× 每参数字节数。例如 8B 参数的 BF16 权重约 16
+GB（十进制），实际驻留还要加上额外缓冲和框架开销。量化能够降低权重空间，但量化元数据、适用算子与效果回归仍需验证。</p>
+<p>对常规 Transformer，自回归推理的 KV 缓存可近似理解为：</p>
+<p><strong>KV 字节数 ≈ 2 × 层数 × KV 头数 × 头维度 × 每元素字节数 ×
+已缓存 Token 总数。</strong></p>
+<p>以 32 层、8 个 KV 头、头维 128、BF16 为例，每 Token 约 128
+KiB，单序列 8,192 Token 约 1
+GiB。真实占用还受架构、块分配、并行切分、量化与共享前缀影响。模型可能是稀疏专家架构、不同注意力机制或不同缓存格式，应根据实际配置计算。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>资源</th>
+<th>观察指标</th>
+<th>现场判断</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>显存</td>
+<td>权重、KV 缓存占用、分配失败</td>
+<td>长上下文、高并发是否挤压可用容量</td>
+</tr>
+<tr class="even">
+<td>GPU</td>
+<td>算力利用率、显存带宽、功耗</td>
+<td>结合 Prefill/Decode 阶段判断瓶颈</td>
+</tr>
+<tr class="odd">
+<td>CPU/RAM</td>
+<td>Token 化、调度、内存、序列化</td>
+<td>GPU 空闲而 CPU 满载时排查入口</td>
+</tr>
+<tr class="even">
+<td>网络</td>
+<td>传输时延、带宽、跨机互联</td>
+<td>多卡通信、跨区调用是否成为关键路径</td>
+</tr>
+<tr class="odd">
+<td>服务队列</td>
+<td>等待时长、等待任务数、拒绝率</td>
+<td>是否达到可接受的服务上限</td>
+</tr>
+<tr class="even">
+<td>外部系统</td>
+<td>连接池、限流、慢 SQL、接口 P95</td>
+<td>扩 GPU 不一定能提高订单吞吐</td>
+</tr>
+</tbody>
+</table></div>
+<p>Prefill
+处理输入上下文并建立缓存，Decode（解码）逐步生成输出。提高吞吐、降低
+TTFT、缩短单用户生成间隔之间存在资源权衡。相同 GPU
+和模型在不同上下文与输出分布下的吞吐不可直接互换。</p>
+<h3 id="如何进行压测">18.4 如何进行压测</h3>
+<p>首先定义
+SLO（服务等级目标）。以下为演示目标，业务负责人、系统负责人和 FDE
+要共同签字确认具体口径。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>场景</th>
+<th>负载</th>
+<th>示例 SLO</th>
+<th>统计方式</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>销售草稿</td>
+<td>1 次业务请求/秒</td>
+<td>P95 机器处理 ≤ 15 秒，正确草稿 ≥ 99%</td>
+<td>包含失败、超时和重试；审批等待单列</td>
+</tr>
+<tr class="even">
+<td>企业问答</td>
+<td>2 QPS</td>
+<td>TTFT P95 ≤ 2 秒，完成 P95 ≤ 10 秒</td>
+<td>真实输出，禁止占位符蒙混</td>
+</tr>
+<tr class="odd">
+<td>外呼通话</td>
+<td>80 路连接</td>
+<td>话轮时延 P95 ≤ 1.5 秒</td>
+<td>从用户话音结束到可听回复开始</td>
+</tr>
+<tr class="even">
+<td>异步摘要</td>
+<td>5,000 项/日</td>
+<td>当日成功完成 ≥ 99%</td>
+<td>按业务任务统计、含失败积压</td>
+</tr>
+</tbody>
+</table></div>
+<p>负载测试应使用脱敏数据、仿真或授权测试账套，写操作走真实权限路径，验证清理与幂等。开放到达模型按目标速率独立投递请求，闭合模型按虚拟用户完成后再提交，可模拟固定用户行为。只使用后一种容易在系统变慢时自动降低到达率，从而隐藏实际拥塞。参考
+<a href="https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/">Grafana
+k6 开放与闭合负载模型</a>。</p>
+<p>压测六个阶段：</p>
+<ol type="1">
+<li>基线测试：单业务任务、单用户、固定输入，记录完整
+Trace、模型用量和正确结果。</li>
+<li>阶梯测试：逐步增加到达速率，分别保持足够测量窗口。</li>
+<li>峰值与突刺：模拟月底批量订单、集中登录、缓存冷启动。</li>
+<li>长稳测试：持续数小时，观察内存、积压、连接泄漏及费用趋势。</li>
+<li>故障注入：在测试环境模拟慢
+ERP、429、模型超时与供应商不可用，验证退避、降级与恢复能力。</li>
+<li>边界确认：记录最后满足全部 SLO
+的负载与资源使用情况，在峰值下复核正确性、重复订单和审计完整性。</li>
+</ol>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjUyOCIgdmlld0JveD0iMCAwIDEwNjAgNTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iui0n+i9veWinuWKoOWQju+8jOWuuemHj+WcqOWTqumHjOWkseWuiO+8nyIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+6LSf6L295aKe5Yqg5ZCO77yM5a656YeP5Zyo5ZOq6YeM5aSx5a6I77yfPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl8zX2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjUyOCIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzAzPC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPui0n+i9veWinuWKoOWQju+8jOWuuemHj+WcqOWTqumHjOWkseWuiO+8nzwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIzMjAuNSIgdmlld0JveD0iMCAxMjMgMTAwMCAzMjciPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjEyMCIgeTE9IjM5NS4wIiB4Mj0iOTIwIiB5Mj0iMzk1LjAiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjEwNSIgeT0iNDAwLjAiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+PGxpbmUgeDE9IjEyMCIgeTE9IjMzNy41IiB4Mj0iOTIwIiB5Mj0iMzM3LjUiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjEwNSIgeT0iMzQyLjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPjEwPC90ZXh0PjxsaW5lIHgxPSIxMjAiIHkxPSIyODAuMCIgeDI9IjkyMCIgeTI9IjI4MC4wIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIxMDUiIHk9IjI4NS4wIiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0iZW5kIj4yMDwvdGV4dD48bGluZSB4MT0iMTIwIiB5MT0iMjIyLjUiIHgyPSI5MjAiIHkyPSIyMjIuNSIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utb3BhY2l0eT0iMC40NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMTA1IiB5PSIyMjcuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9ImVuZCI+MzA8L3RleHQ+PGxpbmUgeDE9IjEyMCIgeTE9IjE2NS4wIiB4Mj0iOTIwIiB5Mj0iMTY1LjAiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjEwNSIgeT0iMTcwLjAiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPjQwPC90ZXh0Pjx0ZXh0IHg9IjQxIiB5PSIxNTEiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+56eSPC90ZXh0PjxsaW5lIHgxPSIxMjAiIHkxPSIzMDguNzUiIHgyPSI5MjAiIHkyPSIzMDguNzUiIHN0cm9rZT0iI0Q5NkMzNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI4IDYiLz48dGV4dCB4PSI5MjAiIHk9IjMwMC43NSIgZmlsbD0iI0Q5NkMzNyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9ImVuZCI+U0xPIDE1czwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSIyMTUuMCwzNTQuNzUgMzEwLDM0My4yNSA1MDAsMzI2LjAgNjkwLDI4NS43NSA4ODAsMTk5LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjE1LjAiIGN5PSIzNTQuNzUiIHI9IjciIGZpbGw9IiMxNzJCM0EiLz48dGV4dCB4PSIyMTUuMCIgeT0iMzQwLjc1IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj43czwvdGV4dD48dGV4dCB4PSIyMTUuMCIgeT0iNDIwIiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjU8L3RleHQ+PGNpcmNsZSBjeD0iMzEwIiBjeT0iMzQzLjI1IiByPSI3IiBmaWxsPSIjMTcyQjNBIi8+PHRleHQgeD0iMzEwIiB5PSIzMjkuMjUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjlzPC90ZXh0Pjx0ZXh0IHg9IjMxMCIgeT0iNDIwIiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjxjaXJjbGUgY3g9IjUwMCIgY3k9IjMyNi4wIiByPSI3IiBmaWxsPSIjMTcyQjNBIi8+PHRleHQgeD0iNTAwIiB5PSIzMTIuMCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTJzPC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iNDIwIiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjxjaXJjbGUgY3g9IjY5MCIgY3k9IjI4NS43NSIgcj0iNyIgZmlsbD0iI0Q5NkMzNyIvPjx0ZXh0IHg9IjY5MCIgeT0iMjcxLjc1IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xOXM8L3RleHQ+PHRleHQgeD0iNjkwIiB5PSI0MjAiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PGNpcmNsZSBjeD0iODgwIiBjeT0iMTk5LjUiIHI9IjciIGZpbGw9IiNEOTZDMzciLz48dGV4dCB4PSI4ODAiIHk9IjE4NS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zNHM8L3RleHQ+PHRleHQgeD0iODgwIiB5PSI0MjAiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PHRleHQgeD0iOTIwIiB5PSI0MzUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPuWIsOi+vueOhyBRUFM8L3RleHQ+PC9nPgo8L3N2Zz4KPHBhdGggZD0iTTQwIDQ3MCBMMTAyMCA0NzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjMwIi8+Cjx0ZXh0IHg9IjQwIiB5PSI1MDYiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7mlZnlrabmtYvor5XngrnvvJrmraPnoa7njofpobsg4omlOTkl77yM56uv5Yiw56uvIFA5NSDpobsg4omkMTUg56eS44CCPC90ZXh0Pgo8dGV4dCB4PSIxMDIwIiB5PSI1MDYiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjY1MCIgdGV4dC1hbmNob3I9ImVuZCI+6aOO5p+z6aqR5aOrICAvICBGREUg5Lqk5LuY5a6e5oiYPC90ZXh0Pgo8L3N2Zz4K" alt="图 6–6–03　负载增加后，容量在哪里失守？" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–03　负载增加后，容量在哪里失守？</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<div class="tbl" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">到达率 QPS</th>
+<th style="text-align: right;">E2E P95</th>
+<th style="text-align: right;">正确任务率</th>
+<th>满足 SLO</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">7 s</td>
+<td style="text-align: right;">99.9%</td>
+<td>是</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">9 s</td>
+<td style="text-align: right;">99.7%</td>
+<td>是</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">12 s</td>
+<td style="text-align: right;">99.4%</td>
+<td>是</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">19 s</td>
+<td style="text-align: right;">98.0%</td>
+<td>否</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">34 s</td>
+<td style="text-align: right;">91.0%</td>
+<td>否</td>
+</tr>
+</tbody>
+</table></div>
+<p>在此假设中，最后一个满足目标的测试点为 2
+QPS。若希望规划峰值利用率不超过该容量的 70%，业务准入目标可先设为 1.4
+QPS，继续做更细粒度验证。多副本容量不能盲目按线性倍增，应同时检查共享网关、数据库、网络和下游配额。</p>
+<h3 id="一份可落地的容量规划表">18.5 一份可落地的容量规划表</h3>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>场景</th>
+<th style="text-align: right;">峰值业务到达率</th>
+<th style="text-align: right;">调用次数</th>
+<th>输入/输出 Token</th>
+<th>机器 P95 目标</th>
+<th>限制与负责人</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>订单草稿</td>
+<td style="text-align: right;">1/s</td>
+<td style="text-align: right;">3</td>
+<td>2400/400 每次</td>
+<td>15s</td>
+<td>ERP 写入 2/s，ERP 负责人</td>
+</tr>
+<tr class="even">
+<td>员工问答</td>
+<td style="text-align: right;">2/s</td>
+<td style="text-align: right;">1</td>
+<td>1800/300 每次</td>
+<td>10s</td>
+<td>模型网关，平台负责人</td>
+</tr>
+<tr class="odd">
+<td>批量摘要</td>
+<td style="text-align: right;">0.5/s</td>
+<td style="text-align: right;">1</td>
+<td>4500/600 每次</td>
+<td>按截止时间</td>
+<td>低优先级队列，运营负责人</td>
+</tr>
+</tbody>
+</table></div>
+<p>平均模型到达率为 5.5/s，平均输入负载为 13,050 Token/s、输出负载 2,100
+Token/s。总量只是起点。在线问答和摘要共享资源时，应把在线请求设为独立预算、队列或资源池，避免后台批任务挤占在线服务。所有场景补齐测试环境、模型版本、缓存状态、负载分布、上下游限额、扩容触发线与责任人。</p>
+<p><strong>本章交付验收</strong>。提供可重复的压测脚本、原始链路和压测报告。容量数字关联版本、机器配置、模型、输入分布、成功口径和误差。FDE
+能向客户解释「当前业务流量是否可以上线」以及「超过容量时系统将发生什么」。</p>
+<h2 id="第-19-章-ai-应用性能优化">第 19 章　AI 应用性能优化</h2>
+<h3 id="用调用链寻找真正的瓶颈">19.1 用调用链寻找真正的瓶颈</h3>
+<p>假设订单系统的单任务 Trace 显示：身份校验 0.2 秒，第一次模型 2.8
+秒，库存接口 1.5 秒，信用接口 1.4 秒，第二次模型 3.0 秒，ERP 写入 2.0
+秒，最终模型整理 2.1 秒，共 13
+秒。库存查询与信用查询彼此独立，可以并行；最终回复可采用固定业务模板。这两个改变在理想情况下可把链路从
+13.0 秒降至 9.5 秒，真实收益仍需以并发压测确认。</p>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQzMCIgdmlld0JveD0iMCAwIDEwNjAgNDMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaKiueLrOeri+W3peWFt+S7juS4suihjOi3r+W+hOenu+WIsOW5tuihjOi3r+W+hCIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5oqK54us56uL5bel5YW35LuO5Liy6KGM6Lev5b6E56e75Yiw5bm26KGM6Lev5b6EPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl80X2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQzMCIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzA0PC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuaKiueLrOeri+W3peWFt+S7juS4suihjOi3r+W+hOenu+WIsOW5tuihjOi3r+W+hDwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIyMjIuNSIgdmlld0JveD0iMCAxMjMgMTAwMCAyMjciPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PHRleHQgeD0iMzIiIHk9IjE1NyIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7ln7rnur88L3RleHQ+PHJlY3QgeD0iMTAwIiB5PSIxNzMiIHdpZHRoPSIxMi4yMDAwMDAwMDAwMDAwMDEiIGhlaWdodD0iNDIiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNiIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48cmVjdCB4PSIxMTIuMiIgeT0iMTczIiB3aWR0aD0iMTcwLjc5OTk5OTk5OTk5OTk4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjRDk2QzM3IiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjE5Ny42IiB5PSIxOTkiIGZpbGw9IiNGNUY0RUYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuaooeWeiyAxPC90ZXh0PjxyZWN0IHg9IjI4My4wIiB5PSIxNzMiIHdpZHRoPSI5MS41IiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzI4Ljc1IiB5PSIxOTkiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuW6k+WtmDwvdGV4dD48cmVjdCB4PSIzNzQuNSIgeT0iMTczIiB3aWR0aD0iODUuMzk5OTk5OTk5OTk5OTkiIGhlaWdodD0iNDIiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNiIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI0MTcuMiIgeT0iMTk5IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7kv6HnlKg8L3RleHQ+PHJlY3QgeD0iNDU5LjkiIHk9IjE3MyIgd2lkdGg9IjE4MyIgaGVpZ2h0PSI0MiIgZmlsbD0iI0Q5NkMzNyIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI1NTEuNCIgeT0iMTk5IiBmaWxsPSIjRjVGNEVGIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7mqKHlnosgMjwvdGV4dD48cmVjdCB4PSI2NDIuOSIgeT0iMTczIiB3aWR0aD0iMTIyIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNzAzLjkiIHk9IjE5OSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+5YaZ5YWlPC90ZXh0PjxyZWN0IHg9Ijc2NC45IiB5PSIxNzMiIHdpZHRoPSIxMjguMSIgaGVpZ2h0PSI0MiIgZmlsbD0iI0Q5NkMzNyIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI4MjguOTQ5OTk5OTk5OTk5OSIgeT0iMTk5IiBmaWxsPSIjRjVGNEVGIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7mqKHlnosgMzwvdGV4dD48dGV4dCB4PSI5MDIuMCIgeT0iMTk5IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjEzLjBzPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIyNDkiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5LyY5YyWPC90ZXh0PjxyZWN0IHg9IjEwMCIgeT0iMjY1IiB3aWR0aD0iMTIuMjAwMDAwMDAwMDAwMDAxIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHJlY3QgeD0iMTEyLjIiIHk9IjI2NSIgd2lkdGg9IjE3MC43OTk5OTk5OTk5OTk5OCIgaGVpZ2h0PSI0MiIgZmlsbD0iI0Q5NkMzNyIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIxOTcuNiIgeT0iMjkxIiBmaWxsPSIjRjVGNEVGIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7mqKHlnosgMTwvdGV4dD48cmVjdCB4PSIyODMuMCIgeT0iMjY1IiB3aWR0aD0iOTEuNSIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIwLjA2IiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyOC43NSIgeT0iMjkxIiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7lubbooYzor7vlj5Y8L3RleHQ+PHJlY3QgeD0iMzc0LjUiIHk9IjI2NSIgd2lkdGg9IjE4MyIgaGVpZ2h0PSI0MiIgZmlsbD0iI0Q5NkMzNyIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI0NjYuMCIgeT0iMjkxIiBmaWxsPSIjRjVGNEVGIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7mqKHlnosgMjwvdGV4dD48cmVjdCB4PSI1NTcuNSIgeT0iMjY1IiB3aWR0aD0iMTIyIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNjE4LjUiIHk9IjI5MSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+5YaZ5YWlPC90ZXh0Pjx0ZXh0IHg9IjY4OC41IiB5PSIyOTEiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+OS41czwvdGV4dD48dGV4dCB4PSIxMDAiIHk9IjMzMiIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7or7vlj5blhbPplK7ot6/lvoTlh4/lsJEgMS40c++8m+WbuuWumuaooeadv+abv+S7o+acgOe7iOaooeWei+WHj+WwkSAyLjFz44CCPC90ZXh0PjwvZz4KPC9zdmc+CjxwYXRoIGQ9Ik00MCAzNzIgTDEwMjAgMzcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zMCIvPgo8dGV4dCB4PSI0MCIgeT0iNDA4IiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5bqT5a2Y5LiO5L+h55So5Y+v5ZCM5pe26K+75Y+W77yM5YaZ5YWl5LuN5L6d6LWW5a6M5pW05qCh6aqM44CCPC90ZXh0Pgo8dGV4dCB4PSIxMDIwIiB5PSI0MDgiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjY1MCIgdGV4dC1hbmNob3I9ImVuZCI+6aOO5p+z6aqR5aOrICAvICBGREUg5Lqk5LuY5a6e5oiYPC90ZXh0Pgo8L3N2Zz4K" alt="图 6–6–04　把独立工具从串行路径移到并行路径" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–04　把独立工具从串行路径移到并行路径</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<p>优化从 Trace
+中定位关键路径。多次抓取存在相同症状的慢请求，区分等待队列、网络、模型生成、工具执行与人工等待。观察并发上升时每一段
+P95、错误率是否变化。不能对各段 P95 直接求和作为端到端
+P95，因为尾部样本不一定重合，应使用完整任务测量。</p>
+<h3 id="异步并发与并行如何选择">19.2 异步、并发与并行如何选择</h3>
+<ul>
+<li>异步 I/O：一个工作线程可等待多个网络操作，改善资源利用率。</li>
+<li>并发：多个任务在一段时间内同时处于执行或等待状态，受服务资源限制。</li>
+<li>并行：互不依赖的计算或工具可在同一时间推进。</li>
+<li>批处理：合并多份工作以摊薄开销，可能增加等批时延，适合允许等待的任务。</li>
+</ul>
+<p>在销售财务智能体里，库存与信用的读操作可以并行，批准动作之后才能执行
+ERP
+草稿写入，草稿编号存在之后才能通知销售。涉及同一业务对象的写操作必须考虑锁、状态机、版本号与幂等键。不能为了速度跳过授权、校验、HITL
+或事务边界。</p>
+<p>在
+Harness（智能体运行与治理框架）中，把最大工具扇出、每任务模型调用预算、工具超时、总截止时间设置为运行时策略。队列设置有界容量，记录积压时长和拒绝原因。重试次数有上限，指数退避加随机抖动，遵守下游
+Retry-After，避免同时重试引发流量放大。写调用遇到未知结果时先按幂等键查状态，再决定是否补偿或重试。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>资源隔离</th>
+<th>机制</th>
+<th>失败后的处理</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>租户</td>
+<td>每租户并发、Token 配额、优先级</td>
+<td>达到配额时排队或显式拒绝</td>
+</tr>
+<tr class="even">
+<td>模型</td>
+<td>每模型独立限流与连接池</td>
+<td>可用时切换已评测的备选模型</td>
+</tr>
+<tr class="odd">
+<td>工具</td>
+<td>Semaphore（信号量）限制扇出</td>
+<td>超时后保留已取得的读结果，标识缺失</td>
+</tr>
+<tr class="even">
+<td>任务</td>
+<td>Deadline（截止时间）贯穿链路</td>
+<td>取消剩余工作，持久化任务状态</td>
+</tr>
+<tr class="odd">
+<td>高低优先级</td>
+<td>在线与后台分队列</td>
+<td>暂缓后台任务，保护在线流量</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="缓存的四个关键层级">19.3 缓存的四个关键层级</h3>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQ2NSIgdmlld0JveD0iMCAwIDEwNjAgNDY1IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS8geS4muaZuuiDveS9k+eahOe8k+WtmOWxgue6pyIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5LyB5Lia5pm66IO95L2T55qE57yT5a2Y5bGC57qnPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl81X2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQ2NSIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzA1PC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuS8geS4muaZuuiDveS9k+eahOe8k+WtmOWxgue6pzwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIyNTYuOCIgdmlld0JveD0iMCAxMjMgMTAwMCAyNjIiPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PHJlY3QgeD0iNDAiIHk9IjE1MCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI0NiIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utb3BhY2l0eT0iMC40NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjE3OSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7kuJrliqHmlbDmja48L3RleHQ+PGxpbmUgeDE9IjI2MCIgeTE9IjE3MyIgeDI9IjMxMCIgeTI9IjE3MyIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjZjZwNl81X2Fycm93KSIvPjxyZWN0IHg9IjMxNSIgeT0iMTUwIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMzAiIHk9IjE3OSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lr7nosaHniYjmnKwgLyBUVEw8L3RleHQ+PGxpbmUgeDE9IjY1NSIgeTE9IjE3MyIgeDI9IjcwMCIgeTI9IjE3MyIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjZjZwNl81X2Fycm93KSIvPjx0ZXh0IHg9IjcxMCIgeT0iMTc5IiBmaWxsPSIjRDk2QzM3IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuaWsOmynOW6puS4juWGmeWJjeagoemqjDwvdGV4dD48cmVjdCB4PSI0MCIgeT0iMjA4IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI1NCIgeT0iMjM3IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuajgOe0oue8k+WtmDwvdGV4dD48bGluZSB4MT0iMjYwIiB5MT0iMjMxIiB4Mj0iMzEwIiB5Mj0iMjMxIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNmNnA2XzVfYXJyb3cpIi8+PHJlY3QgeD0iMzE1IiB5PSIyMDgiIHdpZHRoPSIzNDAiIGhlaWdodD0iNDYiIGZpbGw9IiNGNUY0RUYiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMzMCIgeT0iMjM3IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuadg+mZkOiMg+WbtCAvIOe0ouW8leeJiOacrDwvdGV4dD48bGluZSB4MT0iNjU1IiB5MT0iMjMxIiB4Mj0iNzAwIiB5Mj0iMjMxIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNmNnA2XzVfYXJyb3cpIi8+PHRleHQgeD0iNzEwIiB5PSIyMzciIGZpbGw9IiNEOTZDMzciIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5pKk5p2D5ZCO56uL5Y2z55Sf5pWIPC90ZXh0PjxyZWN0IHg9IjQwIiB5PSIyNjYiIHdpZHRoPSIyMjAiIGhlaWdodD0iNDYiIGZpbGw9IiNGNUY0RUYiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjU0IiB5PSIyOTUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5ZON5bqU57yT5a2YPC90ZXh0PjxsaW5lIHgxPSIyNjAiIHkxPSIyODkiIHgyPSIzMTAiIHkyPSIyODkiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2Y2cDZfNV9hcnJvdykiLz48cmVjdCB4PSIzMTUiIHk9IjI2NiIgd2lkdGg9IjM0MCIgaGVpZ2h0PSI0NiIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utb3BhY2l0eT0iMC40NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzMwIiB5PSIyOTUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5qih5p2/IC8g5qih5Z6LIC8g6K+t5LmJPC90ZXh0PjxsaW5lIHgxPSI2NTUiIHkxPSIyODkiIHgyPSI3MDAiIHkyPSIyODkiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2Y2cDZfNV9hcnJvdykiLz48dGV4dCB4PSI3MTAiIHk9IjI5NSIgZmlsbD0iI0Q5NkMzNyIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7pgb/lhY3or6/lkb3kuK3kuI7otormnYM8L3RleHQ+PHJlY3QgeD0iNDAiIHk9IjMyNCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI0NiIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utb3BhY2l0eT0iMC40NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjM1MyIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7mjqjnkIbliY3nvIA8L3RleHQ+PGxpbmUgeDE9IjI2MCIgeTE9IjM0NyIgeDI9IjMxMCIgeTI9IjM0NyIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjZjZwNl81X2Fycm93KSIvPjxyZWN0IHg9IjMxNSIgeT0iMzI0IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMzAiIHk9IjM1MyIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Ub2tlbiDliY3nvIAgLyDmnI3liqHphY3nva48L3RleHQ+PGxpbmUgeDE9IjY1NSIgeTE9IjM0NyIgeDI9IjcwMCIgeTI9IjM0NyIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjZjZwNl81X2Fycm93KSIvPjx0ZXh0IHg9IjcxMCIgeT0iMzUzIiBmaWxsPSIjRDk2QzM3IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuWPquWkjeeUqOWPr+WFseS6qyBLVjwvdGV4dD48L2c+Cjwvc3ZnPgo8cGF0aCBkPSJNNDAgNDA3IEwxMDIwIDQwNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMzAiLz4KPHRleHQgeD0iNDAiIHk9IjQ0MyIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPue8k+WtmOmUruW6lOWMheWQq+mAguW9k+eahOadg+mZkOS4jueJiOacrOi+ueeVjO+8m+WFs+mUruS6pOaYk+WcqOWGmeWJjeWkjeaguOOAgjwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNDQzIiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJlbmQiPumjjuafs+mqkeWjqyAgLyAgRkRFIOS6pOS7mOWunuaImDwvdGV4dD4KPC9zdmc+Cg==" alt="图 6–6–05　企业智能体的缓存层级" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–05　企业智能体的缓存层级</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>缓存层</th>
+<th>示例</th>
+<th>缓存键与失效</th>
+<th>风险边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>业务数据缓存</td>
+<td>常用产品目录、门店信息</td>
+<td>租户+对象+版本，TTL/事件失效</td>
+<td>库存与信用可能过期，写入前重新核验</td>
+</tr>
+<tr class="even">
+<td>检索缓存</td>
+<td>相同知识查询结果</td>
+<td>租户、权限范围、索引版本、查询规范化</td>
+<td>文档撤权后必须失效</td>
+</tr>
+<tr class="odd">
+<td>响应缓存</td>
+<td>稳定的公开 FAQ</td>
+<td>模型、模板、检索版本、语言与权限</td>
+<td>语义缓存误命中可能给出错误答案</td>
+</tr>
+<tr class="even">
+<td>推理前缀缓存</td>
+<td>相同系统提示和长文档前缀</td>
+<td>实际 Token 前缀与服务配置</td>
+<td>缓存隔离按部署与提供方要求验证</td>
+</tr>
+</tbody>
+</table></div>
+<p>前缀缓存复用先前计算的 KV
+状态，适合共享长前缀的请求，不能消除随后的输出生成工作。具体支持情况与限制以推理框架版本为准，参考
+<a href="https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/">vLLM
+Automatic Prefix
+Caching</a>。缓存命中率只是中间指标，应同时追踪命中后质量、端到端延迟、费用和越权测试。</p>
+<h3 id="上下文rag-与推理优化">19.4 上下文、RAG 与推理优化</h3>
+<p>长上下文增加 Prefill
+工作量及缓存占用。要明确哪些信息是完成任务必需的。</p>
+<ul>
+<li>RAG（检索增强生成）先使用业务过滤，再混合召回和必要的重排。用评测集检查
+Recall@K、引用正确性和忠实度，不能因减少 Top-K 造成漏检。</li>
+<li>将重复系统说明沉淀为稳定模板，把任务需要的少量
+Skills（技能）按需加载。稳定前缀有利于复用。</li>
+<li>保存结构化工作状态与引用
+ID，长历史做分段摘要，保留审批状态、权限和关键金额等原始字段。摘要丢失事实时需要回查原始记录。</li>
+<li>对工具返回只保留当前业务需要的字段，分页查询而非加载整张表。限制模型输出长度和格式，结构化结果可由代码验证。</li>
+<li>对固定计算、单据字段映射、必填项校验直接使用确定性逻辑。复杂例外和非结构化理解留给模型。</li>
+<li>推理引擎可评估连续批处理、量化、模型并行、投机解码等方案。它们的收益依赖具体模型、硬件和负载，同时执行质量与可靠性回归。</li>
+</ul>
+<p>流式输出改善感知等待，但工具调用完成与订单创建成功仍要显示真实状态。用户取消后，需把取消信号传播到可取消的推理与读工具，并对已发生的写副作用保留可追踪状态。</p>
+<h3 id="优化要做成实验">19.5 优化要做成实验</h3>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>实验</th>
+<th>基线</th>
+<th>改动</th>
+<th>必须观察</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>并行工具调用</td>
+<td>串行库存/信用</td>
+<td>独立读并发、限制扇出</td>
+<td>P95、ERP 限流、正确性</td>
+</tr>
+<tr class="even">
+<td>上下文压缩</td>
+<td>2400 输入 Token/次</td>
+<td>目标 1600，保留原始字段引用</td>
+<td>检索召回、金额正确性、成本</td>
+</tr>
+<tr class="odd">
+<td>模型路由</td>
+<td>高能力模型全量</td>
+<td>简单任务走小模型，复杂升级</td>
+<td>业务成功率、升级率、总费用</td>
+</tr>
+<tr class="even">
+<td>响应模板</td>
+<td>最终 LLM 整理</td>
+<td>结构化数据生成模板</td>
+<td>信息完整、用户体验</td>
+</tr>
+<tr class="odd">
+<td>前缀缓存</td>
+<td>冷缓存</td>
+<td>稳定前缀、隔离测试</td>
+<td>TTFT、显存、命中率、缓存安全</td>
+</tr>
+</tbody>
+</table></div>
+<p>每次只改变一个可识别因素，固定版本和测试集，分别测试冷、热缓存与峰值负载。需要时使用相同请求做离线回放，线上灰度时要控制用户风险和写操作。优化若使有效吞吐提高但正确率降低，应按约定的质量门槛判断是否通过。第五部分的评测资产与下一部分的灰度回滚由此连接起来。</p>
+<h3 id="教育-ai-外呼为什么对延迟更敏感">19.6 教育 AI
+外呼为什么对延迟更敏感</h3>
+<p>订单处理可以数秒等待，真人通话对话轮间的沉默更敏感。一次话轮包含
+VAD（语音活动检测）、ASR（自动语音识别）、意图识别或 LLM
+推理、TTS（语音合成）和音频传输。通话的并发连接数也与单轮模型调用并发不同。</p>
+<p>举例：80 路同时通话，每路平均每 10 秒发起一次模型话轮，平均为 8
+次模型请求/秒。如果同一时刻集中开拨或用户同时结束一句话，瞬时到达率会更高。VAD
+结束过早会截断问题，过晚则增加话轮等待。流式识别和合成可以缩短真实反应时间，打断功能需要正确取消旧回复。线路、语音服务和模型网关分别计量，同时保留话轮级的
+Trace。</p>
+<p>在真实试点中，评测还应包含错误报价、错误承诺、识别错误、重复邀约、人工接管与客户体验。不得把提高呼出量作为唯一性能目标。</p>
+<p><strong>本章交付验收</strong>。一张优化前后的 Trace
+对照表、一组回归评测结果、一份运行时并发限制配置和失败回滚方案。FDE
+能回答每项优化具体降低了哪段延迟、增加了何种资源依赖、会不会损害业务结果。</p>
+<h2 id="第-20-章-token-成本与企业-ai-成本治理">第 20 章　Token
+成本与企业 AI 成本治理</h2>
+<h3 id="token-账单怎样映射到业务账单">20.1 Token
+账单怎样映射到业务账单</h3>
+<p>模型 API
+的账单通常按输入、输出、缓存读写或其他计费维度分别统计，具体单位以合同为准。同一条用户消息可能触发多个
+Agent、重试、摘要、Embedding（向量化）和工具服务。网关需要关联
+user_id、tenant_id、task_id、trace_id、model、用途、输入输出用量、缓存计费类别、请求状态、价格版本和币种。使用最小化、脱敏的标识，避免把原文直接写入计量日志。</p>
+<p>普通按量 API 的单次费用可用：</p>
+<p><strong>单次模型费用 = (非缓存输入 Token × 输入单价 + 缓存输入 Token
+× 缓存单价 + 输出 Token × 输出单价) ÷ 1,000,000</strong></p>
+<p>前提是单价按百万 Token 标价，三类 Token
+互不重叠。有额外缓存写入费用、音频计费、推理 Token
+计费、最低消费等须单列。</p>
+<p>以下均为教学假设，单位为人民币。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>订单草稿调用</th>
+<th style="text-align: right;">输入 Token</th>
+<th style="text-align: right;">输出 Token</th>
+<th style="text-align: right;">输入 ¥/百万</th>
+<th style="text-align: right;">输出 ¥/百万</th>
+<th style="text-align: right;">费用 ¥</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>意图与规划</td>
+<td style="text-align: right;">1800</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0.0102</td>
+</tr>
+<tr class="even">
+<td>结果判断</td>
+<td style="text-align: right;">3200</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0.0200</td>
+</tr>
+<tr class="odd">
+<td>草稿说明</td>
+<td style="text-align: right;">2200</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0.0130</td>
+</tr>
+<tr class="even">
+<td>合计</td>
+<td style="text-align: right;">7200</td>
+<td style="text-align: right;">1200</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0.0432</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果每月 50,000 个业务任务，平均额外用量为基准的
+10%（例如重试和异常分支），模型月费约 2,376
+元。还要加上数据库、网关、向量库、日志、监控、网络、语音等费用。自建推理时，将
+GPU
+租金、电费、节点折旧、运维、空闲容量计入服务总成本。计费实验应与厂商实际账单核对，避免把按量
+API 价格和自建 GPU 分摊重复计入。</p>
+<h3 id="如何定义一次成功业务的全成本">20.2
+如何定义一次成功业务的全成本</h3>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQ3NSIgdmlld0JveD0iMCAwIDEwNjAgNDc1IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaooeWei+i0ueeUqOWPquaYr+WNleS9jeS4muWKoeaIkOacrOeahOS4gOmDqOWIhiIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5qih5Z6L6LS555So5Y+q5piv5Y2V5L2N5Lia5Yqh5oiQ5pys55qE5LiA6YOo5YiGPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl82X2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjQ3NSIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzA2PC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuaooeWei+i0ueeUqOWPquaYr+WNleS9jeS4muWKoeaIkOacrOeahOS4gOmDqOWIhjwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIyNjYuNiIgdmlld0JveD0iMCAxMjMgMTAwMCAyNzIiPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PHRleHQgeD0iNDAiIHk9IjE3OCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7mqKHlnosgQVBJPC90ZXh0PjxyZWN0IHg9IjIyMCIgeT0iMTUzIiB3aWR0aD0iMjAxLjk2IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3IiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjY2NSIgeT0iMTc2IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPsKlMiwzNzY8L3RleHQ+PHRleHQgeD0iNDAiIHk9IjIyNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lpJbpg6jlt6XlhbfkuI7lrZjlgqg8L3RleHQ+PHJlY3QgeD0iMjIwIiB5PSIxOTkiIHdpZHRoPSI4NS4wIiBoZWlnaHQ9IjMxIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNjY1IiB5PSIyMjIiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+wqUxLDAwMDwvdGV4dD48dGV4dCB4PSI0MCIgeT0iMjcwIiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPui/kOihjOS4juebkeaOpzwvdGV4dD48cmVjdCB4PSIyMjAiIHk9IjI0NSIgd2lkdGg9IjI1NS4wIiBoZWlnaHQ9IjMxIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNjY1IiB5PSIyNjgiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+wqUzLDAwMDwvdGV4dD48dGV4dCB4PSI0MCIgeT0iMzE2IiBmaWxsPSIjMTcyQjNBIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPui/kOe7tOS4juaUr+aMgTwvdGV4dD48cmVjdCB4PSIyMjAiIHk9IjI5MSIgd2lkdGg9IjQyNS4wIiBoZWlnaHQ9IjMxIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDYiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNjY1IiB5PSIzMTQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+wqU1LDAwMDwvdGV4dD48cmVjdCB4PSI3NjAiIHk9IjE1MyIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxNzEiIGZpbGw9IiNGNUY0RUYiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9Ijc3NyIgeT0iMTg1IiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuaciOW6puaAu+aIkOacrDwvdGV4dD48dGV4dCB4PSI3NzciIHk9IjIyMSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7CpTExLDM3NjwvdGV4dD48bGluZSB4MT0iNzc3IiB5MT0iMjM1IiB4Mj0iOTQzIiB5Mj0iMjM1IiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI3NzciIHk9IjI2MiIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7ljZXmrKHmiJDlip/miJDmnKw8L3RleHQ+PHRleHQgeD0iNzc3IiB5PSIyOTciIGZpbGw9IiNEOTZDMzciIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+wqUwLjIzOTU8L3RleHQ+PHRleHQgeD0iNDAiIHk9IjM2NyIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7mjInmraPnoa7lrozmiJDnmoTkuJrliqHku7vliqHmlbDliIbmkYrvvIzlpLHotKXosIPnlKjnmoTotLnnlKjkuZ/nurPlhaXliIblrZDjgII8L3RleHQ+PC9nPgo8L3N2Zz4KPHBhdGggZD0iTTQwIDQxNyBMMTAyMCA0MTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjMwIi8+Cjx0ZXh0IHg9IjQwIiB5PSI0NTMiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7mr4/mnIggNTAsMDAwIOaPkOS6pOS7u+WKoSAvIDQ3LDUwMCDmiJDlip/ku7vliqHvvJvljZXkvY3vvJrkurrmsJHluIHjgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMjAiIHk9IjQ1MyIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEZERSDkuqTku5jlrp7miJg8L3RleHQ+Cjwvc3ZnPgo=" alt="图 6–6–06　模型费用只是单位业务成本的一部分" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–06　模型费用只是单位业务成本的一部分</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<p>假设该项目每月 50,000 个任务，正确且具备业务完成证据的任务 47,500
+个。</p>
+<div class="tbl" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>成本项</th>
+<th style="text-align: right;">月度 ¥</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>模型 API</td>
+<td style="text-align: right;">2,376</td>
+<td>含额外调用用量</td>
+</tr>
+<tr class="even">
+<td>外部工具与存储</td>
+<td style="text-align: right;">1,000</td>
+<td>按量费用示例</td>
+</tr>
+<tr class="odd">
+<td>网关、运行服务与监控</td>
+<td style="text-align: right;">3,000</td>
+<td>固定月费</td>
+</tr>
+<tr class="even">
+<td>运维与支持</td>
+<td style="text-align: right;">5,000</td>
+<td>人员费用分摊</td>
+</tr>
+<tr class="odd">
+<td>合计</td>
+<td style="text-align: right;">11,376</td>
+<td>未计一次性实施及税费</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>每提交任务成本 = 11,376 ÷ 50,000 = ¥0.22752。</li>
+<li>每成功任务成本 = 11,376 ÷ 47,500 ≈ ¥0.23949。</li>
+</ul>
+<p>同时要区分成功率、质量门槛及人工返工。若一次草稿生成后还需人工重新录入，不能等同于完全节省录单时间。对于外呼，单位成本可以按接通、有效线索、预约、实际到店分别核算。线路费用与
+ASR/TTS、模型、人工接管等费用都进入分子，分母需要使用去重与确定口径的有效结果。避免把预约率上涨直接写成收入上涨。</p>
+<h3 id="企业如何做成本治理">20.3 企业如何做成本治理</h3>
+<p>统一模型网关承担用量计量与归因，Harness
+负责单任务的执行约束和预算。两者共享任务与调用标识。</p>
+<div class="tbl" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>治理层</th>
+<th>具体做法</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>事前</td>
+<td>按租户、场景、模型设置月度预算和峰值配额，评估预期用量</td>
+</tr>
+<tr class="even">
+<td>事中</td>
+<td>按最大输入输出、迭代步数、工具扇出、总截止时间限制任务</td>
+</tr>
+<tr class="odd">
+<td>事后</td>
+<td>对账，区分失败/重试/缓存/升级，统计每成功任务成本</td>
+</tr>
+<tr class="even">
+<td>告警</td>
+<td>预算用到 70%/90% 时通知责任人，达到业务批准边界后采取分级策略</td>
+</tr>
+<tr class="odd">
+<td>调整</td>
+<td>低风险场景可换已评测模型，批任务可延期，关键交易保护完整性</td>
+</tr>
+</tbody>
+</table></div>
+<p>出现成本异常时，从业务任务类型下钻到模型与调用链。若每任务调用次数突然翻倍，要检查循环退出条件、工具错误反馈、重试、路由变化、长历史膨胀。若调用量不变但费用增加，要核对模型价格版本、缓存命中率、输出长度与计费单位。</p>
+<p>预算上限要区别告警和硬限制。已进入业务写入的交易不能在状态不明时被任意截断。对于运行中的任务，使用安全暂停与恢复机制，保障幂等与审计。新增租户研究客户计费与内部归因关系，建立供应商账单、网关用量、业务任务三方核对。</p>
+<h3 id="roi-与盈亏平衡怎么算">20.4 ROI 与盈亏平衡怎么算</h3>
+<p>从客户角度，价值来自实际完成、被业务认可的任务。假设企业核验每个成功任务可节约
+3 分钟有效人工时间，人工完全成本为 60 元/小时，可实现价值比例
+60%（剩余时间未能转化为可用产能）。那么每成功任务可实现的人力价值为 3 ×
+60 ÷ 60 × 0.6 = 1.8 元。</p>
+<p>每月价值约 47,500 × 1.8 = 85,500 元。运行成本为 11,376
+元，因此月度运行净收益为 74,124 元。若项目一次性实施投入 180,000
+元，在每月收益稳定且暂不考虑税、折现、上线爬坡的教学假设下，静态回收期约
+2.43 个月。首年 ROI = (85,500 × 12 − 11,376 × 12 − 180,000)/(11,376 × 12
++ 180,000) ≈ 224.2%。</p>
+<p>再将成本拆分为固定 F = 8,000 元/月和每提交任务变动成本 c = 0.06752
+元，成功率 s = 0.95，单位成功价值 v = 1.8 元，则：</p>
+<p><strong>月度运行盈亏平衡任务数 = F ÷ (s × v − c)</strong></p>
+<p>例中为约 4,871 个提交任务/月（向上取整）。若还需在 12
+个月内回收实施费，固定成本增加 15,000 元，门槛约 14,004
+个/月。分母非正时，不存在通过增加任务量达到运行盈亏平衡的解。固定容量、阶梯报价、成功率变化、返工和收益延后都会破坏简单线性假设。</p>
+<figure class="fig">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjUyOCIgdmlld0JveD0iMCAwIDEwNjAgNTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iui/kOihjOaIkOacrOS4juS4muWKoeS7t+WAvOeahOebiOS6j+W5s+ihoSIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+6L+Q6KGM5oiQ5pys5LiO5Lia5Yqh5Lu35YC855qE55uI5LqP5bmz6KGhPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0iZjZwNl83X2Fycm93IiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiM1NjYxNkMiLz48L21hcmtlcj48L2RlZnM+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjUyOCIgZmlsbD0iI0Y1RjRFRiIvPgo8cmVjdCB4PSI0MCIgeT0iMjgiIHdpZHRoPSI3IiBoZWlnaHQ9IjMxIiBmaWxsPSIjRDk2QzM3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI1MiIgZm9udC1zaXplPSIyMyIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij424oCTNuKAkzA3PC90ZXh0Pgo8dGV4dCB4PSIxNzIiIHk9IjUzIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPui/kOihjOaIkOacrOS4juS4muWKoeS7t+WAvOeahOebiOS6j+W5s+ihoTwvdGV4dD4KPHRleHQgeD0iMTAyMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPuaAp+iDveaIkOacrDwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDIwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxzdmcgeD0iNDAuMCIgeT0iMTE0LjAiIHdpZHRoPSI5ODAuMCIgaGVpZ2h0PSIzMjAuNSIgdmlld0JveD0iMCAxMjMgMTAwMCAzMjciPgo8ZyBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjEyMCIgeTE9IjM5Mi4wIiB4Mj0iOTEwIiB5Mj0iMzkyLjAiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjExMCIgeT0iMzk3LjAiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPjBrPC90ZXh0PjxsaW5lIHgxPSIxMjAiIHkxPSIzMzUuNzUiIHgyPSI5MTAiIHkyPSIzMzUuNzUiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjExMCIgeT0iMzQwLjc1IiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0iZW5kIj4xMGs8L3RleHQ+PGxpbmUgeDE9IjEyMCIgeTE9IjI3OS41IiB4Mj0iOTEwIiB5Mj0iMjc5LjUiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjExMCIgeT0iMjg0LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJlbmQiPjIwazwvdGV4dD48bGluZSB4MT0iMTIwIiB5MT0iMjIzLjI1IiB4Mj0iOTEwIiB5Mj0iMjIzLjI1IiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIxMTAiIHk9IjIyOC4yNSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9ImVuZCI+MzBrPC90ZXh0PjxsaW5lIHgxPSIxMjAiIHkxPSIxNjcuMCIgeDI9IjkxMCIgeTI9IjE2Ny4wIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIxMTAiIHk9IjE3Mi4wIiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0iZW5kIj40MGs8L3RleHQ+PHRleHQgeD0iMTIwLjAiIHk9IjQxNiIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MGs8L3RleHQ+PHRleHQgeD0iMzE3LjUiIHk9IjQxNiIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NWs8L3RleHQ+PHRleHQgeD0iNTE1LjAiIHk9IjQxNiIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTBrPC90ZXh0Pjx0ZXh0IHg9IjcxMi41IiB5PSI0MTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE1azwvdGV4dD48dGV4dCB4PSI5MTAuMCIgeT0iNDE2IiBmaWxsPSIjNTY2MTZDIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yMGs8L3RleHQ+PGxpbmUgeDE9IjEyMCIgeTE9IjM0Ny4wIiB4Mj0iOTEwIiB5Mj0iMzM5LjQwNCIgc3Ryb2tlPSIjRDk2QzM3IiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMTIwIiB5MT0iMzkyIiB4Mj0iOTEwIiB5Mj0iMTk5LjYyNSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSI5MDgiIHk9IjE4Ny42MjUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJlbmQiPuS4muWKoeS7t+WAvDwvdGV4dD48dGV4dCB4PSI5MDgiIHk9IjMyOS40MDQiIGZpbGw9IiNEOTZDMzciIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJlbmQiPui/kOihjOaIkOacrDwvdGV4dD48bGluZSB4MT0iMzEyLjM5MTk5MjU5NjU2MTMiIHkxPSIzNDUuMTUwMTE0NDYxMDU4OSIgeDI9IjMxMi4zOTE5OTI1OTY1NjEzIiB5Mj0iMzkyIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCA0Ii8+PGNpcmNsZSBjeD0iMzEyLjM5MTk5MjU5NjU2MTMiIGN5PSIzNDUuMTUwMTE0NDYxMDU4OSIgcj0iNyIgZmlsbD0iI0Q5NkMzNyIvPjx0ZXh0IHg9IjMyNS4zOTE5OTI1OTY1NjEzIiB5PSIzMzAuMTUwMTE0NDYxMDU4OSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7nuqYgNCw4NzEg6aG5L+aciDwvdGV4dD48dGV4dCB4PSI5MTAiIHk9IjQzNSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9ImVuZCI+5pyI5o+Q5Lqk5Lu75Yqh5pWwPC90ZXh0PjwvZz4KPC9zdmc+CjxwYXRoIGQ9Ik00MCA0NzAgTDEwMjAgNDcwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zMCIvPgo8dGV4dCB4PSI0MCIgeT0iNTA2IiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5Y2V5L2N5Lia5Yqh5Lu35YC8IMKlMS44MO+8jOaIkOWKn+eOhyA5NSXvvIzmr4/ku7vliqHlj5jliqjmiJDmnKwgwqUwLjA2NzUy44CCPC90ZXh0Pgo8dGV4dCB4PSIxMDIwIiB5PSI1MDYiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjY1MCIgdGV4dC1hbmNob3I9ImVuZCI+6aOO5p+z6aqR5aOrICAvICBGREUg5Lqk5LuY5a6e5oiYPC90ZXh0Pgo8L3N2Zz4K" alt="图 6–6–07　运行成本与业务价值的盈亏平衡" onclick="openZoom(this)">
+  <figcaption><span></span><span class="fig-cap">图 6–6–07　运行成本与业务价值的盈亏平衡</span><span class="zoom-btn" onclick="openZoom(this.parentElement.previousElementSibling)">放大查看 ↗</span></figcaption>
+</figure>
+<p>从 FDE 服务公司角度，客户 ROI
+与公司利润属于两套口径。客户的项目价值帮助决定报价边界，公司还需要核算驻场人天、差旅、售后承诺、模型代付、云资源、销售成本与回款周期。不能将客户节约的人力价值直接写入公司收入。把模型量、运维级别、SLA（服务等级协议）、容量上限写入
+SOW（工作说明书）和续费方案，超出约定的业务量走明确的变更或扩容机制。</p>
+<h3 id="模型-api自建推理与混合部署的经济性">20.5 模型
+API、自建推理与混合部署的经济性</h3>
+<p>假设自建同质量推理服务固定成本 30,000 元/月，边际成本 0.005
+元/任务，而 API 模型变动成本为 0.04752
+元/任务（含额外调用量）。忽略双方相同成本时，粗略交点为 30,000 ÷
+(0.04752−0.005) ≈ 705,551
+个任务/月。若超出自建服务的有效容量，就要增加节点，再分段计算。私有化数据要求、供应商配额风险、低延迟需求与运维能力也会影响部署选择。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>方案</th>
+<th>适合的条件</th>
+<th>核验重点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>API</td>
+<td>业务不稳定、启用快、许可外部推理</td>
+<td>配额、计费、数据边界</td>
+</tr>
+<tr class="even">
+<td>自建</td>
+<td>已验证稳定高负载、数据控制或专用部署需要</td>
+<td>质量、GPU 利用率、值班运维、容灾</td>
+</tr>
+<tr class="odd">
+<td>混合</td>
+<td>私有数据与普通请求可清晰分流</td>
+<td>规则路由、故障降级、账单归因</td>
+</tr>
+</tbody>
+</table></div>
+<p>DeepSeek Harness
+等运行框架可以作为业务执行和治理层，连接已经授权的模型网关。模型网关统一用量事件与预算检查，推理基础设施负责资源调度。具体实现以所用版本和实际部署为准。这三个层次的优化数据必须能够通过同一
+task_id/trace_id 关联。</p>
+<p><strong>本章交付验收</strong>。提交月度成本台账、单位成功业务成本、预算规则、成本告警、ROI
+假设与敏感性结果。每项价格和业务价值都注明来源、日期、负责人、是否已验证。</p>
+<h2 id="本部分现场工作台">本部分现场工作台</h2>
+<p>以下五项可以沉淀为自己 FDE 公司的常驻模块。</p>
+<div class="tbl" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>阶段</th>
+<th>输入</th>
+<th>工作台输出</th>
+<th>验收</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>场景分级</td>
+<td>峰值时间、业务期限、SLO</td>
+<td>场景基线与负载表</td>
+<td>客户确认口径</td>
+</tr>
+<tr class="even">
+<td>现场压测</td>
+<td>测试账套、样本、Trace</td>
+<td>性能报告及容量边界</td>
+<td>可重复且无业务副作用</td>
+</tr>
+<tr class="odd">
+<td>性能优化</td>
+<td>慢链路、回归集</td>
+<td>关键路径对照、实验日志</td>
+<td>质量不低于约定</td>
+</tr>
+<tr class="even">
+<td>成本治理</td>
+<td>网关用量、合同、对账数据</td>
+<td>成本台账、配额与告警</td>
+<td>可归因到业务任务</td>
+</tr>
+<tr class="odd">
+<td>商业评估</td>
+<td>业务价值、人工核验、成本</td>
+<td>ROI 与临界量模型</td>
+<td>财务与业务负责人确认</td>
+</tr>
+</tbody>
+</table></div>
+<p>配套 tools
+目录提供可直接填报的容量规划表、实验记录、成本台账、压测验收清单和现场
+Skill 提示词。HTML
+版另包含可交互计算器，可调整业务到达率、调用次数、输入输出
+Token、固定和变动成本，并查看并发、负载、单位业务成本及回收期。</p>
+<h3 id="fde-应该掌握到什么程度">FDE 应该掌握到什么程度</h3>
+<p>FDE 不必独立编写 GPU
+Kernel，但需要能够读懂一张推理服务监控图，解释为什么队列增长、为什么模型网关的账单翻倍、为什么提高并发可能拖慢每个用户，并将这些工程判断转成报价、SOW
+和验收指标。生产发布前，客户应知道在承诺的业务峰值下，系统的成功率、等待时间、费用和扩容边界。</p>
+<p>第七部分将讨论版本发布、生产运维与现场交接。这里取得的容量基线、质量门槛、预算范围将作为灰度发布、回滚与运维的正式检查条件。</p>
+<section class="calc" id="calculator">
+<h3>交互实验 ｜ 容量与单位业务成本</h3>
+<p>默认参数为正文订单草稿假设。改变参数观察模型负载、在途任务、单位成本和收益。容量仅为平均估算，不能代替压测。</p>
+<div class="params" id="params"></div>
+<div class="outputs" id="outputs" aria-live="polite"></div>
+<small>变动成本假设：每任务模型成本 × 额外调用系数 + 其他变动成本。固定月费不含一次性实施费。若运行净收益为负，无静态回收期。人民币，按百万 Token 定价。</small>
+</section>
+    </article>
+    <footer>
+      <span>风柳骑士 · Knowledge Visualization（知识可视化） · 风柳骑士 · FDE 交付实战 · 第六篇《生产级工程与治理》 · 分册 06（第 18–20 章）</span>
+      <a href="#top">返回顶部 ↑</a>
+    </footer>
+  </main>
+</div>
+
+<dialog id="light" aria-label="图片放大查看">
+  <div class="bar">
+    <button id="fit" type="button">适应窗口</button>
+    <button id="actual" type="button">原始尺寸</button>
+    <button id="close" type="button">关闭 ×</button>
+  </div>
+  <div class="canvas"></div>
+</dialog>
+
+<script>
+const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
+const put=(id,v)=>{const el=$(id);if(el)el.textContent=v};
+const money=v=>{const s=v<0?'-':'';return s+'¥'+Math.round(Math.abs(v)).toLocaleString('zh-CN')};
+
+// Lightbox
+const canvas=document.querySelector('.canvas'), light=$('light');
+function fit(full){canvas.classList.toggle('full',full);canvas.scrollTo(0,0)}
+all('figure button').forEach(b=>b.onclick=()=>{
+  canvas.replaceChildren(b.closest('figure').querySelector('img').cloneNode());
+  light.showModal();
+  fit(innerWidth<820);
+});
+$('fit').onclick=()=>fit(false);
+$('actual').onclick=()=>fit(true);
+$('close').onclick=()=>light.close();
+
+// Copy helper with fallback
+async function copyText(raw,btn,okLabel){
+  const orig=btn.textContent;
+  try{
+    await navigator.clipboard.writeText(raw);
+    btn.textContent=okLabel;
+  }catch{
+    const ta=document.createElement('textarea');
+    ta.value=raw;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');ta.remove();
+    btn.textContent=okLabel;
+  }
+  setTimeout(()=>{btn.textContent=orig},1600);
+}
+
+// Scheme A (.code-box) Copy Buttons
+all('.code-copy').forEach(btn=>btn.onclick=()=>{
+  const raw=[...btn.closest('.code-box').querySelectorAll('.code-lc')].map(n=>n.textContent).join('\n');
+  copyText(raw,btn,'已复制 ✓');
+});
+
+// Legacy Dark Code Block (.code-dark) Copy Buttons
+all('.code-dark .copy-btn').forEach(btn=>btn.onclick=()=>{
+  const raw=btn.closest('.code-dark').querySelector('pre').textContent;
+  copyText(raw,btn,'已复制');
+});
+
+// Mobile TOC & 1-level / 2-level Reading Progress Tracking
+function menu(open){
+  document.querySelector('aside').classList.toggle('on',open);
+  $('toc').setAttribute('aria-expanded',open);
+  put('toc',open?'关闭　×':'目录与工具　☰');
+}
+$('toc').onclick=()=>menu($('toc').getAttribute('aria-expanded')==='false');
+all('nav a,header a').forEach(a=>a.onclick=()=>menu(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+const headings=all('main h2[id], main h3[id]'), navLinks=all('nav a[href^="#"]');
+function track(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  $('reading').style.width=(max?scrollY/max*100:0)+'%';
+  const cur=headings.filter(h=>h.getBoundingClientRect().top<=130).pop();
+  if(!cur) return;
+  let activeParent=null;
+  navLinks.forEach(a=>{
+    const hit=decodeURIComponent(a.getAttribute('href').slice(1))===cur.id;
+    a.classList.toggle('active',hit);
+    if(hit) activeParent=a.dataset.parent||cur.id;
+  });
+  if(activeParent){
+    all('nav a.sub').forEach(s=>s.classList.toggle('expanded',s.dataset.parent===activeParent));
+  }
+}
+addEventListener('scroll',track,{passive:true});
+addEventListener('resize',track);
+addEventListener('load',track);
+track();
+
+(()=>{ const inputs=[['q','峰值业务 QPS',1,0,100000],['a','每任务模型次数',3,0,100],['i','每次输入 Token',2400,0,10000000],['o','每次输出 Token',400,0,10000000],['w','平均业务停留秒',12,0,86400],['n','每月提交任务量',50000,0,100000000],['p','输入价格 ¥/百万',4,0,100000],['r','输出价格 ¥/百万',12,0,100000],['m','模型额外用量系数',1.1,1,100],['c','每任务其他变动成本 ¥',0.02,0,100000],['f','每月固定成本 ¥',8000,0,100000000],['s','业务正确成功率 %',95,0,100],['v','每成功任务实现价值 ¥',1.8,0,100000],['k','一次性实施费 ¥',180000,0,100000000]];
+const box=document.getElementById('params'), out=document.getElementById('outputs');
+inputs.forEach(([id,name,val,min,max])=>{let l=document.createElement('label');l.textContent=name;let e=document.createElement('input');e.id='calc-'+id;e.type='number';e.value=val;e.min=min;e.max=max;e.step='any';e.addEventListener('input',update);l.append(e);box.append(l)});
+function update(){let z={};for(let [id,name,val,min,max] of inputs){let e=document.getElementById('calc-'+id);if(e.value===''||!e.checkValidity()){out.textContent='请在允许范围内填写全部参数。';return}z[id]=Number(e.value)}
+let load=z.q*z.a*z.m,vc=z.a*(z.i*z.p+z.o*z.r)/1e6*z.m+z.c,cost=z.n*vc+z.f,ok=z.n*z.s/100,benefit=ok*z.v,net=benefit-cost,margin=z.s/100*z.v-vc;
+let fmt=(v,d=2)=>Number.isFinite(v)?v.toLocaleString('zh-CN',{maximumFractionDigits:d,minimumFractionDigits:d}):'—';
+const rows=[['模型调用/秒（含额外）',fmt(load)],['业务在途任务（均值）',fmt(z.q*z.w)],['输入 Token/s',fmt(load*z.i,0)],['输出 Token/s',fmt(load*z.o,0)],['月度成本','¥'+fmt(cost)],['每成功任务成本',ok>0?'¥'+fmt(cost/ok,4):'—'],['月度实现价值','¥'+fmt(benefit)],['运行净收益','¥'+fmt(net)],['运行盈亏平衡任务量',margin>0?fmt(Math.ceil(z.f/margin),0):'无正向解'],['静态回收期',net>0?fmt(z.k/net)+' 月':'无法回收']];
+out.replaceChildren();rows.forEach(([n,v])=>{let d=document.createElement('div');d.className='metric';d.textContent=n;let b=document.createElement('b');b.textContent=v;d.append(b);out.append(d)})}
+update();
+})();
+</script>
+</body>
+</html>
