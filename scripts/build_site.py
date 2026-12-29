@@ -302,16 +302,17 @@ def build_shared_shell_css(is_homepage=False):
 [data-theme="dark"] .tool button,[data-theme="dark"] .bar button,[data-theme="dark"] th,[data-theme="dark"] .decision{color:#0F141B}
 [data-theme="dark"] .decision b,[data-theme="dark"] .decision small,[data-theme="dark"] .decision div{color:#0F141B}
 [data-theme="dark"] .view{background:#161E28}
-aside nav{top:82px!important;max-height:calc(100dvh - 102px)!important}
 .wrap,.layout{width:min(1440px,94vw)!important;margin-left:auto!important;margin-right:auto!important}
-@media(min-width:1081px){
-  .layout{grid-template-columns:clamp(220px,17vw,270px) minmax(0,1fr)!important;gap:clamp(32px,4vw,68px)!important;justify-content:stretch!important}
-  main{max-width:960px}
-  main>p,main>ul,main>ol,main>blockquote,article>p,article>ul,article>ol,article>blockquote{max-width:800px}
+/* Upgraded 3-level slide-out TOC drawer replaces legacy static sidebar */
+body.fl-has-toc .layout{display:block!important;max-width:960px!important}
+body.fl-has-toc .layout>aside{display:none!important}
+body.fl-has-toc main{max-width:960px;margin:0 auto}
+body.fl-has-toc main>p,body.fl-has-toc main>ul,body.fl-has-toc main>ol,body.fl-has-toc main>blockquote,
+body.fl-has-toc article>p,body.fl-has-toc article>ul,body.fl-has-toc article>ol,body.fl-has-toc article>blockquote{max-width:820px}
+@media(min-width:1280px){
+  body.fl-has-toc.fl-toc-pinned{padding-left:316px;transition:padding-left .18s ease-out}
 }
-@media(max-width:1080px){body>aside{top:61px!important}}
-@media(max-width:640px){body>aside{top:57px!important}}
-@media print{.fl-hdr,.fl-footer,.fl-search-dlg{display:none!important}}
+@media print{.fl-hdr,.fl-footer,.fl-search-dlg,#fl-toc-drawer,#fl-toc-backdrop,#fl-toc-tab,.fl-sec-act,#fl-toast{display:none!important}}
 """
     return f"""
 <style id="fl-shell-css">
@@ -346,6 +347,97 @@ header.fl-hdr>div.fl-hdr-in{{width:min(1440px,95%);margin:auto;height:60px;displ
 .fl-mob-menu a.on{{color:var(--o);font-weight:700}}
 header.fl-hdr #toc{{display:none}}
 header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;bottom:-1px;left:0;width:0;pointer-events:none}}
+.fl-left-grp{{display:inline-flex;align-items:center;gap:10px;flex:none}}
+.fl-toc-btn{{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border-radius:4px;border:1px solid var(--o);background:rgba(217,108,55,.11);color:var(--o);font:700 12.5px "PingFang SC",sans-serif;cursor:pointer;white-space:nowrap}}
+.fl-toc-btn:hover,.fl-toc-btn[aria-expanded="true"]{{background:var(--o);color:#fff}}
+.fl-toc-btn kbd{{font:600 10.5px Arial;opacity:.75;border:1px solid currentColor;border-radius:3px;padding:0 3px;margin-left:2px}}
+
+/* Floating left-edge handle */
+#fl-toc-tab{{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:35;background:var(--surface,#FAF9F6);color:var(--n);border:1px solid var(--line);border-left:3px solid var(--o);border-radius:0 6px 6px 0;padding:10px 6px;font:600 12px/1.2 "PingFang SC",sans-serif;writing-mode:vertical-rl;letter-spacing:2px;cursor:pointer;box-shadow:2px 4px 14px rgba(0,0,0,.08);transition:transform .16s ease,border-color .15s ease}}
+#fl-toc-tab:hover{{color:var(--o);transform:translateY(-50%) translateX(2px)}}
+body.fl-toc-open #fl-toc-tab,body.fl-toc-pinned #fl-toc-tab{{opacity:0;pointer-events:none}}
+
+/* Left Slide-out 3-Level TOC Drawer */
+#fl-toc-backdrop{{position:fixed;inset:0;top:60px;background:rgba(15,20,27,.36);z-index:40;opacity:0;pointer-events:none;transition:opacity .18s ease}}
+body.fl-toc-open #fl-toc-backdrop{{opacity:1;pointer-events:auto}}
+body.fl-toc-pinned #fl-toc-backdrop{{display:none}}
+#fl-toc-drawer{{position:fixed;top:60px;left:0;bottom:0;width:min(316px,86vw);z-index:45;background:var(--surface,#FAF9F6);color:var(--n);border-right:2px solid var(--o);box-shadow:8px 0 30px rgba(0,0,0,.14);transform:translateX(-104%);transition:transform .18s ease-out;display:flex;flex-direction:column;font-family:"PingFang SC","Microsoft YaHei",sans-serif}}
+body.fl-toc-open #fl-toc-drawer,body.fl-toc-pinned #fl-toc-drawer{{transform:translateX(0)}}
+body.fl-toc-pinned #fl-toc-drawer{{box-shadow:none;border-right:1px solid var(--line)}}
+.fl-td-head{{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 10px;border-bottom:1px solid var(--line)}}
+.fl-td-head strong{{font-size:13.5px;letter-spacing:.6px;color:var(--n)}}
+.fl-td-acts{{display:flex;gap:5px}}
+.fl-td-acts button{{height:25px;padding:0 8px;font:500 11.5px "PingFang SC",sans-serif;border:1px solid var(--line);border-radius:4px;background:var(--p);color:var(--g);cursor:pointer}}
+.fl-td-acts button:hover,.fl-td-acts button.on{{border-color:var(--o);color:var(--o)}}
+.fl-td-search{{padding:9px 14px 6px}}
+.fl-td-search input{{width:100%;height:30px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--p);color:var(--n);font:12.5px "PingFang SC",sans-serif;outline:none}}
+.fl-td-search input:focus{{border-color:var(--o)}}
+.fl-td-meta{{display:flex;justify-content:space-between;align-items:center;padding:3px 14px 8px;font-size:11.5px;color:var(--g);border-bottom:1px solid var(--line)}}
+.fl-td-meta button{{background:none;border:0;color:var(--o);font:600 11.5px "PingFang SC",sans-serif;cursor:pointer;padding:0}}
+.fl-td-tree{{flex:1;overflow-y:auto;padding:8px 10px 18px;scrollbar-width:thin}}
+.fl-t-ch{{margin-bottom:4px}}
+.fl-t-row{{display:flex;align-items:flex-start;gap:4px;border-radius:4px}}
+.fl-t-tog{{flex:none;width:20px;height:24px;border:0;background:none;color:var(--g);cursor:pointer;font-size:11px;display:inline-flex;align-items:center;justify-content:center;padding:0}}
+.fl-t-tog:hover{{color:var(--o)}}
+.fl-t-tog.empty{{visibility:hidden;pointer-events:none}}
+.fl-t-a{{flex:1;min-width:0;display:block;padding:4px 6px 4px 2px;text-decoration:none;color:var(--n);line-height:1.45;border-radius:4px;font-size:13px;word-break:break-word}}
+.fl-t-a:hover{{color:var(--o)}}
+.fl-t-a.l2{{font-weight:700}}
+.fl-t-a.l2 .fl-t-num{{color:var(--o);font:700 11.5px ui-monospace,Menlo,monospace;margin-right:6px}}
+.fl-t-a.l3{{font-size:12.5px;color:var(--g);font-weight:500}}
+.fl-t-a.l4{{font-size:12px;color:var(--g);padding-left:4px}}
+.fl-t-a.l4:before{{content:"·";margin-right:6px;color:var(--o);font-weight:900}}
+.fl-t-row.act{{background:rgba(217,108,55,.11)}}
+.fl-t-row.act .fl-t-a{{color:var(--o);font-weight:700}}
+.fl-t-kids{{margin-left:10px;padding-left:8px;border-left:1.5px solid var(--line);display:none}}
+.fl-t-ch.open>.fl-t-kids,.fl-t-sec.open>.fl-t-kids{{display:block}}
+.fl-td-foot{{padding:10px 14px;border-top:1px solid var(--line);background:var(--wash)}}
+.fl-td-foot-title{{font-size:11.5px;font-weight:700;color:var(--g);margin-bottom:7px;letter-spacing:.6px}}
+.fl-td-tools{{display:flex;flex-wrap:wrap;gap:6px}}
+.fl-td-tools a,.fl-td-tools button{{flex:1 1 auto;text-align:center;padding:5px 8px;border-radius:4px;font:600 12px "PingFang SC",sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--p);color:var(--n);cursor:pointer}}
+.fl-td-tools a:hover,.fl-td-tools button:hover{{border-color:var(--o);color:var(--o)}}
+.fl-td-tools .fl-td-ai{{border-color:var(--o);color:var(--o)}}
+@media(max-width:1279px){{.fl-td-pin{{display:none!important}}}}
+
+/* Ask AI Dropdown Panel */
+.fl-ai-dd{{position:relative}}
+.fl-ai-btn{{border-color:var(--o)!important;background:rgba(217,108,55,.11)!important;color:var(--o)!important;font-weight:700!important}}
+.fl-ai-btn:hover,.fl-ai-dd.open .fl-ai-btn{{background:var(--o)!important;color:#fff!important}}
+.fl-ai-menu{{display:none;position:absolute;right:0;top:40px;width:min(348px,92vw);background:var(--surface,#FAF9F6);color:var(--n);border:1px solid var(--line);border-top:3px solid var(--o);border-radius:6px;box-shadow:0 16px 40px rgba(0,0,0,.22);z-index:60;overflow:hidden;text-align:left}}
+.fl-ai-dd.open .fl-ai-menu{{display:block}}
+.fl-ai-hd{{background:var(--n);color:var(--p);padding:10px 14px;font:700 13px "PingFang SC",sans-serif;display:flex;justify-content:space-between;align-items:center}}
+[data-theme="dark"] .fl-ai-hd{{background:#1B2533;color:#F2F0E9}}
+.fl-ai-sec{{padding:10px 12px;border-bottom:1px solid var(--line)}}
+.fl-ai-sec:last-child{{border-bottom:0}}
+.fl-ai-lbl{{font:700 11px "PingFang SC",sans-serif;color:var(--o);letter-spacing:.5px;margin-bottom:7px;display:block}}
+.fl-ai-item{{width:100%;display:block;text-align:left;padding:8px 10px;margin-bottom:5px;border:1px solid var(--line);border-radius:4px;background:var(--p);color:var(--n);cursor:pointer;text-decoration:none;font-family:"PingFang SC",sans-serif}}
+.fl-ai-item:last-child{{margin-bottom:0}}
+.fl-ai-item:hover{{border-color:var(--o);background:var(--wash)}}
+.fl-ai-item b{{display:block;font-size:12.5px;color:var(--n)}}
+.fl-ai-item small{{display:block;font-size:11px;color:var(--g);margin-top:2px}}
+.fl-ai-2col{{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}}
+.fl-ai-launch{{display:block;text-align:center;padding:7px 8px;border-radius:4px;font:600 12px "PingFang SC",sans-serif;text-decoration:none;color:#fff!important;background:var(--n)}}
+.fl-ai-launch.claude{{background:var(--o)}}
+.fl-ai-launch:hover{{opacity:.88}}
+[data-theme="dark"] .fl-ai-launch{{background:#223042;color:#F2F0E9!important}}
+[data-theme="dark"] .fl-ai-launch.claude{{background:var(--o);color:#0F141B!important}}
+.fl-ai-3col{{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}}
+.fl-ai-pill{{padding:6px 4px;border:1px solid var(--line);border-radius:4px;background:var(--p);color:var(--n);font:600 11.5px "PingFang SC",sans-serif;cursor:pointer;text-align:center}}
+.fl-ai-pill:hover{{border-color:var(--o);color:var(--o)}}
+.fl-ai-links{{display:flex;gap:12px;font-size:12px;margin-top:4px}}
+.fl-ai-links a{{color:var(--o);font-weight:600;text-decoration:none}}
+.fl-ai-links a:hover{{text-decoration:underline}}
+
+/* Subtle H2 hover copy/ask actions */
+.fl-sec-act{{display:inline-flex;gap:5px;margin-left:10px;vertical-align:middle;opacity:0;transition:opacity .15s ease;font-weight:500}}
+h2:hover .fl-sec-act,h2:focus-within .fl-sec-act{{opacity:1}}
+.fl-sec-act button{{height:24px;padding:0 7px;border:1px solid var(--line);border-radius:4px;background:var(--surface,#FAF9F6);color:var(--g);font:500 11.5px "PingFang SC",sans-serif;cursor:pointer}}
+.fl-sec-act button:hover{{border-color:var(--o);color:var(--o)}}
+
+/* Toast notification */
+#fl-toast{{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(16px);z-index:99;background:var(--n);color:var(--p);padding:9px 18px;border-radius:6px;font:600 13px "PingFang SC",sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}}
+#fl-toast.show{{opacity:1;transform:translateX(-50%) translateY(0)}}
+[data-theme="dark"] #fl-toast{{background:var(--o);color:#0F141B}}
 
 .fl-search-dlg{{width:min(680px,94vw);max-height:80dvh;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#FAF9F6);color:var(--n);box-shadow:0 24px 60px #00000048;overflow:hidden}}
 .fl-search-dlg::backdrop{{background:#0F141BBA;backdrop-filter:blur(3px)}}
@@ -381,26 +473,28 @@ header.fl-hdr #reading{{height:2.5px;background:var(--o);position:absolute;botto
 .fl-f-bot a{{color:var(--n);font-weight:600;text-decoration:none;border:0}}
 .fl-f-bot a:hover{{color:var(--o)}}
 
-@media(max-width:1360px){{
-  header.fl-hdr>div.fl-hdr-in{{gap:8px}}
-  .fl-badge{{display:none}}
-  .fl-link{{padding:0 6px;font-size:12.5px}}
+@media(max-width:1560px){{
+  header.fl-hdr>div.fl-hdr-in{{gap:6px}}
+  .fl-badge,.fl-toc-btn kbd{{display:none}}
+  .fl-link{{padding:0 5px;font-size:12.5px}}
   .fl-btn .lbl{{display:none}}
-  .fl-btn{{padding:0 8px}}
+  .fl-btn{{padding:0 7px}}
+  .fl-ai-btn .lbl{{display:inline}}
 }}
-@media(max-width:1080px){{
+@media(max-width:1120px){{
   .fl-nav{{display:none}}
   .fl-mob-btn{{display:inline-flex}}
-  header.fl-hdr #toc{{display:inline-flex}}
   .fl-btn .lbl,.fl-btn kbd{{display:none}}
+  .fl-ai-btn .lbl{{display:inline}}
   .fl-f-grid{{grid-template-columns:1fr;gap:24px}}
 }}
 @media(max-width:640px){{
   header.fl-hdr>div.fl-hdr-in{{height:56px;gap:4px;width:96%}}
   .fl-home{{font-size:15px;gap:6px}}
-  .fl-badge,.fl-star-cnt,a.fl-btn[href*="github.com"]{{display:none}}
+  .fl-badge,.fl-star-cnt,a.fl-btn[href*="github.com"],.fl-ai-btn .lbl{{display:none}}
   .fl-actions{{gap:4px}}
   .fl-btn{{padding:0 7px;height:30px;font-size:12px}}
+  #fl-toc-tab{{display:none}}
 }}
 </style>
 """
@@ -447,20 +541,82 @@ def build_series_topbar_html(catalog, current_slug, active_vol_id, active_part_c
 
     gl_href = rel_href(current_slug, "glossary")
     mob_items.append(f'<a class="{"on" if active_vol_id == "glossary" else ""}" href="{html.escape(gl_href)}">核心术语词典</a>')
-    toc_btn = '<button type="button" id="toc" class="fl-btn" aria-expanded="false">目录 ☰</button>' if has_article_toc else ""
+    toc_left_btn = '<button type="button" id="fl-toc-open" class="fl-toc-btn" aria-expanded="false" title="展开/收起三级章节目录（快捷键 [ ）">☰ 目录<kbd>[</kbd></button>' if has_article_toc else ""
     reading_bar = '<i id="reading"></i>' if has_article_toc else ""
+
+    llms_href = ("" if home_href == "./" else home_href) + "llms.txt"
+    llms_full_href = ("" if home_href == "./" else home_href) + "llms-full.txt"
+    if has_article_toc:
+        ai_menu_html = f"""
+      <div class="fl-ai-dd" id="fl-ai-dd">
+        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="用 ChatGPT / Claude / Codex 学习本篇">✦ <span class="lbl">用 AI 学</span> ▾</button>
+        <div class="fl-ai-menu" id="fl-ai-menu" role="menu">
+          <div class="fl-ai-hd"><span>✦ 用 AI 学习本篇</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
+          <div class="fl-ai-sec">
+            <span class="fl-ai-lbl">01 · 喂给任意 AI（纯文本省 90% Token）</span>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-md"><b>📋 复制本篇干净 Markdown 全文</b><small>直接粘贴给 ChatGPT / Claude / DeepSeek</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-md-url"><b>🔗 复制本篇 .md 直链（article.md）</b><small>供联网 AI / Codex / Cursor 直接抓取</small></button>
+          </div>
+          <div class="fl-ai-sec">
+            <span class="fl-ai-lbl">02 · 一键带「FDE 导师提示词」启动学习</span>
+            <div class="fl-ai-2col">
+              <a class="fl-ai-launch" href="#" data-ai-act="open-chatgpt" target="_blank" rel="noopener">ChatGPT 中学 ↗</a>
+              <a class="fl-ai-launch claude" href="#" data-ai-act="open-claude" target="_blank" rel="noopener">Claude 中学 ↗</a>
+            </div>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-codex"><b>⚡ 复制 Codex / Claude Code 学习指令</b><small>带本篇 .md 直链与仓库实战代码路径</small></button>
+          </div>
+          <div class="fl-ai-sec">
+            <span class="fl-ai-lbl">03 · 伴学提示词模式（复制即用）</span>
+            <div class="fl-ai-3col">
+              <button type="button" class="fl-ai-pill" data-ai-act="prompt-socratic">苏格拉底考我</button>
+              <button type="button" class="fl-ai-pill" data-ai-act="prompt-project">套用到我项目</button>
+              <button type="button" class="fl-ai-pill" data-ai-act="prompt-interview">架构追问</button>
+            </div>
+          </div>
+          <div class="fl-ai-sec">
+            <span class="fl-ai-lbl">04 · 整本导入 NotebookLM / 长上下文 AI</span>
+            <div class="fl-ai-links">
+              <a href="{html.escape(llms_href)}" target="_blank" rel="noopener">llms.txt（目录索引）↗</a>
+              <a href="{html.escape(llms_full_href)}" target="_blank" rel="noopener">llms-full.txt（全八卷合集）↗</a>
+            </div>
+          </div>
+        </div>
+      </div>"""
+    else:
+        ai_menu_html = f"""
+      <div class="fl-ai-dd" id="fl-ai-dd">
+        <button type="button" class="fl-btn fl-ai-btn" id="fl-ai-btn" aria-expanded="false" title="将全套 FDE 专著导入 AI 学习">✦ <span class="lbl">用 AI 学</span> ▾</button>
+        <div class="fl-ai-menu" id="fl-ai-menu" role="menu">
+          <div class="fl-ai-hd"><span>✦ AI 时代学 FDE（全八卷）</span><span style="font-size:11px;opacity:.75">AI-Native</span></div>
+          <div class="fl-ai-sec">
+            <span class="fl-ai-lbl">整本喂给 NotebookLM / ChatGPT / Codex</span>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-llms-url"><b>🔗 复制全站 llms.txt 索引直链</b><small>包含八卷 24 篇精确 Markdown 地址</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-llms-full-url"><b>📚 复制全站 llms-full.txt 合集直链</b><small>适合 NotebookLM / Gemini 长上下文一次性导入</small></button>
+            <button type="button" class="fl-ai-item" data-ai-act="copy-codex-site"><b>⚡ 复制 Codex / Claude Code 全库伴学指令</b><small>让 AI 结合源码与实战模板带你逐卷演练</small></button>
+          </div>
+          <div class="fl-ai-sec">
+            <div class="fl-ai-links">
+              <a href="{html.escape(llms_href)}" target="_blank" rel="noopener">打开 llms.txt ↗</a>
+              <a href="{html.escape(llms_full_href)}" target="_blank" rel="noopener">打开 llms-full.txt ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>"""
 
     return f"""
 <header class="fl-hdr" role="banner">
   <div class="fl-hdr-in">
-    <a class="fl-home" href="{html.escape(home_href)}">{LOGO_SVG}<span>{html.escape(site['brand'])}</span><span class="fl-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
+    <div class="fl-left-grp">
+      {toc_left_btn}
+      <a class="fl-home" href="{html.escape(home_href)}">{LOGO_SVG}<span>{html.escape(site['brand'])}</span><span class="fl-badge">{html.escape(site.get('badge', 'FDE 专著'))}</span></a>
+    </div>
     <div class="fl-nav" role="navigation" aria-label="FDE 全系列导航">{"".join(nav_items)}</div>
     <div class="fl-actions">
+      {ai_menu_html}
       <button type="button" class="fl-btn" id="fl-open-search" aria-label="全站检索"><span aria-hidden="true">🔍</span><span class="lbl">检索</span><kbd>⌘K</kbd></button>
       <button type="button" class="fl-btn ico" id="fl-theme-btn" aria-label="切换亮暗主题" title="切换暗色护眼模式">🌙</button>
       <a class="fl-btn" href="{html.escape(site['github_url'])}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">{GH_ICON}<span class="lbl">Star</span><span class="fl-star-cnt" id="fl-gh-stars">★</span></a>
       <button type="button" class="fl-btn fl-mob-btn" id="fl-mob-btn" aria-expanded="false">篇目 ▾</button>
-      {toc_btn}
     </div>
   </div>
   <div class="fl-mob-menu" id="fl-mob-menu">{"".join(mob_items)}</div>
@@ -605,6 +761,369 @@ def build_site_shell_js(catalog, search_index):
     s.async = true;
     s.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
     document.head.appendChild(s);
+  }}
+
+  /* === Toast helper === */
+  let toastEl = null, toastTimer = null;
+  function showToast(msg){{
+    if(!toastEl){{
+      toastEl = document.createElement('div');
+      toastEl.id = 'fl-toast';
+      toastEl.setAttribute('role', 'status');
+      document.body.appendChild(toastEl);
+    }}
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+  }}
+  async function copyText(txt, okMsg){{
+    try{{
+      await navigator.clipboard.writeText(txt);
+      showToast(okMsg || '已复制到剪贴板');
+    }}catch(e){{
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{{ document.execCommand('copy'); showToast(okMsg || '已复制到剪贴板'); }}
+      catch(_){{ showToast('复制失败，请手动复制'); }}
+      ta.remove();
+    }}
+  }}
+
+  /* === AI-Native Learning Panel === */
+  const SITE_BASE = 'https://liukaiyang11.github.io/FDE_fengliu/';
+  const pageTitle = (document.querySelector('h1') && document.querySelector('h1').textContent.trim()) || document.title;
+  function currentMdUrl(){{
+    if(location.protocol.startsWith('http')){{
+      const u = new URL('article.md', location.href.endsWith('/') ? location.href : location.href + '/');
+      return u.href;
+    }}
+    return SITE_BASE + 'llms.txt';
+  }}
+  function siteFileUrl(fn){{
+    if(location.protocol.startsWith('http')) return new URL(rootPrefix + fn, location.href).href;
+    return SITE_BASE + fn;
+  }}
+  function makeTutorPrompt(mode){{
+    const mdUrl = currentMdUrl();
+    if(mode === 'socratic'){{
+      return `请先阅读我提供的 FDE 实战教材《${{pageTitle}}》（纯 Markdown 原文：${{mdUrl}} ）。\\n\\n请扮演资深 FDE（前线部署工程师）导师，不要一次性总结全文，而是用「苏格拉底式提问」分 5 轮考我：每轮提出一个来自真实企业现场的场景难题，等我作答后再点评我的盲区、给出工程级改进建议，并进入下一题。现在请出第 1 题。`;
+    }}
+    if(mode === 'project'){{
+      return `请先阅读 FDE 实战教材《${{pageTitle}}》（纯 Markdown 原文：${{mdUrl}} ）。\\n\\n请作为 FDE 架构顾问，先向我询问 3 个关于我当前企业 AI 项目的背景问题（系统现状、核心痛点、交付约束），然后严格按照这篇教材的方法论，帮我输出一份可落地的现场诊断表与首期行动清单。`;
+    }}
+    if(mode === 'interview'){{
+      return `请先阅读 FDE 实战教材《${{pageTitle}}》（纯 Markdown 原文：${{mdUrl}} ）。\\n\\n请扮演企业 CTO / 技术总监，围绕这篇教材的核心难点对我进行架构压力追问（包含边界条件、故障回滚、权限安全或成本算账）。每次只问 1 个尖锐问题，根据我的回答继续深挖，最后给我打分并指出遗漏点。`;
+    }}
+    return `请阅读 FDE 实战教材《${{pageTitle}}》（${{mdUrl}} ），作为资深 FDE 导师带我系统掌握本篇核心工程方法论，并先用 3 个直击现场痛点的问题检验我的理解。`;
+  }}
+
+  const aiDd = document.getElementById('fl-ai-dd');
+  const aiBtn = document.getElementById('fl-ai-btn');
+  if(aiBtn && aiDd){{
+    aiBtn.addEventListener('click', e => {{
+      e.stopPropagation();
+      const open = aiDd.classList.toggle('open');
+      aiBtn.setAttribute('aria-expanded', String(open));
+    }});
+    document.addEventListener('click', e => {{
+      if(!aiDd.contains(e.target)){{
+        aiDd.classList.remove('open');
+        aiBtn.setAttribute('aria-expanded', 'false');
+      }}
+    }});
+    aiDd.addEventListener('click', async e => {{
+      const el = e.target.closest('[data-ai-act]');
+      if(!el) return;
+      const act = el.getAttribute('data-ai-act');
+      if(act === 'open-chatgpt'){{
+        el.href = 'https://chatgpt.com/?q=' + encodeURIComponent(makeTutorPrompt('socratic'));
+        return;
+      }}
+      if(act === 'open-claude'){{
+        el.href = 'https://claude.ai/new?q=' + encodeURIComponent(makeTutorPrompt('socratic'));
+        return;
+      }}
+      e.preventDefault();
+      if(act === 'copy-md'){{
+        try{{
+          const r = await fetch('./article.md');
+          if(!r.ok) throw new Error('HTTP ' + r.status);
+          const md = await r.text();
+          await copyText(md, '已复制本篇完整 Markdown（' + md.length + ' 字）');
+        }}catch(_){{
+          const mainEl = document.querySelector('main') || document.querySelector('article') || document.body;
+          await copyText(mainEl.innerText, '已复制本篇纯文本内容');
+        }}
+      }}else if(act === 'copy-md-url'){{
+        await copyText(currentMdUrl(), '已复制本篇 .md 直链');
+      }}else if(act === 'copy-codex'){{
+        const cmd = `请读取这篇 FDE 实战教材（${{currentMdUrl()}}），并参考开源仓库 https://github.com/${{REPO}} 中对应卷的 field/、toolkit/、lab/ 实战模板，帮我拆解本篇的工程落地步骤，并用我的实际业务场景带我演练一遍。`;
+        await copyText(cmd, '已复制 Codex / Claude Code 学习指令');
+      }}else if(act === 'prompt-socratic'){{
+        await copyText(makeTutorPrompt('socratic'), '已复制「苏格拉底考我」伴学提示词');
+      }}else if(act === 'prompt-project'){{
+        await copyText(makeTutorPrompt('project'), '已复制「套用到我项目」诊断提示词');
+      }}else if(act === 'prompt-interview'){{
+        await copyText(makeTutorPrompt('interview'), '已复制「架构追问」演练提示词');
+      }}else if(act === 'copy-llms-url'){{
+        await copyText(siteFileUrl('llms.txt'), '已复制全站 llms.txt 索引直链');
+      }}else if(act === 'copy-llms-full-url'){{
+        await copyText(siteFileUrl('llms-full.txt'), '已复制全站 llms-full.txt 合集直链');
+      }}else if(act === 'copy-codex-site'){{
+        const cmd = `请读取《FDE 企业级 AI 交付实战》全系列索引（${{siteFileUrl('llms.txt')}}），仓库地址 https://github.com/${{REPO}} 。请先根据我的背景帮我定制一份八卷学习路径，再从最贴合我工作的一卷开始带我实战演练。`;
+        await copyText(cmd, '已复制 Codex / Claude Code 全库伴学指令');
+      }}
+      aiDd.classList.remove('open');
+      aiBtn.setAttribute('aria-expanded', 'false');
+    }});
+  }}
+
+  /* === 3-Level Slide-Out TOC Drawer + H2 Section Copy === */
+  const tocOpenBtn = document.getElementById('fl-toc-open');
+  const articleRoot = document.querySelector('main article') || document.querySelector('main') || document.querySelector('article');
+  if(tocOpenBtn && articleRoot){{
+    document.body.classList.add('fl-has-toc');
+    const rawHeads = [...articleRoot.querySelectorAll('h2, h3, h4')].filter(h =>
+      !h.closest('.hero, .tool, .lab, .calc, #sim, #timeout, #lab, #gpu-calc, #eval-lab, #calculator, .fl-footer, aside')
+    );
+
+    // Ensure unique IDs & build 3-level tree: ch(h2) -> sec(h3) -> sub(h4)
+    const tree = [];
+    let curCh = null, curSec = null, autoId = 0, c2 = 0, c3 = 0, c4 = 0;
+    const allNodes = [];
+
+    rawHeads.forEach(h => {{
+      const tag = h.tagName.toLowerCase();
+      if(!h.id){{ autoId++; h.id = 'fl-sec-' + autoId; }}
+      const text = h.textContent.replace(/\\s+/g, ' ').trim();
+      if(!text) return;
+      if(tag === 'h2'){{
+        c2++;
+        curCh = {{ id: h.id, text, level: 2, num: String(c2).padStart(2,'0'), el: h, kids: [] }};
+        curSec = null;
+        tree.push(curCh);
+        allNodes.push(curCh);
+      }}else if(tag === 'h3'){{
+        c3++;
+        const node = {{ id: h.id, text, level: 3, el: h, kids: [] }};
+        if(!curCh){{ curCh = {{ id: h.id, text, level: 2, num: '01', el: h, kids: [] }}; tree.push(curCh); allNodes.push(curCh); }}
+        else{{ curCh.kids.push(node); allNodes.push(node); }}
+        curSec = node;
+      }}else if(tag === 'h4'){{
+        c4++;
+        const node = {{ id: h.id, text, level: 4, el: h, kids: [] }};
+        if(curSec){{ curSec.kids.push(node); allNodes.push(node); }}
+        else if(curCh){{ curCh.kids.push(node); allNodes.push(node); }}
+      }}
+    }});
+
+    // Add subtle hover copy/ask actions to each H2
+    tree.forEach((ch, idx) => {{
+      const nextH2 = tree[idx + 1] ? tree[idx + 1].el : null;
+      const bar = document.createElement('span');
+      bar.className = 'fl-sec-act';
+      bar.innerHTML = '<button type="button" data-sa="copy">📋 本节</button><button type="button" data-sa="ask">✦ 问 AI</button>';
+      bar.addEventListener('click', e => {{
+        const b = e.target.closest('button[data-sa]');
+        if(!b) return;
+        e.preventDefault(); e.stopPropagation();
+        let buf = [ch.text];
+        let sib = ch.el.nextElementSibling;
+        while(sib && sib !== nextH2){{
+          if(!sib.matches('script,style')){{
+            const t = sib.innerText && sib.innerText.trim();
+            if(t) buf.push(t);
+          }}
+          sib = sib.nextElementSibling;
+        }}
+        const secText = buf.join('\\n\\n');
+        if(b.getAttribute('data-sa') === 'copy'){{
+          copyText(secText, '已复制本节纯文本（' + secText.length + ' 字）');
+        }}else{{
+          const p = `以下是《${{pageTitle}}》中的一节内容（${{ch.text}}），请作为资深 FDE 导师帮我提炼核心工程要点，并给我出 2 道结合企业现场的追问题检验理解：\\n\\n` + secText;
+          copyText(p, '已复制「本节 + 问 AI 提示词」，直接粘贴给任意 AI');
+        }}
+      }});
+      ch.el.appendChild(bar);
+    }});
+
+    // Migrate legacy quick tool links from hidden <aside>
+    const quickLinks = [...document.querySelectorAll('aside .quick a')].map(a =>
+      `<a href="${{escHtml(a.getAttribute('href') || '#')}}">${{escHtml(a.textContent.trim())}}</a>`
+    );
+
+    // Build Drawer DOM
+    const backdrop = document.createElement('div');
+    backdrop.id = 'fl-toc-backdrop';
+    const tabBtn = document.createElement('button');
+    tabBtn.id = 'fl-toc-tab';
+    tabBtn.type = 'button';
+    tabBtn.textContent = '☰ 章节目录';
+    tabBtn.title = '展开三级章节目录（快捷键 [ ）';
+
+    const drawer = document.createElement('aside');
+    drawer.id = 'fl-toc-drawer';
+    drawer.setAttribute('aria-label', '三级章节目录');
+
+    function renderTreeHtml(){{
+      return tree.map((ch, ci) => {{
+        const hasKids = ch.kids.length > 0;
+        const kidsHtml = hasKids ? `<div class="fl-t-kids">${{ch.kids.map(sec => {{
+          const hasSub = sec.kids && sec.kids.length > 0;
+          const subHtml = hasSub ? `<div class="fl-t-kids">${{sec.kids.map(sub =>
+            `<div class="fl-t-row" data-id="${{escHtml(sub.id)}}"><span class="fl-t-tog empty">·</span><a class="fl-t-a l4" href="#${{escHtml(sub.id)}}">${{escHtml(sub.text)}}</a></div>`
+          ).join('')}}</div>` : '';
+          return `<div class="fl-t-sec open" data-sec="${{escHtml(sec.id)}}"><div class="fl-t-row" data-id="${{escHtml(sec.id)}}"><button type="button" class="fl-t-tog ${{hasSub?'':'empty'}}" aria-label="展开/折叠">${{hasSub?'▾':''}}</button><a class="fl-t-a l3" href="#${{escHtml(sec.id)}}">${{escHtml(sec.text)}}</a></div>${{subHtml}}</div>`;
+        }}).join('')}}</div>` : '';
+        return `<div class="fl-t-ch ${{ci===0?'open':''}}" data-ch="${{escHtml(ch.id)}}"><div class="fl-t-row" data-id="${{escHtml(ch.id)}}"><button type="button" class="fl-t-tog ${{hasKids?'':'empty'}}" aria-label="展开/折叠">${{hasKids?(ci===0?'▾':'▸'):''}}</button><a class="fl-t-a l2" href="#${{escHtml(ch.id)}}"><span class="fl-t-num">${{ch.num}}</span>${{escHtml(ch.text)}}</a></div>${{kidsHtml}}</div>`;
+      }}).join('');
+    }}
+
+    const statsText = `共 ${{c2}} 章` + (c3 ? ` · ${{c3}} 节` : '') + (c4 ? ` · ${{c4}} 小节` : '');
+    drawer.innerHTML =
+      `<div class="fl-td-head"><strong>章节大纲 · 三级目录</strong><div class="fl-td-acts"><button type="button" class="fl-td-pin" id="fl-td-pin" title="大屏固定侧栏">📌 固定</button><button type="button" id="fl-td-close">收起 ✕</button></div></div>` +
+      `<div class="fl-td-search"><input type="search" id="fl-td-filter" placeholder="筛选章节关键词…" aria-label="筛选章节"></div>` +
+      `<div class="fl-td-meta"><span>${{statsText}}</span><button type="button" id="fl-td-expall">全部展开</button></div>` +
+      `<div class="fl-td-tree" id="fl-td-tree">${{renderTreeHtml()}}</div>` +
+      `<div class="fl-td-foot"><div class="fl-td-foot-title">本章实战与伴学</div><div class="fl-td-tools">${{quickLinks.join('')}}<button type="button" class="fl-td-ai" id="fl-td-copymd">📋 复制本章 MD</button></div></div>`;
+
+    document.body.appendChild(backdrop);
+    document.body.appendChild(tabBtn);
+    document.body.appendChild(drawer);
+
+    const pinBtn = document.getElementById('fl-td-pin');
+    const closeTocBtn = document.getElementById('fl-td-close');
+    const filterInp = document.getElementById('fl-td-filter');
+    const expAllBtn = document.getElementById('fl-td-expall');
+    const treeWrap = document.getElementById('fl-td-tree');
+    const copyMdFoot = document.getElementById('fl-td-copymd');
+
+    function setOpen(open){{
+      document.body.classList.toggle('fl-toc-open', open);
+      tocOpenBtn.setAttribute('aria-expanded', String(open || document.body.classList.contains('fl-toc-pinned')));
+    }}
+    function setPin(pin){{
+      const canPin = window.innerWidth >= 1280;
+      const on = pin && canPin;
+      document.body.classList.toggle('fl-toc-pinned', on);
+      if(on) document.body.classList.remove('fl-toc-open');
+      if(pinBtn){{ pinBtn.classList.toggle('on', on); pinBtn.textContent = on ? '📌 已固定' : '📌 固定'; }}
+      tocOpenBtn.setAttribute('aria-expanded', String(on || document.body.classList.contains('fl-toc-open')));
+      try{{ localStorage.setItem('fl_toc_pin', on ? '1' : '0'); }}catch(e){{}}
+    }}
+
+    // Restore pinned preference on wide screens
+    try{{ if(localStorage.getItem('fl_toc_pin') === '1' && window.innerWidth >= 1280) setPin(true); }}catch(e){{}}
+
+    tocOpenBtn.onclick = () => {{
+      if(document.body.classList.contains('fl-toc-pinned')){{ setPin(false); setOpen(false); }}
+      else setOpen(!document.body.classList.contains('fl-toc-open'));
+    }};
+    tabBtn.onclick = () => setOpen(true);
+    backdrop.onclick = () => setOpen(false);
+    closeTocBtn.onclick = () => {{ setPin(false); setOpen(false); }};
+    if(pinBtn) pinBtn.onclick = () => setPin(!document.body.classList.contains('fl-toc-pinned'));
+    if(copyMdFoot) copyMdFoot.onclick = () => {{
+      const btn = document.querySelector('[data-ai-act="copy-md"]');
+      if(btn) btn.click();
+    }};
+
+    // Toggle individual chapters/sections
+    treeWrap.addEventListener('click', e => {{
+      const tog = e.target.closest('.fl-t-tog');
+      if(tog && !tog.classList.contains('empty')){{
+        const box = tog.closest('.fl-t-sec, .fl-t-ch');
+        if(box){{
+          const isOpen = box.classList.toggle('open');
+          tog.textContent = isOpen ? '▾' : '▸';
+        }}
+        return;
+      }}
+      const link = e.target.closest('a.fl-t-a');
+      if(link && !document.body.classList.contains('fl-toc-pinned')){{
+        setOpen(false);
+      }}
+    }});
+
+    // Expand / Collapse all
+    let allExp = false;
+    expAllBtn.onclick = () => {{
+      allExp = !allExp;
+      treeWrap.querySelectorAll('.fl-t-ch, .fl-t-sec').forEach(box => {{
+        box.classList.toggle('open', allExp);
+        const t = box.querySelector(':scope > .fl-t-row > .fl-t-tog');
+        if(t && !t.classList.contains('empty')) t.textContent = allExp ? '▾' : '▸';
+      }});
+      expAllBtn.textContent = allExp ? '全部折叠' : '全部展开';
+    }};
+
+    // Filter headings inside TOC
+    filterInp.oninput = () => {{
+      const q = filterInp.value.trim().toLowerCase();
+      if(!q){{
+        treeWrap.querySelectorAll('.fl-t-ch, .fl-t-sec, .fl-t-row').forEach(el => el.style.display = '');
+        return;
+      }}
+      treeWrap.querySelectorAll('.fl-t-ch').forEach(ch => {{
+        let chMatch = false;
+        ch.querySelectorAll('.fl-t-row').forEach(row => {{
+          const hit = row.textContent.toLowerCase().includes(q);
+          row.style.display = hit ? '' : 'none';
+          if(hit) chMatch = true;
+        }});
+        ch.style.display = chMatch ? '' : 'none';
+        if(chMatch){{
+          ch.classList.add('open');
+          ch.querySelectorAll('.fl-t-sec').forEach(s => s.classList.add('open'));
+        }}
+      }});
+    }};
+
+    // Scroll spy: highlight active heading & auto-expand its chapter
+    const rowById = new Map();
+    treeWrap.querySelectorAll('.fl-t-row[data-id]').forEach(r => rowById.set(r.getAttribute('data-id'), r));
+    let activeId = null;
+    function setActive(id){{
+      if(!id || id === activeId) return;
+      activeId = id;
+      treeWrap.querySelectorAll('.fl-t-row.act').forEach(r => r.classList.remove('act'));
+      const row = rowById.get(id);
+      if(!row) return;
+      row.classList.add('act');
+      const ch = row.closest('.fl-t-ch');
+      if(ch && !ch.classList.contains('open')){{
+        ch.classList.add('open');
+        const t = ch.querySelector(':scope > .fl-t-row > .fl-t-tog');
+        if(t && !t.classList.contains('empty')) t.textContent = '▾';
+      }}
+      const sec = row.closest('.fl-t-sec');
+      if(sec && !sec.classList.contains('open')){{
+        sec.classList.add('open');
+        const t = sec.querySelector(':scope > .fl-t-row > .fl-t-tog');
+        if(t && !t.classList.contains('empty')) t.textContent = '▾';
+      }}
+      row.scrollIntoView({{ block: 'nearest' }});
+    }}
+    if('IntersectionObserver' in window && allNodes.length){{
+      const io = new IntersectionObserver(entries => {{
+        const vis = entries.filter(e => e.isIntersecting).sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if(vis.length) setActive(vis[0].target.id);
+      }}, {{ rootMargin: '-72px 0px -70% 0px', threshold: 0 }});
+      allNodes.forEach(n => io.observe(n.el));
+    }}
+
+    // Keyboard shortcuts: '[' toggles drawer, 'Esc' closes drawer
+    document.addEventListener('keydown', e => {{
+      if(e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      if(e.key === '[' && !e.metaKey && !e.ctrlKey && !e.altKey){{
+        e.preventDefault();
+        tocOpenBtn.click();
+      }}else if(e.key === 'Escape' && document.body.classList.contains('fl-toc-open')){{
+        setOpen(false);
+      }}
+    }});
   }}
 }})();
 """
