@@ -155,8 +155,9 @@ def main():
                         page_type="WebPage", site_url=site_url,
                         breadcrumbs=[("首页", ""), (f"{v['num']} {v['short']}", vslug)],
                     )
+                    ttopbar = build_series_topbar_html(catalog, vslug, vol_id, None, has_article_toc=False)
                     with open(os.path.join(v_dst_dir, "tools.html"), "w", encoding="utf-8") as tf:
-                        tf.write(inject_into_page(tsrc, vslug, tseo, shell_css_article, etopbar, efooter, search_dlg_html))
+                        tf.write(inject_into_page(tsrc, vslug, tseo, shell_css_article, ttopbar, efooter, search_dlg_html))
                     search_index.append({"tag": f"{vol_id} 工具", "title": f"{v['short']} · 在线交付工具包", "sub": v["title"], "url": f"{vslug}/tools.html"})
 
     gl_dir = os.path.join(out_dir, "glossary")
