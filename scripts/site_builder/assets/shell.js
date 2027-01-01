@@ -595,4 +595,155 @@
       }
     });
   }
+
+  /* === Minimal Editorial Like & Errata Feedback Bar (Cloudflare Function + Supabase) === */
+  (function initEngageBar(){
+    if(!location.protocol.startsWith('http')) return;
+    const pager = document.querySelector('.fl-pager');
+    const mountHost = pager ? pager.parentNode : (document.querySelector('main article') || document.querySelector('main'));
+    if(!mountHost || (!pager && !document.body.classList.contains('fl-has-toc'))) return;
+
+    const API_URL = location.hostname.endsWith('.pages.dev')
+      ? '/api/engage'
+      : 'https://fde-fengliu.pages.dev/api/engage';
+
+    let slug = location.pathname.replace(/^\/FDE_fengliu\b/i, '').replace(/\/index\.html$/i, '/');
+    if(!slug.startsWith('/')) slug = '/' + slug;
+    if(!slug.endsWith('/') && !slug.endsWith('.html')) slug += '/';
+
+    const storeKey = 'fl-liked:' + slug;
+    let likedLocal = false;
+    try{ likedLocal = localStorage.getItem(storeKey) === '1'; }catch(_){}
+
+    const box = document.createElement('section');
+    box.className = 'fl-engage';
+    box.setAttribute('aria-label', '读者点赞与勘误反馈');
+    box.innerHTML =
+      '<div class="fl-eng-bar">' +
+        '<div class="fl-eng-left">' +
+          '<span class="fl-eng-q">觉得这篇内容对现场交付有帮助？</span>' +
+          '<button type="button" class="fl-like-btn' + (likedLocal ? ' liked' : '') + '" id="fl-like-btn" aria-pressed="' + String(likedLocal) + '">' +
+            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg>' +
+            '<span id="fl-like-lbl">' + (likedLocal ? '已赞' : '有用') + '</span>' +
+            '<span class="fl-like-cnt" id="fl-like-cnt">—</span>' +
+          '</button>' +
+        '</div>' +
+        '<button type="button" class="fl-fb-toggle" id="fl-fb-toggle" aria-expanded="false">发现勘误或有建议 ▾</button>' +
+      '</div>' +
+      '<form class="fl-fb-form" id="fl-fb-form" novalidate>' +
+        '<div class="fl-fb-kinds">' +
+          '<label><input type="radio" name="kind" value="errata" checked>勘误纠错</label>' +
+          '<label><input type="radio" name="kind" value="suggestion">补充建议</label>' +
+          '<label><input type="radio" name="kind" value="praise">实战共鸣</label>' +
+        '</div>' +
+        '<textarea id="fl-fb-text" maxlength="1000" placeholder="欢迎指出错别字、公式/图解细节或你在企业现场遇到的真实案例（2–1000 字）…"></textarea>' +
+        '<input type="text" class="fl-hp" id="fl-fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+        '<div class="fl-fb-foot">' +
+          '<input type="text" id="fl-fb-contact" maxlength="120" placeholder="可选：称呼或联系方式（如 GitHub / 邮箱，仅作者可见）">' +
+          '<button type="submit" class="fl-fb-submit" id="fl-fb-submit">提交给作者</button>' +
+        '</div>' +
+        '<p class="fl-fb-msg" id="fl-fb-msg" role="status"></p>' +
+      '</form>';
+
+    if(pager) pager.parentNode.insertBefore(box, pager);
+    else mountHost.appendChild(box);
+
+    const likeBtn = box.querySelector('#fl-like-btn');
+    const likeLbl = box.querySelector('#fl-like-lbl');
+    const likeCnt = box.querySelector('#fl-like-cnt');
+    const fbToggle = box.querySelector('#fl-fb-toggle');
+    const fbForm = box.querySelector('#fl-fb-form');
+    const fbText = box.querySelector('#fl-fb-text');
+    const fbContact = box.querySelector('#fl-fb-contact');
+    const fbHp = box.querySelector('#fl-fb-hp');
+    const fbSubmit = box.querySelector('#fl-fb-submit');
+    const fbMsg = box.querySelector('#fl-fb-msg');
+
+    function setLikeUi(likes, liked){
+      if(typeof likes === 'number' && !Number.isNaN(likes)) likeCnt.textContent = String(likes);
+      if(liked){
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('aria-pressed', 'true');
+        likeLbl.textContent = '已赞';
+        try{ localStorage.setItem(storeKey, '1'); }catch(_){}
+      }
+    }
+
+    // Fetch current like count silently (never throw on offline/blocked)
+    fetch(API_URL + '?slug=' + encodeURIComponent(slug))
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        if(d && d.configured !== false) setLikeUi(d.likes, d.liked || likedLocal);
+      })
+      .catch(() => {});
+
+    likeBtn.addEventListener('click', async () => {
+      if(likeBtn.classList.contains('liked')){
+        showToast('你已经赞过这篇啦，感谢支持');
+        return;
+      }
+      const curNum = parseInt(likeCnt.textContent, 10);
+      setLikeUi(Number.isNaN(curNum) ? 1 : curNum + 1, true);
+      trackEvent('article_like', { page: slug });
+      try{
+        const r = await fetch(API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'like', slug }),
+        });
+        const d = r.ok ? await r.json() : null;
+        if(d && typeof d.likes === 'number') setLikeUi(d.likes, true);
+        showToast('感谢点赞，已记录');
+      }catch(_){
+        showToast('本地已记录点赞（后端同步待连通）');
+      }
+    });
+
+    fbToggle.addEventListener('click', () => {
+      const open = fbForm.classList.toggle('open');
+      fbToggle.setAttribute('aria-expanded', String(open));
+      fbToggle.textContent = open ? '收起反馈表单 ▴' : '发现勘误或有建议 ▾';
+      if(open) fbText.focus();
+    });
+
+    fbForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      const content = (fbText.value || '').trim();
+      if(content.length < 2){
+        fbMsg.textContent = '请至少输入 2 个字的反馈内容。';
+        return;
+      }
+      const kindEl = fbForm.querySelector('input[name="kind"]:checked');
+      const kind = kindEl ? kindEl.value : 'errata';
+      fbSubmit.disabled = true;
+      fbMsg.textContent = '正在提交…';
+      try{
+        const r = await fetch(API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action: 'feedback',
+            slug,
+            kind,
+            content,
+            contact: (fbContact.value || '').trim(),
+            website: (fbHp.value || '').trim(),
+          }),
+        });
+        const d = await r.json().catch(() => ({}));
+        if(r.ok && d.ok){
+          fbText.value = '';
+          fbMsg.textContent = '提交成功！非常感谢你的勘误与建议。';
+          trackEvent('feedback_submit', { kind, page: slug });
+          showToast('反馈已收到，感谢贡献');
+        }else{
+          fbMsg.textContent = d.error || '提交暂不可用，请稍后重试或前往 GitHub Issue 留言。';
+        }
+      }catch(_){
+        fbMsg.textContent = '网络连接失败，请稍后重试。';
+      }finally{
+        fbSubmit.disabled = false;
+      }
+    });
+  })();
 })();
