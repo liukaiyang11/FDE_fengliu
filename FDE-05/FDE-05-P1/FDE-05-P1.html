@@ -248,6 +248,53 @@ footer a{float:right;font-weight:600;border:0}
 
 .seg-btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
 .tool .seg-btn{margin-top:0;background:var(--p);color:var(--n);border:1px solid var(--line);font-size:14px;padding:7px 14px;min-height:38px}
+/* GSAP Step-by-Step Architecture Walkthrough (#tool-arch-walkthrough) */
+.arch-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.arch-kicker{font:700 12px/1.3 ui-monospace,Menlo,monospace;letter-spacing:1.2px;color:var(--o);text-transform:uppercase;margin-bottom:4px}
+.arch-ctrl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.arch-badge{font:700 12.5px ui-monospace,Menlo,monospace;color:var(--g);padding:4px 9px;border:1px solid var(--line);border-radius:4px;background:var(--p);font-variant-numeric:tabular-nums}
+.arch-steps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.arch-step-btn{margin:0;padding:6px 12px;min-height:36px;font:600 13.5px/1.3 "PingFang SC","Microsoft YaHei",sans-serif;background:var(--p);color:var(--n);border:1px solid var(--line);border-radius:4px;cursor:pointer;transition:border-color .18s,background .18s,color .18s}
+.arch-step-btn:hover{border-color:var(--o);color:var(--o)}
+.arch-step-btn.active{background:var(--n);color:var(--p);border-color:var(--n)}
+.arch-play-btn{margin:0;padding:5px 12px;min-height:34px;font:600 13px "PingFang SC",sans-serif;background:var(--p);color:var(--n);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.arch-play-btn:hover,.arch-play-btn.playing{border-color:var(--o);color:var(--o)}
+.arch-stage{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:12px;overflow:hidden}
+.arch-svg{display:block;width:100%;height:auto;aspect-ratio:820/330}
+.arch-node{transition:opacity .28s ease}
+.arch-node rect{transition:fill .28s ease,stroke .28s ease,stroke-width .28s ease}
+.arch-node.dim{opacity:.38}
+.arch-node.hi rect{stroke:var(--o)!important;stroke-width:2.4px!important}
+.arch-link{fill:none;stroke:var(--g);stroke-width:1.6;stroke-opacity:.35;transition:stroke .25s,stroke-opacity .25s,stroke-width .25s}
+.arch-link.active{stroke:var(--o);stroke-opacity:1;stroke-width:2.6}
+.arch-detail{margin-top:14px;padding:14px 16px;background:var(--p);border:1px solid var(--line);border-left:4px solid var(--o);border-radius:4px;display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}
+.arch-detail h5{margin:0 0 6px;font-size:16px;color:var(--n)}
+.arch-detail p{margin:0;font-size:14.5px;line-height:1.65;color:var(--g)}
+.arch-payload{margin:0;padding:10px 12px;background:var(--wash);border:1px solid var(--line);border-radius:4px;font:12.5px/1.55 ui-monospace,Menlo,Consolas,monospace;color:var(--n);white-space:pre-wrap;word-break:break-word}
+.arch-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:13px;color:var(--g);flex-wrap:wrap}
+.arch-nav{display:flex;gap:8px}
+.arch-nav button{margin:0;padding:5px 12px;min-height:34px;font-size:13px;background:var(--p);color:var(--n);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.arch-nav button:hover{border-color:var(--o);color:var(--o)}
+@media(max-width:768px){.arch-detail{grid-template-columns:1fr}}
+/* Three.js 3D Vector Space Retrieval Lab (#tool-vector-3d) */
+.v3d-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:stretch}
+.v3d-stage{position:relative;height:360px;background:var(--p);border:1px solid var(--line);border-radius:6px;overflow:hidden;touch-action:none}
+.v3d-cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;background:radial-gradient(circle at 50% 45%, rgba(217,108,55,.09), transparent 65%),var(--p);z-index:2}
+.v3d-cover p{margin:0;max-width:440px;font-size:14px;color:var(--g);line-height:1.6}
+.v3d-launch{margin:4px 0 0;padding:10px 20px;min-height:42px;border:0;border-radius:5px;background:var(--n);color:var(--p);font:700 14.5px "PingFang SC",sans-serif;cursor:pointer;transition:background .16s,transform .12s}
+.v3d-launch:hover{background:var(--o);color:#fff;transform:translateY(-1px)}
+.v3d-hud{position:absolute;left:10px;bottom:10px;right:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;pointer-events:none;font:12px/1.3 ui-monospace,Menlo,monospace;color:var(--g)}
+.v3d-hud span{background:var(--p);opacity:.9;padding:3px 8px;border:1px solid var(--line);border-radius:4px}
+.v3d-panel{display:flex;flex-direction:column;gap:10px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:14px}
+.v3d-panel h5{margin:0;font-size:14.5px;color:var(--n);display:flex;justify-content:space-between;align-items:center}
+.v3d-rank{display:flex;flex-direction:column;gap:7px;flex:1}
+.v3d-row{padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--surface);font-size:13px;line-height:1.45;transition:border-color .18s}
+.v3d-row.hit{border-left:3.5px solid var(--o);background:var(--p)}
+.v3d-row-top{display:flex;justify-content:space-between;gap:8px;font-weight:700;color:var(--n)}
+.v3d-row-meta{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--g);margin-top:2px;font-variant-numeric:tabular-nums}
+.v3d-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--g);padding-top:6px;border-top:1px solid var(--line)}
+.v3d-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:middle}
+@media(max-width:860px){.v3d-grid{grid-template-columns:1fr}.v3d-stage{height:300px}}
 .tool .seg-btn:hover{border-color:var(--o);color:var(--o);background:var(--p)}
 .tool .seg-btn.active{background:var(--o);color:var(--p);border-color:var(--o);font-weight:650}
 html[data-theme="dark"] .tool .seg-btn{background:#0D1218;color:var(--n);border-color:rgba(232,230,223,.2)}
@@ -321,6 +368,128 @@ html[data-theme="dark"] .demo-row{background:#0D1218}
 <p>这三个问题，分别对应 RAG、Function Calling 和 MCP。</p>
 <figure id="fig-5-1-01"><button type="button" class="view" data-src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjY0NCIgdmlld0JveD0iMCAwIDEwNjAgNjQ0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkFJIOW6lOeUqOW8gOWPkeeahOS4iemhueWfuuehgOiDveWKm++8iOamguW/teekuuaEj++8iSIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+QUkg5bqU55So5byA5Y+R55qE5LiJ6aG55Z+656GA6IO95Yqb77yI5qaC5b+156S65oSP77yJPC90aXRsZT4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwNjAiIGhlaWdodD0iNjQ0IiBmaWxsPSIjRjVGNEVGIi8+CjxyZWN0IHg9IjQwIiB5PSIyOCIgd2lkdGg9IjciIGhlaWdodD0iMzEiIGZpbGw9IiNEOTZDMzciLz4KPHRleHQgeD0iNjAiIHk9IjUyIiBmb250LXNpemU9IjIzIiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjXigJMx4oCTMDE8L3RleHQ+Cjx0ZXh0IHg9IjE1NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJzdGFydCI+QUkg5bqU55So5byA5Y+R55qE5LiJ6aG55Z+656GA6IO95Yqb77yI5qaC5b+156S65oSP77yJPC90ZXh0Pgo8dGV4dCB4PSIxMDIwIiB5PSI1MCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9ImVuZCI+6IO95Yqb5qGG5p62PC90ZXh0Pgo8cGF0aCBkPSJNNDAgODAgTDEwMjAgODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNDIiLz4KPHN2ZyB4PSI1Ni4wIiB5PSIxMjMuOSIgd2lkdGg9Ijk0OC4wIiBoZWlnaHQ9IjQxOC4yIiB2aWV3Qm94PSIwIDAgNjgwIDMwMCI+CjxnIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48cmVjdCB4PSIyMjAiIHk9IjEyIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMTcyQjNBIi8+PHRleHQgeD0iMzQwIiB5PSI0MCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGNUY0RUYiPkFJIOW6lOeUqCAvIEFnZW50PC90ZXh0PjxwYXRoIGQ9Ik0zNDAgNTcgVjgwIEgxMTYgVjEwMyBNMzQwIDgwIFYxMDMgTTM0MCA4MCBINTY0IFYxMDMiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxLjUiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIxMCIgeT0iMTAzIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjgzIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHRleHQgeD0iMTE2IiB5PSIxMzUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJib2xkIj5SQUc8L3RleHQ+PHRleHQgeD0iMTE2IiB5PSIxNTkiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTMiPuefpeivhuiOt+WPljwvdGV4dD48cGF0aCBkPSJNMTE2IDE4NiB2MjQgbS00IC01IGw0IDUgbDQgLTUiIHN0cm9rZT0iI0Q5NkMzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxMCIgeT0iMjExIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjYyIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiLz48dGV4dCB4PSIxMTYiIHk9IjIzNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPuS8geS4muefpeivhuW6kzwvdGV4dD48dGV4dCB4PSIxMTYiIHk9IjI1NCIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMSI+5paH5qGjIMK3IOaUv+etliDCtyDkuqflk4Hnn6Xor4Y8L3RleHQ+PHJlY3QgeD0iMjM0IiB5PSIxMDMiIHdpZHRoPSIyMTIiIGhlaWdodD0iODMiIGZpbGw9IiNGNUY0RUYiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSIzNDAiIHk9IjEzNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiPkZ1bmN0aW9uIENhbGxpbmc8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIxNTkiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTMiPuiDveWKm+iwg+eUqDwvdGV4dD48cGF0aCBkPSJNMzQwIDE4NiB2MjQgbS00IC01IGw0IDUgbDQgLTUiIHN0cm9rZT0iI0Q5NkMzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIyMzQiIHk9IjIxMSIgd2lkdGg9IjIxMiIgaGVpZ2h0PSI2MiIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIi8+PHRleHQgeD0iMzQwIiB5PSIyMzQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj7kuJrliqHlt6Xlhbc8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIyNTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTEiPuafpeivoiDCtyDorqHnrpcgwrcg5omn6KGMPC90ZXh0PjxyZWN0IHg9IjQ1OCIgeT0iMTAzIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjgzIiBmaWxsPSIjRDk2QzM3IiBmaWxsLW9wYWNpdHk9IjAuMTQiIHN0cm9rZT0iI0Q5NkMzNyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSI1NjQiIHk9IjEzNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiPk1DUDwvdGV4dD48dGV4dCB4PSI1NjQiIHk9IjE1OSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMyI+5qCH5YeG5YyW5o6l5YWlPC90ZXh0PjxwYXRoIGQ9Ik01NjQgMTg2IHYyNCBtLTQgLTUgbDQgNSBsNCAtNSIgc3Ryb2tlPSIjRDk2QzM3IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ1OCIgeT0iMjExIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjYyIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiLz48dGV4dCB4PSI1NjQiIHk9IjIzNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPuWklumDqOiDveWKm+S4jui1hOa6kDwvdGV4dD48dGV4dCB4PSI1NjQiIHk9IjI1NCIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMSI+QVBJIMK3IOaVsOaNruW6kyDCtyDmlofku7Y8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NjYxNkMiPuS4ieenjeiDveWKm+WPr+S7peebuOS6kue7hOWQiO+8jOW5tumdnuS6kuaWpeeahOWunueOsOaWueW8jzwvdGV4dD48L2c+Cjwvc3ZnPgo8cGF0aCBkPSJNNDAgNTg0IEwxMDIwIDU4NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMzAiLz4KPHRleHQgeD0iNDAiIHk9IjYyMCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJBRyDop6PlhrPnn6Xor4bojrflj5bvvIxGdW5jdGlvbiBDYWxsaW5nIOino+WGs+iDveWKm+iwg+eUqO+8jE1DUCDop6PlhrPot6jlupTnlKjmoIflh4bljJbmjqXlhaXjgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMjAiIHk9IjYyMCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEZERSDkuqTku5jlrp7miJg8L3RleHQ+Cjwvc3ZnPgo=" data-cap="图 5–1–01　AI 应用开发的三项基础能力（概念示意）" aria-label="放大查看图 5–1–01"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjY0NCIgdmlld0JveD0iMCAwIDEwNjAgNjQ0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkFJIOW6lOeUqOW8gOWPkeeahOS4iemhueWfuuehgOiDveWKm++8iOamguW/teekuuaEj++8iSIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+QUkg5bqU55So5byA5Y+R55qE5LiJ6aG55Z+656GA6IO95Yqb77yI5qaC5b+156S65oSP77yJPC90aXRsZT4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwNjAiIGhlaWdodD0iNjQ0IiBmaWxsPSIjRjVGNEVGIi8+CjxyZWN0IHg9IjQwIiB5PSIyOCIgd2lkdGg9IjciIGhlaWdodD0iMzEiIGZpbGw9IiNEOTZDMzciLz4KPHRleHQgeD0iNjAiIHk9IjUyIiBmb250LXNpemU9IjIzIiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjXigJMx4oCTMDE8L3RleHQ+Cjx0ZXh0IHg9IjE1NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJzdGFydCI+QUkg5bqU55So5byA5Y+R55qE5LiJ6aG55Z+656GA6IO95Yqb77yI5qaC5b+156S65oSP77yJPC90ZXh0Pgo8dGV4dCB4PSIxMDIwIiB5PSI1MCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9ImVuZCI+6IO95Yqb5qGG5p62PC90ZXh0Pgo8cGF0aCBkPSJNNDAgODAgTDEwMjAgODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNDIiLz4KPHN2ZyB4PSI1Ni4wIiB5PSIxMjMuOSIgd2lkdGg9Ijk0OC4wIiBoZWlnaHQ9IjQxOC4yIiB2aWV3Qm94PSIwIDAgNjgwIDMwMCI+CjxnIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48cmVjdCB4PSIyMjAiIHk9IjEyIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMTcyQjNBIi8+PHRleHQgeD0iMzQwIiB5PSI0MCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGNUY0RUYiPkFJIOW6lOeUqCAvIEFnZW50PC90ZXh0PjxwYXRoIGQ9Ik0zNDAgNTcgVjgwIEgxMTYgVjEwMyBNMzQwIDgwIFYxMDMgTTM0MCA4MCBINTY0IFYxMDMiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxLjUiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIxMCIgeT0iMTAzIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjgzIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHRleHQgeD0iMTE2IiB5PSIxMzUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJib2xkIj5SQUc8L3RleHQ+PHRleHQgeD0iMTE2IiB5PSIxNTkiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTMiPuefpeivhuiOt+WPljwvdGV4dD48cGF0aCBkPSJNMTE2IDE4NiB2MjQgbS00IC01IGw0IDUgbDQgLTUiIHN0cm9rZT0iI0Q5NkMzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxMCIgeT0iMjExIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjYyIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiLz48dGV4dCB4PSIxMTYiIHk9IjIzNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPuS8geS4muefpeivhuW6kzwvdGV4dD48dGV4dCB4PSIxMTYiIHk9IjI1NCIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMSI+5paH5qGjIMK3IOaUv+etliDCtyDkuqflk4Hnn6Xor4Y8L3RleHQ+PHJlY3QgeD0iMjM0IiB5PSIxMDMiIHdpZHRoPSIyMTIiIGhlaWdodD0iODMiIGZpbGw9IiNGNUY0RUYiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSIzNDAiIHk9IjEzNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiPkZ1bmN0aW9uIENhbGxpbmc8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIxNTkiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTMiPuiDveWKm+iwg+eUqDwvdGV4dD48cGF0aCBkPSJNMzQwIDE4NiB2MjQgbS00IC01IGw0IDUgbDQgLTUiIHN0cm9rZT0iI0Q5NkMzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIyMzQiIHk9IjIxMSIgd2lkdGg9IjIxMiIgaGVpZ2h0PSI2MiIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIi8+PHRleHQgeD0iMzQwIiB5PSIyMzQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj7kuJrliqHlt6Xlhbc8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIyNTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTEiPuafpeivoiDCtyDorqHnrpcgwrcg5omn6KGMPC90ZXh0PjxyZWN0IHg9IjQ1OCIgeT0iMTAzIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjgzIiBmaWxsPSIjRDk2QzM3IiBmaWxsLW9wYWNpdHk9IjAuMTQiIHN0cm9rZT0iI0Q5NkMzNyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSI1NjQiIHk9IjEzNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiPk1DUDwvdGV4dD48dGV4dCB4PSI1NjQiIHk9IjE1OSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMyI+5qCH5YeG5YyW5o6l5YWlPC90ZXh0PjxwYXRoIGQ9Ik01NjQgMTg2IHYyNCBtLTQgLTUgbDQgNSBsNCAtNSIgc3Ryb2tlPSIjRDk2QzM3IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ1OCIgeT0iMjExIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjYyIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiLz48dGV4dCB4PSI1NjQiIHk9IjIzNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPuWklumDqOiDveWKm+S4jui1hOa6kDwvdGV4dD48dGV4dCB4PSI1NjQiIHk9IjI1NCIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMSI+QVBJIMK3IOaVsOaNruW6kyDCtyDmlofku7Y8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NjYxNkMiPuS4ieenjeiDveWKm+WPr+S7peebuOS6kue7hOWQiO+8jOW5tumdnuS6kuaWpeeahOWunueOsOaWueW8jzwvdGV4dD48L2c+Cjwvc3ZnPgo8cGF0aCBkPSJNNDAgNTg0IEwxMDIwIDU4NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMzAiLz4KPHRleHQgeD0iNDAiIHk9IjYyMCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJBRyDop6PlhrPnn6Xor4bojrflj5bvvIxGdW5jdGlvbiBDYWxsaW5nIOino+WGs+iDveWKm+iwg+eUqO+8jE1DUCDop6PlhrPot6jlupTnlKjmoIflh4bljJbmjqXlhaXjgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMjAiIHk9IjYyMCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEZERSDkuqTku5jlrp7miJg8L3RleHQ+Cjwvc3ZnPgo=" alt="图 5–1–01：AI 应用开发的三项基础能力（概念示意）"></button><figcaption><span>图 5–1–01　AI 应用开发的三项基础能力（概念示意）</span><button type="button" class="zoom" data-src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYwIiBoZWlnaHQ9IjY0NCIgdmlld0JveD0iMCAwIDEwNjAgNjQ0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkFJIOW6lOeUqOW8gOWPkeeahOS4iemhueWfuuehgOiDveWKm++8iOamguW/teekuuaEj++8iSIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+QUkg5bqU55So5byA5Y+R55qE5LiJ6aG55Z+656GA6IO95Yqb77yI5qaC5b+156S65oSP77yJPC90aXRsZT4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwNjAiIGhlaWdodD0iNjQ0IiBmaWxsPSIjRjVGNEVGIi8+CjxyZWN0IHg9IjQwIiB5PSIyOCIgd2lkdGg9IjciIGhlaWdodD0iMzEiIGZpbGw9IiNEOTZDMzciLz4KPHRleHQgeD0iNjAiIHk9IjUyIiBmb250LXNpemU9IjIzIiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjXigJMx4oCTMDE8L3RleHQ+Cjx0ZXh0IHg9IjE1NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJzdGFydCI+QUkg5bqU55So5byA5Y+R55qE5LiJ6aG55Z+656GA6IO95Yqb77yI5qaC5b+156S65oSP77yJPC90ZXh0Pgo8dGV4dCB4PSIxMDIwIiB5PSI1MCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9ImVuZCI+6IO95Yqb5qGG5p62PC90ZXh0Pgo8cGF0aCBkPSJNNDAgODAgTDEwMjAgODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNDIiLz4KPHN2ZyB4PSI1Ni4wIiB5PSIxMjMuOSIgd2lkdGg9Ijk0OC4wIiBoZWlnaHQ9IjQxOC4yIiB2aWV3Qm94PSIwIDAgNjgwIDMwMCI+CjxnIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48cmVjdCB4PSIyMjAiIHk9IjEyIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMTcyQjNBIi8+PHRleHQgeD0iMzQwIiB5PSI0MCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGNUY0RUYiPkFJIOW6lOeUqCAvIEFnZW50PC90ZXh0PjxwYXRoIGQ9Ik0zNDAgNTcgVjgwIEgxMTYgVjEwMyBNMzQwIDgwIFYxMDMgTTM0MCA4MCBINTY0IFYxMDMiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxLjUiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIxMCIgeT0iMTAzIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjgzIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHRleHQgeD0iMTE2IiB5PSIxMzUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJib2xkIj5SQUc8L3RleHQ+PHRleHQgeD0iMTE2IiB5PSIxNTkiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTMiPuefpeivhuiOt+WPljwvdGV4dD48cGF0aCBkPSJNMTE2IDE4NiB2MjQgbS00IC01IGw0IDUgbDQgLTUiIHN0cm9rZT0iI0Q5NkMzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxMCIgeT0iMjExIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjYyIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiLz48dGV4dCB4PSIxMTYiIHk9IjIzNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPuS8geS4muefpeivhuW6kzwvdGV4dD48dGV4dCB4PSIxMTYiIHk9IjI1NCIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMSI+5paH5qGjIMK3IOaUv+etliDCtyDkuqflk4Hnn6Xor4Y8L3RleHQ+PHJlY3QgeD0iMjM0IiB5PSIxMDMiIHdpZHRoPSIyMTIiIGhlaWdodD0iODMiIGZpbGw9IiNGNUY0RUYiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSIzNDAiIHk9IjEzNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiPkZ1bmN0aW9uIENhbGxpbmc8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIxNTkiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTMiPuiDveWKm+iwg+eUqDwvdGV4dD48cGF0aCBkPSJNMzQwIDE4NiB2MjQgbS00IC01IGw0IDUgbDQgLTUiIHN0cm9rZT0iI0Q5NkMzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIyMzQiIHk9IjIxMSIgd2lkdGg9IjIxMiIgaGVpZ2h0PSI2MiIgZmlsbD0iI0Y1RjRFRiIgc3Ryb2tlPSIjNTY2MTZDIi8+PHRleHQgeD0iMzQwIiB5PSIyMzQiIGZpbGw9IiMxNzJCM0EiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj7kuJrliqHlt6Xlhbc8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIyNTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtc2l6ZT0iMTEiPuafpeivoiDCtyDorqHnrpcgwrcg5omn6KGMPC90ZXh0PjxyZWN0IHg9IjQ1OCIgeT0iMTAzIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjgzIiBmaWxsPSIjRDk2QzM3IiBmaWxsLW9wYWNpdHk9IjAuMTQiIHN0cm9rZT0iI0Q5NkMzNyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSI1NjQiIHk9IjEzNSIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiPk1DUDwvdGV4dD48dGV4dCB4PSI1NjQiIHk9IjE1OSIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMyI+5qCH5YeG5YyW5o6l5YWlPC90ZXh0PjxwYXRoIGQ9Ik01NjQgMTg2IHYyNCBtLTQgLTUgbDQgNSBsNCAtNSIgc3Ryb2tlPSIjRDk2QzM3IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ1OCIgeT0iMjExIiB3aWR0aD0iMjEyIiBoZWlnaHQ9IjYyIiBmaWxsPSIjRjVGNEVGIiBzdHJva2U9IiM1NjYxNkMiLz48dGV4dCB4PSI1NjQiIHk9IjIzNCIgZmlsbD0iIzE3MkIzQSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPuWklumDqOiDveWKm+S4jui1hOa6kDwvdGV4dD48dGV4dCB4PSI1NjQiIHk9IjI1NCIgZmlsbD0iIzU2NjE2QyIgZm9udC1zaXplPSIxMSI+QVBJIMK3IOaVsOaNruW6kyDCtyDmlofku7Y8L3RleHQ+PHRleHQgeD0iMzQwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NjYxNkMiPuS4ieenjeiDveWKm+WPr+S7peebuOS6kue7hOWQiO+8jOW5tumdnuS6kuaWpeeahOWunueOsOaWueW8jzwvdGV4dD48L2c+Cjwvc3ZnPgo8cGF0aCBkPSJNNDAgNTg0IEwxMDIwIDU4NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMzAiLz4KPHRleHQgeD0iNDAiIHk9IjYyMCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJBRyDop6PlhrPnn6Xor4bojrflj5bvvIxGdW5jdGlvbiBDYWxsaW5nIOino+WGs+iDveWKm+iwg+eUqO+8jE1DUCDop6PlhrPot6jlupTnlKjmoIflh4bljJbmjqXlhaXjgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMjAiIHk9IjYyMCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEZERSDkuqTku5jlrp7miJg8L3RleHQ+Cjwvc3ZnPgo=" data-cap="图 5–1–01　AI 应用开发的三项基础能力（概念示意）">放大查看 ↗</button></figcaption></figure>
 <p>这三项技术也是后续研究 Workflow、Agent、Multi-Agent、Skills 和 Harness 的基础。</p>
+
+<section class="lab" id="tool-arch-walkthrough" aria-label="AI 应用三项基础能力交互式分步演进">
+  <div class="arch-head">
+    <div>
+      <div class="arch-kicker">INTERACTIVE ARCHITECTURE · GSAP 分步演进</div>
+      <h4 style="margin:0;font-size:20px">一次企业级 AI 请求，如何贯通 RAG × Function Calling × MCP？</h4>
+    </div>
+    <div class="arch-ctrl">
+      <span class="arch-badge" id="arch-step-badge">STEP 01 / 05</span>
+      <button type="button" class="arch-play-btn" id="arch-play-btn" aria-pressed="false">自动演示 ▶</button>
+    </div>
+  </div>
+
+  <div class="arch-steps" role="tablist" aria-label="架构演进步骤">
+    <button type="button" class="arch-step-btn active" role="tab" aria-selected="true" data-arch-step="0">01 意图接入</button>
+    <button type="button" class="arch-step-btn" role="tab" aria-selected="false" data-arch-step="1">02 RAG 检索</button>
+    <button type="button" class="arch-step-btn" role="tab" aria-selected="false" data-arch-step="2">03 Function Calling</button>
+    <button type="button" class="arch-step-btn" role="tab" aria-selected="false" data-arch-step="3">04 MCP 标准化接入</button>
+    <button type="button" class="arch-step-btn" role="tab" aria-selected="false" data-arch-step="4">05 闭环交付</button>
+  </div>
+
+  <div class="arch-stage">
+    <svg class="arch-svg" id="arch-svg" viewBox="0 0 820 330" role="img" aria-label="RAG、Function Calling 与 MCP 协同链路交互图">
+      <defs>
+        <marker id="arch-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--g)" opacity="0.55"/>
+        </marker>
+        <marker id="arch-arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--o)"/>
+        </marker>
+      </defs>
+
+      <!-- Connectors -->
+      <path id="arch-l-user" class="arch-link" d="M 220 42 L 298 42" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-rag" class="arch-link" d="M 355 72 L 355 98 L 135 98 L 135 124" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-fc" class="arch-link" d="M 410 72 L 410 124" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-mcp" class="arch-link" d="M 465 72 L 465 98 L 685 98 L 685 124" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-rag-db" class="arch-link" d="M 135 192 L 135 220" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-fc-mcp" class="arch-link" d="M 520 158 L 574 158" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-mcp-sys" class="arch-link" d="M 685 192 L 685 220" marker-end="url(#arch-arr)"/>
+      <path id="arch-l-out" class="arch-link" d="M 520 42 L 598 42" marker-end="url(#arch-arr)"/>
+
+      <!-- Top Row: User -> Agent -> Output -->
+      <g class="arch-node" id="arch-n-user">
+        <rect x="20" y="14" width="200" height="56" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+        <text x="120" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--n)">业务用户 / 现场请求</text>
+        <text x="120" y="56" text-anchor="middle" font-size="11.5" fill="var(--g)">查大客户欠费并生成催缴工单</text>
+      </g>
+
+      <g class="arch-node" id="arch-n-agent">
+        <rect x="300" y="14" width="220" height="56" rx="6" fill="var(--n)" stroke="var(--n)" stroke-width="1.6"/>
+        <text x="410" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="var(--p)">AI 应用 / Agent 编排核</text>
+        <text x="410" y="56" text-anchor="middle" font-size="11.5" fill="var(--p)" opacity="0.82">意图理解 · 上下文编排 · 权限校验</text>
+      </g>
+
+      <g class="arch-node" id="arch-n-out">
+        <rect x="600" y="14" width="200" height="56" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+        <text x="700" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--n)">可信交付结果</text>
+        <text x="700" y="56" text-anchor="middle" font-size="11.5" fill="var(--g)">带依据答复 + 待审批催缴工单</text>
+      </g>
+
+      <!-- Middle Row: 3 Core Capabilities -->
+      <g class="arch-node" id="arch-n-rag">
+        <rect x="25" y="126" width="220" height="66" rx="6" fill="var(--surface)" stroke="var(--n)" stroke-width="1.4"/>
+        <text x="135" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="var(--n)">RAG</text>
+        <text x="135" y="174" text-anchor="middle" font-size="12" fill="var(--g)">知识获取 · 召回最新制度证据</text>
+      </g>
+
+      <g class="arch-node" id="arch-n-fc">
+        <rect x="300" y="126" width="220" height="66" rx="6" fill="var(--surface)" stroke="var(--n)" stroke-width="1.4"/>
+        <text x="410" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="var(--n)">Function Calling</text>
+        <text x="410" y="174" text-anchor="middle" font-size="12" fill="var(--g)">能力调用 · 生成严格参数 Schema</text>
+      </g>
+
+      <g class="arch-node" id="arch-n-mcp">
+        <rect x="575" y="126" width="220" height="66" rx="6" fill="var(--surface)" stroke="var(--o)" stroke-width="1.6"/>
+        <text x="685" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="var(--n)">MCP</text>
+        <text x="685" y="174" text-anchor="middle" font-size="12" fill="var(--g)">标准化接入 · 统一鉴权与工具路由</text>
+      </g>
+
+      <!-- Bottom Row: Enterprise Assets -->
+      <g class="arch-node" id="arch-n-kb">
+        <rect x="25" y="222" width="220" height="58" rx="6" fill="var(--wash)" stroke="var(--line)" stroke-width="1.2"/>
+        <text x="135" y="246" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--n)">企业私有知识库</text>
+        <text x="135" y="266" text-anchor="middle" font-size="11.5" fill="var(--g)">《大客户欠费分级处置制度 v3.2》</text>
+      </g>
+
+      <g class="arch-node" id="arch-n-schema">
+        <rect x="300" y="222" width="220" height="58" rx="6" fill="var(--wash)" stroke="var(--line)" stroke-width="1.2"/>
+        <text x="410" y="246" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--n)">业务工具契约层</text>
+        <text x="410" y="266" text-anchor="middle" font-size="11.5" fill="var(--g)">query_ar_balance · create_ticket</text>
+      </g>
+
+      <g class="arch-node" id="arch-n-sys">
+        <rect x="575" y="222" width="220" height="58" rx="6" fill="var(--wash)" stroke="var(--line)" stroke-width="1.2"/>
+        <text x="685" y="246" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--n)">企业业务系统与数据</text>
+        <text x="685" y="266" text-anchor="middle" font-size="11.5" fill="var(--g)">ERP 账单 API · CRM · 工单系统</text>
+      </g>
+
+      <text x="410" y="312" text-anchor="middle" font-size="11.5" fill="var(--g)">点击上方 01–05 步骤按钮或「自动演示」，观察单次请求在三项基础能力间的流转</text>
+      <circle id="arch-pulse" cx="220" cy="42" r="5" fill="var(--o)" opacity="0"/>
+    </svg>
+  </div>
+
+  <div class="arch-detail" id="arch-detail">
+    <div>
+      <h5 id="arch-d-title">01 · 意图接入：把自然语言转为受控任务上下文</h5>
+      <p id="arch-d-desc">一线运营在对话窗口发起业务诉求。Agent 编排核首先识别用户身份权限（Tenant/Role）与任务目标，判断该任务既依赖内部制度规则，又需要实时查询 ERP 账单并写回工单，绝不能靠模型参数“猜答案”。</p>
+    </div>
+    <pre class="arch-payload" id="arch-d-payload">user_role: "region_ops_east"
+intent: "check_overdue_and_ticket"
+customer: "华东智造集团 (HD-019)"</pre>
+  </div>
+
+  <div class="arch-foot">
+    <span id="arch-engine-note">动效引擎：就绪（支持离线降级与减弱动态效果）</span>
+    <div class="arch-nav">
+      <button type="button" id="arch-prev">← 上一步</button>
+      <button type="button" id="arch-next">下一步 →</button>
+    </div>
+  </div>
+</section>
 <h2 id="ch-01">第 1 章：RAG——检索增强生成</h2>
 <h3 id="sec-02-26">1.1 为什么需要 RAG？</h3>
 <p>大语言模型在训练过程中，将大量知识以模型参数的形式进行编码。但是，这种知识获取方式存在几个天然的局限性：</p>
@@ -372,6 +541,58 @@ html[data-theme="dark"] .demo-row{background:#0D1218}
 <div class="tbl" tabindex="0"><table><thead><tr><th>技术或产品</th><th>主要定位</th></tr></thead><tbody><tr><td>FAISS</td><td>向量相似性搜索与索引库</td></tr><tr><td>pgvector</td><td>PostgreSQL 的向量检索扩展</td></tr><tr><td>Qdrant</td><td>向量数据库</td></tr><tr><td>Milvus</td><td>面向向量数据的检索系统</td></tr><tr><td>Elasticsearch / OpenSearch</td><td>全文检索及向量检索平台</td></tr></tbody></table></div>
 <p>需要注意，FAISS 是向量检索库，并不是一个完整的企业级数据库。</p>
 <p>在业务规模不大的情况下，如果企业原本就采用 PostgreSQL，使用 pgvector 可能比引入一套独立向量数据库更加简单。</p>
+
+<section class="lab" id="tool-vector-3d" aria-label="Three.js 3D 语义向量空间检索实验室">
+  <div class="arch-head">
+    <div>
+      <div class="arch-kicker">INTERACTIVE 3D LAB · THREE.JS 懒加载实验</div>
+      <h4 style="margin:0;font-size:20px">3D 语义向量空间与余弦相似度 Top-K 检索实验室</h4>
+    </div>
+    <div class="arch-ctrl">
+      <span class="arch-badge" id="v3d-engine-badge">未启动（0 KB 首屏负载）</span>
+      <button type="button" class="arch-play-btn" id="v3d-orbit-btn" aria-pressed="true" disabled>自动旋转 ↻</button>
+    </div>
+  </div>
+
+  <div class="arch-steps" role="group" aria-label="选择查询向量">
+    <button type="button" class="arch-step-btn active" data-v3d-q="0">Q1：交了钱不想学能退吗？</button>
+    <button type="button" class="arch-step-btn" data-v3d-q="1">Q2：支持分期或团购优惠吗？</button>
+    <button type="button" class="arch-step-btn" data-v3d-q="2">Q3：周末直播课有录播回放吗？</button>
+    <button type="button" class="arch-step-btn" data-v3d-q="3">Q4：分期报名后退费怎么算？（跨簇）</button>
+  </div>
+
+  <div class="slide" style="margin:0 0 12px">
+    <label for="v3d-topk" style="font-size:14px;font-weight:600">召回数量 Top-K（高亮余弦最相近的 K 条知识块）</label>
+    <output id="v3d-topk-val">Top-3</output>
+    <input id="v3d-topk" type="range" min="1" max="5" step="1" value="3">
+  </div>
+
+  <div class="v3d-grid">
+    <div class="v3d-stage" id="v3d-stage">
+      <div class="v3d-cover" id="v3d-cover">
+        <div class="arch-kicker" style="margin:0">CLICK TO LOAD THREE.JS · WEBGL / 2D FALLBACK</div>
+        <strong style="font-size:16px;color:var(--n)">点击启动交互式 3D 向量空间</strong>
+        <p>将「图 5–1–04」中的 12 条企业知识块投射到三维单位球面语义空间。拖拽旋转视角，直观观察不同查询向量如何通过余弦相似度命中最近邻文档块。</p>
+        <button type="button" class="v3d-launch" id="v3d-launch-btn">启动 3D 向量空间实验室 ▶</button>
+      </div>
+      <div class="v3d-hud" id="v3d-hud" style="display:none">
+        <span>拖拽旋转视角 · 滚轮缩放</span>
+        <span id="v3d-query-coord">q = [0.76, 0.54, 0.36]</span>
+      </div>
+    </div>
+
+    <div class="v3d-panel">
+      <h5><span>实时 Top-K 召回结果</span><span style="font-size:12px;font-weight:500;color:var(--g)">按 cos(q, d) 降序</span></h5>
+      <div class="v3d-rank" id="v3d-rank"></div>
+      <div class="v3d-legend">
+        <span><i class="v3d-dot" style="background:#D96C37"></i>查询向量 / Top-K 命中</span>
+        <span><i class="v3d-dot" style="background:#172B3A"></i>价格与优惠簇</span>
+        <span><i class="v3d-dot" style="background:#56616C"></i>排课与教学簇</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <h3 id="sec-02-156">1.5 向量检索、关键词检索与混合检索</h3>
 <p>向量检索并不能解决所有检索问题。</p>
 <p>例如，员工需要查询：</p>
@@ -1005,6 +1226,487 @@ track();
   var runBtn = document.getElementById('mcp-run-btn');
   if(runBtn) runBtn.addEventListener('click', runMcpDebug);
   runMcpDebug();
+
+  // 5. GSAP Interactive Step-by-Step Architecture Walkthrough (#tool-arch-walkthrough)
+  (function initArchWalkthrough(){
+    var root = document.getElementById('tool-arch-walkthrough');
+    if(!root) return;
+    var STEPS = [
+      {
+        badge: 'STEP 01 / 05',
+        title: '01 · 意图接入：把自然语言转为受控任务上下文',
+        desc: '一线运营发起业务诉求。Agent 编排核先校验用户身份权限（Tenant/Role）并拆解任务：既要查最新内部制度，又要查实时 ERP 账单并创建工单，绝不能靠模型参数“凭记忆猜答案”。',
+        payload: 'user_role: "region_ops_east"\nintent: "check_overdue_and_ticket"\ncustomer: "华东智造集团 (HD-019)"',
+        nodes: ['arch-n-user', 'arch-n-agent'],
+        links: ['arch-l-user'],
+        pulse: [220, 42, 298, 42]
+      },
+      {
+        badge: 'STEP 02 / 05',
+        title: '02 · RAG 知识检索：先拿到带出处的企业规则',
+        desc: 'Agent 触发 RAG 链路，从企业知识库召回最新《大客户欠费分级处置制度 v3.2》第 4.2 条：欠费超 30 天且金额 > 50 万须生成一级催缴工单并由区域总监审批。',
+        payload: 'RAG.retrieve("大客户欠费 催缴阈值")\n→ hit: "欠费制度 v3.2 §4.2" (score 0.91)\n→ rule: overdue>30d & amt>50w => L1',
+        nodes: ['arch-n-agent', 'arch-n-rag', 'arch-n-kb'],
+        links: ['arch-l-rag', 'arch-l-rag-db'],
+        pulse: [135, 192, 135, 220]
+      },
+      {
+        badge: 'STEP 03 / 05',
+        title: '03 · Function Calling：生成结构化、可校验的调用意图',
+        desc: '模型结合规则与客户标识，输出严格符合 JSON Schema 的工具调用参数，而不是输出一段自由文本。系统在执行前可先做参数类型与越权边界校验。',
+        payload: 'tool_call: {\n  "name": "query_ar_balance",\n  "arguments": { "customer_id": "HD-019" }\n}',
+        nodes: ['arch-n-agent', 'arch-n-fc', 'arch-n-schema'],
+        links: ['arch-l-fc'],
+        pulse: [410, 72, 410, 124]
+      },
+      {
+        badge: 'STEP 04 / 05',
+        title: '04 · MCP 标准化接入：统一协议连接多套企业系统',
+        desc: 'Function Calling 产出的调用请求经由 MCP Server 统一路由、鉴权与审计，低耦合对接 ERP 账单 API 与工单系统——同一套 MCP 工具可被多个 AI 应用复用，无需重复写胶水代码。',
+        payload: 'MCP JSON-RPC -> erp-server/query_ar\n← { overdue_days: 36, amount_cny: 684000 }\nMCP JSON-RPC -> ticket-server/draft_l1',
+        nodes: ['arch-n-fc', 'arch-n-mcp', 'arch-n-sys'],
+        links: ['arch-l-mcp', 'arch-l-fc-mcp', 'arch-l-mcp-sys'],
+        pulse: [685, 192, 685, 220]
+      },
+      {
+        badge: 'STEP 05 / 05',
+        title: '05 · 闭环交付：证据可溯源、高风险动作受控审批',
+        desc: '真实账单数据回流 Agent：依据制度 v3.2 与 ERP 实时欠费 68.4 万元（逾期 36 天），输出带引用出处的核查结论，并生成「待审批」催缴工单交由人工确认，完成可靠闭环。',
+        payload: 'summary: "HD-019 逾期 36 天 / ¥684,000"\ncitation: "欠费制度 v3.2 §4.2 + ERP 实时"\naction: "工单 #TK-2091 已建草稿（待审批）"',
+        nodes: ['arch-n-agent', 'arch-n-out'],
+        links: ['arch-l-out'],
+        pulse: [520, 42, 598, 42]
+      }
+    ];
+
+    var allNodes = Array.from(root.querySelectorAll('.arch-node'));
+    var allLinks = Array.from(root.querySelectorAll('.arch-link'));
+    var stepBtns = Array.from(root.querySelectorAll('[data-arch-step]'));
+    var badgeEl = document.getElementById('arch-step-badge');
+    var titleEl = document.getElementById('arch-d-title');
+    var descEl = document.getElementById('arch-d-desc');
+    var payloadEl = document.getElementById('arch-d-payload');
+    var detailEl = document.getElementById('arch-detail');
+    var pulseEl = document.getElementById('arch-pulse');
+    var playBtn = document.getElementById('arch-play-btn');
+    var prevBtn = document.getElementById('arch-prev');
+    var nextBtn = document.getElementById('arch-next');
+    var noteEl = document.getElementById('arch-engine-note');
+
+    var cur = 0, timer = null, gsapLoaded = false, gsapLoading = false;
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function loadGsapOnce(){
+      if(gsapLoaded || gsapLoading || reducedMotion || !location.protocol.startsWith('http')) return;
+      if(window.gsap){ gsapLoaded = true; if(noteEl) noteEl.textContent = '动效引擎：GSAP 3 已激活（支持减弱动态与离线降级）'; return; }
+      gsapLoading = true;
+      var s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js';
+      s.async = true;
+      s.onload = function(){
+        gsapLoaded = !!window.gsap;
+        if(gsapLoaded && noteEl) noteEl.textContent = '动效引擎：GSAP 3 已激活（支持减弱动态与离线降级）';
+      };
+      s.onerror = function(){ gsapLoading = false; };
+      document.head.appendChild(s);
+    }
+
+    function renderStep(idx, animate){
+      cur = (idx + STEPS.length) % STEPS.length;
+      var st = STEPS[cur];
+      if(badgeEl) badgeEl.textContent = st.badge;
+      if(titleEl) titleEl.textContent = st.title;
+      if(descEl) descEl.textContent = st.desc;
+      if(payloadEl) payloadEl.textContent = st.payload;
+
+      stepBtns.forEach(function(b, i){
+        var on = i === cur;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', String(on));
+      });
+
+      allNodes.forEach(function(n){
+        var hit = st.nodes.indexOf(n.id) !== -1;
+        n.classList.toggle('hi', hit);
+        n.classList.toggle('dim', !hit);
+      });
+
+      allLinks.forEach(function(l){
+        var hit = st.links.indexOf(l.id) !== -1;
+        l.classList.toggle('active', hit);
+        l.setAttribute('marker-end', hit ? 'url(#arch-arr-o)' : 'url(#arch-arr)');
+      });
+
+      if(animate && !reducedMotion && window.gsap){
+        var g = window.gsap;
+        if(detailEl){
+          g.fromTo(detailEl, {opacity: 0.45, y: 6}, {opacity: 1, y: 0, duration: 0.32, ease: 'power2.out', overwrite: true});
+        }
+        st.nodes.forEach(function(id){
+          var el = document.getElementById(id);
+          if(el) g.fromTo(el, {opacity: 0.65}, {opacity: 1, duration: 0.35, ease: 'power2.out', overwrite: true});
+        });
+        st.links.forEach(function(id){
+          var p = document.getElementById(id);
+          if(p && typeof p.getTotalLength === 'function'){
+            var len = p.getTotalLength();
+            g.fromTo(p, {strokeDasharray: len, strokeDashoffset: len}, {strokeDashoffset: 0, duration: 0.45, ease: 'power2.out', overwrite: true});
+          }
+        });
+        if(pulseEl && st.pulse){
+          g.killTweensOf(pulseEl);
+          g.fromTo(pulseEl,
+            {attr: {cx: st.pulse[0], cy: st.pulse[1]}, opacity: 0.95},
+            {attr: {cx: st.pulse[2], cy: st.pulse[3]}, opacity: 0, duration: 0.65, ease: 'power1.inOut'}
+          );
+        }
+      }
+    }
+
+    function stopPlay(){
+      if(timer){ clearInterval(timer); timer = null; }
+      if(playBtn){ playBtn.textContent = '自动演示 ▶'; playBtn.classList.remove('playing'); playBtn.setAttribute('aria-pressed', 'false'); }
+    }
+    function togglePlay(){
+      loadGsapOnce();
+      if(timer){ stopPlay(); return; }
+      if(playBtn){ playBtn.textContent = '暂停演示 ⏸'; playBtn.classList.add('playing'); playBtn.setAttribute('aria-pressed', 'true'); }
+      renderStep(cur + 1, true);
+      timer = setInterval(function(){ renderStep(cur + 1, true); }, 2800);
+    }
+
+    stepBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        stopPlay(); loadGsapOnce();
+        renderStep(parseInt(b.getAttribute('data-arch-step'), 10) || 0, true);
+      });
+    });
+    if(prevBtn) prevBtn.addEventListener('click', function(){ stopPlay(); loadGsapOnce(); renderStep(cur - 1, true); });
+    if(nextBtn) nextBtn.addEventListener('click', function(){ stopPlay(); loadGsapOnce(); renderStep(cur + 1, true); });
+    if(playBtn) playBtn.addEventListener('click', togglePlay);
+
+    if('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        if(entries.some(function(e){ return e.isIntersecting; })){
+          loadGsapOnce();
+          io.disconnect();
+        }
+      }, {rootMargin: '300px'});
+      io.observe(root);
+    }
+
+    renderStep(0, false);
+  })();
+
+  // 6. Three.js 3D Vector Space Retrieval Lab (#tool-vector-3d, click-to-load)
+  (function initVector3dLab(){
+    var root = document.getElementById('tool-vector-3d');
+    if(!root) return;
+
+    function norm3(v){
+      var m = Math.hypot(v[0], v[1], v[2]) || 1;
+      return [v[0]/m, v[1]/m, v[2]/m];
+    }
+    function cosSim(a, b){ return a[0]*b[0] + a[1]*b[1] + a[2]*b[2]; }
+    function eucDist(a, b){ return Math.hypot(a[0]-b[0], a[1]-b[1], a[2]-b[2]); }
+
+    var DOCS = [
+      { id:'D01', cluster:'退费与售后', color:0xD96C37, text:'如何申请课程退款？', vec:norm3([0.82, 0.48, 0.31]) },
+      { id:'D02', cluster:'退费与售后', color:0xD96C37, text:'课程退费规则与阶梯扣除比例', vec:norm3([0.74, 0.59, 0.32]) },
+      { id:'D03', cluster:'退费与售后', color:0xD96C37, text:'售后条款与冷静期说明', vec:norm3([0.86, 0.35, 0.37]) },
+      { id:'D04', cluster:'退费与售后', color:0xD96C37, text:'未开课全额退费办理流程', vec:norm3([0.69, 0.61, 0.39]) },
+      { id:'D05', cluster:'价格与优惠', color:0x172B3A, text:'职业教育课程收费标准表', vec:norm3([-0.72, 0.58, 0.38]) },
+      { id:'D06', cluster:'价格与优惠', color:0x172B3A, text:'老学员优惠与企业团购政策', vec:norm3([-0.81, 0.44, 0.39]) },
+      { id:'D07', cluster:'价格与优惠', color:0x172B3A, text:'信用卡与教育分期付款方案', vec:norm3([-0.64, 0.68, 0.36]) },
+      { id:'D08', cluster:'价格与优惠', color:0x172B3A, text:'发票开具与对公转账指引', vec:norm3([-0.79, 0.51, 0.34]) },
+      { id:'D09', cluster:'排课与教学', color:0x56616C, text:'周末直播课与工作日上课时间', vec:norm3([0.08, -0.78, 0.62]) },
+      { id:'D10', cluster:'排课与教学', color:0x56616C, text:'录播回放有效期与倍速播放', vec:norm3([0.16, -0.72, 0.67]) },
+      { id:'D11', cluster:'排课与教学', color:0x56616C, text:'主讲教师资质与助教答疑安排', vec:norm3([-0.14, -0.82, 0.55]) },
+      { id:'D12', cluster:'排课与教学', color:0x56616C, text:'阶段作业评审与结业证书要求', vec:norm3([-0.05, -0.74, 0.67]) }
+    ];
+
+    var QUERIES = [
+      { label:'交了钱不想学能退吗？', vec:norm3([0.78, 0.52, 0.34]) },
+      { label:'支持分期或团购优惠吗？', vec:norm3([-0.73, 0.57, 0.38]) },
+      { label:'周末直播课有录播回放吗？', vec:norm3([0.11, -0.76, 0.64]) },
+      { label:'分期报名后退费怎么算？（跨簇）', vec:norm3([0.14, 0.91, 0.39]) }
+    ];
+
+    var qIdx = 0, topK = 3, autoOrbit = true, launched = false, mode = 'idle';
+    var stage = document.getElementById('v3d-stage');
+    var cover = document.getElementById('v3d-cover');
+    var hud = document.getElementById('v3d-hud');
+    var rankEl = document.getElementById('v3d-rank');
+    var topkInp = document.getElementById('v3d-topk');
+    var topkVal = document.getElementById('v3d-topk-val');
+    var badgeEl = document.getElementById('v3d-engine-badge');
+    var orbitBtn = document.getElementById('v3d-orbit-btn');
+    var launchBtn = document.getElementById('v3d-launch-btn');
+    var coordEl = document.getElementById('v3d-query-coord');
+    var qBtns = Array.from(root.querySelectorAll('[data-v3d-q]'));
+
+    var updateSceneHook = null;
+
+    function computeRanking(){
+      var q = QUERIES[qIdx].vec;
+      return DOCS.map(function(d){
+        return { doc: d, cos: cosSim(q, d.vec), dist: eucDist(q, d.vec) };
+      }).sort(function(a, b){ return b.cos - a.cos; });
+    }
+
+    function renderRanking(){
+      var ranked = computeRanking();
+      var q = QUERIES[qIdx].vec;
+      if(coordEl) coordEl.textContent = 'q = [' + q.map(function(x){ return x.toFixed(2); }).join(', ') + ']';
+      if(rankEl){
+        rankEl.innerHTML = ranked.slice(0, 5).map(function(r, i){
+          var isHit = i < topK;
+          return '<div class="v3d-row' + (isHit ? ' hit' : '') + '">'
+            + '<div class="v3d-row-top"><span>#' + (i+1) + ' ' + r.doc.text + '</span><span>' + (r.cos * 100).toFixed(1) + '%</span></div>'
+            + '<div class="v3d-row-meta"><span>' + r.doc.id + ' · ' + r.doc.cluster + (isHit ? ' · Top-K 命中' : '') + '</span><span>cos=' + r.cos.toFixed(3) + ' / d=' + r.dist.toFixed(2) + '</span></div>'
+            + '</div>';
+        }).join('');
+      }
+      if(updateSceneHook) updateSceneHook(ranked);
+    }
+
+    function start2DFallback(){
+      mode = '2d';
+      if(cover) cover.style.display = 'none';
+      if(hud) hud.style.display = 'flex';
+      if(badgeEl) badgeEl.textContent = '2D 投影降级模式（离线/无 WebGL）';
+      if(orbitBtn) orbitBtn.disabled = false;
+
+      var canvas = document.createElement('canvas');
+      canvas.style.cssText = 'display:block;width:100%;height:100%';
+      stage.appendChild(canvas);
+      var ctx = canvas.getContext('2d');
+      var yaw = 0.6, pitch = 0.35, dragging = false, lx = 0, ly = 0;
+
+      function proj(v, w, h){
+        var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+        var x1 = v[0]*cy - v[2]*sy, z1 = v[0]*sy + v[2]*cy;
+        var y2 = v[1]*cp - z1*sp, z2 = v[1]*sp + z1*cp;
+        var sc = Math.min(w, h) * 0.34 * (2.6 / (3.2 - z2));
+        return [w/2 + x1*sc, h/2 - y2*sc, z2];
+      }
+
+      function draw(){
+        var rect = stage.getBoundingClientRect();
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        if(canvas.width !== Math.round(rect.width*dpr) || canvas.height !== Math.round(rect.height*dpr)){
+          canvas.width = Math.round(rect.width*dpr);
+          canvas.height = Math.round(rect.height*dpr);
+        }
+        var w = canvas.width, h = canvas.height;
+        ctx.setTransform(1,0,0,1,0,0);
+        ctx.clearRect(0, 0, w, h);
+        var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        var ranked = computeRanking();
+        var hitIds = new Set(ranked.slice(0, topK).map(function(r){ return r.doc.id; }));
+        var q = QUERIES[qIdx].vec;
+        var qp = proj(q, w, h);
+
+        // Origin & axes
+        var o = proj([0,0,0], w, h);
+        ctx.strokeStyle = dark ? 'rgba(232,230,223,0.18)' : 'rgba(23,43,58,0.16)';
+        ctx.lineWidth = 1 * dpr;
+        [[1.1,0,0],[0,1.1,0],[0,0,1.1]].forEach(function(ax){
+          var ap = proj(ax, w, h);
+          ctx.beginPath(); ctx.moveTo(o[0], o[1]); ctx.lineTo(ap[0], ap[1]); ctx.stroke();
+        });
+
+        // Links to Top-K
+        DOCS.forEach(function(d){
+          var dp = proj(d.vec, w, h);
+          if(hitIds.has(d.id)){
+            ctx.strokeStyle = '#D96C37';
+            ctx.lineWidth = 2.2 * dpr;
+            ctx.beginPath(); ctx.moveTo(qp[0], qp[1]); ctx.lineTo(dp[0], dp[1]); ctx.stroke();
+          }
+          ctx.fillStyle = hitIds.has(d.id) ? '#D96C37' : (d.color === 0x172B3A ? (dark ? '#98A4B3' : '#172B3A') : '#56616C');
+          ctx.beginPath(); ctx.arc(dp[0], dp[1], (hitIds.has(d.id) ? 6.5 : 4.5) * dpr, 0, Math.PI*2); ctx.fill();
+        });
+
+        // Query diamond
+        ctx.fillStyle = '#D96C37';
+        ctx.beginPath();
+        var r = 8 * dpr;
+        ctx.moveTo(qp[0], qp[1]-r); ctx.lineTo(qp[0]+r, qp[1]); ctx.lineTo(qp[0], qp[1]+r); ctx.lineTo(qp[0]-r, qp[1]);
+        ctx.closePath(); ctx.fill();
+
+        if(autoOrbit && !dragging) yaw += 0.005;
+        requestAnimationFrame(draw);
+      }
+
+      canvas.addEventListener('pointerdown', function(e){ dragging = true; lx = e.clientX; ly = e.clientY; });
+      window.addEventListener('pointerup', function(){ dragging = false; });
+      window.addEventListener('pointermove', function(e){
+        if(!dragging) return;
+        yaw += (e.clientX - lx) * 0.01;
+        pitch = Math.max(-1.2, Math.min(1.2, pitch + (e.clientY - ly) * 0.01));
+        lx = e.clientX; ly = e.clientY;
+      });
+      requestAnimationFrame(draw);
+    }
+
+    async function launchThree(){
+      if(launched) return;
+      launched = true;
+      if(launchBtn){ launchBtn.disabled = true; launchBtn.textContent = '正在加载 Three.js 3D 引擎…'; }
+      if(!location.protocol.startsWith('http')){ start2DFallback(); return; }
+      try{
+        var THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+        var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(stage.clientWidth, stage.clientHeight);
+        stage.appendChild(renderer.domElement);
+
+        if(cover) cover.style.display = 'none';
+        if(hud) hud.style.display = 'flex';
+        if(badgeEl) badgeEl.textContent = 'Three.js WebGL 已就绪';
+        if(orbitBtn) orbitBtn.disabled = false;
+        mode = 'three';
+
+        var scene = new THREE.Scene();
+        var camera = new THREE.PerspectiveCamera(44, stage.clientWidth / stage.clientHeight, 0.1, 100);
+        var radius = 3.1, theta = 0.65, phi = 1.15;
+        function syncCam(){
+          camera.position.set(
+            radius * Math.sin(phi) * Math.sin(theta),
+            radius * Math.cos(phi),
+            radius * Math.sin(phi) * Math.cos(theta)
+          );
+          camera.lookAt(0, 0, 0);
+        }
+        syncCam();
+
+        scene.add(new THREE.AmbientLight(0xffffff, 0.85));
+        var dirLight = new THREE.DirectionalLight(0xffffff, 0.7);
+        dirLight.position.set(3, 5, 4);
+        scene.add(dirLight);
+
+        // Wireframe unit semantic sphere + subtle axes
+        var sphereGeo = new THREE.SphereGeometry(1.02, 24, 16);
+        var sphereMat = new THREE.MeshBasicMaterial({ color: 0x56616C, wireframe: true, transparent: true, opacity: 0.13 });
+        scene.add(new THREE.Mesh(sphereGeo, sphereMat));
+
+        var axMat = new THREE.LineBasicMaterial({ color: 0x56616C, transparent: true, opacity: 0.35 });
+        [[1.25,0,0],[0,1.25,0],[0,0,1.25]].forEach(function(a){
+          var g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-a[0],-a[1],-a[2]), new THREE.Vector3(a[0],a[1],a[2])]);
+          scene.add(new THREE.Line(g, axMat));
+        });
+
+        // Document spheres
+        var docGeo = new THREE.SphereGeometry(0.068, 20, 16);
+        var docMeshes = {};
+        DOCS.forEach(function(d){
+          var m = new THREE.Mesh(docGeo, new THREE.MeshStandardMaterial({ color: d.color, roughness: 0.35, metalness: 0.1 }));
+          m.position.set(d.vec[0], d.vec[1], d.vec[2]);
+          scene.add(m);
+          docMeshes[d.id] = m;
+        });
+
+        // Query octahedron + origin ray
+        var qMesh = new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.095, 0),
+          new THREE.MeshStandardMaterial({ color: 0xD96C37, emissive: 0xD96C37, emissiveIntensity: 0.35, roughness: 0.25 })
+        );
+        scene.add(qMesh);
+
+        var lineGroup = new THREE.Group();
+        scene.add(lineGroup);
+
+        updateSceneHook = function(ranked){
+          var q = QUERIES[qIdx].vec;
+          qMesh.position.set(q[0], q[1], q[2]);
+          while(lineGroup.children.length){
+            var ch = lineGroup.children.pop();
+            if(ch.geometry) ch.geometry.dispose();
+            if(ch.material) ch.material.dispose();
+          }
+          var hitIds = new Set(ranked.slice(0, topK).map(function(r){ return r.doc.id; }));
+          DOCS.forEach(function(d){
+            var m = docMeshes[d.id];
+            var isHit = hitIds.has(d.id);
+            m.scale.setScalar(isHit ? 1.38 : 0.85);
+            m.material.color.setHex(isHit ? 0xD96C37 : d.color);
+            m.material.emissive.setHex(isHit ? 0xD96C37 : 0x000000);
+            m.material.emissiveIntensity = isHit ? 0.25 : 0;
+            if(isHit){
+              var lg = new THREE.BufferGeometry().setFromPoints([
+                new THREE.Vector3(q[0], q[1], q[2]),
+                new THREE.Vector3(d.vec[0], d.vec[1], d.vec[2])
+              ]);
+              var lm = new THREE.LineBasicMaterial({ color: 0xD96C37, transparent: true, opacity: 0.9 });
+              lineGroup.add(new THREE.Line(lg, lm));
+            }
+          });
+        };
+        renderRanking();
+
+        var dragging = false, lx = 0, ly = 0;
+        renderer.domElement.addEventListener('pointerdown', function(e){ dragging = true; lx = e.clientX; ly = e.clientY; });
+        window.addEventListener('pointerup', function(){ dragging = false; });
+        window.addEventListener('pointermove', function(e){
+          if(!dragging) return;
+          theta -= (e.clientX - lx) * 0.009;
+          phi = Math.max(0.25, Math.min(Math.PI - 0.25, phi - (e.clientY - ly) * 0.009));
+          lx = e.clientX; ly = e.clientY;
+          syncCam();
+        });
+        renderer.domElement.addEventListener('wheel', function(e){
+          e.preventDefault();
+          radius = Math.max(1.8, Math.min(5.2, radius + e.deltaY * 0.002));
+          syncCam();
+        }, { passive: false });
+
+        if('ResizeObserver' in window){
+          new ResizeObserver(function(){
+            if(!stage.clientWidth || !stage.clientHeight) return;
+            camera.aspect = stage.clientWidth / stage.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(stage.clientWidth, stage.clientHeight);
+          }).observe(stage);
+        }
+
+        function tick(){
+          if(autoOrbit && !dragging){ theta += 0.0045; syncCam(); }
+          qMesh.rotation.y += 0.015;
+          renderer.render(scene, camera);
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }catch(_){
+        start2DFallback();
+      }
+    }
+
+    qBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        qIdx = parseInt(b.getAttribute('data-v3d-q'), 10) || 0;
+        qBtns.forEach(function(x, i){ x.classList.toggle('active', i === qIdx); });
+        renderRanking();
+      });
+    });
+    if(topkInp){
+      topkInp.addEventListener('input', function(){
+        topK = parseInt(topkInp.value, 10) || 3;
+        if(topkVal) topkVal.textContent = 'Top-' + topK;
+        renderRanking();
+      });
+    }
+    if(orbitBtn){
+      orbitBtn.addEventListener('click', function(){
+        autoOrbit = !autoOrbit;
+        orbitBtn.setAttribute('aria-pressed', String(autoOrbit));
+        orbitBtn.textContent = autoOrbit ? '自动旋转 ↻' : '已暂停旋转';
+      });
+    }
+    if(launchBtn) launchBtn.addEventListener('click', launchThree);
+
+    renderRanking();
+  })();
 })();
 
 </script>
