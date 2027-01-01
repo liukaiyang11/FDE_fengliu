@@ -93,6 +93,21 @@ def inject_into_page(src_html, current_slug, seo_head, shell_css, topbar_html, f
         out = re.sub(r"<header\b[^>]*>.*?</header>", lambda _: topbar_html.strip(), out, count=1, flags=re.S | re.I)
     else:
         out = re.sub(r"(<body[^>]*>)", r"\1\n" + topbar_html, out, count=1, flags=re.I)
+
+    # Pre-apply fl-has-toc on <body> at build time to prevent desktop CLS when site-shell.js boots
+    if 'id="fl-toc-open"' in topbar_html and re.search(r"<body\b", out, flags=re.I):
+        def _add_toc_cls(m):
+            tag = m.group(0)
+            if re.search(r'\bclass="([^"]*)"', tag, flags=re.I):
+                return re.sub(r'\bclass="([^"]*)"', lambda cm: f'class="{cm.group(1)} fl-has-toc"', tag, count=1, flags=re.I)
+            return tag[:-1] + ' class="fl-has-toc">'
+        out = re.sub(r"<body\b[^>]*>", _add_toc_cls, out, count=1, flags=re.I)
+
+    # Guard legacy standalone-header bindings (#toc / #reading) removed when unified topbar is injected
+    out = out.replace("$('toc').onclick=", "if($('toc'))$('toc').onclick=")
+    out = out.replace("$('toc').setAttribute(", "if($('toc'))$('toc').setAttribute(")
+    out = out.replace("put('toc',", "if($('toc'))put('toc',")
+    out = out.replace("$('reading').style.", "if($('reading'))$('reading').style.")
     out = re.sub(r"<footer\b[^>]*>.*?</footer>", "", out, flags=re.S | re.I)
     if pager_html:
         if re.search(r"</article>", out, flags=re.I):

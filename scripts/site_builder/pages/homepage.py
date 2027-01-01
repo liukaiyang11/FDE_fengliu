@@ -120,6 +120,7 @@ def render_homepage(catalog, site_url=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(site['name'])}</title>
 {seo_head}
 {THEME_INIT_SCRIPT}
 <style>
@@ -134,7 +135,7 @@ def render_homepage(catalog, site_url=""):
   --line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.05);--surface:#141B24;
   color-scheme:dark;
 }}
-html{{scroll-behavior:smooth}}
+html{{scroll-behavior:smooth;overflow-x:clip}}
 body{{
   margin:0;color:var(--n);background:var(--p);
   font:16px/1.75 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
@@ -284,6 +285,7 @@ body::before{{
 @media(max-width:1024px){{.hero,.m-split,.bento-3,.bento-2{{grid-template-columns:1fr}}.m-parts{{grid-template-columns:1fr}}.kpis{{grid-template-columns:repeat(2,1fr)}}}}
 </style>
 {shell_css}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body id="top">
 {topbar}

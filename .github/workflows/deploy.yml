@@ -44,6 +44,17 @@ jobs:
             --site-url "${{ steps.site_url.outputs.url }}" \
             --check
 
+      - name: Set up Node.js for Playwright smoke test
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Playwright runtime smoke test
+        run: |
+          mkdir -p /tmp/pw-smoke
+          npm install --prefix /tmp/pw-smoke --no-audit --no-fund playwright-core
+          NODE_PATH=/tmp/pw-smoke/node_modules node scripts/smoke_test.mjs dist
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

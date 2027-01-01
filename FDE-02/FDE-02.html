@@ -734,7 +734,7 @@ function quote(){
  put('err2',error);[p,c,p*(f/100),p*(m/100)].forEach((v,i)=>put(['offer','expense','commission','profit'][i],error?'—':money(v)))
 }
 function score(){
- let total=0;all('[data-w]').forEach(el=>{total+=el.value*el.dataset.w/5;el.nextElementSibling.textContent=el.value+'/5'});
+ let total=0;all('#score [data-w]').forEach(el=>{total+=el.value*el.dataset.w/5;el.nextElementSibling.textContent=el.value+'/5'});
  put('grade',total+' / 100');put('advice',all('#score :checked').length?'触发一票否决，停止推进':total>=80?'建议推进，核实立项条件':total>=60?'有条件推进，先解决关键风险':'暂缓推进，重新评估')
 }
 function checks(){

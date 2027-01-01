@@ -4,6 +4,15 @@
   const REPO = __REPO__;
   const rootPrefix = document.documentElement.getAttribute('data-root') || './';
 
+  /* === Umami Custom Event Helper === */
+  function trackEvent(name, data){
+    try{
+      if(window.umami && typeof window.umami.track === 'function'){
+        window.umami.track(name, data || {});
+      }
+    }catch(e){}
+  }
+
   const ICO_SUN = "<svg class=\"fl-ico\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41\"/></svg>";
   const ICO_MOON = "<svg class=\"fl-ico\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\"/></svg>";
   const ICO_PIN = "<svg class=\"fl-ico\" width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"12\" y1=\"17\" x2=\"12\" y2=\"22\"/><path d=\"M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z\"/></svg>";
@@ -96,7 +105,10 @@
 
   function openSearch(){
     if(!dlg) return;
-    if(!dlg.open) dlg.showModal();
+    if(!dlg.open){
+      dlg.showModal();
+      trackEvent('search_open', { page: location.pathname });
+    }
     inp.value = '';
     renderResults('');
     setTimeout(() => inp.focus(), 10);
@@ -194,6 +206,7 @@
       e.stopPropagation();
       const open = aiDd.classList.toggle('open');
       aiBtn.setAttribute('aria-expanded', String(open));
+      if(open) trackEvent('ai_companion_open', { page: location.pathname });
     });
     document.addEventListener('click', e => {
       if(!aiDd.contains(e.target)){
@@ -205,6 +218,7 @@
       const el = e.target.closest('[data-ai-act]');
       if(!el) return;
       const act = el.getAttribute('data-ai-act');
+      trackEvent('ai_prompt_copy', { action: act, page: location.pathname });
       if(act === 'open-chatgpt'){
         el.href = 'https://chatgpt.com/?q=' + encodeURIComponent(makeTutorPrompt('socratic'));
         return;
@@ -247,6 +261,34 @@
       aiBtn.setAttribute('aria-expanded', 'false');
     });
   }
+
+  /* === Umami Outbound & Interactive Tool Telemetry (deduplicated) === */
+  const trackedTools = new WeakSet();
+  const TOOL_SEL = '.tool, .lab, .calc, #sim, #timeout, #lab, #gpu-calc, #eval-lab, #calculator, form[id], .g-filter';
+  function onToolInteract(e){
+    const box = e.target && e.target.closest ? e.target.closest(TOOL_SEL) : null;
+    if(!box || trackedTools.has(box)) return;
+    trackedTools.add(box);
+    trackEvent('interactive_tool_use', {
+      tool: box.id || (box.className && String(box.className).split(/\s+/)[0]) || 'tool',
+      page: location.pathname,
+    });
+  }
+  document.addEventListener('input', onToolInteract, true);
+  document.addEventListener('change', onToolInteract, true);
+  document.addEventListener('click', e => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href^="http"]') : null;
+    if(a){
+      try{
+        const u = new URL(a.href);
+        if(u.host && u.host !== location.host){
+          trackEvent('outbound_click', { host: u.host, page: location.pathname });
+        }
+      }catch(_){}
+    }
+    const btn = e.target && e.target.closest ? e.target.closest('button') : null;
+    if(btn) onToolInteract(e);
+  }, true);
 
   /* === 3-Level Slide-Out TOC Drawer + H2 Section Copy === */
   const tocOpenBtn = document.getElementById('fl-toc-open');

@@ -172,6 +172,31 @@ def main():
         f.write(build_site_shell_js(catalog, search_index))
 
     build_seo_geo_files(catalog, out_dir, published_slugs, site_url, sync_root=args.sync_root)
+
+    # Emit Cloudflare Pages _headers for edge caching & security headers (ignored harmlessly by GitHub Pages)
+    cf_headers = """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/site-shell.js
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/*/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/*/*/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/og-cover.png
+  Cache-Control: public, max-age=604800
+"""
+    with open(os.path.join(out_dir, "_headers"), "w", encoding="utf-8") as hf:
+        hf.write(cf_headers)
+
     print(f"Built Clean-URL site into {out_dir} ({len(published_slugs)} pages, {len(search_index)} search entries, {total_slimmed_svgs} SVGs externalized)")
 
     if args.check and not run_checks(out_dir):

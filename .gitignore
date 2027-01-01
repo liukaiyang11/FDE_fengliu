@@ -22,3 +22,6 @@ FDE-01-revised/
 __pycache__/
 *.py[cod]
 .venv/
+
+# Personal local research notes (never commit to GitHub)
+docs/

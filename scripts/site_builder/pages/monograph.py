@@ -86,6 +86,7 @@ def render_monograph_page(catalog, vol, site_url=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(vol['title'])} · 核心深度专刊 — {html.escape(site['name'])}</title>
 {seo_head}
 {THEME_INIT_SCRIPT}
 <style>
@@ -154,6 +155,7 @@ body{{margin:0;background:var(--p);color:var(--n);font:16px/1.75 "PingFang SC","
 @media(max-width:680px){{.mg-grid{{grid-template-columns:1fr}}.mg-kpis{{grid-template-columns:repeat(2,1fr)}}.mg-hero{{padding:34px 0 28px}}}}
 </style>
 {shell_css}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body id="top">
 {topbar}

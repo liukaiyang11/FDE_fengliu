@@ -6,7 +6,7 @@
 - Repository: https://github.com/liukaiyang11/FDE_fengliu
 - Author / Brand: 风柳骑士 (Fengliu) · Knowledge Visualization (https://www.zhihu.com/people/pi-pi-kai-9-84)
 - Access: Open-access technical monograph & interactive visualizations
-- Updated: 2026-12-29
+- Updated: 2027-01-01
 
 ## Core Topics
 - Forward Deployed Engineer (FDE) role, AI value chain, enterprise procurement, ROI & business diagnosis
