@@ -8,21 +8,22 @@
 
 ```text
 scripts/
-├── build_site.py                  # 薄 CLI 入口：解析参数并串联构建流水线
+├── build_site.py                  # 薄 CLI 入口：解析参数、串联构建流水线并生成 dist/_headers
+├── smoke_test.mjs                 # Playwright 全站双视口（1440/390）运行时冒烟、溢出与埋点验收
 └── site_builder/
-    ├── config.py                  # 路径常量、Brand Logo 与 14px 线性 SVG 图标、泄漏校验规则
+    ├── config.py                  # 路径常量、Brand Logo 与 Lucide 风格线性 SVG 图标、泄漏校验规则
     ├── assets/                    # 前端真实样式与脚本（独立维护，告别 Python 字符串转义）
-    │   ├── shell.css              # 顶栏、三级弹出目录、四列页脚、文末翻页卡、用 AI 学面板、版宽控制、暗黑主题
-    │   ├── article-overrides.css  # 正文页专属覆盖：超宽屏羽化渐变/点阵、呼吸微光、Scroll Reveal、三档版宽
-    │   └── shell.js               # 主题切换、⌘K 全站检索、三级目录树与滚动联动、快捷键 [ / W、用 AI 学逻辑
+    │   ├── shell.css              # 顶栏、三级目录、四列页脚、翻页卡、用 AI 学、文末点赞与勘误条、暗黑主题
+    │   ├── article-overrides.css  # 正文页专属覆盖：超宽屏羽化渐变/点阵、Scroll Reveal、三档版宽、移动端防溢出
+    │   └── shell.js               # 主题切换、⌘K 检索、三级目录、用 AI 学、Umami 5 类事件埋点、点赞/勘误互动
     ├── components.py              # 公共 HTML 片段：顶栏、四列页脚、搜索弹窗、全站统一文末上下篇翻页卡
     ├── pages/
-    │   ├── homepage.py            # 全站首页（编辑部书卷目录风）
+    │   ├── homepage.py            # 全站首页（编辑部书卷目录风，含 <title> 与 Umami）
     │   ├── monograph.py           # 多册专刊旗舰总览页（Hero 仪表条 + 学习路线图 + 分册卡片）
     │   └── glossary.py            # 核心术语词典页（DefinedTermSet）
-    ├── processor.py               # 正文 HTML 加工：Base64 SVG 外置瘦身、内链重写、资产复制、外壳注入
+    ├── processor.py               # 正文加工：SVG 外置瘦身、预注入 fl-has-toc 防 CLS、旧 #toc 空值保护
     ├── seo.py                     # SEO/GEO 资产：JSON-LD、robots.txt、sitemap.xml、llms.txt、llms-full.txt
-    └── checker.py                 # 构建门禁自检：零内部文件泄漏、零断链、零缺失静态资产
+    └── checker.py                 # 构建门禁自检：零内部文件泄漏、零断链、零缺失静态资产（依赖 beautifulsoup4）
 ```
 
 ---
@@ -46,12 +47,14 @@ scripts/
 # 在仓库根目录执行：构建 dist/、同步根目录索引并运行断链与泄漏门禁
 python3 scripts/build_site.py --out dist --sync-root --check
 
-# 检查前端脚本语法（可选）
-node --check dist/site-shell.js
+# 运行 Playwright 全站双视口冒烟测试（CI 同款门禁）
+NODE_PATH=/tmp/pw-smoke/node_modules node scripts/smoke_test.mjs dist
 
 # 本地静态预览
 python3 -m http.server 8080 --directory dist
 ```
+
+> **Cloudflare Pages 构建提示**：纯净 Python 环境未预装 `beautifulsoup4`，构建命令需写为 `pip install beautifulsoup4 && python3 scripts/build_site.py --out dist --site-url https://<domain>/ --check`。
 
 ## 复用到其他系列（如 JEV 手册）
 
